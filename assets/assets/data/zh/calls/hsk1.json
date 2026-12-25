@@ -1,0 +1,1042 @@
+{
+ "level": "HSK 1",
+ "title": "Lần đầu tới Quế Lâm",
+ "chapters": [
+  {
+   "title": "1. Xin chào",
+   "lessons": [
+    {
+     "id": "zh-hsk1-hello",
+     "emoji": "👋",
+     "title": "Làm quen với Tiểu Mỹ",
+     "scene": "Bạn vừa tới Quế Lâm, gặp Tiểu Mỹ ở ký túc xá. Chào hỏi và giới thiệu bản thân.",
+     "sceneForTutor": "Hai người lần đầu gặp nhau ở ký túc xá trường đại học tại Quế Lâm.",
+     "missions": [
+      {
+       "vi": "Chào Tiểu Mỹ",
+       "hint": "你好！",
+       "keywords": [
+        "你好",
+        "您好",
+        "嗨"
+       ]
+      },
+      {
+       "vi": "Nói tên của bạn",
+       "hint": "我叫…",
+       "keywords": [
+        "我叫",
+        "我是",
+        "名字"
+       ]
+      },
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "我是越南人。",
+       "keywords": [
+        "越南"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "再见！",
+       "keywords": [
+        "再见",
+        "拜拜"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-country",
+     "emoji": "🌏",
+     "title": "Bạn là người nước nào",
+     "scene": "Tiểu Mỹ hỏi bạn từ đâu tới. Nói quốc tịch, thành phố bạn sống và hỏi lại cô ấy.",
+     "sceneForTutor": "Tiểu Mỹ tò mò hỏi học viên là người nước nào, sống ở đâu, có biết nói tiếng Trung không. Tiểu Mỹ là người Quế Lâm.",
+     "missions": [
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "我是越南人。",
+       "keywords": [
+        "越南"
+       ]
+      },
+      {
+       "vi": "Hỏi Tiểu Mỹ là người ở đâu",
+       "hint": "你是哪里人？",
+       "keywords": [
+        "哪里人",
+        "哪儿人",
+        "哪国"
+       ]
+      },
+      {
+       "vi": "Nói bạn sống ở Thành phố Hồ Chí Minh",
+       "hint": "我住在胡志明市。",
+       "keywords": [
+        "住在",
+        "胡志明",
+        "河内",
+        "西贡"
+       ]
+      },
+      {
+       "vi": "Nói bạn biết nói một chút tiếng Trung",
+       "hint": "我会说一点儿汉语。",
+       "keywords": [
+        "会说",
+        "一点",
+        "汉语",
+        "中文"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-family",
+     "emoji": "👨‍👩‍👧",
+     "title": "Gia đình tôi",
+     "scene": "Tiểu Mỹ xem ảnh gia đình bạn trên điện thoại. Giới thiệu nhà bạn có những ai.",
+     "sceneForTutor": "Tiểu Mỹ đang xem ảnh gia đình của học viên trên điện thoại và hỏi về các thành viên.",
+     "missions": [
+      {
+       "vi": "Nói nhà bạn có mấy người",
+       "hint": "我家有三口人。",
+       "keywords": [
+        "口人",
+        "家有"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bố mẹ",
+       "hint": "这是我爸爸妈妈。",
+       "keywords": [
+        "爸爸",
+        "妈妈"
+       ]
+      },
+      {
+       "vi": "Nói bạn có một cô con gái",
+       "hint": "我有一个女儿。",
+       "keywords": [
+        "女儿",
+        "儿子",
+        "哥哥",
+        "姐姐",
+        "弟弟",
+        "妹妹"
+       ]
+      },
+      {
+       "vi": "Hỏi nhà Tiểu Mỹ có mấy người",
+       "hint": "你家有几口人？",
+       "keywords": [
+        "几口",
+        "你家"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-numbers",
+     "emoji": "🔢",
+     "title": "Đếm số và số điện thoại",
+     "scene": "Tiểu Mỹ muốn lưu số điện thoại của bạn. Đếm số, đọc số điện thoại và nói tuổi.",
+     "sceneForTutor": "Tiểu Mỹ muốn trao đổi số điện thoại với học viên, trước tiên đố học viên đếm từ 1 đến 5, sau đó hỏi tuổi.",
+     "missions": [
+      {
+       "vi": "Đếm từ 1 đến 5",
+       "hint": "一、二、三、四、五。",
+       "keywords": [
+        "一二三",
+        "三四五",
+        "123",
+        "345"
+       ]
+      },
+      {
+       "vi": "Đọc số điện thoại của bạn",
+       "hint": "我的电话是…",
+       "keywords": [
+        "电话",
+        "号码"
+       ]
+      },
+      {
+       "vi": "Hỏi số điện thoại của Tiểu Mỹ",
+       "hint": "你的电话是多少？",
+       "keywords": [
+        "你的电话",
+        "多少"
+       ]
+      },
+      {
+       "vi": "Nói tuổi của bạn",
+       "hint": "我四十二岁。",
+       "keywords": [
+        "岁"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-polite",
+     "emoji": "🙏",
+     "title": "Cảm ơn, xin lỗi, không sao",
+     "scene": "Tiểu Mỹ giúp bạn xách đồ, rồi cô ấy lỡ làm đổ nước lên bàn. Cảm ơn, xin lỗi và đáp lại cho lịch sự.",
+     "sceneForTutor": "Tiểu Mỹ giúp học viên xách đồ lên phòng. Sau đó chính học viên lỡ đụng vào cốc nước, rồi Tiểu Mỹ cũng lỡ làm rơi sách của học viên. Tạo tình huống để học viên cảm ơn, đáp lại lời cảm ơn, xin lỗi và nói không sao.",
+     "missions": [
+      {
+       "vi": "Cảm ơn Tiểu Mỹ",
+       "hint": "谢谢你！",
+       "keywords": [
+        "谢谢"
+       ]
+      },
+      {
+       "vi": "Đáp lại khi được cảm ơn",
+       "hint": "不客气。",
+       "keywords": [
+        "不客气",
+        "不用谢"
+       ]
+      },
+      {
+       "vi": "Xin lỗi",
+       "hint": "对不起！",
+       "keywords": [
+        "对不起",
+        "不好意思"
+       ]
+      },
+      {
+       "vi": "Nói không sao",
+       "hint": "没关系。",
+       "keywords": [
+        "没关系",
+        "没事"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-review-roommate",
+     "emoji": "🏠",
+     "title": "Ôn: Gặp bạn cùng phòng mới",
+     "scene": "Bạn cùng phòng mới tên Tiểu Lệ dọn tới. Làm quen, kể về gia đình và trao số điện thoại.",
+     "sceneForTutor": "Bạn đóng vai 小丽, bạn cùng phòng mới vừa dọn tới (không phải Tiểu Mỹ). Bất ngờ nhỏ: giữa chừng 小丽 ngồi nhầm lên giường của học viên rồi xin lỗi.",
+     "missions": [
+      {
+       "vi": "Chào và nói tên",
+       "hint": "你好，我叫…",
+       "keywords": [
+        "你好",
+        "我叫"
+       ]
+      },
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "我是越南人。",
+       "keywords": [
+        "越南"
+       ]
+      },
+      {
+       "vi": "Nói nhà bạn có mấy người",
+       "hint": "我家有三口人。",
+       "keywords": [
+        "口人",
+        "爸爸",
+        "妈妈"
+       ]
+      },
+      {
+       "vi": "Cho số điện thoại",
+       "hint": "我的电话是…",
+       "keywords": [
+        "电话",
+        "号码"
+       ]
+      },
+      {
+       "vi": "Đáp lại khi Tiểu Lệ xin lỗi",
+       "hint": "没关系！",
+       "keywords": [
+        "没关系",
+        "没事"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Ăn uống",
+   "lessons": [
+    {
+     "id": "zh-hsk1-noodles",
+     "emoji": "🍜",
+     "title": "Gọi bún gạo Quế Lâm",
+     "scene": "Tiểu Mỹ dẫn bạn đi ăn 桂林米粉. Gọi món, hỏi giá và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai cô chủ quán bún gạo Quế Lâm (桂林米粉), một bát giá 十块钱, có trà 三块钱.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn ăn bún",
+       "hint": "我想吃米粉。",
+       "keywords": [
+        "米粉",
+        "我想吃",
+        "我要"
+       ]
+      },
+      {
+       "vi": "Gọi 1 bát",
+       "hint": "一碗。",
+       "keywords": [
+        "一碗",
+        "一个"
+       ]
+      },
+      {
+       "vi": "Hỏi bao nhiêu tiền",
+       "hint": "多少钱？",
+       "keywords": [
+        "多少钱",
+        "几块"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "谢谢！",
+       "keywords": [
+        "谢谢",
+        "谢"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-drinks",
+     "emoji": "🧋",
+     "title": "Uống gì: trà, nước, cà phê",
+     "scene": "Tiểu Mỹ dẫn bạn vào quán nước. Gọi đồ uống cho hai người.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quán nước, có 茶, 咖啡, 水, 牛奶. Hỏi học viên uống gì, mấy cốc, uống nóng hay không.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn uống trà",
+       "hint": "我要喝茶。",
+       "keywords": [
+        "茶"
+       ]
+      },
+      {
+       "vi": "Hỏi có cà phê không",
+       "hint": "有咖啡吗？",
+       "keywords": [
+        "咖啡"
+       ]
+      },
+      {
+       "vi": "Gọi hai cốc",
+       "hint": "两杯。",
+       "keywords": [
+        "两杯",
+        "二杯",
+        "杯"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích uống nóng",
+       "hint": "我喜欢喝热的。",
+       "keywords": [
+        "热"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-price",
+     "emoji": "💰",
+     "title": "Bao nhiêu tiền",
+     "scene": "Bạn vào cửa hàng tiện lợi mua nước và bánh mì. Hỏi giá và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai cô bán hàng ở cửa hàng nhỏ: 水 两块 một chai, 面包 五块 một cái.",
+     "missions": [
+      {
+       "vi": "Hỏi giá chai nước",
+       "hint": "这个多少钱？",
+       "keywords": [
+        "多少钱",
+        "几块"
+       ]
+      },
+      {
+       "vi": "Mua hai chai nước",
+       "hint": "我要两瓶水。",
+       "keywords": [
+        "两瓶",
+        "瓶",
+        "两个"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng cộng bao nhiêu",
+       "hint": "一共多少钱？",
+       "keywords": [
+        "一共"
+       ]
+      },
+      {
+       "vi": "Đưa tiền",
+       "hint": "给你十块。",
+       "keywords": [
+        "给你",
+        "十块"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-tasty",
+     "emoji": "😋",
+     "title": "Ngon không, thích không",
+     "scene": "Tiểu Mỹ nấu cơm mời bạn. Khen món ăn và nói bạn thích ăn gì.",
+     "sceneForTutor": "Tiểu Mỹ tự nấu cơm, có 鱼, 鸡蛋, 米饭, và hỏi học viên thấy ngon không, thích món nào, ăn thêm không.",
+     "missions": [
+      {
+       "vi": "Khen món ăn ngon",
+       "hint": "很好吃！",
+       "keywords": [
+        "好吃"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích món này",
+       "hint": "我喜欢吃这个。",
+       "keywords": [
+        "喜欢"
+       ]
+      },
+      {
+       "vi": "Nói món bạn không thích",
+       "hint": "我不喜欢吃肉。",
+       "keywords": [
+        "不喜欢",
+        "不吃"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn ăn thêm",
+       "hint": "我还想吃。",
+       "keywords": [
+        "还想",
+        "再吃",
+        "还要"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-bill",
+     "emoji": "🧾",
+     "title": "Gọi thêm và tính tiền",
+     "scene": "Ăn ở quán cơm với Tiểu Mỹ. Gọi phục vụ, gọi thêm cơm rồi tính tiền.",
+     "sceneForTutor": "Bạn đóng vai phục vụ quán cơm. Học viên gọi bạn, gọi thêm một bát cơm, rồi tính tiền; tổng 四十五块, trả bằng điện thoại hoặc tiền mặt.",
+     "missions": [
+      {
+       "vi": "Gọi phục vụ",
+       "hint": "服务员！",
+       "keywords": [
+        "服务员"
+       ]
+      },
+      {
+       "vi": "Gọi thêm một bát cơm",
+       "hint": "再来一碗米饭。",
+       "keywords": [
+        "米饭",
+        "再来",
+        "再要"
+       ]
+      },
+      {
+       "vi": "Xin tính tiền",
+       "hint": "买单！/ 多少钱？",
+       "keywords": [
+        "买单",
+        "结账",
+        "多少钱"
+       ]
+      },
+      {
+       "vi": "Nói trả bằng điện thoại",
+       "hint": "我用手机。",
+       "keywords": [
+        "手机",
+        "微信"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-review-soldout",
+     "emoji": "🍽️",
+     "title": "Ôn: Quán hết món bạn gọi",
+     "scene": "Ở quán ăn, món bạn muốn đã hết. Chọn món khác, gọi đồ uống và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai cô chủ quán. Bất ngờ nhỏ: món học viên gọi đầu tiên đã hết (没有了), gợi ý 米饭 hoặc 饺子 thay thế.",
+     "missions": [
+      {
+       "vi": "Gọi bún",
+       "hint": "我要米粉。",
+       "keywords": [
+        "米粉",
+        "我要",
+        "我想吃"
+       ]
+      },
+      {
+       "vi": "Chọn món khác khi hết",
+       "hint": "那我要饺子。",
+       "keywords": [
+        "饺子",
+        "米饭",
+        "面条"
+       ]
+      },
+      {
+       "vi": "Gọi đồ uống",
+       "hint": "我喝茶。",
+       "keywords": [
+        "喝",
+        "茶",
+        "水"
+       ]
+      },
+      {
+       "vi": "Hỏi bao nhiêu tiền",
+       "hint": "多少钱？",
+       "keywords": [
+        "多少钱"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "谢谢，再见！",
+       "keywords": [
+        "谢谢",
+        "再见"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Thời gian",
+   "lessons": [
+    {
+     "id": "zh-hsk1-time",
+     "emoji": "⏰",
+     "title": "Bây giờ mấy giờ",
+     "scene": "Tiểu Mỹ gọi hỏi giờ giấc sinh hoạt của bạn. Hỏi và nói giờ.",
+     "sceneForTutor": "Tiểu Mỹ gọi điện, hỏi giờ hiện tại và hỏi học viên mấy giờ đi làm, mấy giờ đi ngủ.",
+     "missions": [
+      {
+       "vi": "Hỏi bây giờ mấy giờ",
+       "hint": "现在几点？",
+       "keywords": [
+        "几点"
+       ]
+      },
+      {
+       "vi": "Nói giờ bây giờ",
+       "hint": "现在八点。",
+       "keywords": [
+        "点"
+       ]
+      },
+      {
+       "vi": "Hỏi Tiểu Mỹ mấy giờ đi học",
+       "hint": "你几点上课？",
+       "keywords": [
+        "上课",
+        "上学"
+       ]
+      },
+      {
+       "vi": "Nói bạn ngủ lúc mấy giờ",
+       "hint": "我十一点睡觉。",
+       "keywords": [
+        "睡觉"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-date",
+     "emoji": "📆",
+     "title": "Hôm nay thứ mấy, ngày mấy",
+     "scene": "Bạn quên mất hôm nay là ngày nào. Hỏi Tiểu Mỹ thứ, ngày và nói sinh nhật bạn.",
+     "sceneForTutor": "Học viên quên hôm nay thứ mấy ngày mấy. Tiểu Mỹ trả lời rồi hỏi sinh nhật của học viên.",
+     "missions": [
+      {
+       "vi": "Hỏi hôm nay thứ mấy",
+       "hint": "今天星期几？",
+       "keywords": [
+        "星期几"
+       ]
+      },
+      {
+       "vi": "Hỏi hôm nay ngày mấy",
+       "hint": "今天几号？",
+       "keywords": [
+        "几号",
+        "几月"
+       ]
+      },
+      {
+       "vi": "Nói sinh nhật của bạn",
+       "hint": "我的生日是五月十号。",
+       "keywords": [
+        "生日"
+       ]
+      },
+      {
+       "vi": "Hỏi sinh nhật Tiểu Mỹ",
+       "hint": "你的生日是几月几号？",
+       "keywords": [
+        "你的生日"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-weekend",
+     "emoji": "📅",
+     "title": "Hẹn đi chơi cuối tuần",
+     "scene": "Tiểu Mỹ rủ bạn đi chơi núi Tượng Tỵ. Nói ngày, giờ và đồng ý đi.",
+     "sceneForTutor": "Bạn rủ học viên cuối tuần đi chơi núi Tượng Tỵ (象鼻山) ở Quế Lâm.",
+     "missions": [
+      {
+       "vi": "Hỏi đi lúc mấy giờ",
+       "hint": "几点去？",
+       "keywords": [
+        "几点",
+        "什么时候"
+       ]
+      },
+      {
+       "vi": "Nói một ngày trong tuần",
+       "hint": "星期六。",
+       "keywords": [
+        "星期",
+        "明天",
+        "周末"
+       ]
+      },
+      {
+       "vi": "Đồng ý đi",
+       "hint": "好的，我去！",
+       "keywords": [
+        "好",
+        "我去",
+        "可以"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "明天见！",
+       "keywords": [
+        "见",
+        "拜拜"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-days",
+     "emoji": "🗓️",
+     "title": "Hôm qua, hôm nay, ngày mai",
+     "scene": "Tiểu Mỹ hỏi bạn hôm qua làm gì, hôm nay và ngày mai thế nào.",
+     "sceneForTutor": "Tiểu Mỹ hỏi chuyện hằng ngày: hôm qua học viên ở đâu, hôm nay có bận không, ngày mai đi đâu.",
+     "missions": [
+      {
+       "vi": "Nói hôm qua bạn ở nhà",
+       "hint": "昨天我在家。",
+       "keywords": [
+        "昨天"
+       ]
+      },
+      {
+       "vi": "Nói hôm nay bạn rất bận",
+       "hint": "今天我很忙。",
+       "keywords": [
+        "忙"
+       ]
+      },
+      {
+       "vi": "Nói ngày mai bạn đi đâu",
+       "hint": "明天我去商店。",
+       "keywords": [
+        "明天"
+       ]
+      },
+      {
+       "vi": "Hỏi Tiểu Mỹ ngày mai làm gì",
+       "hint": "你明天做什么？",
+       "keywords": [
+        "做什么",
+        "干什么"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-weather",
+     "emoji": "🌦️",
+     "title": "Thời tiết: nóng, lạnh, mưa",
+     "scene": "Tiểu Mỹ hỏi thời tiết ở Việt Nam. Nói chuyện trời nóng, lạnh, mưa.",
+     "sceneForTutor": "Tiểu Mỹ nói Quế Lâm hôm nay hơi lạnh (有点儿冷) và hỏi thời tiết ở chỗ học viên.",
+     "missions": [
+      {
+       "vi": "Hỏi thời tiết hôm nay",
+       "hint": "今天天气怎么样？",
+       "keywords": [
+        "天气",
+        "怎么样"
+       ]
+      },
+      {
+       "vi": "Nói ở chỗ bạn trời nóng",
+       "hint": "这儿很热。",
+       "keywords": [
+        "热"
+       ]
+      },
+      {
+       "vi": "Nói ngày mai trời mưa",
+       "hint": "明天下雨。",
+       "keywords": [
+        "下雨"
+       ]
+      },
+      {
+       "vi": "Nói Sài Gòn không lạnh",
+       "hint": "胡志明市不冷。",
+       "keywords": [
+        "不冷",
+        "冷"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-review-rain",
+     "emoji": "☔",
+     "title": "Ôn: Đổi giờ hẹn vì trời mưa",
+     "scene": "Tiểu Mỹ gọi báo ngày mai trời mưa. Đổi sang ngày khác, chốt giờ hẹn.",
+     "sceneForTutor": "Tiểu Mỹ gọi vì kế hoạch đi núi Tượng Tỵ ngày mai: dự báo trời mưa. Bất ngờ nhỏ: khi học viên đề nghị giờ mới, Tiểu Mỹ nói giờ đó bận và xin giờ khác.",
+     "missions": [
+      {
+       "vi": "Hỏi thời tiết ngày mai",
+       "hint": "明天天气怎么样？",
+       "keywords": [
+        "天气",
+        "下雨"
+       ]
+      },
+      {
+       "vi": "Đề nghị đi ngày khác",
+       "hint": "我们星期天去吧。",
+       "keywords": [
+        "星期",
+        "后天"
+       ]
+      },
+      {
+       "vi": "Nói giờ hẹn mới",
+       "hint": "下午三点。",
+       "keywords": [
+        "点"
+       ]
+      },
+      {
+       "vi": "Đồng ý",
+       "hint": "好的！",
+       "keywords": [
+        "好",
+        "可以"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "星期天见！",
+       "keywords": [
+        "见",
+        "再见"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Đi lại",
+   "lessons": [
+    {
+     "id": "zh-hsk1-where",
+     "emoji": "🧭",
+     "title": "Đi đâu",
+     "scene": "Gặp Tiểu Mỹ ngoài đường. Hỏi cô ấy đi đâu và rủ đi cùng.",
+     "sceneForTutor": "Tiểu Mỹ tình cờ gặp học viên ngoài đường, đang đi tới 商店. Hỏi qua lại đi đâu, đi bằng gì.",
+     "missions": [
+      {
+       "vi": "Hỏi Tiểu Mỹ đi đâu",
+       "hint": "你去哪儿？",
+       "keywords": [
+        "去哪"
+       ]
+      },
+      {
+       "vi": "Nói bạn đi đâu",
+       "hint": "我去商店。",
+       "keywords": [
+        "我去"
+       ]
+      },
+      {
+       "vi": "Rủ đi cùng",
+       "hint": "我们一起去吧。",
+       "keywords": [
+        "一起"
+       ]
+      },
+      {
+       "vi": "Hỏi đi bằng gì",
+       "hint": "怎么去？",
+       "keywords": [
+        "怎么去",
+        "坐什么"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-directions",
+     "emoji": "➡️",
+     "title": "Ở đâu: trái, phải, phía trước",
+     "scene": "Bạn tìm ga tàu. Hỏi đường người đi đường (Tiểu Mỹ đóng vai).",
+     "sceneForTutor": "Bạn đóng vai người đi đường. Ga tàu (火车站) ở phía trước, rẽ phải, không xa, đi bộ 十分钟.",
+     "missions": [
+      {
+       "vi": "Hỏi ga tàu ở đâu",
+       "hint": "请问，火车站在哪儿？",
+       "keywords": [
+        "在哪",
+        "请问"
+       ]
+      },
+      {
+       "vi": "Hỏi bên trái hay bên phải",
+       "hint": "左边还是右边？",
+       "keywords": [
+        "左边",
+        "右边"
+       ]
+      },
+      {
+       "vi": "Hỏi có xa không",
+       "hint": "远吗？",
+       "keywords": [
+        "远",
+        "近"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "谢谢！",
+       "keywords": [
+        "谢谢"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-taxi",
+     "emoji": "🚕",
+     "title": "Đi taxi, đi xe buýt",
+     "scene": "Bạn lên taxi (Tiểu Mỹ đóng vai tài xế). Nói nơi đến, hỏi bao lâu và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai tài xế taxi ở Quế Lâm. Từ đây tới ga tàu mất 二十分钟, giá 二十块.",
+     "missions": [
+      {
+       "vi": "Nói nơi bạn muốn đến",
+       "hint": "我去火车站。",
+       "keywords": [
+        "火车站",
+        "我去",
+        "到"
+       ]
+      },
+      {
+       "vi": "Hỏi đi mất bao lâu",
+       "hint": "要多长时间？",
+       "keywords": [
+        "多长时间",
+        "多久",
+        "几分钟"
+       ]
+      },
+      {
+       "vi": "Nói dừng ở đây",
+       "hint": "就在这儿。",
+       "keywords": [
+        "这儿",
+        "这里"
+       ]
+      },
+      {
+       "vi": "Trả tiền và cảm ơn",
+       "hint": "给你，谢谢！",
+       "keywords": [
+        "谢谢",
+        "给你"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-ticket",
+     "emoji": "🚆",
+     "title": "Mua vé, hỏi giờ tàu",
+     "scene": "Mua vé tàu đi Dương Sóc ở ga. Hỏi giờ tàu và giá vé.",
+     "sceneForTutor": "Bạn đóng vai nhân viên bán vé ở ga Quế Lâm. Tàu đi Dương Sóc (阳朔) có lúc 九点 và 十一点, vé 三十块 một tấm.",
+     "missions": [
+      {
+       "vi": "Nói muốn mua vé đi Dương Sóc",
+       "hint": "我要去阳朔的票。",
+       "keywords": [
+        "票",
+        "阳朔"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ có tàu",
+       "hint": "几点的车？",
+       "keywords": [
+        "几点"
+       ]
+      },
+      {
+       "vi": "Hỏi giá vé",
+       "hint": "多少钱一张？",
+       "keywords": [
+        "多少钱"
+       ]
+      },
+      {
+       "vi": "Mua hai vé",
+       "hint": "两张。",
+       "keywords": [
+        "两张"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-hotel",
+     "emoji": "🏨",
+     "title": "Ở khách sạn: phòng, chìa khóa",
+     "scene": "Bạn nhận phòng khách sạn. Nói muốn phòng, ở mấy đêm, hỏi số phòng và giờ ăn sáng.",
+     "sceneForTutor": "Bạn đóng vai lễ tân khách sạn. Phòng 三零八, ăn sáng từ 七点到九点.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn một phòng",
+       "hint": "我要一个房间。",
+       "keywords": [
+        "房间"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở hai đêm",
+       "hint": "住两天。",
+       "keywords": [
+        "两天",
+        "两个晚上",
+        "住"
+       ]
+      },
+      {
+       "vi": "Hỏi phòng số mấy",
+       "hint": "几号房间？",
+       "keywords": [
+        "几号",
+        "多少号"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ ăn sáng",
+       "hint": "早饭几点？",
+       "keywords": [
+        "早饭",
+        "早上"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk1-review-lost",
+     "emoji": "🗺️",
+     "title": "Ôn: Lạc đường gọi Tiểu Mỹ",
+     "scene": "Bạn bị lạc ở Quế Lâm và gọi Tiểu Mỹ. Tả chỗ bạn đứng và hỏi cách về.",
+     "sceneForTutor": "Học viên bị lạc đường và gọi điện cho Tiểu Mỹ. Tiểu Mỹ hỏi học viên đang ở đâu, gần đó có gì, rồi khuyên đi taxi về khách sạn. Bất ngờ nhỏ: điện thoại học viên sắp hết pin (手机快没电了), cần nói nhanh.",
+     "missions": [
+      {
+       "vi": "Nói bạn không biết đây là đâu",
+       "hint": "我不知道这是哪儿。",
+       "keywords": [
+        "不知道",
+        "哪儿"
+       ]
+      },
+      {
+       "vi": "Tả chỗ bạn đứng",
+       "hint": "我在一个商店前面。",
+       "keywords": [
+        "前面",
+        "商店",
+        "饭店"
+       ]
+      },
+      {
+       "vi": "Hỏi đi về thế nào",
+       "hint": "怎么回去？",
+       "keywords": [
+        "怎么",
+        "回去"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ đi taxi",
+       "hint": "我坐出租车。",
+       "keywords": [
+        "出租车",
+        "打车"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "谢谢你，再见！",
+       "keywords": [
+        "谢谢",
+        "再见"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ]
+}
