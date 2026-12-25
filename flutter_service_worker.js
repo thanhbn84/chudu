@@ -3,9 +3,9 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"assets/AssetManifest.bin": "9815412f34a12c4878286dcbec5bad6f",
-"assets/AssetManifest.bin.json": "c0a43cb6a4e965399091df158a4460b4",
-"assets/AssetManifest.json": "f053b3f38b02bc3618c481f7947934ae",
+const RESOURCES = {"assets/AssetManifest.bin": "76108b6b4ee5bdcb2816c05acbcabdbe",
+"assets/AssetManifest.bin.json": "328764fd6b0890bd42b836f62010b167",
+"assets/AssetManifest.json": "c1223d7adb43be78fbcc4d814397cc50",
 "assets/assets/data/en/courses.json": "d79a1f2990d01ab6097aab9bdc2ce35d",
 "assets/assets/data/en/exams/ielts1.json": "0e4b97ef73af9ba5a4e5eb46ee95a6d0",
 "assets/assets/data/en/exams/ielts2.json": "f57658960d184c303a36186c7a47a972",
@@ -65,7 +65,8 @@ const RESOURCES = {"assets/AssetManifest.bin": "9815412f34a12c4878286dcbec5bad6f
 "assets/assets/data/ko/vocab/topik5.json": "25ba633ba76201a8d648399ee6ed24a1",
 "assets/assets/data/ko/vocab/topik6.json": "1699e45f0c42b6a88cf9c51ed027c59a",
 "assets/assets/data/zh/calls/hsk1.json": "49614563f564060c36b7b3fa300e894c",
-"assets/assets/data/zh/calls/index.json": "9c208406510be41083975644eff6748b",
+"assets/assets/data/zh/calls/hsk2.json": "263a92f5b6ed951aac9d8688b37e9bfb",
+"assets/assets/data/zh/calls/index.json": "6d5c7f6441ba90cc4cce7a1d0da43489",
 "assets/assets/data/zh/courses.json": "e44219745223e7ea763dbd671a1a69b9",
 "assets/assets/data/zh/exams/hsk1.json": "d21eea96aefe8756c173eccf9214a75e",
 "assets/assets/data/zh/exams/hsk2.json": "a448469e8475af75df110b3f95b5a2d0",
@@ -113,7 +114,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "9815412f34a12c4878286dcbec5bad6f
 "canvaskit/skwasm.worker.js": "89990e8c92bcb123999aa81f7e203b1c",
 "favicon.png": "4b11d07cad44b0e96e5c3426a2d9443b",
 "flutter.js": "4b2350e14c6650ba82871f60906437ea",
-"flutter_bootstrap.js": "3deec9e8fbdb3126a4028e0ae730072b",
+"flutter_bootstrap.js": "8ead976976f5792493fe6c9d34509b3b",
 "icons/Icon-192.png": "76e0b05821565d6523af60297d30039f",
 "icons/Icon-512.png": "65654790ff80e7eab27ee9e3d8b8f1eb",
 "icons/Icon-maskable-192.png": "2f5e02371a64ff65941e531b4cb128e6",
