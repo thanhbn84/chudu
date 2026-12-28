@@ -1,0 +1,2128 @@
+{
+ "level": "Cấp 6 · B2+ · IELTS 6.5",
+ "title": "Thương lượng và lập luận với đối tác Singapore",
+ "chapters": [
+  {
+   "title": "1. Họp nhóm",
+   "lessons": [
+    {
+     "id": "en-b2plus-open-meeting",
+     "emoji": "🗂️",
+     "title": "Mở đầu và giới thiệu mục tiêu cuộc họp",
+     "scene": "Bạn chủ trì cuộc họp dự án mở rộng thị trường miền Trung Việt Nam. Mở đầu cuộc họp.",
+     "sceneForTutor": "Emily đóng vai chị Helen và các thành viên dự án. Học viên chủ trì cuộc họp 30 phút về mở rộng thị trường miền Trung. Thành viên hỏi lại mục tiêu và thời lượng.",
+     "missions": [
+      {
+       "vi": "Chào mọi người và nêu mục đích cuộc họp",
+       "hint": "Good morning, everyone. The main purpose of today's meeting is to discuss our expansion plan for central Vietnam.",
+       "keywords": [
+        "purpose",
+        "expansion",
+        "main aim",
+        "we are here to",
+        "goal of"
+       ]
+      },
+      {
+       "vi": "Nêu các nội dung chính",
+       "hint": "We have three items on the agenda: the market situation, distribution channels and the budget.",
+       "keywords": [
+        "agenda",
+        "three items",
+        "three points",
+        "three topics"
+       ]
+      },
+      {
+       "vi": "Nói thời lượng và cách họp",
+       "hint": "The meeting will take about thirty minutes, and each of you will start with a short update.",
+       "keywords": [
+        "thirty minutes",
+        "30 minutes",
+        "half an hour",
+        "short update",
+        "each of you"
+       ]
+      },
+      {
+       "vi": "Mời người đầu tiên phát biểu",
+       "hint": "Helen, would you like to start by giving us an overview of the market?",
+       "keywords": [
+        "would you like to start",
+        "start by",
+        "go first",
+        "kick off",
+        "floor is yours"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-interrupt",
+     "emoji": "✋",
+     "title": "Đưa ý kiến, ngắt lời lịch sự",
+     "scene": "Trong cuộc họp, đồng nghiệp nói rất dài. Bạn ngắt lời lịch sự để đưa ý kiến.",
+     "sceneForTutor": "Bạn đóng vai Jason, nói dài về việc mở cửa hàng offline. Học viên cần ngắt lời lịch sự, đưa ý kiến khác (bán online trước), có lý do.",
+     "missions": [
+      {
+       "vi": "Ngắt lời lịch sự",
+       "hint": "Sorry to interrupt, but may I add something here?",
+       "keywords": [
+        "sorry to interrupt",
+        "interrupt",
+        "may i add",
+        "can i jump in",
+        "cut in"
+       ]
+      },
+      {
+       "vi": "Thừa nhận ý của người khác",
+       "hint": "You've got a point – a physical store really does build customer trust.",
+       "keywords": [
+        "got a point",
+        "good point",
+        "fair point",
+        "i see your point",
+        "makes sense"
+       ]
+      },
+      {
+       "vi": "Đưa ý kiến khác",
+       "hint": "However, I'd suggest we start online first, because the risk is much lower.",
+       "keywords": [
+        "however",
+        "i would suggest",
+        "online first",
+        "on the other hand",
+        "my view is"
+       ]
+      },
+      {
+       "vi": "Đưa lý do bằng con số",
+       "hint": "Selling online costs only about a third of what a physical store costs.",
+       "keywords": [
+        "a third",
+        "one third",
+        "percent",
+        "costs only",
+        "much cheaper"
+       ]
+      },
+      {
+       "vi": "Trả lời lại lượt cho người khác",
+       "hint": "Please finish your point first, and then I'll add mine.",
+       "keywords": [
+        "finish your point",
+        "go ahead",
+        "after you",
+        "finish first",
+        "carry on"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-summarize",
+     "emoji": "🔄",
+     "title": "Tóm tắt ý người khác",
+     "scene": "Sau khi mọi người phát biểu, bạn tóm tắt lại các ý chính và kiểm tra hiểu đúng chưa.",
+     "sceneForTutor": "Emily đóng vai các thành viên đã phát biểu: chị Helen muốn tăng ngân sách quảng cáo, Jason muốn mở cửa hàng, Kevin muốn tuyển thêm sales. Học viên tóm tắt và hỏi xác nhận.",
+     "missions": [
+      {
+       "vi": "Mở đầu tóm tắt",
+       "hint": "Let me sum up what everyone has said so far.",
+       "keywords": [
+        "sum up",
+        "summarise",
+        "summarize",
+        "to recap",
+        "in summary"
+       ]
+      },
+      {
+       "vi": "Tóm tắt ý từng người",
+       "hint": "Helen believes we should spend more on advertising, while Jason is in favour of opening a store.",
+       "keywords": [
+        "helen believes",
+        "jason",
+        "kevin",
+        "in favour of",
+        "in favor of",
+        "wants to"
+       ]
+      },
+      {
+       "vi": "Chỉ ra điểm chung và điểm khác",
+       "hint": "We all agree on expanding the market; where we differ is mainly in how to do it.",
+       "keywords": [
+        "we all agree",
+        "everyone agrees",
+        "where we differ",
+        "disagree",
+        "the difference"
+       ]
+      },
+      {
+       "vi": "Hỏi xác nhận",
+       "hint": "Have I understood that correctly?",
+       "keywords": [
+        "understood that correctly",
+        "is that right",
+        "is that correct",
+        "did i get that right",
+        "correct me"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-assign",
+     "emoji": "📋",
+     "title": "Chia việc, chốt hạn",
+     "scene": "Cuối cuộc họp, bạn chia việc cho từng người và chốt thời hạn.",
+     "sceneForTutor": "Emily đóng vai các thành viên. Jason than là đang quá nhiều việc. Học viên phải chia việc rõ ràng, có hạn chót, và xử lý khi có người kêu quá tải.",
+     "missions": [
+      {
+       "vi": "Giao việc cho từng người",
+       "hint": "Helen will be responsible for the market research, and Kevin will contact the distributors.",
+       "keywords": [
+        "responsible for",
+        "in charge of",
+        "will handle",
+        "take care of",
+        "will contact"
+       ]
+      },
+      {
+       "vi": "Chốt thời hạn rõ ràng",
+       "hint": "Please send me your initial results by next Friday.",
+       "keywords": [
+        "by next friday",
+        "deadline",
+        "no later than",
+        "by friday",
+        "by the end of"
+       ]
+      },
+      {
+       "vi": "Xử lý khi có người quá tải",
+       "hint": "Jason, perhaps you could hand over part of your workload to Kevin for now.",
+       "keywords": [
+        "hand over",
+        "workload",
+        "take some of",
+        "share the work",
+        "pass some"
+       ]
+      },
+      {
+       "vi": "Hẹn cuộc họp tiếp theo",
+       "hint": "Let's meet again next Friday afternoon.",
+       "keywords": [
+        "meet again",
+        "next meeting",
+        "follow-up meeting",
+        "followup meeting",
+        "catch up again"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-minutes",
+     "emoji": "🧾",
+     "title": "Biên bản họp nói lại",
+     "scene": "Sếp không dự họp, gọi hỏi bạn kết quả cuộc họp.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, sếp, bận, chỉ muốn nghe kết quả chính: quyết định gì, ai làm gì, cần sếp duyệt gì. Ngắt lời nếu học viên nói lan man.",
+     "missions": [
+      {
+       "vi": "Nói kết luận chính",
+       "hint": "The main conclusion is that we'll pilot online sales in Da Nang first.",
+       "keywords": [
+        "main conclusion",
+        "we decided",
+        "pilot",
+        "agreed to",
+        "the decision"
+       ]
+      },
+      {
+       "vi": "Nói ai làm gì",
+       "hint": "Helen is handling the research, and Kevin is looking for distributors.",
+       "keywords": [
+        "is handling",
+        "responsible for",
+        "in charge of",
+        "looking for distributors",
+        "will do"
+       ]
+      },
+      {
+       "vi": "Nói vấn đề còn tồn",
+       "hint": "There's still one open issue we haven't decided on: the budget.",
+       "keywords": [
+        "open issue",
+        "haven't decided",
+        "havent decided",
+        "not decided",
+        "still undecided",
+        "the budget"
+       ]
+      },
+      {
+       "vi": "Đề nghị sếp quyết định",
+       "hint": "We'll need you to make the final call on this.",
+       "keywords": [
+        "final call",
+        "final decision",
+        "your approval",
+        "you decide",
+        "need you to"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-review-project-meeting",
+     "emoji": "🧩",
+     "title": "Ôn: Họp nhóm dự án",
+     "scene": "Chủ trì trọn một cuộc họp dự án: mở đầu, điều phối, tóm tắt, chia việc.",
+     "sceneForTutor": "Emily đóng vai các thành viên. Bất ngờ nhỏ: giữa cuộc họp, chị Helen và Jason tranh cãi gay gắt, học viên phải điều hòa và kéo cuộc họp về đúng hướng.",
+     "missions": [
+      {
+       "vi": "Mở đầu và nêu mục tiêu",
+       "hint": "Today we're mainly going to discuss the marketing plan for our new product.",
+       "keywords": [
+        "discuss",
+        "marketing plan",
+        "purpose",
+        "main topic"
+       ]
+      },
+      {
+       "vi": "Điều hòa khi hai người tranh cãi",
+       "hint": "Both of your views are important. Let's calm down and take turns, one at a time.",
+       "keywords": [
+        "calm down",
+        "one at a time",
+        "take turns",
+        "both of your",
+        "both views"
+       ]
+      },
+      {
+       "vi": "Kéo cuộc họp về đúng hướng",
+       "hint": "Let's get back to today's main topic.",
+       "keywords": [
+        "get back to",
+        "back on track",
+        "main topic",
+        "stay focused",
+        "return to"
+       ]
+      },
+      {
+       "vi": "Tóm tắt ý kiến",
+       "hint": "To sum up, the main disagreement is about the budget.",
+       "keywords": [
+        "sum up",
+        "to recap",
+        "disagreement",
+        "in summary",
+        "summarize"
+       ]
+      },
+      {
+       "vi": "Chia việc và chốt hạn",
+       "hint": "Helen will prepare the proposal and hand it in by Wednesday.",
+       "keywords": [
+        "by wednesday",
+        "deadline",
+        "responsible for",
+        "will prepare",
+        "in charge of"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Thương lượng",
+   "lessons": [
+    {
+     "id": "en-b2plus-price",
+     "emoji": "💹",
+     "title": "Thương lượng giá với nhà cung cấp",
+     "scene": "Bạn thương lượng giá năm nay với xưởng vòi sen ở Johor (Malaysia).",
+     "sceneForTutor": "Bạn đóng vai Mr Lim, giám đốc kinh doanh xưởng vòi sen ở Johor, Malaysia. Muốn tăng giá 8% vì giá đồng và lương công nhân tăng. Có thể chấp nhận tăng 3% nếu học viên cam kết tăng sản lượng 30%.",
+     "missions": [
+      {
+       "vi": "Mở đầu nhấn mạnh quan hệ hợp tác",
+       "hint": "We've been working together for three years, and it's always been a great partnership.",
+       "keywords": [
+        "working together",
+        "partnership",
+        "three years",
+        "great relationship",
+        "cooperation"
+       ]
+      },
+      {
+       "vi": "Phản đối mức tăng giá có lý do",
+       "hint": "An eight percent increase is too much; our market simply can't absorb it.",
+       "keywords": [
+        "too much",
+        "too high",
+        "can't absorb",
+        "cant absorb",
+        "can't accept",
+        "cant accept"
+       ]
+      },
+      {
+       "vi": "Đưa dữ liệu thị trường",
+       "hint": "Competition in Vietnam is fierce at the moment, and many of our rivals are cutting prices.",
+       "keywords": [
+        "competition",
+        "competitors",
+        "rivals",
+        "cutting prices",
+        "lowering prices"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất có điều kiện",
+       "hint": "If we increase our order volume by thirty percent, could you limit the increase to three percent?",
+       "keywords": [
+        "if we increase",
+        "if we order",
+        "order volume",
+        "three percent",
+        "limit the increase"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-delivery-terms",
+     "emoji": "🚢",
+     "title": "Điều khoản giao hàng",
+     "scene": "Thương lượng thời gian giao hàng, điều kiện FOB/CIF và phạt trễ hạn.",
+     "sceneForTutor": "Bạn đóng vai Mr Lim. Xưởng muốn giao 45 ngày, FOB Port Klang. Học viên muốn 30 ngày, CIF Hải Phòng, phạt 1% mỗi tuần trễ. Xưởng chịu 35 ngày nếu có cọc cao hơn.",
+     "missions": [
+      {
+       "vi": "Đề nghị thời gian giao hàng",
+       "hint": "Could you shorten the lead time to thirty days?",
+       "keywords": [
+        "lead time",
+        "delivery time",
+        "thirty days",
+        "30 days",
+        "shorten"
+       ]
+      },
+      {
+       "vi": "Đề nghị điều kiện giao hàng",
+       "hint": "We'd like you to quote CIF Hai Phong.",
+       "keywords": [
+        "cif",
+        "hai phong",
+        "haiphong",
+        "quote"
+       ]
+      },
+      {
+       "vi": "Đề xuất điều khoản phạt trễ",
+       "hint": "If the delivery is late, one percent of the order value will be deducted for each week of delay.",
+       "keywords": [
+        "penalty",
+        "deducted",
+        "each week",
+        "per week",
+        "late delivery",
+        "delivery is late"
+       ]
+      },
+      {
+       "vi": "Chấp nhận phương án dung hòa",
+       "hint": "Thirty-five days is acceptable, but we can pay a deposit of thirty percent at most.",
+       "keywords": [
+        "acceptable",
+        "at most",
+        "thirty-five days",
+        "thirtyfive days",
+        "deposit"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-concession",
+     "emoji": "🔀",
+     "title": "Nhượng bộ có điều kiện",
+     "scene": "Đối tác muốn thanh toán trước 100%. Bạn chỉ nhượng bộ khi đổi lại điều kiện khác.",
+     "sceneForTutor": "Bạn đóng vai Mr Lim, muốn khách trả trước 100% vì từng gặp khách nợ. Chấp nhận 50% trước nếu học viên đưa thư bảo lãnh ngân hàng hoặc thanh toán qua L/C.",
+     "missions": [
+      {
+       "vi": "Thể hiện sự thông cảm",
+       "hint": "I understand your concern about the risk of not getting paid.",
+       "keywords": [
+        "understand your concern",
+        "i understand",
+        "i see why",
+        "concern"
+       ]
+      },
+      {
+       "vi": "Từ chối thanh toán trước toàn bộ",
+       "hint": "However, paying everything in advance would put too much pressure on our cash flow.",
+       "keywords": [
+        "cash flow",
+        "in advance",
+        "full payment",
+        "too much pressure",
+        "paying everything"
+       ]
+      },
+      {
+       "vi": "Đưa nhượng bộ có điều kiện",
+       "hint": "We can pay fifty percent upfront, provided that you deliver one week earlier.",
+       "keywords": [
+        "provided that",
+        "on condition",
+        "as long as",
+        "upfront",
+        "fifty percent"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp giảm rủi ro",
+       "hint": "Alternatively, we could pay by letter of credit, so both sides are protected.",
+       "keywords": [
+        "letter of credit",
+        "bank guarantee",
+        "both sides",
+        "protected",
+        "alternatively"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-decline-keep",
+     "emoji": "🫱",
+     "title": "Từ chối mà giữ quan hệ",
+     "scene": "Một xưởng mới chào hàng rất nhiệt tình, nhưng bạn đã có nhà cung cấp. Từ chối khéo.",
+     "sceneForTutor": "Bạn đóng vai Mr Lee, giám đốc kinh doanh một xưởng mới ở Malaysia, rất nhiệt tình, giá thấp hơn 10%. Muốn học viên đặt thử ngay một đơn.",
+     "missions": [
+      {
+       "vi": "Cảm ơn và ghi nhận",
+       "hint": "Thank you very much for the introduction, Mr Lee. Your prices are very competitive.",
+       "keywords": [
+        "thank you",
+        "thanks",
+        "competitive",
+        "appreciate"
+       ]
+      },
+      {
+       "vi": "Từ chối rõ ràng nhưng mềm mỏng",
+       "hint": "However, we're not considering changing suppliers at the moment.",
+       "keywords": [
+        "not considering",
+        "not planning",
+        "at the moment",
+        "for now",
+        "changing suppliers"
+       ]
+      },
+      {
+       "vi": "Đưa lý do",
+       "hint": "That's because our partnership with our current factory is very stable.",
+       "keywords": [
+        "because",
+        "current factory",
+        "current supplier",
+        "stable",
+        "reliable"
+       ]
+      },
+      {
+       "vi": "Giữ cửa cho tương lai",
+       "hint": "If we have any new requirements in the future, you'll be the first person I contact.",
+       "keywords": [
+        "in the future",
+        "first person",
+        "keep in touch",
+        "keep your contact",
+        "down the line"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-close-deal",
+     "emoji": "✍️",
+     "title": "Chốt thỏa thuận",
+     "scene": "Sau nhiều vòng, bạn tóm tắt và chốt các điều khoản với xưởng.",
+     "sceneForTutor": "Bạn đóng vai Mr Lim, đồng ý nhưng muốn sửa nhỏ một điều khoản: phạt trễ tối đa 5% tổng giá trị.",
+     "missions": [
+      {
+       "vi": "Tóm tắt các điều khoản đã thống nhất",
+       "hint": "Let me confirm: a three percent price increase, a thirty-five-day lead time and a thirty percent deposit.",
+       "keywords": [
+        "let me confirm",
+        "to confirm",
+        "to recap",
+        "we agreed",
+        "agreed terms"
+       ]
+      },
+      {
+       "vi": "Phản hồi đề nghị sửa đổi",
+       "hint": "A five percent cap on penalties is acceptable to us.",
+       "keywords": [
+        "acceptable",
+        "five percent cap",
+        "we can accept",
+        "fine with",
+        "we agree"
+       ]
+      },
+      {
+       "vi": "Nói bước tiếp theo",
+       "hint": "I'll send you the draft contract today.",
+       "keywords": [
+        "draft contract",
+        "send you",
+        "the contract",
+        "next step"
+       ]
+      },
+      {
+       "vi": "Kết thúc với lời chúc hợp tác",
+       "hint": "I hope our cooperation goes even more smoothly this year!",
+       "keywords": [
+        "cooperation",
+        "partnership",
+        "smoothly",
+        "look forward",
+        "working together"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-review-agri-deal",
+     "emoji": "🥭",
+     "title": "Ôn: Đàm phán đơn hàng nông sản",
+     "scene": "Bạn xuất khẩu sầu riêng sang Singapore. Đàm phán với nhà nhập khẩu trái cây ở Singapore.",
+     "sceneForTutor": "Bạn đóng vai Mr Wong, nhà nhập khẩu trái cây ở chợ đầu mối Pasir Panjang, Singapore. Muốn giá thấp hơn 15%, giao trong 3 ngày bằng xe lạnh và tàu. Bất ngờ nhỏ: giữa chừng báo cảng đang ùn tắc, đòi người bán chịu rủi ro hàng hỏng.",
+     "missions": [
+      {
+       "vi": "Giới thiệu chất lượng sản phẩm",
+       "hint": "Our durians are the finest variety in Vietnam, and they've already passed quarantine inspection.",
+       "keywords": [
+        "finest",
+        "best variety",
+        "quarantine",
+        "high quality",
+        "premium"
+       ]
+      },
+      {
+       "vi": "Phản hồi đề nghị giảm giá",
+       "hint": "A fifteen percent discount would mean selling at a loss.",
+       "keywords": [
+        "at a loss",
+        "lose money",
+        "too much",
+        "fifteen percent",
+        "can't afford",
+        "cant afford"
+       ]
+      },
+      {
+       "vi": "Đề xuất mức giá dung hòa",
+       "hint": "Five percent is the most we can offer; that's our bottom line.",
+       "keywords": [
+        "bottom line",
+        "the most we can",
+        "five percent",
+        "lowest price",
+        "best we can"
+       ]
+      },
+      {
+       "vi": "Thương lượng rủi ro hàng hỏng",
+       "hint": "How about we split any losses caused by the port congestion fifty-fifty?",
+       "keywords": [
+        "split",
+        "fifty-fifty",
+        "fiftyfifty",
+        "share the",
+        "half each"
+       ]
+      },
+      {
+       "vi": "Chốt thỏa thuận",
+       "hint": "Then it's a deal. I look forward to working with you!",
+       "keywords": [
+        "it's a deal",
+        "its a deal",
+        "deal",
+        "agreed",
+        "look forward"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Giải quyết vấn đề",
+   "lessons": [
+    {
+     "id": "en-b2plus-root-cause",
+     "emoji": "🔬",
+     "title": "Phân tích nguyên nhân sự cố",
+     "scene": "Lô hàng tháng này bị khách trả về 8%. Bạn họp phân tích nguyên nhân.",
+     "sceneForTutor": "Emily đóng vai chị Helen (QC) và Kevin (kho). Nguyên nhân thật: xưởng đổi nhà cung cấp gioăng cao su mà không báo. Học viên đặt câu hỏi để tìm ra.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề bằng số liệu",
+       "hint": "This month the return rate reached eight percent, five points higher than last month.",
+       "keywords": [
+        "return rate",
+        "eight percent",
+        "higher than last month",
+        "percent"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi tìm nguyên nhân",
+       "hint": "At which stage did the problem actually occur?",
+       "keywords": [
+        "which stage",
+        "where did",
+        "what caused",
+        "which step",
+        "root of the problem"
+       ]
+      },
+      {
+       "vi": "Loại trừ một nguyên nhân",
+       "hint": "Shipping shouldn't be the issue, because all the packaging arrived intact.",
+       "keywords": [
+        "shouldn't be",
+        "shouldnt be",
+        "rule out",
+        "intact",
+        "not the issue",
+        "not the problem"
+       ]
+      },
+      {
+       "vi": "Kết luận nguyên nhân gốc",
+       "hint": "It seems the root cause is that the factory switched its rubber seal supplier.",
+       "keywords": [
+        "root cause",
+        "switched",
+        "changed supplier",
+        "seal supplier",
+        "the real cause"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-options",
+     "emoji": "🅰️",
+     "title": "Đề xuất phương án A/B",
+     "scene": "Bạn trình bày hai phương án xử lý và so sánh ưu nhược.",
+     "sceneForTutor": "Emily đóng vai Mr Tan, nghe hai phương án: A thu hồi toàn bộ lô (tốn kém khoảng 200,000 dollars, an toàn), B chỉ đổi cho khách phàn nàn (rẻ, rủi ro uy tín). Hỏi chi phí và rủi ro.",
+     "missions": [
+      {
+       "vi": "Trình bày phương án A",
+       "hint": "Option A is a full recall, which would cost around two hundred thousand dollars.",
+       "keywords": [
+        "option a",
+        "plan a",
+        "full recall",
+        "recall"
+       ]
+      },
+      {
+       "vi": "Trình bày phương án B",
+       "hint": "Option B is to replace the products only for customers who complain, which is far cheaper.",
+       "keywords": [
+        "option b",
+        "plan b",
+        "replace",
+        "who complain",
+        "far cheaper"
+       ]
+      },
+      {
+       "vi": "So sánh rủi ro",
+       "hint": "Although option B is cheaper, it could damage our brand image.",
+       "keywords": [
+        "although",
+        "brand image",
+        "reputation",
+        "damage",
+        "risk"
+       ]
+      },
+      {
+       "vi": "Nêu khuyến nghị của bạn",
+       "hint": "All things considered, I recommend we go with option A.",
+       "keywords": [
+        "recommend",
+        "all things considered",
+        "go with",
+        "i suggest",
+        "my advice"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-persuade-boss",
+     "emoji": "🗣️",
+     "title": "Thuyết phục sếp duyệt",
+     "scene": "Sếp do dự vì phương án A tốn kém. Bạn thuyết phục.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, lo chi phí 200,000 dollars ảnh hưởng lợi nhuận quý. Đặt câu hỏi khó. Đồng ý nếu học viên nêu được lợi ích dài hạn và cách giảm chi phí (đòi xưởng chịu một phần).",
+     "missions": [
+      {
+       "vi": "Thừa nhận nỗi lo của sếp",
+       "hint": "I understand that two hundred thousand dollars is a significant amount.",
+       "keywords": [
+        "i understand",
+        "significant amount",
+        "a lot of money",
+        "i know",
+        "concern"
+       ]
+      },
+      {
+       "vi": "Nêu lợi ích dài hạn",
+       "hint": "But in the long run, keeping our customers' trust matters far more.",
+       "keywords": [
+        "in the long run",
+        "long term",
+        "longterm",
+        "trust",
+        "in the long term"
+       ]
+      },
+      {
+       "vi": "Đưa cách giảm chi phí",
+       "hint": "What's more, we can ask the factory to cover half of the cost.",
+       "keywords": [
+        "cover half",
+        "ask the factory",
+        "share the cost",
+        "half of the cost",
+        "reduce the cost"
+       ]
+      },
+      {
+       "vi": "Xin sếp quyết định",
+       "hint": "Would you be willing to approve option A?",
+       "keywords": [
+        "approve",
+        "approval",
+        "sign off",
+        "green light",
+        "give the go-ahead"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-apologize-client",
+     "emoji": "🙇",
+     "title": "Xin lỗi khách vì lỗi công ty",
+     "scene": "Gọi xin lỗi khách lớn ở Đà Nẵng vì lô hàng lỗi.",
+     "sceneForTutor": "Bạn đóng vai Mr Nguyen, khách lớn ở Đà Nẵng, rất không hài lòng, nói đang cân nhắc đổi nhà cung cấp. Chỉ dịu lại khi học viên nhận lỗi rõ ràng, giải thích nguyên nhân và đưa cam kết cụ thể.",
+     "missions": [
+      {
+       "vi": "Xin lỗi nghiêm túc, nhận trách nhiệm",
+       "hint": "Mr Nguyen, this problem is entirely our fault, and I sincerely apologise on behalf of the company.",
+       "keywords": [
+        "apologise",
+        "apologize",
+        "our fault",
+        "on behalf of",
+        "take full responsibility",
+        "sorry"
+       ]
+      },
+      {
+       "vi": "Giải thích ngắn nguyên nhân",
+       "hint": "The cause was that the factory changed a parts supplier, and we failed to notice it in time.",
+       "keywords": [
+        "the cause",
+        "the reason",
+        "changed a parts supplier",
+        "failed to notice",
+        "in time"
+       ]
+      },
+      {
+       "vi": "Đưa phương án khắc phục",
+       "hint": "We'll recall the whole batch within a week and ship you replacement goods.",
+       "keywords": [
+        "recall",
+        "replacement",
+        "within a week",
+        "replace"
+       ]
+      },
+      {
+       "vi": "Đưa cam kết cải thiện",
+       "hint": "From now on, we'll send someone to inspect every batch at the factory.",
+       "keywords": [
+        "from now on",
+        "inspect",
+        "every batch",
+        "in future",
+        "in the future"
+       ]
+      },
+      {
+       "vi": "Mong giữ hợp tác",
+       "hint": "I hope you'll give us another chance.",
+       "keywords": [
+        "another chance",
+        "second chance",
+        "continue working",
+        "keep working"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-lessons",
+     "emoji": "📚",
+     "title": "Rút kinh nghiệm",
+     "scene": "Họp rút kinh nghiệm sau sự cố, đề xuất thay đổi quy trình.",
+     "sceneForTutor": "Emily đóng vai Mr Tan và chị Helen. Hỏi học viên học được gì, cần thay đổi quy trình nào, ai chịu trách nhiệm theo dõi.",
+     "missions": [
+      {
+       "vi": "Nêu bài học chính",
+       "hint": "The biggest lesson this time is that our supply chain management wasn't strong enough.",
+       "keywords": [
+        "biggest lesson",
+        "lesson",
+        "learned",
+        "learnt",
+        "supply chain"
+       ]
+      },
+      {
+       "vi": "Đề xuất thay đổi quy trình",
+       "hint": "From now on, suppliers must notify us in writing before they change any parts.",
+       "keywords": [
+        "in writing",
+        "notify",
+        "must inform",
+        "written notice",
+        "from now on"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách giám sát",
+       "hint": "We'll carry out a random inspection and write a report every month.",
+       "keywords": [
+        "random inspection",
+        "spot check",
+        "every month",
+        "monthly",
+        "report"
+       ]
+      },
+      {
+       "vi": "Phân công theo dõi",
+       "hint": "Helen will be in charge of following this up.",
+       "keywords": [
+        "in charge of",
+        "follow up",
+        "following this up",
+        "responsible for",
+        "keep track"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-review-delay-crisis",
+     "emoji": "🚨",
+     "title": "Ôn: Khủng hoảng giao hàng trễ",
+     "scene": "Lô hàng lớn trước Tết bị trễ 2 tuần. Bạn xử lý trọn vẹn từ phân tích tới báo khách.",
+     "sceneForTutor": "Emily lần lượt đóng vai Mr Lim (xưởng ở Johor), Mr Tan (sếp), Mr Nguyen (khách). Bất ngờ nhỏ: khách đe dọa hủy hợp đồng nếu không giao trước ngày 25 tháng Chạp (trước Tết).",
+     "missions": [
+      {
+       "vi": "Tìm nguyên nhân trễ với xưởng",
+       "hint": "Why is the shipment two weeks late? Where exactly is the problem?",
+       "keywords": [
+        "why is",
+        "two weeks late",
+        "where exactly",
+        "what happened",
+        "what caused"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án với sếp",
+       "hint": "I suggest we send part of the order by air and the rest by sea.",
+       "keywords": [
+        "by air",
+        "air freight",
+        "by sea",
+        "i suggest",
+        "airfreight"
+       ]
+      },
+      {
+       "vi": "Xin lỗi khách và nói rõ tình hình",
+       "hint": "I'm very sorry, but this shipment will be two weeks late because …",
+       "keywords": [
+        "sorry",
+        "apologise",
+        "apologize",
+        "two weeks late",
+        "delayed"
+       ]
+      },
+      {
+       "vi": "Thuyết phục khách không hủy hợp đồng",
+       "hint": "We guarantee that half of the goods will reach you before Tet.",
+       "keywords": [
+        "guarantee",
+        "before tet",
+        "half of the goods",
+        "we promise",
+        "cancel"
+       ]
+      },
+      {
+       "vi": "Rút kinh nghiệm",
+       "hint": "In future, we need to place peak-season orders a month earlier.",
+       "keywords": [
+        "in future",
+        "in the future",
+        "a month earlier",
+        "peak season",
+        "peakseason",
+        "lesson"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Xã hội",
+   "lessons": [
+    {
+     "id": "en-b2plus-aging",
+     "emoji": "👵",
+     "title": "Già hóa dân số",
+     "scene": "Emily lo bố mẹ già đi mà cô ấy sau này có thể đi làm xa. Bàn về già hóa dân số.",
+     "sceneForTutor": "Emily là con một, lo chuyện chăm sóc bố mẹ sau này. Singapore già hóa rất nhanh. Hỏi học viên tình hình ở Việt Nam, quan điểm về viện dưỡng lão, giải pháp xã hội.",
+     "missions": [
+      {
+       "vi": "Nêu thực trạng",
+       "hint": "Population ageing in Singapore is becoming more and more serious.",
+       "keywords": [
+        "ageing",
+        "aging",
+        "elderly",
+        "older population",
+        "getting older"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "Vietnam is also becoming an ageing society, just at a slower pace.",
+       "keywords": [
+        "vietnam",
+        "slower pace",
+        "more slowly",
+        "as well"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về viện dưỡng lão",
+       "hint": "I don't think nursing homes are necessarily bad; the key is the quality of care.",
+       "keywords": [
+        "nursing home",
+        "care home",
+        "retirement home",
+        "quality of care",
+        "the key is"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "The government and local communities should share responsibility for elderly care.",
+       "keywords": [
+        "government",
+        "community",
+        "communities",
+        "share responsibility",
+        "should"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-urban-rural",
+     "emoji": "🏘️",
+     "title": "Thành thị và nông thôn",
+     "scene": "Bàn về khoảng cách thành thị – nông thôn và làn sóng người trẻ bỏ quê.",
+     "sceneForTutor": "Emily kể về thị trấn nhỏ của bà ngoại ở Malaysia, giờ chỉ còn người già và trẻ em vì bố mẹ đi làm ở Kuala Lumpur và Singapore. Hỏi Việt Nam có hiện tượng tương tự không, nên làm gì.",
+     "missions": [
+      {
+       "vi": "Nêu hiện tượng",
+       "hint": "Lots of young people move to the cities for work, leaving only the elderly and children in the countryside.",
+       "keywords": [
+        "move to the cities",
+        "move to the city",
+        "leaving only",
+        "countryside",
+        "young people"
+       ]
+      },
+      {
+       "vi": "Phân tích nguyên nhân",
+       "hint": "The main reason is that cities offer more job opportunities and higher incomes.",
+       "keywords": [
+        "main reason",
+        "job opportunities",
+        "higher income",
+        "because"
+       ]
+      },
+      {
+       "vi": "Nêu hậu quả",
+       "hint": "As a result, rural areas end up developing even more slowly.",
+       "keywords": [
+        "as a result",
+        "rural areas",
+        "leads to",
+        "consequence",
+        "more slowly"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "We could develop rural tourism to attract young people back to start businesses.",
+       "keywords": [
+        "rural tourism",
+        "attract young people",
+        "start businesses",
+        "start a business",
+        "come back"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-ecommerce-farmers",
+     "emoji": "🛍️",
+     "title": "Thương mại điện tử và nông dân",
+     "scene": "Emily kể nông dân ở Malaysia livestream bán trái cây. Bàn về TMĐT giúp nông dân.",
+     "sceneForTutor": "Emily kể ông chú ở Cameron Highlands (Malaysia) livestream bán dâu tây và rau, doanh thu gấp 3 lần. Hỏi học viên nghĩ gì, ưu nhược, Việt Nam có thể học gì.",
+     "missions": [
+      {
+       "vi": "Nêu lợi ích của TMĐT",
+       "hint": "E-commerce lets farmers sell directly to consumers, cutting out the middlemen.",
+       "keywords": [
+        "directly to consumers",
+        "sell directly",
+        "middlemen",
+        "middleman",
+        "cutting out"
+       ]
+      },
+      {
+       "vi": "Nêu khó khăn",
+       "hint": "However, many farmers can't use the internet well, and logistics is another problem.",
+       "keywords": [
+        "logistics",
+        "internet",
+        "another problem",
+        "however",
+        "difficult"
+       ]
+      },
+      {
+       "vi": "Liên hệ Việt Nam",
+       "hint": "Vietnamese farm products could follow this model too.",
+       "keywords": [
+        "vietnam",
+        "this model",
+        "learn from",
+        "follow"
+       ]
+      },
+      {
+       "vi": "Đề xuất hỗ trợ",
+       "hint": "The government could train farmers to do livestreaming.",
+       "keywords": [
+        "train farmers",
+        "training",
+        "livestream",
+        "live stream",
+        "government could"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-mental-health",
+     "emoji": "🧠",
+     "title": "Sức khỏe tinh thần",
+     "scene": "Đồng nghiệp trẻ Jason bị stress kéo dài. Bàn về sức khỏe tinh thần ở nơi làm việc.",
+     "sceneForTutor": "Bạn đóng vai Jason, mất ngủ, áp lực KPI, ngại đi gặp chuyên gia tâm lý vì sợ người khác nghĩ mình yếu đuối.",
+     "missions": [
+      {
+       "vi": "Hỏi thăm tinh tế",
+       "hint": "You seem to be under a lot of pressure lately. Would you like to talk about it?",
+       "keywords": [
+        "under a lot of pressure",
+        "talk about it",
+        "are you okay",
+        "are you alright",
+        "stressed"
+       ]
+      },
+      {
+       "vi": "Bình thường hóa việc tìm trợ giúp",
+       "hint": "Seeing a counsellor is just as normal as seeing a doctor for a cold.",
+       "keywords": [
+        "counsellor",
+        "counselor",
+        "therapist",
+        "psychologist",
+        "just as normal"
+       ]
+      },
+      {
+       "vi": "Đưa lời khuyên cụ thể",
+       "hint": "You could start by exercising for half an hour every day.",
+       "keywords": [
+        "exercise",
+        "exercising",
+        "half an hour",
+        "you could",
+        "why not"
+       ]
+      },
+      {
+       "vi": "Đề nghị nói chuyện với quản lý",
+       "hint": "Would you like me to come with you to talk to the manager about your workload?",
+       "keywords": [
+        "manager",
+        "workload",
+        "come with you",
+        "talk to"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-education-equity",
+     "emoji": "🎒",
+     "title": "Công bằng giáo dục",
+     "scene": "Bàn với Emily về khoảng cách giáo dục giữa thành phố và vùng sâu vùng xa.",
+     "sceneForTutor": "Emily từng đi tình nguyện dạy học ở một làng vùng sâu ở Campuchia. Hỏi học viên về giáo dục vùng sâu ở Việt Nam, vai trò của công nghệ (học online, AI) trong việc thu hẹp khoảng cách.",
+     "missions": [
+      {
+       "vi": "Nêu sự chênh lệch",
+       "hint": "There's a huge gap in educational resources between cities and remote areas.",
+       "keywords": [
+        "huge gap",
+        "the gap",
+        "remote areas",
+        "educational resources",
+        "inequality"
+       ]
+      },
+      {
+       "vi": "Kể ví dụ ở Việt Nam",
+       "hint": "In Vietnam's mountainous areas, children sometimes have to walk a long way to school.",
+       "keywords": [
+        "mountainous",
+        "walk a long way",
+        "far from school",
+        "vietnam"
+       ]
+      },
+      {
+       "vi": "Nêu vai trò của công nghệ",
+       "hint": "Online courses and AI tutors can help narrow this gap.",
+       "keywords": [
+        "online courses",
+        "ai tutor",
+        "narrow",
+        "close the gap",
+        "technology"
+       ]
+      },
+      {
+       "vi": "Nêu giới hạn của công nghệ",
+       "hint": "But technology can never replace a good teacher.",
+       "keywords": [
+        "replace a good teacher",
+        "replace teachers",
+        "can't replace",
+        "cant replace",
+        "never replace"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-review-roundtable",
+     "emoji": "🔵",
+     "title": "Ôn: Bàn tròn chủ đề xã hội",
+     "scene": "Tọa đàm bàn tròn: mỗi người nêu một vấn đề xã hội và phản hồi nhau.",
+     "sceneForTutor": "Emily điều phối tọa đàm, hỏi học viên lần lượt về già hóa, nông thôn, sức khỏe tinh thần. Bất ngờ nhỏ: một khách mời phản bác mạnh ý kiến của học viên.",
+     "missions": [
+      {
+       "vi": "Nêu một vấn đề xã hội",
+       "hint": "I'd like to talk about the issue of population ageing.",
+       "keywords": [
+        "i'd like to talk about",
+        "id like to talk about",
+        "the issue of",
+        "ageing",
+        "aging"
+       ]
+      },
+      {
+       "vi": "Phân tích nguyên nhân",
+       "hint": "There are many reasons behind this problem.",
+       "keywords": [
+        "many reasons",
+        "reasons behind",
+        "caused by",
+        "the cause",
+        "because"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi bị phản bác",
+       "hint": "I understand your point of view, but the data shows that …",
+       "keywords": [
+        "point of view",
+        "the data shows",
+        "i understand",
+        "i see your point",
+        "respectfully"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "In my opinion, the most effective solution is …",
+       "keywords": [
+        "most effective",
+        "in my opinion",
+        "the solution",
+        "the best way"
+       ]
+      },
+      {
+       "vi": "Kết luận ngắn",
+       "hint": "In short, this needs the whole of society to work together.",
+       "keywords": [
+        "in short",
+        "to conclude",
+        "all in all",
+        "whole of society",
+        "work together"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Trình bày ngắn",
+   "lessons": [
+    {
+     "id": "en-b2plus-pitch-product",
+     "emoji": "🎙️",
+     "title": "Thuyết trình 2 phút về sản phẩm",
+     "scene": "Bạn thuyết trình 2 phút về dòng vòi sen tiết kiệm nước tại hội chợ ở Singapore Expo.",
+     "sceneForTutor": "Emily đóng vai khách tham quan hội chợ ở Singapore Expo, nghe xong hỏi 1–2 câu. Đánh giá bài nói có mở đầu thu hút, điểm nổi bật, kêu gọi hành động không.",
+     "missions": [
+      {
+       "vi": "Mở đầu thu hút",
+       "hint": "Have you ever worked out how much water you use in a single shower?",
+       "keywords": [
+        "have you ever",
+        "how much water",
+        "imagine",
+        "did you know"
+       ]
+      },
+      {
+       "vi": "Giới thiệu sản phẩm và điểm nổi bật",
+       "hint": "Our new shower head saves thirty percent of water, and it's very easy to install.",
+       "keywords": [
+        "saves",
+        "shower head",
+        "showerhead",
+        "easy to install",
+        "thirty percent"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "It's already used in five thousand homes, with a ninety-eight percent satisfaction rate.",
+       "keywords": [
+        "five thousand",
+        "satisfaction",
+        "already used",
+        "customers",
+        "reviews"
+       ]
+      },
+      {
+       "vi": "Kêu gọi hành động",
+       "hint": "Please come and try it out at our booth.",
+       "keywords": [
+        "our booth",
+        "our stand",
+        "try it out",
+        "come and",
+        "visit us"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-data-chart",
+     "emoji": "📊",
+     "title": "Trình bày số liệu, biểu đồ",
+     "scene": "Trình bày biểu đồ doanh số 4 quý trong họp quý.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, nghe báo cáo và hỏi vì sao quý 3 giảm. Doanh số: Q1 1.2 million dollars, Q2 1.5 million, Q3 1.1 million, Q4 1.8 million.",
+     "missions": [
+      {
+       "vi": "Giới thiệu biểu đồ",
+       "hint": "This chart shows our sales for the four quarters of this year.",
+       "keywords": [
+        "this chart",
+        "this graph",
+        "shows",
+        "four quarters"
+       ]
+      },
+      {
+       "vi": "Mô tả xu hướng",
+       "hint": "Overall, sales show an upward trend.",
+       "keywords": [
+        "upward trend",
+        "overall",
+        "increasing",
+        "going up",
+        "growth"
+       ]
+      },
+      {
+       "vi": "Giải thích điểm bất thường",
+       "hint": "The drop in the third quarter was because the rainy season disrupted logistics.",
+       "keywords": [
+        "drop",
+        "third quarter",
+        "rainy season",
+        "because"
+       ]
+      },
+      {
+       "vi": "Nêu kết luận từ số liệu",
+       "hint": "Sales rose by more than sixty percent in Q4, which shows the new channels are very effective.",
+       "keywords": [
+        "sixty percent",
+        "in q4",
+        "fourth quarter",
+        "effective",
+        "which shows"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-hard-questions",
+     "emoji": "🎯",
+     "title": "Trả lời câu hỏi khó",
+     "scene": "Sau bài thuyết trình, khán giả hỏi những câu khó.",
+     "sceneForTutor": "Emily đóng vai khán giả hỏi khó: \"Sản phẩm của bạn đắt hơn đối thủ 20%, vì sao khách phải mua?\", \"Nếu đối thủ sao chép thì sao?\". Hỏi tiếp nếu câu trả lời mơ hồ.",
+     "missions": [
+      {
+       "vi": "Cảm ơn câu hỏi để có thời gian suy nghĩ",
+       "hint": "Thank you, that's a really good question.",
+       "keywords": [
+        "good question",
+        "great question",
+        "thank you for",
+        "thanks for"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về giá",
+       "hint": "Although it's a bit more expensive, customers recover the price difference within two years.",
+       "keywords": [
+        "although",
+        "price difference",
+        "pay for itself",
+        "within two years",
+        "save money"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về sao chép",
+       "hint": "We hold a patent, and our real advantage lies in our service.",
+       "keywords": [
+        "patent",
+        "advantage",
+        "our service",
+        "hard to copy"
+       ]
+      },
+      {
+       "vi": "Thừa nhận khi chưa có câu trả lời",
+       "hint": "I don't have that figure with me right now, but I'll send it to you after the session.",
+       "keywords": [
+        "don't have",
+        "dont have",
+        "send it to you",
+        "get back to you",
+        "after the session"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-brand-story",
+     "emoji": "📖",
+     "title": "Kể chuyện thương hiệu",
+     "scene": "Kể câu chuyện ra đời của công ty bạn cho khách hàng mới.",
+     "sceneForTutor": "Emily đóng vai khách hàng mới từ Sydney (Úc), muốn nghe câu chuyện thương hiệu: khởi đầu, khó khăn, bước ngoặt, giá trị.",
+     "missions": [
+      {
+       "vi": "Kể khởi đầu",
+       "hint": "Ten years ago, we were just a tiny shop.",
+       "keywords": [
+        "ten years ago",
+        "years ago",
+        "tiny shop",
+        "small shop",
+        "we started"
+       ]
+      },
+      {
+       "vi": "Kể khó khăn",
+       "hint": "At our lowest point, we almost went bankrupt.",
+       "keywords": [
+        "bankrupt",
+        "lowest point",
+        "almost",
+        "hardest time",
+        "close down"
+       ]
+      },
+      {
+       "vi": "Kể bước ngoặt",
+       "hint": "The turning point was when we decided to focus only on water-saving products.",
+       "keywords": [
+        "turning point",
+        "decided to focus",
+        "water-saving",
+        "watersaving",
+        "changed everything"
+       ]
+      },
+      {
+       "vi": "Nêu giá trị thương hiệu",
+       "hint": "We believe that good products can make life better.",
+       "keywords": [
+        "we believe",
+        "make life better",
+        "our mission",
+        "our values"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-event-speech",
+     "emoji": "🎤",
+     "title": "Phát biểu ngắn ở sự kiện",
+     "scene": "Bạn phát biểu cảm ơn ngắn ở lễ khai trương văn phòng đại diện tại Singapore.",
+     "sceneForTutor": "Emily đóng vai MC lễ khai trương văn phòng đại diện của công ty học viên ở Singapore, mời học viên phát biểu 1–2 phút. Sau đó phỏng vấn nhanh một câu.",
+     "missions": [
+      {
+       "vi": "Chào khách quý",
+       "hint": "Distinguished guests, ladies and gentlemen, good morning!",
+       "keywords": [
+        "distinguished guests",
+        "ladies and gentlemen",
+        "dear guests",
+        "good morning"
+       ]
+      },
+      {
+       "vi": "Cảm ơn những người liên quan",
+       "hint": "First of all, I'd like to thank all our partners for their support over the years.",
+       "keywords": [
+        "thank",
+        "support",
+        "partners",
+        "grateful"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa sự kiện",
+       "hint": "Opening our Singapore office is an important step towards the Southeast Asian market.",
+       "keywords": [
+        "important step",
+        "milestone",
+        "singapore office",
+        "southeast asia"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời chúc",
+       "hint": "I wish you all good health and a successful partnership. Thank you!",
+       "keywords": [
+        "good health",
+        "i wish you",
+        "successful",
+        "thank you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-review-pitch",
+     "emoji": "🚀",
+     "title": "Ôn: Pitch ý tưởng trong 3 phút",
+     "scene": "Pitch ý tưởng kinh doanh trong 3 phút trước hội đồng giám khảo và trả lời câu hỏi.",
+     "sceneForTutor": "Emily đóng vai giám khảo cuộc thi khởi nghiệp ở Singapore. Bất ngờ nhỏ: sau 2 phút, giám khảo ngắt lời yêu cầu nói ngay mô hình kiếm tiền.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề thị trường",
+       "hint": "Many households in Vietnam waste a huge amount of water.",
+       "keywords": [
+        "waste",
+        "households",
+        "the problem",
+        "huge amount"
+       ]
+      },
+      {
+       "vi": "Nêu giải pháp",
+       "hint": "Our solution is a smart water-saving shower head.",
+       "keywords": [
+        "our solution",
+        "smart",
+        "water-saving",
+        "watersaving"
+       ]
+      },
+      {
+       "vi": "Trả lời ngay mô hình kiếm tiền",
+       "hint": "We make money from product sales and after-sales services.",
+       "keywords": [
+        "make money",
+        "revenue",
+        "business model",
+        "after-sales",
+        "aftersales"
+       ]
+      },
+      {
+       "vi": "Trình bày số liệu",
+       "hint": "We already have three thousand users.",
+       "keywords": [
+        "three thousand",
+        "users",
+        "customers",
+        "already have"
+       ]
+      },
+      {
+       "vi": "Kêu gọi hỗ trợ",
+       "hint": "We're looking for an investment of five hundred thousand dollars.",
+       "keywords": [
+        "investment",
+        "invest",
+        "looking for",
+        "funding"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Nhập hàng công nghệ (IoT, AI, robot)",
+   "lessons": [
+    {
+     "id": "en-b2plus-iot-module",
+     "emoji": "📡",
+     "title": "Hỏi mua module IoT ở Sim Lim Square",
+     "scene": "Bạn tới khu điện tử Sim Lim Square (Singapore) tìm module WiFi/IoT để làm ổ cắm thông minh.",
+     "sceneForTutor": "Bạn đóng vai chị Ong, chủ một gian hàng linh kiện ở Sim Lim Square, Singapore, là đại lý của một hãng module ở Penang. Bán module WiFi/Bluetooth dùng chip ESP32, kèm sẵn nền tảng cloud. Giá lẻ 4.50 dollars, từ 5000 cái 3 dollars. Nói nhanh, dùng nhiều từ chuyên môn, hỏi học viên dùng cho sản phẩm gì.",
+     "missions": [
+      {
+       "vi": "Nói bạn cần loại module gì, dùng cho sản phẩm gì",
+       "hint": "We're making smart plugs, so we need a module with both WiFi and Bluetooth.",
+       "keywords": [
+        "smart plug",
+        "wifi",
+        "bluetooth",
+        "module"
+       ]
+      },
+      {
+       "vi": "Hỏi về chip và độ ổn định",
+       "hint": "Which chip does it use? Is the connection stable?",
+       "keywords": [
+        "which chip",
+        "what chip",
+        "stable",
+        "stability"
+       ]
+      },
+      {
+       "vi": "Hỏi giá theo số lượng",
+       "hint": "For five thousand units, what unit price can you offer?",
+       "keywords": [
+        "unit price",
+        "five thousand",
+        "for 5000",
+        "per unit",
+        "volume price"
+       ]
+      },
+      {
+       "vi": "Hỏi có hỗ trợ kết nối app và nền tảng đám mây không",
+       "hint": "Do you provide integration with an app and a cloud platform?",
+       "keywords": [
+        "cloud platform",
+        "integration",
+        "the app",
+        "cloud"
+       ]
+      },
+      {
+       "vi": "Xin mẫu thử",
+       "hint": "Could we take ten samples to test first?",
+       "keywords": [
+        "samples",
+        "sample",
+        "to test",
+        "testing"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-ai-camera-oem",
+     "emoji": "📷",
+     "title": "Thương lượng giá camera AI OEM",
+     "scene": "Bạn muốn nhập camera an ninh có AI nhận diện người, in thương hiệu riêng (OEM) để bán ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai Ms Lau, giám đốc kinh doanh xưởng camera ở Penang, Malaysia. Camera AI 2K giá 35 dollars, OEM in logo cần MOQ 2000 cái, thêm phí khuôn hộp 2,000 dollars. Có thể bỏ phí khuôn nếu đơn trên 5000.",
+     "missions": [
+      {
+       "vi": "Nêu yêu cầu sản phẩm",
+       "hint": "We need 2K cameras with human detection, branded with our own logo.",
+       "keywords": [
+        "human detection",
+        "person detection",
+        "our own logo",
+        "our own brand",
+        "2k camera"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện OEM",
+       "hint": "What's the minimum order quantity for OEM, and are there any extra fees?",
+       "keywords": [
+        "minimum order",
+        "moq",
+        "extra fees",
+        "additional cost",
+        "extra cost"
+       ]
+      },
+      {
+       "vi": "Thương lượng bỏ phí khuôn",
+       "hint": "If our first order is three thousand units, could you waive the mould fee?",
+       "keywords": [
+        "waive",
+        "mould fee",
+        "mold fee",
+        "tooling fee",
+        "free of charge"
+       ]
+      },
+      {
+       "vi": "Hỏi về tính năng AI chạy ở đâu",
+       "hint": "Does the human detection run on the device itself, or does it need the cloud?",
+       "keywords": [
+        "on the device",
+        "on device",
+        "the cloud",
+        "locally"
+       ]
+      },
+      {
+       "vi": "Đề nghị giá cho đơn hàng dài hạn",
+       "hint": "If we sign a one-year framework agreement, could you bring the unit price down to thirty-one dollars?",
+       "keywords": [
+        "framework agreement",
+        "one-year",
+        "oneyear",
+        "long-term",
+        "longterm",
+        "bring the unit price down"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-cert-data",
+     "emoji": "🔐",
+     "title": "Chứng nhận, firmware và dữ liệu",
+     "scene": "Trước khi đặt hàng, bạn hỏi kỹ về chứng nhận, firmware tiếng Việt và nơi lưu dữ liệu người dùng.",
+     "sceneForTutor": "Bạn đóng vai Raj, kỹ sư trưởng xưởng camera ở Penang. Firmware có thể thêm tiếng Việt (cần 4 tuần); server mặc định ở Singapore, có thể triển khai server riêng ở Việt Nam với phí thêm. Có chứng nhận CE, FCC, chưa có hợp chuẩn Việt Nam.",
+     "missions": [
+      {
+       "vi": "Hỏi về các chứng nhận",
+       "hint": "What certifications does the product have? Can you help us get Vietnamese certification?",
+       "keywords": [
+        "certification",
+        "certificate",
+        "certified",
+        "standards"
+       ]
+      },
+      {
+       "vi": "Yêu cầu firmware và app tiếng Việt",
+       "hint": "The app and firmware need to support Vietnamese.",
+       "keywords": [
+        "support vietnamese",
+        "vietnamese",
+        "firmware",
+        "language"
+       ]
+      },
+      {
+       "vi": "Hỏi dữ liệu người dùng lưu ở đâu",
+       "hint": "In which country are the users' video data stored?",
+       "keywords": [
+        "stored",
+        "which country",
+        "data stored",
+        "server",
+        "where is the data"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu bảo mật",
+       "hint": "Under Vietnamese law, it's best to store the data locally in Vietnam.",
+       "keywords": [
+        "vietnamese law",
+        "store the data locally",
+        "locally",
+        "data protection",
+        "privacy"
+       ]
+      },
+      {
+       "vi": "Hỏi về cập nhật OTA",
+       "hint": "Can the firmware be updated remotely later on?",
+       "keywords": [
+        "remotely",
+        "over the air",
+        "overtheair",
+        "remote update"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-robot-sample",
+     "emoji": "🤖",
+     "title": "Đặt mẫu robot hút bụi, robot giao hàng",
+     "scene": "Bạn tìm hiểu robot hút bụi và robot phục vụ nhà hàng để phân phối ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai Mr Goh, công ty robot ở Singapore (khu one-north). Robot hút bụi giá sỉ 180 dollars, robot phục vụ nhà hàng 5,000 dollars. Bảo hành 1 năm, linh kiện thay thế giữ 5 năm, kỹ sư đào tạo online.",
+     "missions": [
+      {
+       "vi": "Hỏi sự khác nhau giữa hai dòng robot",
+       "hint": "What are the main differences between these two robots?",
+       "keywords": [
+        "main differences",
+        "difference",
+        "compare",
+        "differ"
+       ]
+      },
+      {
+       "vi": "Hỏi về khả năng hoạt động ở môi trường Việt Nam",
+       "hint": "Vietnam is very humid. Will that affect the robots?",
+       "keywords": [
+        "humid",
+        "humidity",
+        "weather",
+        "affect"
+       ]
+      },
+      {
+       "vi": "Hỏi bảo hành và linh kiện thay thế",
+       "hint": "How long is the warranty, and for how many years can you guarantee spare parts?",
+       "keywords": [
+        "warranty",
+        "spare parts",
+        "guarantee"
+       ]
+      },
+      {
+       "vi": "Hỏi đào tạo kỹ thuật cho đội của bạn",
+       "hint": "Could you train our technicians?",
+       "keywords": [
+        "train our",
+        "training",
+        "technicians",
+        "engineers"
+       ]
+      },
+      {
+       "vi": "Đặt mẫu",
+       "hint": "We'd like to order two samples of each model first.",
+       "keywords": [
+        "two samples",
+        "samples",
+        "sample",
+        "each model",
+        "order two"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-tech-support",
+     "emoji": "🛠️",
+     "title": "Hỗ trợ kỹ thuật sau bán",
+     "scene": "200 ổ cắm thông minh bán ở Việt Nam bị mất kết nối sau bản cập nhật. Gọi xưởng yêu cầu hỗ trợ.",
+     "sceneForTutor": "Bạn đóng vai Raj, kỹ sư của hãng module ở Penang, ban đầu cho rằng lỗi do router của khách. Khi học viên đưa log và số liệu (chỉ lỗi sau bản firmware 2.3), thừa nhận và hứa bản vá trong 48 giờ.",
+     "missions": [
+      {
+       "vi": "Mô tả lỗi rõ ràng",
+       "hint": "Since the update to version 2.3, two hundred plugs can't connect to the internet.",
+       "keywords": [
+        "version 2.3",
+        "since the update",
+        "can't connect",
+        "cant connect",
+        "two hundred",
+        "offline"
+       ]
+      },
+      {
+       "vi": "Phản bác giả thuyết lỗi do router",
+       "hint": "It's not a router problem, because everything worked fine before the update.",
+       "keywords": [
+        "not a router",
+        "not the router",
+        "before the update",
+        "worked fine"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng kỹ thuật",
+       "hint": "I've already sent the logs to your email.",
+       "keywords": [
+        "logs",
+        "log files",
+        "your email",
+        "evidence"
+       ]
+      },
+      {
+       "vi": "Yêu cầu thời hạn sửa",
+       "hint": "Please provide a fix within forty-eight hours.",
+       "keywords": [
+        "within forty-eight",
+        "fortyeight hours",
+        "48 hours",
+        "a fix",
+        "patch"
+       ]
+      },
+      {
+       "vi": "Yêu cầu phương án tạm thời",
+       "hint": "Until the patch is ready, could we roll back to the previous version?",
+       "keywords": [
+        "roll back",
+        "rollback",
+        "previous version",
+        "old version",
+        "in the meantime"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2plus-review-smarthome-deal",
+     "emoji": "🏠",
+     "title": "Ôn: Đàm phán lô thiết bị nhà thông minh đầu tiên",
+     "scene": "Chốt đơn đầu tiên gồm ổ cắm thông minh và camera AI mang thương hiệu của bạn.",
+     "sceneForTutor": "Bạn đóng vai Ms Lau (xưởng ở Penang). Bất ngờ nhỏ: giá chip tăng, Ms Lau muốn tăng giá 5% và kéo dài giao hàng thêm 2 tuần; học viên phải thương lượng.",
+     "missions": [
+      {
+       "vi": "Tóm tắt nhu cầu",
+       "hint": "This time we need two thousand smart plugs and three thousand cameras.",
+       "keywords": [
+        "two thousand",
+        "three thousand",
+        "smart plugs",
+        "cameras",
+        "this time we need"
+       ]
+      },
+      {
+       "vi": "Phản hồi việc tăng giá vì chip",
+       "hint": "We understand chip prices have gone up, but the contract price has already been agreed.",
+       "keywords": [
+        "contract price",
+        "already been agreed",
+        "already agreed",
+        "chip prices",
+        "we understand"
+       ]
+      },
+      {
+       "vi": "Đưa phương án dung hòa",
+       "hint": "We can accept a one-week delay in delivery, but the price must stay the same.",
+       "keywords": [
+        "stay the same",
+        "one-week",
+        "oneweek",
+        "price unchanged",
+        "compromise"
+       ]
+      },
+      {
+       "vi": "Yêu cầu điều khoản bảo mật dữ liệu",
+       "hint": "The contract must clearly state who is responsible for data security.",
+       "keywords": [
+        "data security",
+        "data protection",
+        "responsible for",
+        "clearly state"
+       ]
+      },
+      {
+       "vi": "Chốt đơn",
+       "hint": "Great, let's sign the order then.",
+       "keywords": [
+        "sign the order",
+        "sign the contract",
+        "let's sign",
+        "lets sign",
+        "deal"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-b2plus-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 6 · B2+ · IELTS 6.5",
+  "scene": "Thương lượng một hợp đồng nhập thiết bị thông minh và trình bày lý do cho sếp. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 6 · B2+ · IELTS 6.5: phần 1 Emily đóng vai nhà cung cấp camera AI ở Penang (Malaysia), muốn tăng giá 10%, đòi trả trước 50%. Phần 2 Emily đóng vai sếp (Mr Tan), hỏi học viên vì sao chấp nhận các điều khoản đó. Học viên cần lập luận có số liệu, nhượng bộ có điều kiện, và trình bày mạch lạc 3–4 câu mỗi lượt.",
+  "missions": [
+   {
+    "vi": "Mở đầu đàm phán, nhấn mạnh hợp tác",
+    "hint": "We've always hoped to build a long-term partnership with your company.",
+    "keywords": [
+     "long-term",
+     "longterm",
+     "partnership",
+     "work together",
+     "cooperation"
+    ]
+   },
+   {
+    "vi": "Phản đối tăng giá bằng lập luận có số liệu",
+    "hint": "Prices for similar products on the market have already fallen by five percent.",
+    "keywords": [
+     "fallen by",
+     "dropped by",
+     "five percent",
+     "similar products",
+     "market price"
+    ]
+   },
+   {
+    "vi": "Đưa nhượng bộ có điều kiện",
+    "hint": "If the order volume increases, we could consider a higher prepayment.",
+    "keywords": [
+     "if the order",
+     "if we order",
+     "we could consider",
+     "provided that",
+     "on condition"
+    ]
+   },
+   {
+    "vi": "Chốt điều khoản",
+    "hint": "Let me confirm the final terms.",
+    "keywords": [
+     "let me confirm",
+     "final terms",
+     "to confirm",
+     "to recap"
+    ]
+   },
+   {
+    "vi": "Trình bày với sếp lý do chấp nhận",
+    "hint": "I accepted these terms mainly because …",
+    "keywords": [
+     "mainly because",
+     "the reason",
+     "because"
+    ]
+   },
+   {
+    "vi": "Nêu rủi ro và cách kiểm soát",
+    "hint": "The main risk is the delivery time, so we added a penalty clause to the contract.",
+    "keywords": [
+     "risk",
+     "penalty clause",
+     "penalty",
+     "delivery time"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1484 @@
+{
+ "level": "Cấp 2 · A2 · IELTS 3.5",
+ "title": "Tự tin du lịch Singapore",
+ "chapters": [
+  {
+   "title": "1. Mua sắm",
+   "lessons": [
+    {
+     "id": "en-a2-clothes",
+     "emoji": "👕",
+     "title": "Mua quần áo: màu, cỡ",
+     "scene": "Bạn vào cửa hàng quần áo trên phố Orchard. Hỏi màu, cỡ và xin thử.",
+     "sceneForTutor": "Bạn đóng vai nhân viên cửa hàng quần áo trên phố Orchard Road, Singapore. Áo có màu red, white, black; cỡ large còn, cỡ small hết màu đỏ.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua áo",
+       "hint": "I'd like to buy a shirt.",
+       "keywords": [
+        "buy a",
+        "shirt",
+        "looking for",
+        "t-shirt",
+        "clothes"
+       ]
+      },
+      {
+       "vi": "Hỏi có màu trắng không",
+       "hint": "Do you have it in white?",
+       "keywords": [
+        "white",
+        "in red",
+        "black",
+        "colour",
+        "color"
+       ]
+      },
+      {
+       "vi": "Hỏi cỡ lớn hơn",
+       "hint": "Do you have a bigger size?",
+       "keywords": [
+        "bigger",
+        "smaller",
+        "large",
+        "size"
+       ]
+      },
+      {
+       "vi": "Hỏi có thử được không",
+       "hint": "Can I try it on?",
+       "keywords": [
+        "try it",
+        "try on",
+        "fitting room"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-bargain",
+     "emoji": "🏷️",
+     "title": "Mặc cả ở chợ (cheaper, please)",
+     "scene": "Ở chợ đêm phố Bugis, bạn muốn mua một cái quạt tre. Hỏi giá và mặc cả.",
+     "sceneForTutor": "Bạn đóng vai người bán hàng ở chợ Bugis Street, quạt tre giá 15 dollars, có thể bớt tới 10 dollars nếu học viên mặc cả hai lần.",
+     "missions": [
+      {
+       "vi": "Hỏi giá",
+       "hint": "How much is this?",
+       "keywords": [
+        "how much",
+        "the price"
+       ]
+      },
+      {
+       "vi": "Nói đắt quá",
+       "hint": "It's too expensive!",
+       "keywords": [
+        "expensive",
+        "too much"
+       ]
+      },
+      {
+       "vi": "Xin bớt",
+       "hint": "Can you make it cheaper?",
+       "keywords": [
+        "cheaper",
+        "discount",
+        "lower the price",
+        "cheap"
+       ]
+      },
+      {
+       "vi": "Chốt mua",
+       "hint": "OK, I'll take it.",
+       "keywords": [
+        "take it",
+        "i'll buy",
+        "ill buy",
+        "buy it"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-fruit",
+     "emoji": "🍉",
+     "title": "Mua trái cây theo ký",
+     "scene": "Bạn mua táo và quýt ở sạp trái cây trong chợ. Ở Singapore trái cây tính theo ký hoặc theo quả.",
+     "sceneForTutor": "Bạn đóng vai cô bán trái cây ở chợ Tekka: apples 4 dollars a kilo, oranges 3 dollars a kilo, đều rất ngọt.",
+     "missions": [
+      {
+       "vi": "Hỏi táo bao nhiêu một ký",
+       "hint": "How much are the apples per kilo?",
+       "keywords": [
+        "per kilo",
+        "a kilo",
+        "how much"
+       ]
+      },
+      {
+       "vi": "Mua hai ký",
+       "hint": "I'd like two kilos, please.",
+       "keywords": [
+        "kilos",
+        "kilo"
+       ]
+      },
+      {
+       "vi": "Hỏi có ngọt không",
+       "hint": "Are they sweet?",
+       "keywords": [
+        "sweet"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng cộng bao nhiêu",
+       "hint": "How much is it altogether?",
+       "keywords": [
+        "altogether",
+        "in total",
+        "total"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-pay",
+     "emoji": "📱",
+     "title": "Trả bằng thẻ, PayNow hay tiền mặt",
+     "scene": "Tính tiền ở quầy. Hỏi trả bằng thẻ hoặc PayNow, nói bạn không có tiền mặt.",
+     "sceneForTutor": "Bạn đóng vai thu ngân cửa hàng. Tổng 28 dollars. Học viên chưa quen trả bằng điện thoại (PayNow), bạn hướng dẫn quét mã QR.",
+     "missions": [
+      {
+       "vi": "Hỏi trả bằng thẻ / điện thoại được không",
+       "hint": "Can I pay by card?",
+       "keywords": [
+        "by card",
+        "paynow",
+        "credit card",
+        "by phone",
+        "pay with"
+       ]
+      },
+      {
+       "vi": "Nói bạn không có tiền mặt",
+       "hint": "I don't have any cash.",
+       "keywords": [
+        "cash"
+       ]
+      },
+      {
+       "vi": "Nhờ chỉ cách quét mã",
+       "hint": "Can you scan my code?",
+       "keywords": [
+        "scan",
+        "code"
+       ]
+      },
+      {
+       "vi": "Xin hóa đơn",
+       "hint": "Can I have the receipt?",
+       "keywords": [
+        "receipt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-return",
+     "emoji": "🔄",
+     "title": "Đổi hàng bị lỗi",
+     "scene": "Áo bạn mua hôm qua bị rách. Quay lại cửa hàng xin đổi.",
+     "sceneForTutor": "Bạn đóng vai nhân viên cửa hàng. Học viên mang áo mua hôm qua quay lại vì bị hỏng; đồng ý đổi cái khác nếu có receipt.",
+     "missions": [
+      {
+       "vi": "Nói bạn mua áo này hôm qua",
+       "hint": "I bought this shirt yesterday.",
+       "keywords": [
+        "bought",
+        "yesterday"
+       ]
+      },
+      {
+       "vi": "Nói áo bị hỏng",
+       "hint": "There's a hole here.",
+       "keywords": [
+        "hole",
+        "broken",
+        "problem",
+        "torn",
+        "damaged"
+       ]
+      },
+      {
+       "vi": "Xin đổi cái khác",
+       "hint": "Can I change it for a new one?",
+       "keywords": [
+        "change it",
+        "exchange",
+        "another one",
+        "new one"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thank you!",
+       "keywords": [
+        "thank"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-review-gifts",
+     "emoji": "🎁",
+     "title": "Ôn: Mua quà cho gia đình",
+     "scene": "Mua quà cho vợ và con gái trước khi về nước. Chọn màu, mặc cả và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai người bán khăn lụa và trà ở khu Chinatown, Singapore. Bất ngờ nhỏ: màu học viên chọn đầu tiên đã hết, phải chọn màu khác.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua quà cho con gái",
+       "hint": "I want to buy a present for my daughter.",
+       "keywords": [
+        "present",
+        "gift"
+       ]
+      },
+      {
+       "vi": "Hỏi màu khác khi màu đó hết",
+       "hint": "Do you have another colour?",
+       "keywords": [
+        "another colour",
+        "another color",
+        "other colour",
+        "other color",
+        "colour",
+        "color"
+       ]
+      },
+      {
+       "vi": "Mặc cả",
+       "hint": "Can you make it cheaper?",
+       "keywords": [
+        "cheaper",
+        "discount",
+        "cheap"
+       ]
+      },
+      {
+       "vi": "Trả bằng thẻ hoặc tiền mặt",
+       "hint": "I'll pay by card.",
+       "keywords": [
+        "card",
+        "cash",
+        "paynow"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "Thank you, goodbye!",
+       "keywords": [
+        "thank",
+        "bye"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Sở thích",
+   "lessons": [
+    {
+     "id": "en-a2-hobby",
+     "emoji": "🎨",
+     "title": "Bạn thích làm gì lúc rảnh",
+     "scene": "Emily hỏi bạn lúc rảnh hay làm gì. Kể sở thích và hỏi lại cô ấy.",
+     "sceneForTutor": "Emily hỏi học viên lúc rảnh làm gì. Emily thích singing và hiking.",
+     "missions": [
+      {
+       "vi": "Hỏi Emily lúc rảnh làm gì",
+       "hint": "What do you do in your free time?",
+       "keywords": [
+        "free time",
+        "what do you do",
+        "your hobby",
+        "hobbies"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích đọc sách",
+       "hint": "I like reading books.",
+       "keywords": [
+        "i like",
+        "i love",
+        "i enjoy"
+       ]
+      },
+      {
+       "vi": "Nói cuối tuần bạn thường làm gì",
+       "hint": "At the weekend, I often go hiking.",
+       "keywords": [
+        "weekend",
+        "often",
+        "usually"
+       ]
+      },
+      {
+       "vi": "Hỏi Emily có thích không",
+       "hint": "Do you like it too?",
+       "keywords": [
+        "you like",
+        "too"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-sports",
+     "emoji": "🏃",
+     "title": "Thể thao: chạy bộ, bơi",
+     "scene": "Nói chuyện thể thao với Emily và rủ cô ấy cùng tập.",
+     "sceneForTutor": "Emily hỏi học viên có chơi thể thao không. Emily biết bơi, thích badminton.",
+     "missions": [
+      {
+       "vi": "Nói bạn chạy bộ mỗi sáng",
+       "hint": "I go running every morning.",
+       "keywords": [
+        "running",
+        "jogging",
+        "run every"
+       ]
+      },
+      {
+       "vi": "Hỏi Emily có biết bơi không",
+       "hint": "Can you swim?",
+       "keywords": [
+        "swim"
+       ]
+      },
+      {
+       "vi": "Nói môn bóng bạn thích",
+       "hint": "I like playing football.",
+       "keywords": [
+        "football",
+        "basketball",
+        "badminton",
+        "tennis",
+        "soccer"
+       ]
+      },
+      {
+       "vi": "Rủ cùng tập",
+       "hint": "Let's exercise together.",
+       "keywords": [
+        "together",
+        "let's",
+        "lets go"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-movie",
+     "emoji": "🎬",
+     "title": "Xem phim, nghe nhạc",
+     "scene": "Rủ Emily đi xem phim tối nay và hẹn chỗ gặp.",
+     "sceneForTutor": "Emily được học viên rủ đi xem phim. Phim bắt đầu lúc 7:30 pm. Emily thích nghe nhạc pop.",
+     "missions": [
+      {
+       "vi": "Rủ đi xem phim",
+       "hint": "Let's go to the cinema.",
+       "keywords": [
+        "cinema",
+        "movie",
+        "film"
+       ]
+      },
+      {
+       "vi": "Hỏi phim mấy giờ bắt đầu",
+       "hint": "What time does the film start?",
+       "keywords": [
+        "what time",
+        "start",
+        "begin"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích nghe nhạc gì",
+       "hint": "I like listening to pop music.",
+       "keywords": [
+        "music",
+        "listen",
+        "songs"
+       ]
+      },
+      {
+       "vi": "Hẹn chỗ gặp",
+       "hint": "Let's meet at the cinema entrance.",
+       "keywords": [
+        "meet",
+        "see you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-hotpot",
+     "emoji": "🍲",
+     "title": "Rủ bạn đi ăn lẩu",
+     "scene": "Rủ Emily đi ăn lẩu (steamboat) tối nay. Hỏi ăn cay được không, gọi món và mời.",
+     "sceneForTutor": "Emily được học viên rủ đi ăn lẩu (hotpot / steamboat) ở Singapore. Emily ăn cay được một chút.",
+     "missions": [
+      {
+       "vi": "Rủ đi ăn lẩu",
+       "hint": "Let's have hotpot tonight!",
+       "keywords": [
+        "hotpot",
+        "hot pot",
+        "steamboat"
+       ]
+      },
+      {
+       "vi": "Hỏi ăn cay được không",
+       "hint": "Can you eat spicy food?",
+       "keywords": [
+        "spicy",
+        "chilli",
+        "chili"
+       ]
+      },
+      {
+       "vi": "Nói gọi món gì",
+       "hint": "Let's order beef and fish.",
+       "keywords": [
+        "order",
+        "beef",
+        "fish",
+        "chicken"
+       ]
+      },
+      {
+       "vi": "Nói hôm nay bạn mời",
+       "hint": "It's my treat today.",
+       "keywords": [
+        "my treat",
+        "i'll pay",
+        "ill pay",
+        "on me"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-decline",
+     "emoji": "🙅",
+     "title": "Từ chối lịch sự (I'm sorry, but…)",
+     "scene": "Emily rủ bạn đi hát karaoke tối nay nhưng bạn bận. Từ chối cho khéo.",
+     "sceneForTutor": "Emily rủ học viên tối nay đi hát karaoke. Học viên phải từ chối lịch sự và hẹn lần sau.",
+     "missions": [
+      {
+       "vi": "Cảm ơn lời mời",
+       "hint": "Thanks for asking me.",
+       "keywords": [
+        "thank"
+       ]
+      },
+      {
+       "vi": "Từ chối",
+       "hint": "Sorry, I can't go today.",
+       "keywords": [
+        "can't",
+        "cant",
+        "cannot",
+        "sorry"
+       ]
+      },
+      {
+       "vi": "Nói lý do",
+       "hint": "I have to work.",
+       "keywords": [
+        "work",
+        "busy",
+        "something to do"
+       ]
+      },
+      {
+       "vi": "Hẹn lần sau",
+       "hint": "Maybe next time!",
+       "keywords": [
+        "next time",
+        "another time"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-review-weekend",
+     "emoji": "🌤️",
+     "title": "Ôn: Cuối tuần làm gì",
+     "scene": "Lên kế hoạch cuối tuần với Emily: kể sở thích, rủ đi chơi, chọn ngày.",
+     "sceneForTutor": "Emily bàn kế hoạch cuối tuần. Bất ngờ nhỏ: Emily rủ đi chơi thứ Bảy nhưng học viên có việc, phải từ chối lịch sự rồi chọn Chủ nhật.",
+     "missions": [
+      {
+       "vi": "Hỏi cuối tuần Emily làm gì",
+       "hint": "What are you doing this weekend?",
+       "keywords": [
+        "weekend",
+        "what are you doing"
+       ]
+      },
+      {
+       "vi": "Kể sở thích của bạn",
+       "hint": "I like running.",
+       "keywords": [
+        "i like",
+        "i love",
+        "i enjoy"
+       ]
+      },
+      {
+       "vi": "Rủ đi xem phim",
+       "hint": "Let's go to the cinema.",
+       "keywords": [
+        "cinema",
+        "movie",
+        "film",
+        "together"
+       ]
+      },
+      {
+       "vi": "Từ chối lịch sự ngày thứ Bảy",
+       "hint": "Sorry, I'm busy on Saturday.",
+       "keywords": [
+        "sorry",
+        "busy",
+        "can't",
+        "cant"
+       ]
+      },
+      {
+       "vi": "Chốt Chủ nhật",
+       "hint": "See you on Sunday then!",
+       "keywords": [
+        "sunday",
+        "see you"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Sức khỏe",
+   "lessons": [
+    {
+     "id": "en-a2-sick",
+     "emoji": "🤒",
+     "title": "Tôi không khỏe, đau đầu",
+     "scene": "Sáng nay bạn thấy mệt. Emily gọi rủ đi chơi, bạn kể mình bị ốm.",
+     "sceneForTutor": "Emily gọi rủ học viên đi chơi, nhưng học viên thấy mệt. Emily hỏi han triệu chứng.",
+     "missions": [
+      {
+       "vi": "Nói bạn không khỏe",
+       "hint": "I don't feel well.",
+       "keywords": [
+        "feel well",
+        "not well",
+        "sick",
+        "unwell"
+       ]
+      },
+      {
+       "vi": "Nói bạn đau đầu",
+       "hint": "I have a headache.",
+       "keywords": [
+        "headache",
+        "head hurts"
+       ]
+      },
+      {
+       "vi": "Nói bạn bị sốt",
+       "hint": "I have a fever.",
+       "keywords": [
+        "fever",
+        "temperature"
+       ]
+      },
+      {
+       "vi": "Nói hôm nay bạn không đi",
+       "hint": "I can't go out today.",
+       "keywords": [
+        "can't go",
+        "cant go",
+        "not going",
+        "stay home",
+        "stay at home"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-pharmacy",
+     "emoji": "💊",
+     "title": "Mua thuốc ở hiệu thuốc",
+     "scene": "Bạn vào hiệu thuốc Guardian mua thuốc cảm. Hỏi cách uống và giá.",
+     "sceneForTutor": "Bạn đóng vai dược sĩ ở hiệu thuốc Guardian. Thuốc cảm (cold medicine) uống three times a day, two tablets each time, giá 12 dollars.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua thuốc cảm",
+       "hint": "I'd like some cold medicine.",
+       "keywords": [
+        "medicine",
+        "something for a cold",
+        "tablets"
+       ]
+      },
+      {
+       "vi": "Hỏi thuốc uống thế nào",
+       "hint": "How do I take it?",
+       "keywords": [
+        "how do i take",
+        "how to take",
+        "how should i take"
+       ]
+      },
+      {
+       "vi": "Hỏi một ngày uống mấy lần",
+       "hint": "How many times a day?",
+       "keywords": [
+        "how many times",
+        "times a day",
+        "how often"
+       ]
+      },
+      {
+       "vi": "Hỏi giá",
+       "hint": "How much is it?",
+       "keywords": [
+        "how much"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-doctor",
+     "emoji": "🩺",
+     "title": "Đi khám: kể triệu chứng đơn giản",
+     "scene": "Bạn đau bụng, đi khám ở phòng khám. Kể triệu chứng cho bác sĩ.",
+     "sceneForTutor": "Bạn đóng vai bác sĩ ở phòng khám (clinic) tại Singapore, hỏi học viên đau ở đâu, từ khi nào, đã uống thuốc chưa. Kết luận không nghiêm trọng, dặn ăn nhẹ.",
+     "missions": [
+      {
+       "vi": "Nói bạn đau bụng",
+       "hint": "I have a stomachache.",
+       "keywords": [
+        "stomach",
+        "hurts",
+        "pain"
+       ]
+      },
+      {
+       "vi": "Nói bị từ hôm qua",
+       "hint": "It started yesterday.",
+       "keywords": [
+        "yesterday",
+        "since"
+       ]
+      },
+      {
+       "vi": "Nói bạn chưa uống thuốc",
+       "hint": "I haven't taken any medicine.",
+       "keywords": [
+        "medicine",
+        "haven't taken",
+        "havent taken"
+       ]
+      },
+      {
+       "vi": "Hỏi có nghiêm trọng không",
+       "hint": "Is it serious?",
+       "keywords": [
+        "serious",
+        "is it bad",
+        "dangerous"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-visit",
+     "emoji": "💐",
+     "title": "Hỏi thăm bạn bị ốm",
+     "scene": "Emily bị cảm. Gọi hỏi thăm và dặn cô ấy giữ sức khỏe.",
+     "sceneForTutor": "Emily bị cảm hai ngày nay, đang ở ký túc xá. Học viên gọi hỏi thăm.",
+     "missions": [
+      {
+       "vi": "Hỏi thăm sức khỏe",
+       "hint": "How are you feeling?",
+       "keywords": [
+        "how are you",
+        "feeling",
+        "feel better"
+       ]
+      },
+      {
+       "vi": "Hỏi đã đi khám chưa",
+       "hint": "Did you see a doctor?",
+       "keywords": [
+        "doctor",
+        "hospital",
+        "clinic"
+       ]
+      },
+      {
+       "vi": "Khuyên nghỉ ngơi",
+       "hint": "You should get some rest.",
+       "keywords": [
+        "get some rest",
+        "have a rest",
+        "take a rest",
+        "sleep"
+       ]
+      },
+      {
+       "vi": "Khuyên uống nhiều nước",
+       "hint": "Drink lots of water.",
+       "keywords": [
+        "water",
+        "drink"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-routine",
+     "emoji": "🛌",
+     "title": "Ăn uống, ngủ nghỉ hằng ngày",
+     "scene": "Emily hỏi một ngày của bạn: dậy lúc mấy giờ, ăn gì, ngủ bao lâu.",
+     "sceneForTutor": "Emily hỏi thói quen hằng ngày của học viên: giờ dậy, bữa sáng, ngủ mấy tiếng.",
+     "missions": [
+      {
+       "vi": "Nói giờ bạn dậy",
+       "hint": "I get up at six every day.",
+       "keywords": [
+        "get up",
+        "wake up",
+        "woke up"
+       ]
+      },
+      {
+       "vi": "Nói bữa sáng bạn ăn gì",
+       "hint": "For breakfast, I eat bread.",
+       "keywords": [
+        "breakfast"
+       ]
+      },
+      {
+       "vi": "Nói bạn ngủ mấy tiếng",
+       "hint": "I sleep seven hours a day.",
+       "keywords": [
+        "hours",
+        "sleep"
+       ]
+      },
+      {
+       "vi": "Hỏi lại Emily",
+       "hint": "What about you?",
+       "keywords": [
+        "what about you",
+        "and you",
+        "how about you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-review-cold",
+     "emoji": "🤧",
+     "title": "Ôn: Bị cảm khi đi du lịch",
+     "scene": "Đang du lịch thì bạn bị cảm. Gọi Emily hỏi hiệu thuốc và mua thuốc.",
+     "sceneForTutor": "Emily nhận điện thoại học viên bị cảm khi du lịch, chỉ đường tới hiệu thuốc rồi đóng vai dược sĩ. Bất ngờ nhỏ: loại thuốc học viên hỏi đã hết, dược sĩ đưa loại khác.",
+     "missions": [
+      {
+       "vi": "Nói bạn bị ốm, bị sốt",
+       "hint": "I don't feel well. I have a fever.",
+       "keywords": [
+        "fever",
+        "feel well",
+        "sick"
+       ]
+      },
+      {
+       "vi": "Hỏi hiệu thuốc ở đâu",
+       "hint": "Where's the pharmacy?",
+       "keywords": [
+        "pharmacy",
+        "chemist",
+        "drugstore"
+       ]
+      },
+      {
+       "vi": "Mua thuốc cảm",
+       "hint": "I need some cold medicine.",
+       "keywords": [
+        "medicine",
+        "tablets"
+       ]
+      },
+      {
+       "vi": "Hỏi uống mấy lần",
+       "hint": "How many times a day?",
+       "keywords": [
+        "how many times",
+        "how do i take",
+        "how often"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thank you!",
+       "keywords": [
+        "thank"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Du lịch",
+   "lessons": [
+    {
+     "id": "en-a2-sight",
+     "emoji": "🗺️",
+     "title": "Hỏi đường tới danh lam",
+     "scene": "Bạn muốn tới công viên Merlion. Hỏi người đi đường cách đi.",
+     "sceneForTutor": "Bạn đóng vai người dân Singapore. Từ đây đi bộ tới Merlion Park mất 20 minutes, đi thẳng rồi rẽ trái ở ngã tư (traffic lights).",
+     "missions": [
+      {
+       "vi": "Hỏi đường tới công viên Merlion",
+       "hint": "Excuse me, how do I get to Merlion Park?",
+       "keywords": [
+        "how do i get",
+        "how can i get",
+        "way to",
+        "merlion"
+       ]
+      },
+      {
+       "vi": "Hỏi đi bộ được không",
+       "hint": "Can I walk there?",
+       "keywords": [
+        "walk",
+        "on foot"
+       ]
+      },
+      {
+       "vi": "Hỏi đi mất bao lâu",
+       "hint": "How long does it take?",
+       "keywords": [
+        "how long",
+        "how many minutes"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thank you very much!",
+       "keywords": [
+        "thank"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-entry",
+     "emoji": "🎫",
+     "title": "Mua vé tham quan, hỏi giá vé",
+     "scene": "Mua vé vào Sở thú Singapore cho hai người lớn và một trẻ em.",
+     "sceneForTutor": "Bạn đóng vai nhân viên bán vé Singapore Zoo: adult ticket 49 dollars, trẻ em (child) 34 dollars, đóng cửa lúc 6 pm.",
+     "missions": [
+      {
+       "vi": "Mua hai vé người lớn",
+       "hint": "Two adult tickets, please.",
+       "keywords": [
+        "ticket",
+        "two adults",
+        "adult"
+       ]
+      },
+      {
+       "vi": "Hỏi trẻ em có rẻ hơn không",
+       "hint": "Is it cheaper for children?",
+       "keywords": [
+        "children",
+        "child",
+        "kids",
+        "cheaper"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ đóng cửa",
+       "hint": "What time do you close?",
+       "keywords": [
+        "close",
+        "closing"
+       ]
+      },
+      {
+       "vi": "Hỏi có bản đồ không",
+       "hint": "Do you have a map?",
+       "keywords": [
+        "map"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-photo",
+     "emoji": "📸",
+     "title": "Chụp ảnh giùm, khen cảnh đẹp",
+     "scene": "Nhờ Emily chụp ảnh khi đi thuyền trên sông Singapore. Khen cảnh và nhờ chụp thêm.",
+     "sceneForTutor": "Emily cùng học viên đi thuyền (bumboat) trên sông Singapore River, nhìn Marina Bay Sands. Học viên nhờ chụp ảnh.",
+     "missions": [
+      {
+       "vi": "Nhờ chụp ảnh",
+       "hint": "Can you take a photo of me?",
+       "keywords": [
+        "take a photo",
+        "take a picture",
+        "photo",
+        "picture"
+       ]
+      },
+      {
+       "vi": "Khen cảnh đẹp",
+       "hint": "It's so beautiful here!",
+       "keywords": [
+        "beautiful",
+        "amazing",
+        "lovely",
+        "wonderful"
+       ]
+      },
+      {
+       "vi": "Nhờ chụp thêm một tấm",
+       "hint": "One more, please.",
+       "keywords": [
+        "more",
+        "again",
+        "another"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thank you!",
+       "keywords": [
+        "thank"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-booking",
+     "emoji": "☎️",
+     "title": "Đặt phòng khách sạn qua điện thoại",
+     "scene": "Gọi điện đặt phòng khách sạn ở Malacca (Malaysia) cho chuyến đi tuần sau.",
+     "sceneForTutor": "Bạn đóng vai lễ tân khách sạn ở Malacca, Malaysia, nghe điện thoại. Phòng đôi (double room) 90 dollars a night, còn phòng từ thứ Sáu.",
+     "missions": [
+      {
+       "vi": "Nói muốn đặt phòng",
+       "hint": "I'd like to book a room.",
+       "keywords": [
+        "book",
+        "room",
+        "reservation"
+       ]
+      },
+      {
+       "vi": "Nói ngày bạn đến",
+       "hint": "I'll arrive next Friday.",
+       "keywords": [
+        "arrive",
+        "friday",
+        "saturday",
+        "monday",
+        "next week"
+       ]
+      },
+      {
+       "vi": "Hỏi giá một đêm",
+       "hint": "How much is it per night?",
+       "keywords": [
+        "per night",
+        "a night",
+        "how much"
+       ]
+      },
+      {
+       "vi": "Để lại tên và số điện thoại",
+       "hint": "My name is …, my phone number is …",
+       "keywords": [
+        "my name",
+        "phone number",
+        "number is"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-trip-story",
+     "emoji": "🧳",
+     "title": "Kể chuyến đi hôm qua (thì quá khứ)",
+     "scene": "Emily hỏi hôm qua bạn đi Malacca thế nào. Kể lại bằng thì quá khứ và \"have tried\".",
+     "sceneForTutor": "Emily hỏi học viên về chuyến đi Malacca hôm qua. Khuyến khích học viên dùng thì quá khứ (went, took, ate) và hiện tại hoàn thành (I have tried…).",
+     "missions": [
+      {
+       "vi": "Nói hôm qua bạn đi Malacca",
+       "hint": "Yesterday I went to Malacca.",
+       "keywords": [
+        "went",
+        "yesterday"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã đi thuyền",
+       "hint": "I took a boat on the river.",
+       "keywords": [
+        "took a boat",
+        "boat"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã từng ăn cơm gà viên",
+       "hint": "I've tried chicken rice balls.",
+       "keywords": [
+        "tried",
+        "have eaten",
+        "i ate",
+        "never eaten"
+       ]
+      },
+      {
+       "vi": "Nói chuyến đi rất vui",
+       "hint": "It was really fun!",
+       "keywords": [
+        "fun",
+        "interesting",
+        "great",
+        "enjoyed"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-review-merlion",
+     "emoji": "🦁",
+     "title": "Ôn: Một ngày ở công viên Merlion",
+     "scene": "Một ngày đi chơi Merlion Park: hỏi đường, mua vé thuyền, nhờ chụp ảnh rồi kể lại.",
+     "sceneForTutor": "Emily lần lượt đóng vai người đi đường, nhân viên bán vé thuyền (river cruise), rồi là chính mình nghe học viên kể lại. Bất ngờ nhỏ: điện thoại học viên hết pin, phải nhờ người khác chụp ảnh giùm.",
+     "missions": [
+      {
+       "vi": "Hỏi đường tới công viên",
+       "hint": "How do I get to Merlion Park?",
+       "keywords": [
+        "how do i get",
+        "how can i get",
+        "way to",
+        "merlion"
+       ]
+      },
+      {
+       "vi": "Mua vé",
+       "hint": "Two tickets, please.",
+       "keywords": [
+        "ticket"
+       ]
+      },
+      {
+       "vi": "Nhờ chụp ảnh giùm",
+       "hint": "Could you take a photo of me?",
+       "keywords": [
+        "take a photo",
+        "take a picture",
+        "photo",
+        "picture"
+       ]
+      },
+      {
+       "vi": "Khen cảnh đẹp",
+       "hint": "It's so beautiful!",
+       "keywords": [
+        "beautiful",
+        "amazing",
+        "lovely"
+       ]
+      },
+      {
+       "vi": "Kể lại cho Emily",
+       "hint": "Today I went to Merlion Park.",
+       "keywords": [
+        "went",
+        "visited"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Sân bay & khẩn cấp",
+   "lessons": [
+    {
+     "id": "en-a2-immigration",
+     "emoji": "🛂",
+     "title": "Nhập cảnh: trả lời ở cửa khẩu",
+     "scene": "Bạn tới sân bay Changi. Trả lời câu hỏi của nhân viên nhập cảnh.",
+     "sceneForTutor": "Bạn đóng vai nhân viên nhập cảnh ở sân bay Changi, Singapore, hỏi ngắn gọn: tới làm gì, ở bao lâu, ở đâu, đi với ai.",
+     "missions": [
+      {
+       "vi": "Nói bạn tới du lịch",
+       "hint": "I'm here on holiday.",
+       "keywords": [
+        "holiday",
+        "travel",
+        "vacation",
+        "tourist",
+        "sightseeing"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở bao lâu",
+       "hint": "I'm staying for one week.",
+       "keywords": [
+        "week",
+        "days"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở khách sạn nào",
+       "hint": "I'm staying at the Marina Hotel.",
+       "keywords": [
+        "hotel",
+        "staying at",
+        "stay at"
+       ]
+      },
+      {
+       "vi": "Nói bạn đi cùng gia đình",
+       "hint": "I'm with my family.",
+       "keywords": [
+        "with my",
+        "alone",
+        "by myself"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-customs",
+     "emoji": "🧳",
+     "title": "Hải quan: khai báo đồ mang theo",
+     "scene": "Nhân viên hải quan hỏi trong vali có gì. Trả lời và hỏi đã đi được chưa.",
+     "sceneForTutor": "Bạn đóng vai nhân viên hải quan ở sân bay Changi, hỏi trong vali có gì, có mang đồ cấm không (Singapore cấm kẹo cao su). Kiểm tra xong cho đi.",
+     "missions": [
+      {
+       "vi": "Nói đồ là để bạn tự dùng",
+       "hint": "It's all for my own use.",
+       "keywords": [
+        "own use",
+        "nothing to declare",
+        "for me"
+       ]
+      },
+      {
+       "vi": "Nói trong vali có quần áo và cà phê",
+       "hint": "There are clothes and coffee in my suitcase.",
+       "keywords": [
+        "clothes",
+        "suitcase",
+        "bag"
+       ]
+      },
+      {
+       "vi": "Nói đây là quà cho bạn bè",
+       "hint": "This is a present for a friend.",
+       "keywords": [
+        "present",
+        "gift"
+       ]
+      },
+      {
+       "vi": "Hỏi bạn đi được chưa",
+       "hint": "Can I go now?",
+       "keywords": [
+        "can i go",
+        "can i leave",
+        "go now"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-baggage",
+     "emoji": "🛄",
+     "title": "Thất lạc hành lý",
+     "scene": "Vali của bạn không ra ở băng chuyền. Báo với quầy hành lý thất lạc.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quầy hành lý thất lạc (lost baggage) ở sân bay Changi: hỏi vali thế nào, chuyến bay nào, ở đâu, số điện thoại, hứa gửi tới khách sạn.",
+     "missions": [
+      {
+       "vi": "Nói vali của bạn bị mất",
+       "hint": "My suitcase didn't come out.",
+       "keywords": [
+        "suitcase",
+        "luggage",
+        "baggage",
+        "my bag"
+       ]
+      },
+      {
+       "vi": "Tả vali",
+       "hint": "It's black and very big.",
+       "keywords": [
+        "black",
+        "blue",
+        "big",
+        "colour",
+        "color",
+        "small"
+       ]
+      },
+      {
+       "vi": "Nói chuyến bay của bạn",
+       "hint": "I came on the flight from Ho Chi Minh City.",
+       "keywords": [
+        "flight",
+        "plane"
+       ]
+      },
+      {
+       "vi": "Để lại khách sạn và số điện thoại",
+       "hint": "I'm staying at …, my number is …",
+       "keywords": [
+        "staying at",
+        "phone",
+        "number is"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-emergency",
+     "emoji": "🚑",
+     "title": "Gọi 995 cấp cứu, báo dị ứng món ăn",
+     "scene": "Ăn tôm xong bạn bị khó chịu nặng. Gọi 995 cấp cứu (số cấp cứu ở Singapore).",
+     "sceneForTutor": "Bạn đóng vai tổng đài cấp cứu 995 ở Singapore: hỏi chuyện gì, ở đâu, tên và số điện thoại, dặn chờ xe ambulance tới. Nói chậm và bình tĩnh.",
+     "missions": [
+      {
+       "vi": "Nói bạn cần giúp gấp",
+       "hint": "I need help!",
+       "keywords": [
+        "help",
+        "ambulance"
+       ]
+      },
+      {
+       "vi": "Nói bạn khó chịu sau khi ăn tôm",
+       "hint": "I feel very sick after eating prawns.",
+       "keywords": [
+        "sick",
+        "allergic",
+        "allergy",
+        "feel bad"
+       ]
+      },
+      {
+       "vi": "Nói chỗ bạn đang ở",
+       "hint": "I'm at the Marina Hotel.",
+       "keywords": [
+        "hotel",
+        "address",
+        "i'm at",
+        "im at"
+       ]
+      },
+      {
+       "vi": "Nói tên của bạn",
+       "hint": "My name is …",
+       "keywords": [
+        "my name",
+        "phone",
+        "number is"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-lost-person",
+     "emoji": "🧒",
+     "title": "Lạc người đi cùng, nhờ giúp đỡ",
+     "scene": "Đang ở công viên East Coast đông người thì bạn không thấy con gái đâu. Nhờ bảo vệ giúp.",
+     "sceneForTutor": "Bạn đóng vai bảo vệ công viên East Coast Park, hỏi người bị lạc bao nhiêu tuổi, mặc gì, thấy lần cuối ở đâu, rồi hứa gọi loa tìm.",
+     "missions": [
+      {
+       "vi": "Nói bạn không tìm thấy con gái",
+       "hint": "I can't find my daughter.",
+       "keywords": [
+        "can't find",
+        "cant find",
+        "lost",
+        "missing"
+       ]
+      },
+      {
+       "vi": "Tả con gái",
+       "hint": "She's thirteen. She's wearing a red T-shirt.",
+       "keywords": [
+        "years old",
+        "wearing",
+        "thirteen"
+       ]
+      },
+      {
+       "vi": "Nói lần cuối thấy ở đâu",
+       "hint": "We were at the gate a minute ago.",
+       "keywords": [
+        "ago",
+        "just now",
+        "last saw"
+       ]
+      },
+      {
+       "vi": "Nhờ giúp",
+       "hint": "Please help me!",
+       "keywords": [
+        "help"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a2-review-flight",
+     "emoji": "✈️",
+     "title": "Ôn: Chuyến bay tới Bangkok",
+     "scene": "Bay tới Bangkok (Thái Lan): nhập cảnh, chuyến bay trễ, hành lý thất lạc.",
+     "sceneForTutor": "Emily lần lượt đóng vai nhân viên nhập cảnh rồi nhân viên sân bay ở Bangkok, Thái Lan (nói tiếng Anh). Bất ngờ nhỏ: chuyến bay nối tiếp bị hoãn hai tiếng và vali không ra.",
+     "missions": [
+      {
+       "vi": "Nói bạn tới du lịch",
+       "hint": "I'm here on holiday.",
+       "keywords": [
+        "holiday",
+        "travel",
+        "vacation",
+        "tourist"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ máy bay cất cánh",
+       "hint": "What time does the plane take off?",
+       "keywords": [
+        "take off",
+        "what time",
+        "leave",
+        "depart"
+       ]
+      },
+      {
+       "vi": "Nói vali bị mất",
+       "hint": "My suitcase didn't come out.",
+       "keywords": [
+        "suitcase",
+        "luggage",
+        "baggage",
+        "my bag"
+       ]
+      },
+      {
+       "vi": "Nhờ giúp",
+       "hint": "Please help me.",
+       "keywords": [
+        "help"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thank you!",
+       "keywords": [
+        "thank"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-a2-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 2 · A2 · IELTS 3.5",
+  "scene": "Một ngày du lịch có sự cố: Emily lần lượt đóng nhiều vai, bạn tự xử lý. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 2 · A2 · IELTS 3.5: một ngày du lịch ở Singapore có sự cố. Emily lần lượt đóng vai người bán hàng, dược sĩ, người đi đường, nhân viên sân bay, rồi bạn bè rủ đi chơi.",
+  "missions": [
+   {
+    "vi": "Mặc cả khi mua quà",
+    "hint": "Can you make it cheaper?",
+    "keywords": [
+     "cheaper",
+     "discount",
+     "cheap"
+    ]
+   },
+   {
+    "vi": "Nói bạn không khỏe và mua thuốc",
+    "hint": "I don't feel well. I need some medicine.",
+    "keywords": [
+     "medicine",
+     "feel well",
+     "sick"
+    ]
+   },
+   {
+    "vi": "Hỏi đường tới danh lam",
+    "hint": "How do I get to Merlion Park?",
+    "keywords": [
+     "how do i get",
+     "how can i get",
+     "way to"
+    ]
+   },
+   {
+    "vi": "Kể hôm qua bạn đã đi đâu",
+    "hint": "Yesterday I went to Malacca.",
+    "keywords": [
+     "went",
+     "visited"
+    ]
+   },
+   {
+    "vi": "Báo mất hành lý",
+    "hint": "My suitcase didn't come out.",
+    "keywords": [
+     "suitcase",
+     "luggage",
+     "baggage",
+     "my bag"
+    ]
+   },
+   {
+    "vi": "Từ chối lời mời lịch sự",
+    "hint": "Sorry, I can't go today.",
+    "keywords": [
+     "sorry",
+     "can't",
+     "cant",
+     "cannot"
+    ]
+   }
+  ]
+ }
+}

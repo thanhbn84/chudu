@@ -1,0 +1,1965 @@
+{
+ "level": "Cấp 5 · B2 · IELTS 6.0",
+ "title": "Đi làm ở Singapore, khách hàng, nhập hàng",
+ "chapters": [
+  {
+   "title": "1. Xin việc",
+   "lessons": [
+    {
+     "id": "en-b2-cv",
+     "emoji": "📄",
+     "title": "Giới thiệu CV bằng lời",
+     "scene": "Bạn ứng tuyển vị trí trợ lý xuất nhập khẩu ở một công ty thương mại tại Singapore. Nhân sự gọi hỏi qua CV.",
+     "sceneForTutor": "Bạn đóng vai chị Ms Wong, nhân sự công ty thương mại Lion City Trading ở Singapore, gọi điện sàng lọc hồ sơ. Hỏi học vấn, kinh nghiệm, trình độ tiếng Anh, kỹ năng. Mỗi lượt 2–4 câu.",
+     "missions": [
+      {
+       "vi": "Tóm tắt học vấn",
+       "hint": "I studied international trade at university, and later I took an English course in Singapore.",
+       "keywords": [
+        "i studied",
+        "degree",
+        "international trade",
+        "university",
+        "majored"
+       ]
+      },
+      {
+       "vi": "Tóm tắt kinh nghiệm làm việc",
+       "hint": "I've worked in import and export in Vietnam for three years, mainly dealing with suppliers.",
+       "keywords": [
+        "import",
+        "export",
+        "experience",
+        "years"
+       ]
+      },
+      {
+       "vi": "Nói trình độ ngoại ngữ",
+       "hint": "My English is at an upper-intermediate level, and I can also speak some Chinese.",
+       "keywords": [
+        "my english",
+        "fluent",
+        "intermediate",
+        "ielts",
+        "speak english"
+       ]
+      },
+      {
+       "vi": "Nêu kỹ năng nổi bật",
+       "hint": "I'm good at communicating, and I'm familiar with customs procedures.",
+       "keywords": [
+        "good at",
+        "familiar with",
+        "skills",
+        "customs"
+       ]
+      },
+      {
+       "vi": "Hỏi bước tiếp theo",
+       "hint": "Could you tell me how the next interview will be arranged?",
+       "keywords": [
+        "next interview",
+        "next step",
+        "next round",
+        "what happens next"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-intro-self",
+     "emoji": "🎤",
+     "title": "Phỏng vấn: giới thiệu bản thân",
+     "scene": "Vòng phỏng vấn trực tiếp. Trưởng phòng yêu cầu bạn giới thiệu bản thân trong 1 phút.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, trưởng phòng xuất nhập khẩu của Lion City Trading, nghiêm túc nhưng lịch sự. Yêu cầu tự giới thiệu, hỏi vì sao chọn công ty, hiểu gì về công ty.",
+     "missions": [
+      {
+       "vi": "Tự giới thiệu có cấu trúc",
+       "hint": "My name is …, I'm from Vietnam and I have three years of experience in foreign trade.",
+       "keywords": [
+        "my name",
+        "experience",
+        "from vietnam"
+       ]
+      },
+      {
+       "vi": "Nói vì sao chọn công ty này",
+       "hint": "I chose your company because it has a strong reputation in Southeast Asia.",
+       "keywords": [
+        "your company",
+        "because",
+        "reputation",
+        "chose"
+       ]
+      },
+      {
+       "vi": "Nói hiểu biết về công ty",
+       "hint": "I understand that your company mainly exports household appliances.",
+       "keywords": [
+        "i understand",
+        "mainly",
+        "i know that",
+        "i read that"
+       ]
+      },
+      {
+       "vi": "Nói bạn có thể đóng góp gì",
+       "hint": "I can help the company expand into the Vietnamese market.",
+       "keywords": [
+        "i can help",
+        "expand",
+        "contribute",
+        "vietnamese market"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-strengths",
+     "emoji": "💪",
+     "title": "Phỏng vấn: điểm mạnh, điểm yếu",
+     "scene": "Trưởng phòng hỏi điểm mạnh, điểm yếu và một lần bạn gặp khó khăn trong công việc.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, hỏi sâu: điểm mạnh kèm ví dụ, điểm yếu và cách khắc phục, một lần xử lý khó khăn (theo trình tự situation – action – result).",
+     "missions": [
+      {
+       "vi": "Nêu điểm mạnh kèm ví dụ",
+       "hint": "My strength is that I'm very careful. For example, I've never made a mistake checking documents.",
+       "keywords": [
+        "strength",
+        "for example",
+        "careful",
+        "good at"
+       ]
+      },
+      {
+       "vi": "Nêu điểm yếu thật lòng",
+       "hint": "My weakness is that I sometimes try too hard to be perfect.",
+       "keywords": [
+        "weakness",
+        "perfect",
+        "not good at"
+       ]
+      },
+      {
+       "vi": "Nói cách khắc phục",
+       "hint": "Now I set a deadline first, and then decide how much detail is needed.",
+       "keywords": [
+        "deadline",
+        "now i",
+        "improve",
+        "working on"
+       ]
+      },
+      {
+       "vi": "Kể một lần vượt khó",
+       "hint": "Once our goods were held at customs, so I prepared the documents overnight and we cleared them on time.",
+       "keywords": [
+        "once",
+        "one time",
+        "customs",
+        "in the end",
+        "finally"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-salary",
+     "emoji": "💵",
+     "title": "Hỏi lương, chế độ",
+     "scene": "Bạn được nhận. Nhân sự gọi trao đổi lương và chế độ.",
+     "sceneForTutor": "Bạn đóng vai Ms Wong. Lương thử việc 3,500 dollars/tháng, chính thức 4,000 dollars, thử việc ba tháng, có bảo hiểm y tế, nghỉ phép năm 14 ngày, công ty hỗ trợ một phần tiền thuê nhà. Có thể nâng lương chính thức lên 4,300 dollars nếu học viên thương lượng có lý do.",
+     "missions": [
+      {
+       "vi": "Hỏi mức lương",
+       "hint": "Could you tell me what the salary for this position is?",
+       "keywords": [
+        "salary",
+        "how much",
+        "pay"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian thử việc",
+       "hint": "How long is the probation period?",
+       "keywords": [
+        "probation",
+        "trial period"
+       ]
+      },
+      {
+       "vi": "Hỏi chế độ bảo hiểm và nghỉ phép",
+       "hint": "Does the company provide medical insurance? And how many days of annual leave do I get?",
+       "keywords": [
+        "insurance",
+        "annual leave",
+        "holiday",
+        "days off",
+        "benefits"
+       ]
+      },
+      {
+       "vi": "Thương lượng lương có lý do",
+       "hint": "Considering my experience, would it be possible to raise the salary a little?",
+       "keywords": [
+        "considering",
+        "raise",
+        "a bit higher",
+        "a little higher",
+        "negotiate"
+       ]
+      },
+      {
+       "vi": "Hỏi về chỗ ở",
+       "hint": "Does the company offer any help with accommodation?",
+       "keywords": [
+        "accommodation",
+        "housing",
+        "rent",
+        "place to stay"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-offer",
+     "emoji": "📨",
+     "title": "Nhận hoặc từ chối offer",
+     "scene": "Bạn nhận được hai offer. Gọi lại công ty A để nhận việc và công ty B để từ chối khéo.",
+     "sceneForTutor": "Emily lần lượt đóng vai nhân sự công ty A (Lion City Trading) rồi công ty B (một công ty logistics ở Jurong). Công ty B tiếc và hỏi lý do từ chối.",
+     "missions": [
+      {
+       "vi": "Nhận offer và cảm ơn",
+       "hint": "Thank you so much for this opportunity. I'm happy to accept the offer.",
+       "keywords": [
+        "accept",
+        "opportunity",
+        "thank"
+       ]
+      },
+      {
+       "vi": "Xác nhận ngày bắt đầu đi làm",
+       "hint": "I can officially start on the first of next month.",
+       "keywords": [
+        "start on",
+        "can start",
+        "first day",
+        "next month"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo công ty B",
+       "hint": "I'm sorry, but after careful thought, I've decided not to accept the position.",
+       "keywords": [
+        "decided not",
+        "decline",
+        "not to accept",
+        "can't accept",
+        "turn down"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do từ chối",
+       "hint": "The main reason is that the other job suits me better.",
+       "keywords": [
+        "main reason",
+        "because",
+        "suits me",
+        "better fit"
+       ]
+      },
+      {
+       "vi": "Giữ quan hệ tốt",
+       "hint": "I hope we can work together in the future.",
+       "keywords": [
+        "in the future",
+        "keep in touch",
+        "work together",
+        "next time"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-review-full-interview",
+     "emoji": "🧑‍💼",
+     "title": "Ôn: Phỏng vấn trọn vẹn",
+     "scene": "Một buổi phỏng vấn trọn vẹn từ giới thiệu tới thương lượng lương.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan. Bất ngờ nhỏ: giữa buổi, trưởng phòng hỏi câu tình huống \"If a Vietnamese client asks for a 20% discount, what would you do?\"",
+     "missions": [
+      {
+       "vi": "Tự giới thiệu",
+       "hint": "My name is …, and I have three years of experience in foreign trade.",
+       "keywords": [
+        "my name",
+        "experience"
+       ]
+      },
+      {
+       "vi": "Nêu điểm mạnh kèm ví dụ",
+       "hint": "My strength is communication. For example, …",
+       "keywords": [
+        "strength",
+        "for example",
+        "good at"
+       ]
+      },
+      {
+       "vi": "Xử lý câu hỏi tình huống",
+       "hint": "I'd first find out why the client wants it, then see if we can offer other terms instead of a discount.",
+       "keywords": [
+        "find out why",
+        "instead of",
+        "other terms",
+        "first i would",
+        "first i'd"
+       ]
+      },
+      {
+       "vi": "Hỏi về lương và chế độ",
+       "hint": "Could you tell me about the salary and benefits?",
+       "keywords": [
+        "salary",
+        "benefits",
+        "pay"
+       ]
+      },
+      {
+       "vi": "Kết thúc lịch sự",
+       "hint": "Thank you for your time today. I look forward to hearing from you.",
+       "keywords": [
+        "your time",
+        "look forward",
+        "hearing from you"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Công sở",
+   "lessons": [
+    {
+     "id": "en-b2-first-day",
+     "emoji": "👋",
+     "title": "Ngày đầu đi làm, chào đồng nghiệp",
+     "scene": "Ngày đầu ở công ty. Giới thiệu mình với cả phòng và làm quen chị Grace ngồi cạnh.",
+     "sceneForTutor": "Bạn đóng vai Grace, đồng nghiệp lâu năm ở phòng xuất nhập khẩu, thân thiện, chỉ cho học viên giờ ăn trưa, máy in, nhóm WhatsApp công việc, thói quen của sếp Mr Tan.",
+     "missions": [
+      {
+       "vi": "Tự giới thiệu với đồng nghiệp",
+       "hint": "Hi everyone, I'm the new …. I'm looking forward to working with you!",
+       "keywords": [
+        "everyone",
+        "i'm new",
+        "working with you",
+        "nice to meet"
+       ]
+      },
+      {
+       "vi": "Hỏi về giờ giấc và thói quen của phòng",
+       "hint": "What time do we usually have lunch?",
+       "keywords": [
+        "lunch",
+        "what time",
+        "usually"
+       ]
+      },
+      {
+       "vi": "Hỏi về nhóm công việc",
+       "hint": "Could you add me to the team WhatsApp group?",
+       "keywords": [
+        "whatsapp",
+        "group chat",
+        "add me",
+        "the group"
+       ]
+      },
+      {
+       "vi": "Hỏi kinh nghiệm làm việc với sếp",
+       "hint": "What does Mr Tan usually pay attention to?",
+       "keywords": [
+        "mr tan",
+        "the boss",
+        "pay attention",
+        "care about"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-task",
+     "emoji": "📝",
+     "title": "Nhận việc từ sếp, hỏi lại cho rõ",
+     "scene": "Sếp giao việc chuẩn bị báo giá cho khách Việt Nam. Hỏi lại cho rõ yêu cầu.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, giao việc nhanh, hơi vắn tắt: làm quotation cho khách ở Hải Phòng, 500 bộ vòi sen, gửi trước thứ Sáu. Không nói rõ giá FOB hay CIF và có tính phí vận chuyển không — học viên phải hỏi.",
+     "missions": [
+      {
+       "vi": "Nhắc lại việc được giao",
+       "hint": "OK, so you'd like me to prepare a quotation for the client in Hai Phong, right?",
+       "keywords": [
+        "quotation",
+        "quote",
+        "you mean",
+        "so you want",
+        "right"
+       ]
+      },
+      {
+       "vi": "Hỏi điều chưa rõ",
+       "hint": "Should the price be FOB or CIF?",
+       "keywords": [
+        "fob",
+        "cif",
+        "shipping cost",
+        "include shipping"
+       ]
+      },
+      {
+       "vi": "Hỏi hạn chót",
+       "hint": "What's the latest I can send it to you?",
+       "keywords": [
+        "deadline",
+        "the latest",
+        "by when",
+        "when do"
+       ]
+      },
+      {
+       "vi": "Xác nhận và nói kế hoạch",
+       "hint": "I'll sort out the prices today and send you a first draft tomorrow morning.",
+       "keywords": [
+        "first draft",
+        "tomorrow",
+        "today",
+        "i'll"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-phone-message",
+     "emoji": "☎️",
+     "title": "Gọi điện công việc, để lại lời nhắn",
+     "scene": "Bạn gọi cho nhà cung cấp nhưng người phụ trách vắng. Để lại lời nhắn.",
+     "sceneForTutor": "Bạn đóng vai lễ tân nhà máy thiết bị vệ sinh MegaBath ở Johor Bahru (Malaysia). Mr Kumar, quản lý nhà máy, đi họp; hỏi học viên là ai, từ công ty nào, có việc gì, số điện thoại; nhắc lại lời nhắn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bạn và công ty",
+       "hint": "Hello, this is … from Lion City Trading.",
+       "keywords": [
+        "this is",
+        "lion city",
+        "calling from"
+       ]
+      },
+      {
+       "vi": "Xin gặp người phụ trách",
+       "hint": "May I speak to Mr Kumar, please?",
+       "keywords": [
+        "speak to",
+        "mr kumar",
+        "is he there",
+        "talk to"
+       ]
+      },
+      {
+       "vi": "Để lại lời nhắn rõ ràng",
+       "hint": "Could you tell him that we've received the samples, but there's a problem with the colour?",
+       "keywords": [
+        "tell him",
+        "message",
+        "samples",
+        "colour",
+        "color"
+       ]
+      },
+      {
+       "vi": "Để lại số điện thoại",
+       "hint": "Please ask him to call me back. My number is …",
+       "keywords": [
+        "call me back",
+        "my number",
+        "call back"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-help",
+     "emoji": "🤲",
+     "title": "Xin giúp đỡ, đề nghị hỗ trợ",
+     "scene": "Bạn chưa quen phần mềm khai hải quan. Nhờ chị Grace chỉ, rồi đề nghị giúp chị việc khác.",
+     "sceneForTutor": "Bạn đóng vai Grace, đang bận làm báo cáo cuối tháng nhưng vẫn giúp. Cần người dịch email tiếng Việt cho khách.",
+     "missions": [
+      {
+       "vi": "Nhờ giúp lịch sự",
+       "hint": "Sorry to bother you, Grace. Could you show me how to use this system?",
+       "keywords": [
+        "sorry to bother",
+        "could you show",
+        "could you help",
+        "show me"
+       ]
+      },
+      {
+       "vi": "Nói cụ thể chỗ chưa hiểu",
+       "hint": "I don't know where to fill in the customs declaration.",
+       "keywords": [
+        "don't know",
+        "dont know",
+        "where to",
+        "not sure"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thanks so much, you explained it really clearly.",
+       "keywords": [
+        "thank",
+        "clearly"
+       ]
+      },
+      {
+       "vi": "Đề nghị giúp lại",
+       "hint": "If you're too busy, I can translate the Vietnamese client's emails for you.",
+       "keywords": [
+        "i can translate",
+        "i can help",
+        "too busy",
+        "let me help"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-progress",
+     "emoji": "📊",
+     "title": "Báo cáo tiến độ ngắn",
+     "scene": "Họp đầu tuần, sếp hỏi bạn tiến độ đơn hàng vòi sen cho khách Hải Phòng.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan trong cuộc họp ngắn. Hỏi tiến độ, vấn đề phát sinh, cần hỗ trợ gì. Không thích nghe dài dòng.",
+     "missions": [
+      {
+       "vi": "Nói việc đã xong",
+       "hint": "The quotation has been sent, and the client has confirmed the price.",
+       "keywords": [
+        "has been sent",
+        "already",
+        "confirmed",
+        "we've sent"
+       ]
+      },
+      {
+       "vi": "Nói việc đang làm",
+       "hint": "We're currently confirming the delivery date with the factory.",
+       "keywords": [
+        "currently",
+        "we're working",
+        "in progress",
+        "delivery date"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề phát sinh",
+       "hint": "There's one problem: the factory says the packaging materials will arrive a week late.",
+       "keywords": [
+        "problem",
+        "issue",
+        "late",
+        "delay"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách xử lý",
+       "hint": "I suggest we explain the situation to the client and ship in two batches.",
+       "keywords": [
+        "i suggest",
+        "two batches",
+        "we could",
+        "my suggestion"
+       ]
+      },
+      {
+       "vi": "Nói bạn cần hỗ trợ gì",
+       "hint": "You may need to talk to the factory owner about this.",
+       "keywords": [
+        "you may need",
+        "need your help",
+        "could you talk",
+        "need you to"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-review-first-week",
+     "emoji": "🗓️",
+     "title": "Ôn: Tuần đầu ở công ty",
+     "scene": "Cuối tuần đầu tiên, sếp gọi bạn vào hỏi chuyện.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, hỏi học viên tuần đầu thế nào, đã làm được gì, gặp khó khăn gì. Bất ngờ nhỏ: sếp giao thêm việc gấp phải xong trong hôm nay.",
+     "missions": [
+      {
+       "vi": "Kể cảm nhận tuần đầu",
+       "hint": "Although it's been a busy week, I've learnt a lot.",
+       "keywords": [
+        "learnt a lot",
+        "learned a lot",
+        "busy week",
+        "although"
+       ]
+      },
+      {
+       "vi": "Báo cáo việc đã làm",
+       "hint": "I've already finished two quotations.",
+       "keywords": [
+        "finished",
+        "completed",
+        "quotation"
+       ]
+      },
+      {
+       "vi": "Nói một khó khăn",
+       "hint": "I'm still not very familiar with the system.",
+       "keywords": [
+        "familiar",
+        "not used to",
+        "difficult",
+        "still learning"
+       ]
+      },
+      {
+       "vi": "Nhận việc gấp và hỏi rõ",
+       "hint": "OK, so you need it before the end of the day, right?",
+       "keywords": [
+        "end of the day",
+        "before i leave",
+        "by today",
+        "today"
+       ]
+      },
+      {
+       "vi": "Cảm ơn sự hướng dẫn",
+       "hint": "Thank you for your guidance this week.",
+       "keywords": [
+        "guidance",
+        "thank",
+        "your help"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Khách hàng",
+   "lessons": [
+    {
+     "id": "en-b2-welcome-client",
+     "emoji": "🤝",
+     "title": "Tiếp khách, giới thiệu công ty",
+     "scene": "Khách hàng từ Đà Nẵng tới thăm công ty ở Singapore. Bạn đón và giới thiệu công ty.",
+     "sceneForTutor": "Bạn đóng vai ông Mr Nguyen, chủ một chuỗi cửa hàng điện nước ở Đà Nẵng, nói tiếng Anh tốt, lần đầu tới Lion City Trading. Hỏi công ty thành lập bao lâu, quy mô, thị trường.",
+     "missions": [
+      {
+       "vi": "Chào đón khách",
+       "hint": "Welcome to our company, Mr Nguyen! I hope you had a good trip.",
+       "keywords": [
+        "welcome",
+        "good trip",
+        "good flight"
+       ]
+      },
+      {
+       "vi": "Giới thiệu lịch sử công ty",
+       "hint": "Our company was founded in 2010, so we have over ten years of experience.",
+       "keywords": [
+        "founded",
+        "established",
+        "since 2010",
+        "set up"
+       ]
+      },
+      {
+       "vi": "Giới thiệu quy mô và thị trường",
+       "hint": "We now have more than two hundred employees, and we mainly export to Southeast Asia.",
+       "keywords": [
+        "employees",
+        "staff",
+        "southeast asia",
+        "export to"
+       ]
+      },
+      {
+       "vi": "Giới thiệu lịch trình hôm nay",
+       "hint": "This morning we'll visit the warehouse, and in the afternoon we'll discuss cooperation.",
+       "keywords": [
+        "this morning",
+        "this afternoon",
+        "in the afternoon",
+        "schedule",
+        "plan for today"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-product",
+     "emoji": "🚿",
+     "title": "Giới thiệu sản phẩm",
+     "scene": "Giới thiệu dòng vòi sen tiết kiệm nước mới cho khách.",
+     "sceneForTutor": "Bạn đóng vai Mr Nguyen, hỏi chất liệu, tiết kiệm nước thế nào, khác hàng rẻ ở chợ ra sao, giá bao nhiêu. Khách hơi nghi ngờ chất lượng.",
+     "missions": [
+      {
+       "vi": "Giới thiệu đặc điểm chính",
+       "hint": "The main feature of this shower head is that it saves about thirty percent of water.",
+       "keywords": [
+        "main feature",
+        "saves",
+        "save water",
+        "percent"
+       ]
+      },
+      {
+       "vi": "Nói về chất liệu và chất lượng",
+       "hint": "It's made entirely of brass, so the quality is very reliable.",
+       "keywords": [
+        "made of",
+        "brass",
+        "quality",
+        "copper"
+       ]
+      },
+      {
+       "vi": "So sánh với hàng rẻ",
+       "hint": "Compared with cheap ones on the market, it lasts much longer.",
+       "keywords": [
+        "compared",
+        "lasts longer",
+        "more durable",
+        "than cheap"
+       ]
+      },
+      {
+       "vi": "Trấn an khi khách nghi ngờ",
+       "hint": "Don't worry, we offer a two-year warranty.",
+       "keywords": [
+        "warranty",
+        "don't worry",
+        "guarantee"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-questions",
+     "emoji": "❓",
+     "title": "Trả lời thắc mắc của khách",
+     "scene": "Khách hỏi nhiều câu khó về giao hàng, chứng nhận, hậu mãi.",
+     "sceneForTutor": "Bạn đóng vai Mr Nguyen, hỏi dồn: giao hàng mất bao lâu, có chứng nhận gì, hàng lỗi xử lý ra sao, có hỗ trợ quảng cáo không. Học viên chưa biết thì phải hứa kiểm tra lại.",
+     "missions": [
+      {
+       "vi": "Trả lời về thời gian giao hàng",
+       "hint": "After you place the order, we can ship in about twenty days.",
+       "keywords": [
+        "days",
+        "ship in",
+        "delivery takes",
+        "weeks"
+       ]
+      },
+      {
+       "vi": "Trả lời về chứng nhận",
+       "hint": "All our products have CE certification.",
+       "keywords": [
+        "certification",
+        "certified",
+        "certificate"
+       ]
+      },
+      {
+       "vi": "Trả lời về hàng lỗi",
+       "hint": "If there's a quality problem, we'll replace it free of charge.",
+       "keywords": [
+        "replace",
+        "free of charge",
+        "for free",
+        "refund"
+       ]
+      },
+      {
+       "vi": "Khi chưa biết, hứa kiểm tra lại",
+       "hint": "I need to check on that. I'll get back to you tomorrow.",
+       "keywords": [
+        "check",
+        "get back to you",
+        "let you know",
+        "find out"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-complaint",
+     "emoji": "📢",
+     "title": "Xử lý phàn nàn",
+     "scene": "Khách Đà Nẵng gọi phàn nàn: lô hàng trước có 30 bộ bị rỉ nước.",
+     "sceneForTutor": "Bạn đóng vai Mr Nguyen, đang giận vì thirty sets vòi bị rỉ, khách của ông ấy phàn nàn. Muốn được đổi hàng và bồi thường phí vận chuyển. Dịu lại nếu học viên nhận trách nhiệm và đưa phương án cụ thể.",
+     "missions": [
+      {
+       "vi": "Lắng nghe và xin lỗi",
+       "hint": "Mr Nguyen, I'm really sorry for the trouble this has caused you.",
+       "keywords": [
+        "sorry",
+        "apologise",
+        "apologize"
+       ]
+      },
+      {
+       "vi": "Hỏi thông tin cụ thể",
+       "hint": "Could you take a few photos and send them to me?",
+       "keywords": [
+        "photos",
+        "pictures",
+        "send me",
+        "more details"
+       ]
+      },
+      {
+       "vi": "Nhận trách nhiệm",
+       "hint": "This is our fault, and we'll take full responsibility.",
+       "keywords": [
+        "our fault",
+        "responsibility",
+        "our mistake",
+        "responsible"
+       ]
+      },
+      {
+       "vi": "Đưa phương án cụ thể",
+       "hint": "We'll send thirty new sets next week free of charge, and we'll cover the shipping cost.",
+       "keywords": [
+        "free of charge",
+        "cover the",
+        "new sets",
+        "replace",
+        "for free"
+       ]
+      },
+      {
+       "vi": "Hứa cải thiện",
+       "hint": "From now on, we'll check everything again before shipping.",
+       "keywords": [
+        "from now on",
+        "in future",
+        "in the future",
+        "check again",
+        "make sure"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-appointment",
+     "emoji": "📆",
+     "title": "Hẹn lịch gặp",
+     "scene": "Bạn gọi hẹn lịch gặp khách để giới thiệu mẫu mới khi bạn sang Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai trợ lý của Mr Nguyen. Tuần sau ông ấy bận thứ Hai đến thứ Tư; chỉ rảnh chiều thứ Năm hoặc sáng thứ Sáu.",
+     "missions": [
+      {
+       "vi": "Nói mục đích cuộc hẹn",
+       "hint": "I'm going to Da Nang next week and I'd like to meet Mr Nguyen to introduce our new products.",
+       "keywords": [
+        "meet",
+        "new products",
+        "introduce",
+        "da nang"
+       ]
+      },
+      {
+       "vi": "Hỏi lịch rảnh",
+       "hint": "When would be convenient for him?",
+       "keywords": [
+        "convenient",
+        "when is he free",
+        "available",
+        "free time"
+       ]
+      },
+      {
+       "vi": "Đề xuất thời gian",
+       "hint": "How about Thursday at three in the afternoon?",
+       "keywords": [
+        "how about",
+        "thursday",
+        "friday",
+        "what about"
+       ]
+      },
+      {
+       "vi": "Xác nhận lại thời gian và địa điểm",
+       "hint": "So that's confirmed: Thursday at 3 p.m., at your office.",
+       "keywords": [
+        "confirmed",
+        "confirm",
+        "see you on",
+        "your office"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-review-client-visit",
+     "emoji": "🏢",
+     "title": "Ôn: Khách tới thăm công ty",
+     "scene": "Khách hàng tới thăm công ty: đón tiếp, giới thiệu sản phẩm, trả lời thắc mắc.",
+     "sceneForTutor": "Bạn đóng vai Mr Nguyen. Bất ngờ nhỏ: khi tham quan kho hàng, khách thấy một sản phẩm lỗi trên kệ kiểm hàng và hỏi thẳng về kiểm soát chất lượng.",
+     "missions": [
+      {
+       "vi": "Chào đón khách",
+       "hint": "Welcome to our company!",
+       "keywords": [
+        "welcome"
+       ]
+      },
+      {
+       "vi": "Giới thiệu sản phẩm chính",
+       "hint": "This is our most popular product.",
+       "keywords": [
+        "most popular",
+        "best-selling",
+        "bestseller",
+        "best seller"
+       ]
+      },
+      {
+       "vi": "Giải thích về sản phẩm lỗi",
+       "hint": "This one failed our quality check, so it will never be shipped.",
+       "keywords": [
+        "failed",
+        "quality check",
+        "never be shipped",
+        "rejected"
+       ]
+      },
+      {
+       "vi": "Giới thiệu quy trình kiểm soát chất lượng",
+       "hint": "Every product is checked three times before it leaves the factory.",
+       "keywords": [
+        "checked",
+        "three times",
+        "inspection",
+        "inspected"
+       ]
+      },
+      {
+       "vi": "Hẹn bước tiếp theo",
+       "hint": "We'll send you the quotation next week.",
+       "keywords": [
+        "next week",
+        "quotation",
+        "next step"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Tin tức",
+   "lessons": [
+    {
+     "id": "en-b2-news",
+     "emoji": "📰",
+     "title": "Kể một tin tức mới đọc",
+     "scene": "Giờ nghỉ, chị Grace hỏi bạn sáng nay đọc tin gì.",
+     "sceneForTutor": "Bạn đóng vai Grace, hay đọc tin. Hỏi học viên kể một tin tức (tự chọn), hỏi nguồn, nhận xét, ảnh hưởng tới mọi người.",
+     "missions": [
+      {
+       "vi": "Nói bạn đọc tin ở đâu",
+       "hint": "I read a piece of news on a news website this morning.",
+       "keywords": [
+        "news",
+        "i read",
+        "website",
+        "i saw"
+       ]
+      },
+      {
+       "vi": "Tóm tắt nội dung tin",
+       "hint": "According to the report, …",
+       "keywords": [
+        "according to",
+        "it said",
+        "it says"
+       ]
+      },
+      {
+       "vi": "Nêu nhận xét của bạn",
+       "hint": "I think this shows that …",
+       "keywords": [
+        "i think",
+        "this shows",
+        "in my opinion"
+       ]
+      },
+      {
+       "vi": "Nói ảnh hưởng tới đời sống",
+       "hint": "This has a big impact on ordinary people’s lives.",
+       "keywords": [
+        "impact",
+        "affect",
+        "ordinary people",
+        "daily life"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-prices",
+     "emoji": "📈",
+     "title": "Kinh tế: giá cả tăng giảm",
+     "scene": "Bàn với đồng nghiệp: giá nguyên liệu tăng, ảnh hưởng thế nào tới công ty và đời sống.",
+     "sceneForTutor": "Bạn đóng vai Grace. Giá đồng tăng 15% trong ba tháng, nhà máy muốn tăng giá; tiền thuê nhà ở Singapore cũng tăng. Hỏi ở Việt Nam thì sao.",
+     "missions": [
+      {
+       "vi": "Nói giá nguyên liệu tăng",
+       "hint": "The price of copper has gone up by fifteen percent recently.",
+       "keywords": [
+        "gone up",
+        "increased",
+        "risen",
+        "rose",
+        "percent",
+        "15%"
+       ]
+      },
+      {
+       "vi": "Nói ảnh hưởng tới công ty",
+       "hint": "As a result, our costs have also increased.",
+       "keywords": [
+        "as a result",
+        "our costs",
+        "cost"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "Prices in Vietnam are rising too, but not as fast.",
+       "keywords": [
+        "vietnam",
+        "not as fast",
+        "rising too"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách ứng phó",
+       "hint": "I think we could order more stock in advance.",
+       "keywords": [
+        "in advance",
+        "more stock",
+        "we could",
+        "we should"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-tech",
+     "emoji": "🤖",
+     "title": "Công nghệ: AI, điện thoại",
+     "scene": "Chị Grace hỏi bạn có dùng AI để học tiếng Anh không.",
+     "sceneForTutor": "Bạn đóng vai Grace, hơi lo AI sẽ thay thế công việc văn phòng. Hỏi học viên dùng AI thế nào, ưu nhược điểm, có lo không.",
+     "missions": [
+      {
+       "vi": "Kể bạn dùng AI thế nào",
+       "hint": "I use AI every day to practise speaking, and it also helps me improve my emails.",
+       "keywords": [
+        "every day",
+        "practise",
+        "practice",
+        "helps me",
+        "i use"
+       ]
+      },
+      {
+       "vi": "Nêu ưu điểm",
+       "hint": "The biggest advantage is that I can practise at any time.",
+       "keywords": [
+        "advantage",
+        "any time",
+        "anytime",
+        "benefit"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần cẩn thận",
+       "hint": "But it sometimes makes mistakes, so I have to check it myself.",
+       "keywords": [
+        "mistakes",
+        "check",
+        "careful",
+        "wrong"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về việc AI thay thế con người",
+       "hint": "I don't think AI will completely replace people, but it will change the way we work.",
+       "keywords": [
+        "replace",
+        "change the way",
+        "way we work"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-education",
+     "emoji": "🎓",
+     "title": "Giáo dục và áp lực học hành",
+     "scene": "Con gái bạn 13 tuổi sắp thi chuyển cấp. Chia sẻ với chị Grace về áp lực học hành.",
+     "sceneForTutor": "Bạn đóng vai Grace, có con trai học Secondary 3 ở Singapore, đi học thêm (tuition) đến 10 giờ tối. So sánh áp lực học ở Singapore và Việt Nam.",
+     "missions": [
+      {
+       "vi": "Kể chuyện con gái bạn",
+       "hint": "My daughter is thirteen, and she'll take the high school entrance exam next year.",
+       "keywords": [
+        "my daughter",
+        "my son",
+        "entrance exam",
+        "thirteen"
+       ]
+      },
+      {
+       "vi": "Nói về áp lực của con",
+       "hint": "She studies until very late every day and is under a lot of pressure.",
+       "keywords": [
+        "pressure",
+        "stress",
+        "very late"
+       ]
+      },
+      {
+       "vi": "So sánh hai nước",
+       "hint": "Students in Singapore seem to face even more competition than in Vietnam.",
+       "keywords": [
+        "competition",
+        "competitive",
+        "than in vietnam",
+        "more than"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm nuôi dạy con",
+       "hint": "I think grades are important, but children’s health matters more.",
+       "keywords": [
+        "health",
+        "more important",
+        "matters more",
+        "grades"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-youth",
+     "emoji": "🧋",
+     "title": "Văn hóa giới trẻ",
+     "scene": "Đồng nghiệp trẻ Jason kể về trào lưu \"quiet quitting\" và \"burnout\". Bạn hỏi và nêu ý kiến.",
+     "sceneForTutor": "Bạn đóng vai Jason, 24 tuổi, giải thích \"burnout\" (kiệt sức vì làm việc quá mức) và \"quiet quitting\" (chỉ làm đúng phần việc tối thiểu, không cố thêm). Hỏi giới trẻ Việt Nam có giống vậy không.",
+     "missions": [
+      {
+       "vi": "Hỏi nghĩa của từ mới",
+       "hint": "What does \"quiet quitting\" mean?",
+       "keywords": [
+        "what does",
+        "mean",
+        "meaning"
+       ]
+      },
+      {
+       "vi": "Nói bạn hiểu chưa bằng cách nhắc lại",
+       "hint": "So you mean young people don't want to work so hard any more?",
+       "keywords": [
+        "you mean",
+        "so young people",
+        "in other words",
+        "if i understand"
+       ]
+      },
+      {
+       "vi": "So sánh với giới trẻ Việt Nam",
+       "hint": "Young people in Vietnam are in a similar situation.",
+       "keywords": [
+        "similar",
+        "same in vietnam",
+        "in vietnam",
+        "young people"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến của bạn",
+       "hint": "I understand them, but doing the bare minimum isn't the answer either.",
+       "keywords": [
+        "i understand",
+        "not the answer",
+        "not a solution",
+        "in my opinion"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-review-lunch-news",
+     "emoji": "🍱",
+     "title": "Ôn: Bàn tin tức giờ ăn trưa",
+     "scene": "Giờ ăn trưa, cả phòng bàn đủ chuyện: tin tức, giá cả, AI, con cái.",
+     "sceneForTutor": "Emily đóng vai Grace và Jason cùng bàn. Bất ngờ nhỏ: Jason hỏi học viên về một tin tức của Việt Nam gần đây.",
+     "missions": [
+      {
+       "vi": "Kể một tin bạn đọc",
+       "hint": "I saw some news today saying that …",
+       "keywords": [
+        "news",
+        "i saw",
+        "i read"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về giá cả",
+       "hint": "Everything is getting more expensive these days.",
+       "keywords": [
+        "expensive",
+        "prices",
+        "going up",
+        "cost of living"
+       ]
+      },
+      {
+       "vi": "Nói về AI",
+       "hint": "I think AI has made our work much more efficient.",
+       "keywords": [
+        "efficient",
+        "productive",
+        "artificial intelligence"
+       ]
+      },
+      {
+       "vi": "Kể một tin về Việt Nam",
+       "hint": "Vietnam's economy has been growing really fast recently.",
+       "keywords": [
+        "vietnam",
+        "economy",
+        "growing"
+       ]
+      },
+      {
+       "vi": "Đồng ý hoặc phản đối lịch sự",
+       "hint": "I agree with you, but …",
+       "keywords": [
+        "i agree",
+        "i disagree",
+        "i see your point",
+        "i'm not sure"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Văn hóa",
+   "lessons": [
+    {
+     "id": "en-b2-table-manners",
+     "emoji": "🍽️",
+     "title": "Phép lịch sự trên bàn tiệc",
+     "scene": "Lần đầu dự tiệc với đối tác ở một nhà hàng Singapore. Hỏi chị Grace về phép lịch sự trên bàn tiệc.",
+     "sceneForTutor": "Bạn đóng vai Grace, giải thích phép lịch sự trong bữa tiệc công việc ở Singapore (nhiều văn hóa): chỗ ngồi chủ và khách, người mời gọi món, hỏi trước khách có ăn chay hay ăn halal không, không cắm đũa dựng đứng vào bát, khi nâng ly hô \"Yam seng!\".",
+     "missions": [
+      {
+       "vi": "Hỏi về chỗ ngồi",
+       "hint": "Are there any rules about where people sit at dinner?",
+       "keywords": [
+        "where people sit",
+        "seat",
+        "sit"
+       ]
+      },
+      {
+       "vi": "Hỏi điều nên tránh",
+       "hint": "Is there anything I should never do?",
+       "keywords": [
+        "should never",
+        "avoid",
+        "shouldn't do",
+        "not allowed"
+       ]
+      },
+      {
+       "vi": "Hỏi cách nâng ly chúc",
+       "hint": "What should I do when people make a toast?",
+       "keywords": [
+        "toast",
+        "yam seng",
+        "cheers"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "In Vietnam, younger people also wait for the elders to start eating first.",
+       "keywords": [
+        "in vietnam",
+        "elders",
+        "older people"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-gifts",
+     "emoji": "🎁",
+     "title": "Tặng quà, kiêng kỵ",
+     "scene": "Bạn muốn tặng quà cho sếp và đối tác dịp Tết. Hỏi chị Grace nên tặng gì, tránh gì.",
+     "sceneForTutor": "Bạn đóng vai Grace, giải thích kiêng kỵ của người Hoa ở Singapore: không tặng đồng hồ (âm \"tặng đồng hồ\" giống \"đưa tang\"), dù, số 4; với đồng nghiệp người Malay theo đạo Hồi thì không tặng rượu hay đồ có thịt heo. Gợi ý tặng trà, cà phê Việt Nam.",
+     "missions": [
+      {
+       "vi": "Hỏi nên tặng gì",
+       "hint": "What kind of gift would be suitable for my boss?",
+       "keywords": [
+        "gift",
+        "present",
+        "suitable"
+       ]
+      },
+      {
+       "vi": "Hỏi những thứ kiêng kỵ",
+       "hint": "Is there anything I shouldn’t give as a gift?",
+       "keywords": [
+        "shouldn't give",
+        "shouldnt give",
+        "taboo",
+        "avoid"
+       ]
+      },
+      {
+       "vi": "Hỏi lý do kiêng kỵ",
+       "hint": "Why can't you give someone a clock?",
+       "keywords": [
+        "why can",
+        "clock"
+       ]
+      },
+      {
+       "vi": "Đề xuất món quà Việt Nam",
+       "hint": "I'm thinking of giving Vietnamese coffee. What do you think?",
+       "keywords": [
+        "vietnamese coffee",
+        "coffee",
+        "what do you think"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-culture-diff",
+     "emoji": "🌏",
+     "title": "Khác biệt văn hóa Việt Nam và Singapore",
+     "scene": "Emily phỏng vấn bạn cho bài tập của cô ấy về khác biệt văn hóa.",
+     "sceneForTutor": "Emily làm bài tập về cultural differences. Hỏi học viên điều gì ở Singapore lúc đầu thấy lạ, điều gì giống, đã thích nghi thế nào.",
+     "missions": [
+      {
+       "vi": "Kể điều lúc đầu thấy lạ",
+       "hint": "When I first arrived, I was surprised that people queue so patiently everywhere.",
+       "keywords": [
+        "first arrived",
+        "surprised",
+        "strange",
+        "at first"
+       ]
+      },
+      {
+       "vi": "Kể điều giống nhau",
+       "hint": "Both countries care a lot about family and Lunar New Year.",
+       "keywords": [
+        "both",
+        "family",
+        "similar",
+        "in common"
+       ]
+      },
+      {
+       "vi": "Kể cách bạn thích nghi",
+       "hint": "Later I slowly got used to it.",
+       "keywords": [
+        "got used to",
+        "used to it",
+        "adapted"
+       ]
+      },
+      {
+       "vi": "Rút ra nhận xét chung",
+       "hint": "I think understanding cultural differences can prevent a lot of misunderstandings.",
+       "keywords": [
+        "misunderstanding",
+        "cultural differences",
+        "understanding"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-toast",
+     "emoji": "🥂",
+     "title": "Mời rượu, từ chối khéo",
+     "scene": "Tiệc với đối tác, ông chủ nhà máy liên tục mời rượu. Bạn phải lịch sự nhưng không say.",
+     "sceneForTutor": "Bạn đóng vai Mr Lee, chủ nhà máy MegaBath, hào sảng, mời rượu whisky liên tục, hô \"Yam seng!\" và nói \"If you don't drink, you don't respect me!\". Chấp nhận khi học viên từ chối khéo, có lý do, và nâng ly bằng trà.",
+     "missions": [
+      {
+       "vi": "Mời rượu chủ nhà một câu",
+       "hint": "Mr Lee, let me propose a toast to you. Here's to our successful partnership!",
+       "keywords": [
+        "toast",
+        "here's to",
+        "heres to",
+        "cheers",
+        "yam seng"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo",
+       "hint": "I can't drink much, so I'll have tea instead today.",
+       "keywords": [
+        "tea instead",
+        "can't drink",
+        "cant drink",
+        "instead"
+       ]
+      },
+      {
+       "vi": "Đưa lý do hợp lý",
+       "hint": "I have to inspect the goods at the factory early tomorrow morning.",
+       "keywords": [
+        "tomorrow morning",
+        "early tomorrow",
+        "inspect",
+        "have to"
+       ]
+      },
+      {
+       "vi": "Giữ thể diện cho chủ nhà",
+       "hint": "I really appreciate your kindness, thank you so much!",
+       "keywords": [
+        "appreciate",
+        "kindness",
+        "thank"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-legend",
+     "emoji": "📜",
+     "title": "Kể truyền thuyết, điển tích ngắn",
+     "scene": "Emily kể truyền thuyết về cái tên \"Singapura\" (thành phố Sư Tử) và hỏi bạn một truyền thuyết Việt Nam.",
+     "sceneForTutor": "Emily kể ngắn truyền thuyết hoàng tử Sang Nila Utama thấy một con sư tử trên đảo nên đặt tên là Singapura (Lion City). Rồi hỏi học viên kể một truyền thuyết Việt Nam (ví dụ Sơn Tinh Thủy Tinh, Thánh Gióng, sự tích hồ Gươm) và ý nghĩa.",
+     "missions": [
+      {
+       "vi": "Mở đầu câu chuyện",
+       "hint": "A long, long time ago, there was a …",
+       "keywords": [
+        "long time ago",
+        "once upon a time",
+        "there was"
+       ]
+      },
+      {
+       "vi": "Kể diễn biến chính",
+       "hint": "Then, …",
+       "keywords": [
+        "then",
+        "after that",
+        "later"
+       ]
+      },
+      {
+       "vi": "Kể kết thúc",
+       "hint": "In the end, …",
+       "keywords": [
+        "in the end",
+        "finally",
+        "at last"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa câu chuyện",
+       "hint": "This story teaches us that …",
+       "keywords": [
+        "teaches us",
+        "the moral",
+        "tells us"
+       ]
+      },
+      {
+       "vi": "So sánh với truyền thuyết của Emily",
+       "hint": "Both stories explain how a place got its name.",
+       "keywords": [
+        "both stories",
+        "both",
+        "similar",
+        "like yours"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-review-year-end",
+     "emoji": "🎉",
+     "title": "Ôn: Tiệc tất niên công ty",
+     "scene": "Tiệc tất niên (dinner and dance): chúc rượu sếp, từ chối khéo, tặng quà, kể chuyện văn hóa.",
+     "sceneForTutor": "Emily lần lượt đóng vai Mr Tan, Mr Lee, Grace. Bất ngờ nhỏ: sếp mời học viên phát biểu ngắn trước cả công ty.",
+     "missions": [
+      {
+       "vi": "Chúc rượu sếp",
+       "hint": "Mr Tan, thank you for all your support this year. Let me propose a toast to you!",
+       "keywords": [
+        "toast",
+        "your support",
+        "cheers",
+        "yam seng"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo khi bị ép uống",
+       "hint": "I really can't drink any more. Let me have tea instead.",
+       "keywords": [
+        "can't drink",
+        "cant drink",
+        "any more",
+        "anymore",
+        "instead"
+       ]
+      },
+      {
+       "vi": "Tặng quà phù hợp",
+       "hint": "This is some coffee from Vietnam. It's just a small gift.",
+       "keywords": [
+        "small gift",
+        "for you",
+        "coffee",
+        "little gift"
+       ]
+      },
+      {
+       "vi": "Phát biểu ngắn",
+       "hint": "I've learnt a lot this year, and next year I'll work even harder.",
+       "keywords": [
+        "learnt a lot",
+        "learned a lot",
+        "work harder",
+        "even harder",
+        "next year"
+       ]
+      },
+      {
+       "vi": "Chúc năm mới cả công ty",
+       "hint": "I wish everyone a happy new year and every success at work!",
+       "keywords": [
+        "happy new year",
+        "i wish",
+        "success"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Nhập hàng 2",
+   "lessons": [
+    {
+     "id": "en-b2-inspection",
+     "emoji": "🔍",
+     "title": "Kiểm hàng ở nhà máy",
+     "scene": "Bạn sang nhà máy ở Johor Bahru kiểm lô vòi sen trước khi xuất. Phát hiện vài vấn đề.",
+     "sceneForTutor": "Bạn đóng vai Mr Kumar, quản lý nhà máy MegaBath ở Johor Bahru (Malaysia). Lô 2000 bộ; học viên phát hiện vài bộ trầy xước và lớp mạ không đều. Ban đầu nói \"just a small problem\", sau đồng ý xử lý.",
+     "missions": [
+      {
+       "vi": "Hỏi tỷ lệ kiểm tra",
+       "hint": "What sampling rate do we use for the inspection?",
+       "keywords": [
+        "sampling",
+        "how many",
+        "what percentage",
+        "inspection"
+       ]
+      },
+      {
+       "vi": "Chỉ ra lỗi phát hiện",
+       "hint": "These few sets have scratches, and the plating is uneven.",
+       "keywords": [
+        "scratch",
+        "uneven",
+        "plating",
+        "defect"
+       ]
+      },
+      {
+       "vi": "Phản đối khi bị nói là lỗi nhỏ",
+       "hint": "For our clients, this isn't a small problem.",
+       "keywords": [
+        "isn't a small",
+        "not a small",
+        "for our clients",
+        "for the client"
+       ]
+      },
+      {
+       "vi": "Yêu cầu cách xử lý",
+       "hint": "The faulty ones must be replaced, and the rest must be checked again.",
+       "keywords": [
+        "must be replaced",
+        "replace",
+        "checked again",
+        "check all"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-packing",
+     "emoji": "🏷️",
+     "title": "Đóng gói, in nhãn, chứng từ",
+     "scene": "Trao đổi với nhà máy về đóng gói, in nhãn tiếng Việt và chứng từ xuất khẩu.",
+     "sceneForTutor": "Bạn đóng vai Mr Kumar. Đóng gói chuẩn 10 bộ một thùng; in nhãn tiếng Việt cần học viên gửi file; chứng từ gồm packing list, commercial invoice, certificate of origin (ATIGA Form D, để được giảm thuế trong ASEAN).",
+     "missions": [
+      {
+       "vi": "Yêu cầu cách đóng gói",
+       "hint": "Please pack ten sets per carton, and use thicker outer boxes.",
+       "keywords": [
+        "per carton",
+        "per box",
+        "thicker",
+        "pack"
+       ]
+      },
+      {
+       "vi": "Yêu cầu in nhãn tiếng Việt",
+       "hint": "The labels must be printed in Vietnamese. I'll send you the file today.",
+       "keywords": [
+        "labels",
+        "label",
+        "in vietnamese"
+       ]
+      },
+      {
+       "vi": "Hỏi về chứng từ",
+       "hint": "Which documents do we need for export?",
+       "keywords": [
+        "documents",
+        "paperwork"
+       ]
+      },
+      {
+       "vi": "Nhắc về giấy chứng nhận xuất xứ",
+       "hint": "Please make sure you get the certificate of origin, so we can pay lower import tax.",
+       "keywords": [
+        "certificate of origin",
+        "form d",
+        "origin",
+        "lower tax",
+        "import tax"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-shipping",
+     "emoji": "🚢",
+     "title": "Vận chuyển về Việt Nam: đường biển, đường hàng không",
+     "scene": "Bàn với công ty logistics chọn đường biển hay đường hàng không về Hải Phòng.",
+     "sceneForTutor": "Bạn đóng vai Mr Lim của công ty logistics ở Singapore. Đường hàng không (air freight) tới Hải Phòng mất một đến hai ngày, đắt hơn nhiều; đường biển (sea freight) mất năm đến bảy ngày, rẻ hơn, phải đủ container hoặc đi ghép (LCL).",
+     "missions": [
+      {
+       "vi": "Hỏi các phương án vận chuyển",
+       "hint": "What are the shipping options to Vietnam?",
+       "keywords": [
+        "shipping options",
+        "how can we ship",
+        "options",
+        "ways to ship"
+       ]
+      },
+      {
+       "vi": "So sánh thời gian và chi phí",
+       "hint": "Air freight is faster than sea freight, but how much more expensive is it?",
+       "keywords": [
+        "faster",
+        "more expensive",
+        "cheaper",
+        "how much more"
+       ]
+      },
+      {
+       "vi": "Hỏi về đi ghép container",
+       "hint": "If we don't have much cargo, can we share a container?",
+       "keywords": [
+        "share a container",
+        "lcl",
+        "less than container",
+        "shared container"
+       ]
+      },
+      {
+       "vi": "Đưa ra lựa chọn và lý do",
+       "hint": "This shipment isn't urgent, so let's go by sea. It'll save a lot of money.",
+       "keywords": [
+        "by sea",
+        "sea freight",
+        "save",
+        "not urgent"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-invoice-tax",
+     "emoji": "🧾",
+     "title": "Xuất hóa đơn, thuế GST",
+     "scene": "Bạn trao đổi với kế toán nhà máy về hóa đơn và thuế cho hàng xuất khẩu.",
+     "sceneForTutor": "Bạn đóng vai chị Aisha, kế toán nhà máy MegaBath. Giải thích tax invoice, giá chưa thuế và có thuế (sales tax), hàng xuất khẩu được miễn thuế / hoàn thuế. Học viên cần hóa đơn ghi đúng tên công ty.",
+     "missions": [
+      {
+       "vi": "Yêu cầu xuất hóa đơn",
+       "hint": "Could you please issue an invoice for us?",
+       "keywords": [
+        "invoice",
+        "issue"
+       ]
+      },
+      {
+       "vi": "Hỏi giá đã bao gồm thuế chưa",
+       "hint": "Does this price include tax?",
+       "keywords": [
+        "include tax",
+        "including tax",
+        "before tax",
+        "tax included"
+       ]
+      },
+      {
+       "vi": "Hỏi về hoàn thuế xuất khẩu",
+       "hint": "How does the tax refund for exports work?",
+       "keywords": [
+        "tax refund",
+        "tax exemption",
+        "refund",
+        "tax free"
+       ]
+      },
+      {
+       "vi": "Nhắc ghi đúng thông tin công ty",
+       "hint": "Please put our company's full name on the invoice.",
+       "keywords": [
+        "full name",
+        "company name",
+        "correct name"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-claim",
+     "emoji": "⚠️",
+     "title": "Khiếu nại hàng lỗi, đòi đổi trả",
+     "scene": "Lô hàng về tới Việt Nam có 5% bị lỗi. Gọi nhà máy khiếu nại.",
+     "sceneForTutor": "Bạn đóng vai Mr Kumar, lúc đầu đổ lỗi do vận chuyển, đòi bằng chứng. Đồng ý bồi thường khi học viên đưa ảnh, video mở thùng và biên bản kiểm hàng.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề rõ ràng",
+       "hint": "Five percent of this shipment is defective.",
+       "keywords": [
+        "defective",
+        "faulty",
+        "percent",
+        "damaged"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "We have unboxing videos and photos, and we've sent them all to you.",
+       "keywords": [
+        "video",
+        "photos",
+        "evidence",
+        "proof"
+       ]
+      },
+      {
+       "vi": "Phản bác lý do do vận chuyển",
+       "hint": "The outer boxes were in perfect condition, so it isn't a shipping problem.",
+       "keywords": [
+        "outer box",
+        "perfect condition",
+        "isn't a shipping",
+        "not a shipping",
+        "not the shipping"
+       ]
+      },
+      {
+       "vi": "Đưa ra yêu cầu bồi thường",
+       "hint": "Please send replacements for the faulty items, or deduct the cost from the next payment.",
+       "keywords": [
+        "replacement",
+        "deduct",
+        "compensat",
+        "refund"
+       ]
+      },
+      {
+       "vi": "Giữ quan hệ hợp tác",
+       "hint": "We want a long-term partnership, so we hope you take this seriously.",
+       "keywords": [
+        "long-term",
+        "long term",
+        "partnership",
+        "seriously"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b2-review-late-shipment",
+     "emoji": "⏳",
+     "title": "Ôn: Lô hàng về trễ và thiếu",
+     "scene": "Lô hàng về trễ một tuần và thiếu 2 thùng. Bạn xử lý với nhà máy và báo khách.",
+     "sceneForTutor": "Emily lần lượt đóng vai Mr Kumar (nhà máy), Mr Lim (logistics) rồi Mr Nguyen (khách Việt Nam đang sốt ruột). Bất ngờ nhỏ: nhà máy nói đã giao đủ, logistics nói nhận thiếu.",
+     "missions": [
+      {
+       "vi": "Báo nhà máy hàng thiếu",
+       "hint": "We received two cartons fewer than expected.",
+       "keywords": [
+        "two cartons",
+        "fewer",
+        "missing",
+        "short"
+       ]
+      },
+      {
+       "vi": "Hỏi logistics kiểm tra",
+       "hint": "Could you please check the packing records?",
+       "keywords": [
+        "check",
+        "packing list",
+        "records"
+       ]
+      },
+      {
+       "vi": "Phân định trách nhiệm",
+       "hint": "We need to find out where exactly the problem happened first.",
+       "keywords": [
+        "find out",
+        "where the problem",
+        "whose fault",
+        "responsible"
+       ]
+      },
+      {
+       "vi": "Báo khách và xin lỗi",
+       "hint": "Mr Nguyen, I'm sorry the goods arrived late. We're dealing with it now.",
+       "keywords": [
+        "sorry",
+        "apologise",
+        "apologize",
+        "dealing with"
+       ]
+      },
+      {
+       "vi": "Đưa phương án cho khách",
+       "hint": "We'll send the two missing cartons to you by air.",
+       "keywords": [
+        "by air",
+        "air freight",
+        "missing cartons",
+        "send"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-b2-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 5 · B2 · IELTS 6.0",
+  "scene": "Phỏng vấn xin việc thật cho vị trí xuất nhập khẩu, kèm câu hỏi tình huống. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 5 · B2 · IELTS 6.0: Emily đóng vai trưởng phòng nhân sự phỏng vấn học viên cho vị trí trade executive. Hỏi giới thiệu bản thân, điểm mạnh, xử lý tình huống khách phàn nàn và đàm phán, quan điểm về một vấn đề xã hội. Mỗi câu trả lời cần 3–4 câu, mạch lạc, có ví dụ.",
+  "missions": [
+   {
+    "vi": "Giới thiệu bản thân có cấu trúc",
+    "hint": "My name is …, I have three years of experience in foreign trade, and I know both the Vietnamese and Singapore markets.",
+    "keywords": [
+     "my name",
+     "experience"
+    ]
+   },
+   {
+    "vi": "Nêu điểm mạnh kèm ví dụ cụ thể",
+    "hint": "My main strength is communication. For example, once …",
+    "keywords": [
+     "strength",
+     "for example",
+     "good at"
+    ]
+   },
+   {
+    "vi": "Xử lý tình huống khách phàn nàn",
+    "hint": "I'd apologise first, then find out the reason, and finally offer a solution.",
+    "keywords": [
+     "apologise",
+     "apologize",
+     "find out",
+     "solution",
+     "sorry"
+    ]
+   },
+   {
+    "vi": "Xử lý tình huống khách đòi giảm giá",
+    "hint": "Rather than cutting the price, I would offer better payment terms.",
+    "keywords": [
+     "rather than",
+     "payment terms",
+     "instead of",
+     "discount"
+    ]
+   },
+   {
+    "vi": "Nêu quan điểm về một vấn đề xã hội",
+    "hint": "In my opinion, AI will change the way we work, but it won’t completely replace people.",
+    "keywords": [
+     "in my opinion",
+     "i believe",
+     "i think",
+     "replace"
+    ]
+   },
+   {
+    "vi": "Đặt câu hỏi ngược cho nhà tuyển dụng",
+    "hint": "What are the career development opportunities for this role?",
+    "keywords": [
+     "career",
+     "development",
+     "opportunities",
+     "growth"
+    ]
+   }
+  ]
+ }
+}

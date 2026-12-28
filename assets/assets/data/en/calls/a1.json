@@ -1,5 +1,5 @@
 {
- "level": "Cấp 1 · A1",
+ "level": "Cấp 1 · A1 · IELTS 2.5",
  "title": "Lần đầu tới Singapore",
  "chapters": [
   {
@@ -29,7 +29,6 @@
        "keywords": [
         "my name",
         "i am",
-        "i'm",
         "call me"
        ]
       },
@@ -684,7 +683,6 @@
         "okay",
         "let's go",
         "sure",
-        "yes",
         "great"
        ]
       },
@@ -818,7 +816,6 @@
        "keywords": [
         "okay",
         "sure",
-        "yes",
         "fine",
         "good idea"
        ]
@@ -1115,9 +1112,9 @@
  "exam": {
   "id": "en-a1-exam",
   "emoji": "🎓",
-  "title": "Thi nói lên Cấp 1 · A1",
+  "title": "Thi nói lên Cấp 1 · A1 · IELTS 2.5",
   "scene": "Emily làm giám khảo, hỏi trộn chào hỏi, gia đình, ăn uống, giờ giấc và đường đi. Đạt 2⭐ để qua cấp.",
-  "sceneForTutor": "Bài thi nói cuối Cấp 1 · A1. Emily hỏi trộn các chủ đề đã học: giới thiệu bản thân, gia đình, món ăn thích, thứ ngày giờ, đi đâu bằng gì.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 1 · A1 · IELTS 2.5. Emily hỏi trộn các chủ đề đã học: giới thiệu bản thân, gia đình, món ăn thích, thứ ngày giờ, đi đâu bằng gì.",
   "missions": [
    {
     "vi": "Giới thiệu tên và quốc tịch",

@@ -1,0 +1,1938 @@
+{
+ "level": "Cấp 3 · B1 · IELTS 4.5",
+ "title": "Ở lại Singapore học và sống",
+ "chapters": [
+  {
+   "title": "1. Nhập học",
+   "lessons": [
+    {
+     "id": "en-b1-dorm",
+     "emoji": "🏫",
+     "title": "Làm thủ tục ký túc xá",
+     "scene": "Bạn tới Đại học Quốc gia Singapore (NUS) nhập học. Làm thủ tục nhận phòng ký túc xá.",
+     "sceneForTutor": "Bạn đóng vai cô quản lý ký túc xá sinh viên quốc tế (student hostel) của NUS. Phòng 305, hai người một phòng, phải nộp ảnh và hộ chiếu, tiền phòng trả theo học kỳ (per semester). Cổng đóng lúc 11 pm.",
+     "missions": [
+      {
+       "vi": "Nói bạn là du học sinh mới tới làm thủ tục",
+       "hint": "I'm a new international student and I'd like to check in.",
+       "keywords": [
+        "new student",
+        "international student",
+        "check in",
+        "checkin"
+       ]
+      },
+      {
+       "vi": "Hỏi phòng một người hay hai người",
+       "hint": "How many people share a room?",
+       "keywords": [
+        "how many people",
+        "share a room",
+        "single room",
+        "double room"
+       ]
+      },
+      {
+       "vi": "Hỏi cần mang giấy tờ gì",
+       "hint": "What documents do I need to bring?",
+       "keywords": [
+        "documents",
+        "what do i need",
+        "need to bring",
+        "papers"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ ký túc xá đóng cửa",
+       "hint": "What time does the hostel close at night?",
+       "keywords": [
+        "what time",
+        "close",
+        "curfew"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-courses",
+     "emoji": "📚",
+     "title": "Chọn môn, hỏi lịch học",
+     "scene": "Bạn hỏi Emily nên chọn môn nào và lịch học trong tuần.",
+     "sceneForTutor": "Emily là sinh viên năm hai, giúp học viên chọn môn tiếng Anh. Có Speaking class (thứ Hai, thứ Tư), Listening class (thứ Ba), Writing class (thứ Năm). Emily khuyên chọn Speaking vì thầy dạy rất hay.",
+     "missions": [
+      {
+       "vi": "Hỏi nên chọn môn nào",
+       "hint": "Which course do you think I should take?",
+       "keywords": [
+        "which course",
+        "which class",
+        "should i take",
+        "should i choose"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn luyện nói nhiều hơn",
+       "hint": "I want to practise speaking more.",
+       "keywords": [
+        "speaking",
+        "practise",
+        "practice",
+        "speak more"
+       ]
+      },
+      {
+       "vi": "Hỏi môn đó học vào thứ mấy",
+       "hint": "Which days is that class on?",
+       "keywords": [
+        "which day",
+        "what day",
+        "when is"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ chọn môn đó",
+       "hint": "OK, then I'll take that course.",
+       "keywords": [
+        "take that",
+        "choose that",
+        "take it",
+        "sign up"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-homework",
+     "emoji": "✏️",
+     "title": "Hỏi thầy cô bài tập",
+     "scene": "Bạn chưa hiểu bài tập về nhà. Gọi cho cô giáo Tan để hỏi.",
+     "sceneForTutor": "Bạn đóng vai cô giáo Ms Tan, dạy tiếng Anh, hiền và kiên nhẫn. Bài tập: viết một bài văn ngắn (a short essay) 100 từ về gia đình, nộp thứ Sáu.",
+     "missions": [
+      {
+       "vi": "Chào cô và nói bạn có câu hỏi",
+       "hint": "Hello Ms Tan, I have a question for you.",
+       "keywords": [
+        "question",
+        "ms tan",
+        "can i ask"
+       ]
+      },
+      {
+       "vi": "Nói bạn chưa hiểu bài tập",
+       "hint": "I didn't understand the homework.",
+       "keywords": [
+        "didn't understand",
+        "didnt understand",
+        "don't understand",
+        "dont understand",
+        "not sure"
+       ]
+      },
+      {
+       "vi": "Hỏi khi nào phải nộp",
+       "hint": "When do we have to hand it in?",
+       "keywords": [
+        "hand it in",
+        "hand in",
+        "submit",
+        "deadline",
+        "when is it due"
+       ]
+      },
+      {
+       "vi": "Cảm ơn cô đã giải thích",
+       "hint": "Thank you, I understand now.",
+       "keywords": [
+        "thank",
+        "understand now",
+        "i see",
+        "got it"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-classmate",
+     "emoji": "🤝",
+     "title": "Làm quen bạn cùng lớp",
+     "scene": "Giờ ra chơi bạn làm quen với Kenji, bạn cùng lớp người Nhật.",
+     "sceneForTutor": "Bạn đóng vai Kenji, du học sinh người Nhật, học cùng lớp tiếng Anh với học viên. Kenji học tiếng Anh ở Singapore một năm rồi, thích đá bóng, ở ký túc xá tầng 4.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy học tiếng Anh bao lâu rồi",
+       "hint": "How long have you been learning English?",
+       "keywords": [
+        "how long",
+        "learning english",
+        "studying english"
+       ]
+      },
+      {
+       "vi": "Nói bạn mới học được bao lâu",
+       "hint": "I've only been learning for six months.",
+       "keywords": [
+        "only been",
+        "six months",
+        "half a year",
+        "months",
+        "just started"
+       ]
+      },
+      {
+       "vi": "Hỏi bạn ấy thích làm gì",
+       "hint": "What do you usually do in your free time?",
+       "keywords": [
+        "free time",
+        "what do you like",
+        "hobby",
+        "hobbies",
+        "usually do"
+       ]
+      },
+      {
+       "vi": "Rủ bạn ấy cùng học",
+       "hint": "Let's practise together from now on.",
+       "keywords": [
+        "together",
+        "let's practise",
+        "lets practise",
+        "study with"
+       ]
+      },
+      {
+       "vi": "Xin số WhatsApp",
+       "hint": "Can I have your WhatsApp?",
+       "keywords": [
+        "whatsapp",
+        "your number",
+        "add you",
+        "contact"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-library",
+     "emoji": "📖",
+     "title": "Mượn sách thư viện",
+     "scene": "Bạn tới thư viện mượn sách luyện thi IELTS.",
+     "sceneForTutor": "Bạn đóng vai thủ thư thư viện trường. Sách IELTS ở tầng 2; mỗi lần mượn tối đa 5 quyển, mượn một tháng (one month); cần thẻ sinh viên. Quyển học viên muốn đã bị người khác mượn, còn quyển khác tương tự.",
+     "missions": [
+      {
+       "vi": "Hỏi sách luyện thi IELTS ở đâu",
+       "hint": "Excuse me, where are the IELTS books?",
+       "keywords": [
+        "ielts",
+        "where are the books",
+        "where can i find"
+       ]
+      },
+      {
+       "vi": "Hỏi được mượn mấy quyển",
+       "hint": "How many books can I borrow at a time?",
+       "keywords": [
+        "how many books",
+        "how many can i",
+        "borrow"
+       ]
+      },
+      {
+       "vi": "Hỏi được mượn bao lâu",
+       "hint": "How long can I keep them?",
+       "keywords": [
+        "how long",
+        "keep them",
+        "keep it",
+        "return"
+       ]
+      },
+      {
+       "vi": "Nói quyển đó bị mượn rồi thì lấy quyển khác",
+       "hint": "Then I'll borrow a different one.",
+       "keywords": [
+        "different one",
+        "another one",
+        "another book",
+        "something else",
+        "other one"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-review-firstday",
+     "emoji": "🎒",
+     "title": "Ôn: Ngày đầu đi học",
+     "scene": "Ngày đầu đi học: nhận phòng, gặp bạn cùng lớp, hỏi thầy và lên thư viện.",
+     "sceneForTutor": "Emily lần lượt đóng vai quản lý ký túc xá, bạn cùng lớp, rồi thủ thư. Bất ngờ nhỏ: học viên quên mang thẻ sinh viên nên không mượn sách được, phải hỏi cách khác.",
+     "missions": [
+      {
+       "vi": "Nói bạn là du học sinh mới",
+       "hint": "I'm a new international student.",
+       "keywords": [
+        "new student",
+        "international student",
+        "new here"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ ký túc xá đóng cửa",
+       "hint": "What time does the hostel close?",
+       "keywords": [
+        "what time",
+        "close",
+        "curfew"
+       ]
+      },
+      {
+       "vi": "Làm quen bạn cùng lớp",
+       "hint": "Hi, we're classmates. Nice to meet you!",
+       "keywords": [
+        "classmate",
+        "nice to meet",
+        "same class"
+       ]
+      },
+      {
+       "vi": "Nói bạn quên mang thẻ sinh viên",
+       "hint": "I forgot to bring my student card.",
+       "keywords": [
+        "forgot",
+        "student card",
+        "don't have my",
+        "left my"
+       ]
+      },
+      {
+       "vi": "Hỏi có cách nào khác không",
+       "hint": "Is there any other way?",
+       "keywords": [
+        "other way",
+        "anything else",
+        "what can i do",
+        "another way"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Thuê nhà",
+   "lessons": [
+    {
+     "id": "en-b1-viewing",
+     "emoji": "🏠",
+     "title": "Xem nhà với chủ nhà",
+     "scene": "Bạn muốn ra ngoài thuê nhà. Đi xem căn hộ HDB với cô Lim, chủ nhà.",
+     "sceneForTutor": "Bạn đóng vai Mrs Lim, chủ nhà ngoài 50 tuổi, nói nhiều, tốt bụng. Căn hộ HDB một phòng ngủ, có máy lạnh (air-con) và máy giặt, gần trạm xe buýt, đi bộ tới trường mười phút. Phòng hơi tối.",
+     "missions": [
+      {
+       "vi": "Hỏi căn hộ có mấy phòng",
+       "hint": "How many rooms does the flat have?",
+       "keywords": [
+        "how many rooms",
+        "how many bedrooms",
+        "rooms"
+       ]
+      },
+      {
+       "vi": "Hỏi có máy lạnh, máy giặt không",
+       "hint": "Is there air-con and a washing machine?",
+       "keywords": [
+        "air-con",
+        "aircon",
+        "air conditioning",
+        "washing machine"
+       ]
+      },
+      {
+       "vi": "Hỏi đi tới trường mất bao lâu",
+       "hint": "How long does it take to walk to school?",
+       "keywords": [
+        "how long",
+        "how far",
+        "walk to"
+       ]
+      },
+      {
+       "vi": "Nhận xét phòng (so sánh với phòng khác)",
+       "hint": "This room is a bit brighter than that one.",
+       "keywords": [
+        "brighter",
+        "bigger",
+        "smaller",
+        "darker",
+        "than that",
+        "better than"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-rent",
+     "emoji": "💵",
+     "title": "Hỏi tiền nhà, tiền điện nước",
+     "scene": "Bạn hỏi cô Lim về tiền thuê, tiền điện nước và cách trả.",
+     "sceneForTutor": "Bạn đóng vai Mrs Lim. Tiền nhà 1,200 dollars một tháng, trả ba tháng một lần, đặt cọc (deposit) một tháng. Điện nước (utilities) tự trả theo đồng hồ. Có thể bớt 100 dollars nếu thuê một năm.",
+     "missions": [
+      {
+       "vi": "Hỏi tiền nhà một tháng bao nhiêu",
+       "hint": "How much is the rent per month?",
+       "keywords": [
+        "how much",
+        "the rent",
+        "per month",
+        "a month"
+       ]
+      },
+      {
+       "vi": "Hỏi điện nước tính thế nào",
+       "hint": "How do you charge for water and electricity?",
+       "keywords": [
+        "water",
+        "electricity",
+        "utilities",
+        "bills"
+       ]
+      },
+      {
+       "vi": "Hỏi có phải đặt cọc không",
+       "hint": "Do I need to pay a deposit?",
+       "keywords": [
+        "deposit"
+       ]
+      },
+      {
+       "vi": "Hỏi nếu thuê lâu có rẻ hơn không",
+       "hint": "If I stay for a year, can it be a bit cheaper?",
+       "keywords": [
+        "cheaper",
+        "discount",
+        "for a year"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-repair",
+     "emoji": "🔧",
+     "title": "Báo hỏng vòi nước, bóng đèn",
+     "scene": "Vòi nước trong bếp bị rỉ và bóng đèn phòng tắm bị hỏng. Gọi cô Lim.",
+     "sceneForTutor": "Bạn đóng vai Mrs Lim, nhận điện thoại báo hỏng. Hỏi hỏng từ bao giờ, hẹn thợ sửa (repairman) chiều mai từ 2 đến 4 giờ tới.",
+     "missions": [
+      {
+       "vi": "Nói vòi nước bị rỉ",
+       "hint": "The kitchen tap is broken and it keeps leaking.",
+       "keywords": [
+        "tap",
+        "leaking",
+        "leak",
+        "faucet"
+       ]
+      },
+      {
+       "vi": "Nói bóng đèn phòng tắm hỏng",
+       "hint": "The bathroom light isn't working either.",
+       "keywords": [
+        "light",
+        "bulb",
+        "lamp"
+       ]
+      },
+      {
+       "vi": "Nói hỏng từ hôm qua",
+       "hint": "It's been broken since yesterday.",
+       "keywords": [
+        "since yesterday",
+        "yesterday"
+       ]
+      },
+      {
+       "vi": "Hỏi khi nào thợ tới sửa",
+       "hint": "When can the repairman come?",
+       "keywords": [
+        "repairman",
+        "when can",
+        "fix it",
+        "come and fix",
+        "technician"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-neighbor",
+     "emoji": "🔊",
+     "title": "Hàng xóm ồn ào",
+     "scene": "Hàng xóm tầng trên mở nhạc to tới khuya. Bạn lên gõ cửa nói chuyện lịch sự.",
+     "sceneForTutor": "Bạn đóng vai Jason, hàng xóm tầng trên, sinh viên vui tính, không biết mình làm ồn. Lúc đầu hơi ngạc nhiên rồi xin lỗi và hứa vặn nhỏ.",
+     "missions": [
+      {
+       "vi": "Chào và giới thiệu bạn ở tầng dưới",
+       "hint": "Hi, I live downstairs.",
+       "keywords": [
+        "downstairs",
+        "below you",
+        "live under"
+       ]
+      },
+      {
+       "vi": "Nói lịch sự là nhạc hơi to",
+       "hint": "Sorry, but your music is a bit loud.",
+       "keywords": [
+        "loud",
+        "music",
+        "noise",
+        "noisy"
+       ]
+      },
+      {
+       "vi": "Nói mai bạn phải dậy sớm",
+       "hint": "I have to get up early for class tomorrow.",
+       "keywords": [
+        "get up early",
+        "wake up early",
+        "early tomorrow"
+       ]
+      },
+      {
+       "vi": "Nhờ vặn nhỏ lại",
+       "hint": "Could you turn it down a little?",
+       "keywords": [
+        "turn it down",
+        "turn down",
+        "quieter",
+        "lower the music"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chúc ngủ ngon",
+       "hint": "Thanks a lot. Good night!",
+       "keywords": [
+        "thank",
+        "good night",
+        "goodnight"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-moving",
+     "emoji": "🚚",
+     "title": "Chuyển nhà, gọi xe chở đồ",
+     "scene": "Bạn chuyển từ ký túc xá ra nhà mới. Gọi dịch vụ chuyển nhà.",
+     "sceneForTutor": "Bạn đóng vai nhân viên công ty chuyển nhà (moving company). Hỏi từ đâu tới đâu, có thang máy không, đồ nhiều không, ngày nào; giá 150 dollars.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn chuyển nhà",
+       "hint": "I'd like to move house.",
+       "keywords": [
+        "move house",
+        "moving",
+        "move my things",
+        "move"
+       ]
+      },
+      {
+       "vi": "Nói chuyển từ đâu tới đâu",
+       "hint": "From the school hostel to a flat in Clementi.",
+       "keywords": [
+        "from the",
+        "clementi",
+        "hostel to"
+       ]
+      },
+      {
+       "vi": "Nói đồ không nhiều",
+       "hint": "I don't have much stuff, just two boxes and some books.",
+       "keywords": [
+        "not much",
+        "don't have much",
+        "dont have much",
+        "boxes",
+        "two boxes"
+       ]
+      },
+      {
+       "vi": "Hẹn ngày giờ",
+       "hint": "Is Saturday at 9 am OK?",
+       "keywords": [
+        "saturday",
+        "sunday",
+        "monday",
+        "tomorrow",
+        "morning"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-review-contract",
+     "emoji": "📝",
+     "title": "Ôn: Ký hợp đồng thuê nhà",
+     "scene": "Đi xem nhà, hỏi giá, rồi ký hợp đồng với cô Lim.",
+     "sceneForTutor": "Bạn đóng vai Mrs Lim. Bất ngờ nhỏ: lúc ký hợp đồng cô nói tiền nhà tăng thêm 100 dollars so với hôm trước (1,300 thay vì 1,200), học viên phải hỏi lại cho rõ và thương lượng.",
+     "missions": [
+      {
+       "vi": "Hỏi tiền nhà",
+       "hint": "How much is the rent per month?",
+       "keywords": [
+        "how much",
+        "the rent"
+       ]
+      },
+      {
+       "vi": "Nói hôm trước cô nói giá khác",
+       "hint": "Last time you said it was 1,200.",
+       "keywords": [
+        "last time",
+        "you said",
+        "twelve hundred",
+        "1200"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá",
+       "hint": "Could we keep it at 1,200, please?",
+       "keywords": [
+        "keep it",
+        "could we",
+        "cheaper",
+        "1200"
+       ]
+      },
+      {
+       "vi": "Hỏi tiền điện nước",
+       "hint": "How do you charge for water and electricity?",
+       "keywords": [
+        "water",
+        "electricity",
+        "utilities",
+        "bills"
+       ]
+      },
+      {
+       "vi": "Đồng ý ký hợp đồng",
+       "hint": "OK, let's sign the contract.",
+       "keywords": [
+        "sign",
+        "contract",
+        "agreement"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Dịch vụ",
+   "lessons": [
+    {
+     "id": "en-b1-bank",
+     "emoji": "🏦",
+     "title": "Mở tài khoản ngân hàng",
+     "scene": "Bạn tới ngân hàng mở tài khoản để nhận tiền học bổng.",
+     "sceneForTutor": "Bạn đóng vai nhân viên ngân hàng DBS ở Singapore. Cần hộ chiếu, Student Pass và số điện thoại Singapore; cho học viên điền form, đặt mã PIN sáu số, làm thẻ (ATM card) ngay.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mở tài khoản",
+       "hint": "I'd like to open a bank account.",
+       "keywords": [
+        "open an account",
+        "open a bank account",
+        "bank account",
+        "account"
+       ]
+      },
+      {
+       "vi": "Hỏi cần giấy tờ gì",
+       "hint": "What documents do I need?",
+       "keywords": [
+        "documents",
+        "what do i need",
+        "passport",
+        "papers"
+       ]
+      },
+      {
+       "vi": "Hỏi điền bảng này thế nào",
+       "hint": "How do I fill in this form?",
+       "keywords": [
+        "fill in",
+        "fill out",
+        "this form"
+       ]
+      },
+      {
+       "vi": "Hỏi có thể dùng thẻ để trả bằng điện thoại không",
+       "hint": "Can I link this card to my phone to pay?",
+       "keywords": [
+        "link",
+        "phone to pay",
+        "mobile payment",
+        "paynow",
+        "pay with my phone"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-sim",
+     "emoji": "📶",
+     "title": "Mua sim, nạp tiền điện thoại",
+     "scene": "Bạn mua sim điện thoại và hỏi gói cước có nhiều dung lượng mạng.",
+     "sceneForTutor": "Bạn đóng vai nhân viên cửa hàng Singtel. Gói 20 dollars một tháng có 30GB data và 100 phút gọi; gói 30 dollars có 60GB. Cần hộ chiếu.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua sim",
+       "hint": "I'd like to buy a SIM card.",
+       "keywords": [
+        "sim card",
+        "a sim"
+       ]
+      },
+      {
+       "vi": "Hỏi gói nào có nhiều mạng",
+       "hint": "Which plan has more data?",
+       "keywords": [
+        "which plan",
+        "more data",
+        "data"
+       ]
+      },
+      {
+       "vi": "So sánh hai gói",
+       "hint": "How much more data does the 30-dollar plan have than the 20-dollar one?",
+       "keywords": [
+        "how much more",
+        "more data",
+        "than the",
+        "difference"
+       ]
+      },
+      {
+       "vi": "Nói bạn chọn gói nào",
+       "hint": "I'll take the 20-dollar one.",
+       "keywords": [
+        "i'll take",
+        "ill take",
+        "i want the",
+        "i'll go with",
+        "choose"
+       ]
+      },
+      {
+       "vi": "Hỏi cách nạp tiền",
+       "hint": "How do I top up later?",
+       "keywords": [
+        "top up",
+        "topup",
+        "recharge",
+        "add credit"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-express",
+     "emoji": "📦",
+     "title": "Gửi đồ chuyển phát nhanh",
+     "scene": "Bạn gửi một hộp trà về Việt Nam cho bố mẹ.",
+     "sceneForTutor": "Bạn đóng vai nhân viên bưu điện SingPost. Gửi về Việt Nam mất 7 đến 10 ngày, tính theo cân, không gửi được chất lỏng (liquids). Hộp trà 2 kg, phí 45 dollars.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn gửi đồ về Việt Nam",
+       "hint": "I'd like to send this to Vietnam.",
+       "keywords": [
+        "send this",
+        "to vietnam",
+        "post this",
+        "ship this"
+       ]
+      },
+      {
+       "vi": "Nói bên trong là gì",
+       "hint": "There's tea inside.",
+       "keywords": [
+        "inside",
+        "some tea",
+        "its tea"
+       ]
+      },
+      {
+       "vi": "Hỏi mất mấy ngày",
+       "hint": "How many days will it take to arrive?",
+       "keywords": [
+        "how many days",
+        "how long",
+        "arrive"
+       ]
+      },
+      {
+       "vi": "Hỏi phí bao nhiêu",
+       "hint": "How much is the postage?",
+       "keywords": [
+        "how much",
+        "postage",
+        "shipping",
+        "cost"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-haircut",
+     "emoji": "💇",
+     "title": "Cắt tóc: mô tả kiểu tóc",
+     "scene": "Bạn đi cắt tóc. Mô tả kiểu tóc bạn muốn cho thợ.",
+     "sceneForTutor": "Bạn đóng vai thợ cắt tóc Tony nói nhiều, hay mời làm thêm dịch vụ (nhuộm tóc - colour, uốn tóc - perm). Giá cắt 18 dollars.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn cắt tóc",
+       "hint": "I'd like a haircut, please.",
+       "keywords": [
+        "haircut",
+        "hair cut",
+        "cut my hair"
+       ]
+      },
+      {
+       "vi": "Nói cắt ngắn một chút",
+       "hint": "A bit shorter on the sides, but not too short on top.",
+       "keywords": [
+        "shorter",
+        "short",
+        "sides",
+        "trim"
+       ]
+      },
+      {
+       "vi": "Từ chối nhuộm tóc lịch sự",
+       "hint": "No thanks, I don't want to colour my hair.",
+       "keywords": [
+        "no thanks",
+        "no thank",
+        "don't want",
+        "dont want",
+        "maybe next time"
+       ]
+      },
+      {
+       "vi": "Khen sau khi cắt xong",
+       "hint": "It looks great, I'm really happy with it.",
+       "keywords": [
+        "looks great",
+        "happy with",
+        "looks good",
+        "love it",
+        "great job"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-phone-repair",
+     "emoji": "📱",
+     "title": "Sửa điện thoại",
+     "scene": "Điện thoại bạn bị rơi, màn hình vỡ. Mang ra tiệm sửa.",
+     "sceneForTutor": "Bạn đóng vai thợ sửa điện thoại. Thay màn hình 120 dollars, mất một tiếng; nếu dùng màn hình chính hãng (original) thì 250 dollars.",
+     "missions": [
+      {
+       "vi": "Nói điện thoại bị rơi, màn hình vỡ",
+       "hint": "I dropped my phone and the screen is cracked.",
+       "keywords": [
+        "dropped",
+        "cracked",
+        "broken",
+        "screen"
+       ]
+      },
+      {
+       "vi": "Hỏi sửa hết bao nhiêu tiền",
+       "hint": "How much does it cost to fix?",
+       "keywords": [
+        "how much",
+        "cost",
+        "price"
+       ]
+      },
+      {
+       "vi": "Hỏi mất bao lâu",
+       "hint": "How long do I have to wait?",
+       "keywords": [
+        "how long",
+        "wait"
+       ]
+      },
+      {
+       "vi": "Hỏi hai loại màn hình khác nhau thế nào",
+       "hint": "What's the difference between the two screens?",
+       "keywords": [
+        "difference",
+        "different",
+        "which is better"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-review-errands",
+     "emoji": "🏃",
+     "title": "Ôn: Một buổi chiều đi làm thủ tục",
+     "scene": "Một buổi chiều chạy việc: ngân hàng, mua sim, gửi đồ.",
+     "sceneForTutor": "Emily lần lượt đóng vai nhân viên ngân hàng, cửa hàng điện thoại, bưu điện. Bất ngờ nhỏ: ngân hàng sắp đóng cửa (còn mười phút), học viên phải nói nhanh việc cần làm.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn làm thẻ ngân hàng",
+       "hint": "I'd like to open a bank account and get a card.",
+       "keywords": [
+        "bank account",
+        "bank card",
+        "open an account",
+        "account"
+       ]
+      },
+      {
+       "vi": "Hỏi còn kịp không",
+       "hint": "Is there still enough time?",
+       "keywords": [
+        "still time",
+        "enough time",
+        "too late",
+        "still open"
+       ]
+      },
+      {
+       "vi": "Mua sim, hỏi gói cước",
+       "hint": "Which plan has more data?",
+       "keywords": [
+        "which plan",
+        "data",
+        "sim card"
+       ]
+      },
+      {
+       "vi": "Gửi đồ về Việt Nam",
+       "hint": "I'd like to send this tea to Vietnam.",
+       "keywords": [
+        "to vietnam",
+        "send this",
+        "post this"
+       ]
+      },
+      {
+       "vi": "Hỏi mất mấy ngày",
+       "hint": "How many days will it take?",
+       "keywords": [
+        "how many days",
+        "how long"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Kết bạn",
+   "lessons": [
+    {
+     "id": "en-b1-hometown",
+     "emoji": "🇻🇳",
+     "title": "Kể về quê hương Việt Nam",
+     "scene": "Emily hỏi về quê bạn. Kể về thành phố, thời tiết và món ngon.",
+     "sceneForTutor": "Emily tò mò về Việt Nam, hỏi quê học viên ở đâu, thời tiết thế nào, có gì nổi tiếng. Emily muốn đi Việt Nam du lịch.",
+     "missions": [
+      {
+       "vi": "Nói quê bạn ở đâu",
+       "hint": "My hometown is Ho Chi Minh City, in the south of Vietnam.",
+       "keywords": [
+        "hometown",
+        "ho chi minh",
+        "hanoi",
+        "south of vietnam",
+        "north of vietnam"
+       ]
+      },
+      {
+       "vi": "Tả thời tiết quê bạn",
+       "hint": "It's hot there all year round.",
+       "keywords": [
+        "hot there",
+        "very hot",
+        "all year",
+        "weather",
+        "rainy"
+       ]
+      },
+      {
+       "vi": "Kể nơi đó nổi tiếng gì",
+       "hint": "The coffee there is very famous.",
+       "keywords": [
+        "famous",
+        "well known",
+        "known for"
+       ]
+      },
+      {
+       "vi": "Mời Emily tới chơi",
+       "hint": "You're welcome to visit Vietnam!",
+       "keywords": [
+        "welcome to",
+        "come to vietnam",
+        "visit vietnam",
+        "visit me",
+        "come and visit"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-food-compare",
+     "emoji": "🍜",
+     "title": "So sánh món ăn Việt và Singapore",
+     "scene": "Nói chuyện với Emily: phở Việt Nam và laksa Singapore khác nhau thế nào.",
+     "sceneForTutor": "Emily so sánh phở Việt Nam (pho) với laksa Singapore. Emily thấy laksa cay và béo (nước cốt dừa) hơn. Dẫn dắt để học viên dùng so sánh hơn (-er than / more … than), not as … as, both … and.",
+     "missions": [
+      {
+       "vi": "Nói món nào bạn thích hơn",
+       "hint": "I think pho is tastier than laksa.",
+       "keywords": [
+        "than",
+        "prefer",
+        "tastier",
+        "more delicious"
+       ]
+      },
+      {
+       "vi": "Nói món Việt không cay bằng",
+       "hint": "Vietnamese food isn't as spicy as laksa.",
+       "keywords": [
+        "not as spicy",
+        "isn't as",
+        "isnt as",
+        "less spicy",
+        "as spicy"
+       ]
+      },
+      {
+       "vi": "Nói điểm giống nhau",
+       "hint": "They are both made with rice noodles.",
+       "keywords": [
+        "both",
+        "the same",
+        "similar",
+        "rice noodles"
+       ]
+      },
+      {
+       "vi": "Hỏi Emily thích món Việt nào",
+       "hint": "Which Vietnamese dish do you like best?",
+       "keywords": [
+        "which vietnamese",
+        "like best",
+        "favourite",
+        "favorite"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-invite-home",
+     "emoji": "🍚",
+     "title": "Mời bạn đến ăn cơm nhà",
+     "scene": "Bạn mời Emily cuối tuần tới nhà ăn cơm Việt do bạn nấu.",
+     "sceneForTutor": "Emily được mời tới nhà ăn cơm. Emily hỏi có cần mang gì không, không ăn được rau mùi (coriander), hỏi địa chỉ.",
+     "missions": [
+      {
+       "vi": "Mời Emily tới ăn cơm",
+       "hint": "Come over to my place for dinner this weekend!",
+       "keywords": [
+        "come over",
+        "for dinner",
+        "my place",
+        "this weekend",
+        "invite"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ nấu món Việt",
+       "hint": "I'll cook some Vietnamese food for you.",
+       "keywords": [
+        "cook",
+        "vietnamese food",
+        "make you"
+       ]
+      },
+      {
+       "vi": "Nói không cần mang gì",
+       "hint": "You don't need to bring anything.",
+       "keywords": [
+        "don't need",
+        "dont need",
+        "bring anything",
+        "just come"
+       ]
+      },
+      {
+       "vi": "Nói sẽ không cho rau mùi",
+       "hint": "Don't worry, I won't put any coriander in it.",
+       "keywords": [
+        "coriander",
+        "cilantro",
+        "won't put",
+        "wont put",
+        "no herbs"
+       ]
+      },
+      {
+       "vi": "Nói địa chỉ hoặc cách tới",
+       "hint": "I live next to the east gate of the school.",
+       "keywords": [
+        "next to",
+        "near",
+        "address",
+        "gate",
+        "live at"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-birthday",
+     "emoji": "🎂",
+     "title": "Sinh nhật bạn: chúc mừng, tặng quà",
+     "scene": "Hôm nay sinh nhật Kenji. Bạn gọi chúc mừng và hẹn tặng quà.",
+     "sceneForTutor": "Bạn đóng vai Kenji, hôm nay sinh nhật 22 tuổi, tối nay có tiệc nhỏ ở một quán lẩu (hotpot) ở Clarke Quay. Rất vui khi được gọi.",
+     "missions": [
+      {
+       "vi": "Chúc mừng sinh nhật",
+       "hint": "Happy birthday, Kenji!",
+       "keywords": [
+        "happy birthday",
+        "birthday"
+       ]
+      },
+      {
+       "vi": "Hỏi năm nay bao nhiêu tuổi",
+       "hint": "How old are you this year?",
+       "keywords": [
+        "how old"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã chuẩn bị quà",
+       "hint": "I've got a little present for you.",
+       "keywords": [
+        "present",
+        "gift"
+       ]
+      },
+      {
+       "vi": "Hỏi tối nay ăn mừng ở đâu",
+       "hint": "Where are you celebrating tonight?",
+       "keywords": [
+        "where are you",
+        "celebrat",
+        "party",
+        "tonight"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-misunderstanding",
+     "emoji": "😅",
+     "title": "Hiểu lầm nhỏ và làm lành",
+     "scene": "Hôm qua bạn quên cuộc hẹn với Emily. Cô ấy hơi giận. Gọi xin lỗi.",
+     "sceneForTutor": "Emily hơi giận vì hôm qua chờ học viên một tiếng ở cổng Botanic Gardens mà học viên không tới, điện thoại cũng không nghe. Sau khi nghe giải thích và xin lỗi thật lòng thì vui lại.",
+     "missions": [
+      {
+       "vi": "Xin lỗi chân thành",
+       "hint": "I'm really sorry, it was my fault yesterday.",
+       "keywords": [
+        "sorry",
+        "my fault",
+        "apologi"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do",
+       "hint": "My phone was dead, so I missed your call.",
+       "keywords": [
+        "because",
+        "so i",
+        "phone was dead",
+        "battery",
+        "missed your call"
+       ]
+      },
+      {
+       "vi": "Nói bạn không cố ý",
+       "hint": "I didn't mean to.",
+       "keywords": [
+        "didn't mean",
+        "didnt mean",
+        "not on purpose",
+        "wasn't on purpose"
+       ]
+      },
+      {
+       "vi": "Đề nghị bù lại",
+       "hint": "Let me buy you bubble tea tomorrow, OK?",
+       "keywords": [
+        "buy you",
+        "my treat",
+        "make it up",
+        "treat you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-review-party",
+     "emoji": "🎉",
+     "title": "Ôn: Tiệc sinh nhật Emily",
+     "scene": "Tiệc sinh nhật Emily: chúc mừng, tặng quà, kể về Việt Nam với bạn của cô ấy.",
+     "sceneForTutor": "Emily tổ chức sinh nhật. Bất ngờ nhỏ: bạn của Emily (Rachel) hỏi học viên về Việt Nam và hỏi so sánh món ăn Việt Nam với món ăn Singapore.",
+     "missions": [
+      {
+       "vi": "Chúc mừng sinh nhật",
+       "hint": "Happy birthday, Emily!",
+       "keywords": [
+        "happy birthday",
+        "birthday"
+       ]
+      },
+      {
+       "vi": "Tặng quà",
+       "hint": "This is a present for you.",
+       "keywords": [
+        "present",
+        "gift",
+        "for you"
+       ]
+      },
+      {
+       "vi": "Kể về quê bạn",
+       "hint": "My hometown is in Vietnam. It is very beautiful.",
+       "keywords": [
+        "hometown",
+        "vietnam",
+        "i come from"
+       ]
+      },
+      {
+       "vi": "So sánh món ăn hai nước",
+       "hint": "Vietnamese food isn't as spicy as Singaporean food.",
+       "keywords": [
+        "not as",
+        "isn't as",
+        "isnt as",
+        "than",
+        "spicy"
+       ]
+      },
+      {
+       "vi": "Cảm ơn đã mời",
+       "hint": "Thank you for inviting me.",
+       "keywords": [
+        "thank",
+        "inviting me",
+        "for having me"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Lễ Tết",
+   "lessons": [
+    {
+     "id": "en-b1-new-year",
+     "emoji": "🧧",
+     "title": "Tết Nguyên Đán: chúc Tết",
+     "scene": "Mồng một Tết, bạn gọi chúc Tết Emily và gia đình cô ấy ở Singapore.",
+     "sceneForTutor": "Emily đang ở nhà ăn Tết Nguyên Đán (Lunar New Year) với bố mẹ ở Singapore, rất vui. Hỏi học viên Tết ở Singapore thấy thế nào, có nhận lì xì (red packet, ang bao) không, đã đi Chinatown xem đèn chưa.",
+     "missions": [
+      {
+       "vi": "Chúc mừng năm mới",
+       "hint": "Happy Lunar New Year!",
+       "keywords": [
+        "happy new year",
+        "new year",
+        "happy lunar"
+       ]
+      },
+      {
+       "vi": "Chúc sức khỏe, mọi sự như ý",
+       "hint": "I wish you all good health and good luck!",
+       "keywords": [
+        "good health",
+        "good luck",
+        "wish you",
+        "all the best"
+       ]
+      },
+      {
+       "vi": "Kể bạn ăn Tết thế nào",
+       "hint": "I went to Chinatown with friends and we had a big dinner.",
+       "keywords": [
+        "went to",
+        "chinatown",
+        "with friends",
+        "we had",
+        "we made"
+       ]
+      },
+      {
+       "vi": "Nói bạn nhận được lì xì",
+       "hint": "I got a red packet too!",
+       "keywords": [
+        "red packet",
+        "ang bao",
+        "angbao",
+        "lucky money"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-mid-autumn",
+     "emoji": "🥮",
+     "title": "Trung Thu, bánh trung thu",
+     "scene": "Tối Trung Thu, Emily mời bạn ra Gardens by the Bay xem lồng đèn, ngắm trăng, ăn bánh.",
+     "sceneForTutor": "Emily kể về Tết Trung Thu (Mid-Autumn Festival) ở Singapore: ngắm trăng, xem lồng đèn ở Gardens by the Bay, ăn bánh trung thu (mooncake). Có bánh nhân sen (lotus paste) và nhân thập cẩm (mixed nuts). Hỏi Việt Nam có Trung Thu không.",
+     "missions": [
+      {
+       "vi": "Nói trăng hôm nay rất tròn, rất đẹp",
+       "hint": "The moon is so round and bright tonight.",
+       "keywords": [
+        "moon",
+        "round",
+        "bright"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn nếm bánh nhân nào",
+       "hint": "I'd like to try the lotus paste one.",
+       "keywords": [
+        "lotus",
+        "try the",
+        "mixed nuts",
+        "taste"
+       ]
+      },
+      {
+       "vi": "Kể Trung Thu ở Việt Nam",
+       "hint": "In Vietnam, children carry lanterns at Mid-Autumn.",
+       "keywords": [
+        "lantern",
+        "in vietnam",
+        "children"
+       ]
+      },
+      {
+       "vi": "Nói bạn nhớ nhà",
+       "hint": "I really miss home at Mid-Autumn.",
+       "keywords": [
+        "miss home",
+        "miss my family",
+        "homesick",
+        "miss"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-flower-market",
+     "emoji": "🌸",
+     "title": "Đi chợ Tết Chinatown, mua đồ Tết",
+     "scene": "Trước Tết, bạn cùng Emily đi chợ Tết ở Chinatown mua cây quất và câu đối.",
+     "sceneForTutor": "Bạn đóng vai người bán ở chợ Tết Chinatown (Chinatown New Year market). Cây quất (kumquat tree) 60 dollars, câu đối đỏ (red couplets) 10 dollars. Đông người, có thể mặc cả nhẹ.",
+     "missions": [
+      {
+       "vi": "Hỏi giá cây quất",
+       "hint": "How much is this kumquat tree?",
+       "keywords": [
+        "how much",
+        "kumquat",
+        "this tree"
+       ]
+      },
+      {
+       "vi": "Mặc cả",
+       "hint": "Can you make it cheaper? How about 50 dollars?",
+       "keywords": [
+        "cheaper",
+        "how about",
+        "discount"
+       ]
+      },
+      {
+       "vi": "Mua thêm câu đối",
+       "hint": "I'd also like a pair of red couplets.",
+       "keywords": [
+        "couplet",
+        "also like",
+        "one more"
+       ]
+      },
+      {
+       "vi": "Hỏi có giao về nhà không",
+       "hint": "Can you deliver it to my home?",
+       "keywords": [
+        "deliver",
+        "delivery",
+        "send it"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-video-call",
+     "emoji": "📹",
+     "title": "Gọi video chúc Tết gia đình",
+     "scene": "Bạn giới thiệu Emily với bố mẹ qua cuộc gọi video và dịch giùm.",
+     "sceneForTutor": "Emily chúc Tết bố mẹ học viên qua video. Học viên phải giới thiệu Emily và kể bố mẹ ở nhà đang làm gì (dùng thì hiện tại tiếp diễn: is …-ing).",
+     "missions": [
+      {
+       "vi": "Giới thiệu Emily với bố mẹ",
+       "hint": "Mum, Dad, this is my friend Emily.",
+       "keywords": [
+        "this is my friend",
+        "my friend emily",
+        "this is emily",
+        "meet emily"
+       ]
+      },
+      {
+       "vi": "Nói bố mẹ đang làm gì",
+       "hint": "My mum is cooking right now.",
+       "keywords": [
+        "cooking",
+        "is making",
+        "is watching",
+        "right now",
+        "is cleaning"
+       ]
+      },
+      {
+       "vi": "Dịch lời chúc của bố mẹ",
+       "hint": "My dad says Happy New Year to you.",
+       "keywords": [
+        "says",
+        "happy new year",
+        "wishes you"
+       ]
+      },
+      {
+       "vi": "Nói bố mẹ mời Emily sang Việt Nam",
+       "hint": "They say you are welcome to visit Vietnam.",
+       "keywords": [
+        "welcome",
+        "visit vietnam",
+        "come to vietnam",
+        "invite"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-tet-memory",
+     "emoji": "🏮",
+     "title": "Kể kỷ niệm Tết ở Việt Nam",
+     "scene": "Emily hỏi Tết ở Việt Nam thế nào. Kể một kỷ niệm Tết của bạn.",
+     "sceneForTutor": "Emily hỏi Tết ở Việt Nam. Dẫn dắt học viên kể bằng used to, every year, while, the most memorable. Hỏi Tết Việt Nam và Tết của người Hoa ở Singapore giống khác nhau thế nào.",
+     "missions": [
+      {
+       "vi": "Kể mỗi năm nhà bạn làm gì",
+       "hint": "Every year my whole family goes back to my hometown.",
+       "keywords": [
+        "every year",
+        "each year",
+        "whole family",
+        "used to"
+       ]
+      },
+      {
+       "vi": "Kể vừa làm cái này vừa làm cái kia",
+       "hint": "We chat while we wrap banh chung.",
+       "keywords": [
+        "while",
+        "at the same time"
+       ]
+      },
+      {
+       "vi": "Kể kỷ niệm khó quên nhất",
+       "hint": "The most memorable thing was the fireworks when I was a child.",
+       "keywords": [
+        "most memorable",
+        "never forget",
+        "when i was a child",
+        "when i was little"
+       ]
+      },
+      {
+       "vi": "So sánh Tết hai nước",
+       "hint": "Tet in Vietnam is quite similar to Lunar New Year here.",
+       "keywords": [
+        "similar",
+        "the same",
+        "different",
+        "almost the same"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-review-tet",
+     "emoji": "🧨",
+     "title": "Ôn: Ăn Tết nhà Emily",
+     "scene": "Bạn được mời tới nhà Emily ăn Tết. Chúc Tết bố mẹ cô ấy và trò chuyện.",
+     "sceneForTutor": "Bạn đóng vai mẹ Emily (Mrs Ong), nhiệt tình, gắp đồ ăn liên tục. Bất ngờ nhỏ: mẹ Emily đưa lì xì (red packet) cho học viên, học viên phải từ chối khéo rồi nhận và cảm ơn.",
+     "missions": [
+      {
+       "vi": "Chúc Tết mẹ Emily",
+       "hint": "Happy New Year, Auntie! I wish you good health!",
+       "keywords": [
+        "happy new year",
+        "good health",
+        "new year"
+       ]
+      },
+      {
+       "vi": "Khen món ăn",
+       "hint": "Your cooking is delicious, Auntie!",
+       "keywords": [
+        "delicious",
+        "tasty",
+        "so good",
+        "your cooking"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo khi được gắp nhiều",
+       "hint": "Thank you, Auntie, but I'm already full.",
+       "keywords": [
+        "i'm full",
+        "already full",
+        "no more",
+        "couldn't eat",
+        "enough"
+       ]
+      },
+      {
+       "vi": "Nhận lì xì và cảm ơn",
+       "hint": "Oh, you're too kind. Thank you, Auntie!",
+       "keywords": [
+        "thank",
+        "too kind",
+        "so kind"
+       ]
+      },
+      {
+       "vi": "Kể Tết ở Việt Nam",
+       "hint": "In Vietnam we celebrate Tet too.",
+       "keywords": [
+        "in vietnam",
+        "tet",
+        "celebrate"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Sống bằng app",
+   "lessons": [
+    {
+     "id": "en-b1-grab",
+     "emoji": "🚕",
+     "title": "Gọi xe Grab, nói điểm đón",
+     "scene": "Bạn đặt xe Grab ra sân bay Changi. Tài xế gọi điện hỏi bạn đứng ở đâu.",
+     "sceneForTutor": "Bạn đóng vai tài xế Grab, gọi cho học viên vì không thấy người. Xe Toyota màu trắng, biển số SGX 1234 A. Tài xế đang ở cổng chính (main gate).",
+     "missions": [
+      {
+       "vi": "Nói bạn đang đứng ở đâu",
+       "hint": "I'm standing at the east gate of the school.",
+       "keywords": [
+        "standing at",
+        "east gate",
+        "gate",
+        "in front of",
+        "next to"
+       ]
+      },
+      {
+       "vi": "Nói bạn mặc gì để tài xế nhận ra",
+       "hint": "I'm wearing a red T-shirt.",
+       "keywords": [
+        "wearing",
+        "red t-shirt",
+        "red shirt"
+       ]
+      },
+      {
+       "vi": "Nhờ tài xế chờ một chút",
+       "hint": "Could you wait a moment? I'm coming right now.",
+       "keywords": [
+        "wait",
+        "coming",
+        "one moment",
+        "one minute"
+       ]
+      },
+      {
+       "vi": "Hỏi tới sân bay mất bao lâu",
+       "hint": "How long does it take to get to the airport?",
+       "keywords": [
+        "how long",
+        "airport",
+        "get there"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-food-delivery",
+     "emoji": "🛵",
+     "title": "Đặt đồ ăn GrabFood, gọi shipper",
+     "scene": "Bạn đặt cơm qua GrabFood. Shipper gọi vì không vào được tòa nhà.",
+     "sceneForTutor": "Bạn đóng vai shipper (delivery rider) của GrabFood, vội, không vào được cổng ký túc xá, đề nghị học viên xuống lấy. Hộp cơm còn thiếu thìa nĩa (cutlery).",
+     "missions": [
+      {
+       "vi": "Nói bạn ở tòa mấy, tầng mấy",
+       "hint": "I'm in Block 3, on the fifth floor.",
+       "keywords": [
+        "block",
+        "floor",
+        "level"
+       ]
+      },
+      {
+       "vi": "Nói bạn xuống lấy ngay",
+       "hint": "OK, I'll come down to get it now.",
+       "keywords": [
+        "come down",
+        "coming down",
+        "pick it up",
+        "get it"
+       ]
+      },
+      {
+       "vi": "Nói thiếu đũa",
+       "hint": "There's no cutlery in my order.",
+       "keywords": [
+        "cutlery",
+        "spoon",
+        "fork",
+        "chopsticks"
+       ]
+      },
+      {
+       "vi": "Cảm ơn shipper vất vả",
+       "hint": "Thanks for your hard work!",
+       "keywords": [
+        "thank",
+        "hard work"
+       ]
+      },
+      {
+       "vi": "Nói sẽ đánh giá tốt",
+       "hint": "I'll give you a five-star rating.",
+       "keywords": [
+        "five-star",
+        "five star",
+        "5 star",
+        "rating",
+        "good review"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-pay-error",
+     "emoji": "💳",
+     "title": "Quét mã trả tiền, bị lỗi thanh toán",
+     "scene": "Bạn quét mã QR (PayNow) trả tiền ở cửa hàng nhưng điện thoại báo lỗi.",
+     "sceneForTutor": "Bạn đóng vai chủ cửa hàng tiện lợi. Học viên quét mã PayNow nhưng tiền không trừ được; đề nghị trả bằng thẻ (card) hoặc tiền mặt (cash), hoặc để chủ quán quét mã của học viên.",
+     "missions": [
+      {
+       "vi": "Nói bạn đã quét nhưng không trả được",
+       "hint": "I scanned the code, but the payment didn't go through.",
+       "keywords": [
+        "scanned",
+        "didn't go through",
+        "didnt go through",
+        "didn't work",
+        "payment failed",
+        "error"
+       ]
+      },
+      {
+       "vi": "Hỏi có thể trả cách khác không",
+       "hint": "Can I pay by card instead?",
+       "keywords": [
+        "by card",
+        "pay by",
+        "cash",
+        "instead",
+        "another way"
+       ]
+      },
+      {
+       "vi": "Nhờ chủ quán quét mã của bạn",
+       "hint": "Could you scan my code instead?",
+       "keywords": [
+        "scan my",
+        "my code",
+        "my qr"
+       ]
+      },
+      {
+       "vi": "Hỏi đã nhận được tiền chưa",
+       "hint": "Have you received the money?",
+       "keywords": [
+        "received",
+        "get the money",
+        "got the money"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-bus-ticket",
+     "emoji": "🚌",
+     "title": "Đặt vé xe buýt đi Kuala Lumpur, đổi vé",
+     "scene": "Bạn đặt vé xe buýt đi Kuala Lumpur nhưng muốn đổi sang chuyến sớm hơn.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quầy vé xe buýt đường dài (coach) ở Golden Mile. Chuyến 9 am đã hết vé, còn chuyến 10:30 am; đổi vé miễn phí nếu trước giờ chạy; ghế thường (standard seat).",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn đổi vé",
+       "hint": "I'd like to change my ticket.",
+       "keywords": [
+        "change my ticket",
+        "change the ticket",
+        "change my booking",
+        "change"
+       ]
+      },
+      {
+       "vi": "Hỏi có chuyến nào sớm hơn không",
+       "hint": "Is there an earlier bus?",
+       "keywords": [
+        "earlier",
+        "sooner"
+       ]
+      },
+      {
+       "vi": "Hỏi đổi vé có mất phí không",
+       "hint": "Is there a fee to change it?",
+       "keywords": [
+        "fee to",
+        "any fee",
+        "extra fee",
+        "charge",
+        "for free",
+        "cost"
+       ]
+      },
+      {
+       "vi": "Xin chỗ ngồi cạnh cửa sổ",
+       "hint": "I'd like a window seat, please.",
+       "keywords": [
+        "window seat",
+        "window"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-online-shop",
+     "emoji": "🛒",
+     "title": "Mua trên Shopee, chat với shop",
+     "scene": "Bạn gọi cho shop trên Shopee hỏi về chiếc áo khoác trước khi mua.",
+     "sceneForTutor": "Bạn đóng vai nhân viên chăm sóc khách hàng của một shop trên Shopee, rất ngọt ngào lễ phép. Áo khoác 39 dollars, có màu đen và xám; giao hàng 3 ngày; đổi trả miễn phí trong 7 ngày (7-day free return).",
+     "missions": [
+      {
+       "vi": "Hỏi áo khoác có màu gì",
+       "hint": "What colours does this jacket come in?",
+       "keywords": [
+        "colour",
+        "color"
+       ]
+      },
+      {
+       "vi": "Hỏi cỡ nào hợp với bạn",
+       "hint": "I'm 1.7 metres tall. What size should I get?",
+       "keywords": [
+        "what size",
+        "which size",
+        "size"
+       ]
+      },
+      {
+       "vi": "Hỏi bao lâu thì nhận được",
+       "hint": "How many days will delivery take?",
+       "keywords": [
+        "how many days",
+        "how long",
+        "delivery",
+        "arrive"
+       ]
+      },
+      {
+       "vi": "Hỏi không vừa có đổi trả được không",
+       "hint": "If it doesn't fit, can I return it?",
+       "keywords": [
+        "return",
+        "exchange",
+        "refund",
+        "doesn't fit"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1-review-phone-day",
+     "emoji": "🔋",
+     "title": "Ôn: Một ngày chỉ dùng điện thoại",
+     "scene": "Một ngày chỉ dùng app: gọi xe, đặt cơm, trả tiền, đặt vé.",
+     "sceneForTutor": "Emily lần lượt đóng vai tài xế Grab, shipper, chủ quán và nhân viên quầy vé. Bất ngờ nhỏ: điện thoại học viên sắp hết pin, phải nói nhanh và nhờ người giúp.",
+     "missions": [
+      {
+       "vi": "Nói điểm đón với tài xế",
+       "hint": "I'm at the east gate of the school.",
+       "keywords": [
+        "gate",
+        "in front of",
+        "standing at",
+        "next to"
+       ]
+      },
+      {
+       "vi": "Nói shipper bạn xuống lấy",
+       "hint": "I'll come down to get it right now.",
+       "keywords": [
+        "come down",
+        "coming down",
+        "pick it up"
+       ]
+      },
+      {
+       "vi": "Báo lỗi thanh toán",
+       "hint": "I scanned it, but the payment didn't go through.",
+       "keywords": [
+        "scanned",
+        "didn't go through",
+        "didnt go through",
+        "didn't work",
+        "payment failed",
+        "error"
+       ]
+      },
+      {
+       "vi": "Nói điện thoại sắp hết pin",
+       "hint": "My phone is almost out of battery.",
+       "keywords": [
+        "battery",
+        "phone is dying",
+        "out of power",
+        "running out"
+       ]
+      },
+      {
+       "vi": "Nhờ người khác giúp",
+       "hint": "Could I borrow your power bank for a moment?",
+       "keywords": [
+        "power bank",
+        "powerbank",
+        "charger",
+        "borrow"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-b1-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 3 · B1 · IELTS 4.5",
+  "scene": "Kể chuyện một tháng sống ở Singapore và trả lời câu hỏi của Emily. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 3 · B1 · IELTS 4.5: Emily hỏi học viên về một tháng sống ở Singapore: học hành, nhà ở, dịch vụ, bạn bè, lễ Tết, dùng app. Mỗi câu hỏi cần học viên trả lời 1–2 câu có cấu trúc B1 (so sánh hơn -er than, because … so, while, thì quá khứ đơn, thì hiện tại hoàn thành).",
+  "missions": [
+   {
+    "vi": "Kể bạn học gì ở trường",
+    "hint": "I'm taking speaking and listening classes at school.",
+    "keywords": [
+     "class",
+     "course",
+     "studying",
+     "learning"
+    ]
+   },
+   {
+    "vi": "Tả chỗ ở và so sánh với ký túc xá",
+    "hint": "My flat is a bit bigger than the hostel room.",
+    "keywords": [
+     "than",
+     "bigger",
+     "smaller",
+     "not as"
+    ]
+   },
+   {
+    "vi": "Kể một việc bạn đã làm thủ tục",
+    "hint": "Last week I went to the bank and opened an account.",
+    "keywords": [
+     "last week",
+     "went to",
+     "opened",
+     "i bought",
+     "i sent"
+    ]
+   },
+   {
+    "vi": "Nói vì sao bạn thích Singapore",
+    "hint": "Because it's clean and safe, I really like Singapore.",
+    "keywords": [
+     "because",
+     "that is why",
+     "that's why"
+    ]
+   },
+   {
+    "vi": "Kể một ngày lễ bạn đã trải qua",
+    "hint": "I celebrated Lunar New Year in Singapore.",
+    "keywords": [
+     "celebrated",
+     "new year",
+     "mid-autumn",
+     "festival",
+     "i've been"
+    ]
+   },
+   {
+    "vi": "Nói kế hoạch tháng tới",
+    "hint": "Next month I'm planning to travel to Malaysia.",
+    "keywords": [
+     "next month",
+     "planning",
+     "i'm going to",
+     "going to"
+    ]
+   }
+  ]
+ }
+}

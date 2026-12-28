@@ -1,0 +1,1972 @@
+{
+ "level": "Cấp 4 · B1+ · IELTS 5.0",
+ "title": "Đời sống sâu hơn ở Singapore và nhập hàng",
+ "chapters": [
+  {
+   "title": "1. Làm thêm",
+   "lessons": [
+    {
+     "id": "en-b1plus-job-hunt",
+     "emoji": "🔎",
+     "title": "Tìm việc làm thêm",
+     "scene": "Bạn muốn làm thêm cuối tuần. Hỏi Emily nên tìm việc ở đâu và loại việc nào hợp.",
+     "sceneForTutor": "Emily từng làm thêm ở quán cà phê và dạy kèm. Cô gợi ý tìm trên app tìm việc part-time hoặc hỏi quán gần trường; nhắc du học sinh ở Singapore cần trường và giấy phép student pass cho phép mới được đi làm.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn tìm việc làm thêm và lý do",
+       "hint": "I'm looking for a part-time job because I want to practise my English and earn some pocket money.",
+       "keywords": [
+        "part-time job",
+        "parttime",
+        "part time",
+        "looking for a job",
+        "find a job"
+       ]
+      },
+      {
+       "vi": "Hỏi nên tìm ở đâu",
+       "hint": "Where do you think is the best place to look?",
+       "keywords": [
+        "where do you think",
+        "best place",
+        "where should i",
+        "where can i find"
+       ]
+      },
+      {
+       "vi": "Nói bạn chỉ rảnh vào cuối tuần",
+       "hint": "I'm only free at weekends.",
+       "keywords": [
+        "only free",
+        "at weekends",
+        "on weekends",
+        "at the weekend"
+       ]
+      },
+      {
+       "vi": "Hỏi du học sinh làm thêm có cần thủ tục gì",
+       "hint": "Do international students need any special permission to work here?",
+       "keywords": [
+        "permission",
+        "permit",
+        "international students",
+        "paperwork",
+        "student pass"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-interview",
+     "emoji": "☕",
+     "title": "Phỏng vấn làm thêm ở quán cà phê",
+     "scene": "Bạn đi phỏng vấn làm phục vụ ở một quán cà phê gần trường.",
+     "sceneForTutor": "Bạn đóng vai Grace, quản lý quán cà phê, hỏi kinh nghiệm, thời gian làm, vì sao muốn làm; lương 10 dollars một giờ, làm thử 3 ngày.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân ngắn gọn",
+       "hint": "My name is …, I'm a Vietnamese student studying English at a university here.",
+       "keywords": [
+        "my name",
+        "vietnamese student",
+        "from vietnam",
+        "studying english"
+       ]
+      },
+      {
+       "vi": "Kể kinh nghiệm liên quan",
+       "hint": "I used to work part-time in a coffee shop in Vietnam.",
+       "keywords": [
+        "used to work",
+        "worked in",
+        "experience",
+        "have worked"
+       ]
+      },
+      {
+       "vi": "Nói vì sao muốn làm ở đây",
+       "hint": "I really love coffee, and besides, it's very close to my school.",
+       "keywords": [
+        "love coffee",
+        "close to",
+        "near my",
+        "because"
+       ]
+      },
+      {
+       "vi": "Hỏi lương và giờ làm",
+       "hint": "How is the pay calculated, and how many days a week would I work?",
+       "keywords": [
+        "pay",
+        "salary",
+        "how many days",
+        "how many hours",
+        "per hour"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-shift-swap",
+     "emoji": "🔁",
+     "title": "Nhận ca, đổi ca với đồng nghiệp",
+     "scene": "Thứ Bảy bạn có bài thi nên muốn đổi ca với đồng nghiệp Ben.",
+     "sceneForTutor": "Bạn đóng vai Ben, đồng nghiệp ở quán cà phê. Thứ Bảy Ben rảnh nhưng Chủ nhật bận; đồng ý đổi nếu học viên làm thay ca Chủ nhật tuần sau.",
+     "missions": [
+      {
+       "vi": "Hỏi Ben có thể đổi ca không",
+       "hint": "Ben, could you swap shifts with me on Saturday?",
+       "keywords": [
+        "swap",
+        "switch",
+        "change shifts",
+        "shift with me"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do",
+       "hint": "I've got an exam that day, so I really can't make it.",
+       "keywords": [
+        "exam",
+        "test",
+        "can't make it",
+        "cant come"
+       ]
+      },
+      {
+       "vi": "Đề nghị làm thay ca khác",
+       "hint": "In return, I'll cover your shift next Sunday.",
+       "keywords": [
+        "in return",
+        "cover your",
+        "next sunday",
+        "work for you"
+       ]
+      },
+      {
+       "vi": "Nói sẽ báo quản lý",
+       "hint": "I'll let the manager know.",
+       "keywords": [
+        "manager",
+        "let grace know",
+        "tell grace"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-difficult-guest",
+     "emoji": "😤",
+     "title": "Phục vụ khách khó tính",
+     "scene": "Một khách phàn nàn cà phê quá ngọt và chờ quá lâu. Bạn xử lý.",
+     "sceneForTutor": "Bạn đóng vai khách hàng khó tính, đang vội, phàn nàn cà phê quá ngọt và đã chờ 20 phút. Bình tĩnh lại khi được xin lỗi và đổi đồ uống.",
+     "missions": [
+      {
+       "vi": "Xin lỗi khách",
+       "hint": "I'm so sorry to keep you waiting.",
+       "keywords": [
+        "sorry",
+        "apologise",
+        "apologize"
+       ]
+      },
+      {
+       "vi": "Hỏi khách muốn thế nào",
+       "hint": "Shall I make you a new one with less sugar?",
+       "keywords": [
+        "less sugar",
+        "new one",
+        "make you another",
+        "remake"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do chậm",
+       "hint": "We're extremely busy today, so it's a bit slower than usual.",
+       "keywords": [
+        "busy",
+        "lots of customers",
+        "many customers",
+        "so many people"
+       ]
+      },
+      {
+       "vi": "Mời khách một món nhỏ để chuộc lỗi",
+       "hint": "Please have this piece of cake on the house, as an apology.",
+       "keywords": [
+        "on the house",
+        "free",
+        "cake",
+        "for you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-leave",
+     "emoji": "📅",
+     "title": "Xin nghỉ phép",
+     "scene": "Bố mẹ sang thăm, bạn xin quản lý cho nghỉ ba ngày.",
+     "sceneForTutor": "Bạn đóng vai Grace, quản lý quán, hơi khó vì tuần đó quán thiếu người, nhưng đồng ý nếu học viên tìm được người làm thay.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn xin nghỉ mấy ngày",
+       "hint": "Grace, I'd like to take three days off.",
+       "keywords": [
+        "days off",
+        "day off",
+        "take leave",
+        "a few days"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do",
+       "hint": "My parents are coming from Vietnam to visit me.",
+       "keywords": [
+        "my parents",
+        "visit me",
+        "family is coming"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã tìm người làm thay",
+       "hint": "I've already found someone to cover for me.",
+       "keywords": [
+        "cover for me",
+        "found someone",
+        "replace me",
+        "take my shifts"
+       ]
+      },
+      {
+       "vi": "Hứa bù lại sau khi về",
+       "hint": "When I come back, I can work some extra shifts.",
+       "keywords": [
+        "extra shifts",
+        "more shifts",
+        "make up",
+        "work more"
+       ]
+      },
+      {
+       "vi": "Cảm ơn quản lý",
+       "hint": "Thank you for understanding!",
+       "keywords": [
+        "thank",
+        "understanding"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-review-busy-day",
+     "emoji": "🏃",
+     "title": "Ôn: Một ngày làm thêm bận rộn",
+     "scene": "Ca làm buổi chiều thật đông khách: đổi ca, xử lý khách và báo quản lý.",
+     "sceneForTutor": "Emily lần lượt đóng vai đồng nghiệp Ben, khách khó tính, rồi quản lý Grace. Bất ngờ nhỏ: máy pha cà phê bị hỏng giữa giờ đông khách, học viên phải giải thích với khách và báo quản lý.",
+     "missions": [
+      {
+       "vi": "Nhờ đồng nghiệp giúp một tay",
+       "hint": "Ben, could you give me a hand? There are too many customers.",
+       "keywords": [
+        "give me a hand",
+        "help me",
+        "too many customers"
+       ]
+      },
+      {
+       "vi": "Xin lỗi khách vì chờ lâu",
+       "hint": "Sorry to keep you waiting.",
+       "keywords": [
+        "sorry",
+        "keep you waiting"
+       ]
+      },
+      {
+       "vi": "Giải thích máy pha cà phê bị hỏng",
+       "hint": "The coffee machine has suddenly broken down, so it might take another ten minutes.",
+       "keywords": [
+        "broken",
+        "broke down",
+        "not working",
+        "machine"
+       ]
+      },
+      {
+       "vi": "Đề nghị khách chọn đồ uống khác",
+       "hint": "Would you like to try one of our fresh juices instead?",
+       "keywords": [
+        "instead",
+        "juice",
+        "something else",
+        "another drink"
+       ]
+      },
+      {
+       "vi": "Báo cáo với quản lý",
+       "hint": "Grace, there's a problem with the coffee machine. What should we do?",
+       "keywords": [
+        "problem",
+        "what should we do",
+        "coffee machine"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Sự cố",
+   "lessons": [
+    {
+     "id": "en-b1plus-lost-wallet",
+     "emoji": "👛",
+     "title": "Mất ví, báo cảnh sát",
+     "scene": "Bạn bị mất ví trên xe buýt. Đến đồn cảnh sát trình báo.",
+     "sceneForTutor": "Bạn đóng vai cảnh sát ở Neighbourhood Police Centre tại Singapore. Hỏi mất lúc nào, ở đâu, trong ví có gì, hình dáng ví; ghi lại và hẹn có tin sẽ gọi.",
+     "missions": [
+      {
+       "vi": "Nói bạn bị mất ví",
+       "hint": "Excuse me, officer, I've lost my wallet.",
+       "keywords": [
+        "lost my wallet",
+        "wallet",
+        "purse",
+        "stolen"
+       ]
+      },
+      {
+       "vi": "Kể mất lúc nào, ở đâu",
+       "hint": "I think I lost it on bus 170 this afternoon.",
+       "keywords": [
+        "on the bus",
+        "on bus",
+        "this afternoon",
+        "this morning"
+       ]
+      },
+      {
+       "vi": "Tả chiếc ví",
+       "hint": "It's a small brown leather wallet.",
+       "keywords": [
+        "brown",
+        "black",
+        "leather",
+        "small"
+       ]
+      },
+      {
+       "vi": "Nói trong ví có gì",
+       "hint": "There was my passport, a bank card and five hundred dollars inside.",
+       "keywords": [
+        "passport",
+        "bank card",
+        "credit card",
+        "dollars",
+        "inside"
+       ]
+      },
+      {
+       "vi": "Hỏi tiếp theo phải làm gì",
+       "hint": "What should I do next?",
+       "keywords": [
+        "do next",
+        "what should i do",
+        "next step"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-wrong-delivery",
+     "emoji": "📦",
+     "title": "Hàng giao sai, gọi chăm sóc khách hàng",
+     "scene": "Bạn đặt nồi cơm điện màu trắng nhưng nhận được màu đỏ và còn bị móp.",
+     "sceneForTutor": "Bạn đóng vai nhân viên chăm sóc khách hàng của một trang mua sắm online ở Singapore. Xin lỗi, yêu cầu gửi ảnh, đề nghị đổi hàng hoặc hoàn tiền; người lấy hàng tới trong 2 ngày.",
+     "missions": [
+      {
+       "vi": "Nói hàng giao sai màu",
+       "hint": "I ordered a white rice cooker, but I received a red one.",
+       "keywords": [
+        "wrong colour",
+        "wrong color",
+        "red one",
+        "ordered a white",
+        "received"
+       ]
+      },
+      {
+       "vi": "Nói hàng còn bị hỏng",
+       "hint": "And on top of that, it's dented on the outside.",
+       "keywords": [
+        "dented",
+        "damaged",
+        "broken",
+        "crushed"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn đổi hay trả",
+       "hint": "I'd like to exchange it for a white one.",
+       "keywords": [
+        "exchange",
+        "refund",
+        "replace",
+        "return it"
+       ]
+      },
+      {
+       "vi": "Hỏi bao lâu thì xử lý xong",
+       "hint": "How long will it take to sort this out?",
+       "keywords": [
+        "how long",
+        "sort this out",
+        "when will"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-flight-delay",
+     "emoji": "🛫",
+     "title": "Trễ chuyến bay, đổi vé",
+     "scene": "Chuyến bay về Hà Nội bị hoãn, bạn sẽ lỡ chuyến nối tiếp. Ra quầy hãng bay.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quầy hãng hàng không ở sân bay Changi. Chuyến bị hoãn 3 tiếng vì thời tiết; có thể đổi sang chuyến sáng mai, hãng lo khách sạn một đêm.",
+     "missions": [
+      {
+       "vi": "Hỏi chuyến bay bị hoãn bao lâu",
+       "hint": "Excuse me, how long is this flight delayed?",
+       "keywords": [
+        "how long",
+        "delayed",
+        "delay"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ lỡ chuyến nối tiếp",
+       "hint": "Then I'll miss my connecting flight.",
+       "keywords": [
+        "connecting flight",
+        "connection",
+        "miss my"
+       ]
+      },
+      {
+       "vi": "Hỏi có thể đổi chuyến không",
+       "hint": "Could you change my booking to tomorrow morning's flight?",
+       "keywords": [
+        "change my",
+        "rebook",
+        "another flight",
+        "tomorrow morning"
+       ]
+      },
+      {
+       "vi": "Hỏi hãng có lo chỗ ở không",
+       "hint": "Will the airline provide accommodation?",
+       "keywords": [
+        "accommodation",
+        "hotel",
+        "somewhere to stay"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-bike-crash",
+     "emoji": "🚲",
+     "title": "Va quẹt xe đạp, xin lỗi, thỏa thuận",
+     "scene": "Bạn đi xe đạp công cộng va nhẹ vào một bác đi bộ. Xin lỗi và thỏa thuận.",
+     "sceneForTutor": "Bạn đóng vai Uncle Tan khoảng 60 tuổi ở Singapore, bị va nhẹ vào chân, hơi giận nhưng biết lý lẽ. Túi rau bị rơi. Chấp nhận khi học viên xin lỗi thật lòng và đề nghị đưa đi khám.",
+     "missions": [
+      {
+       "vi": "Xin lỗi ngay",
+       "hint": "Uncle, I'm terribly sorry, it was my fault.",
+       "keywords": [
+        "sorry",
+        "my fault",
+        "apologise"
+       ]
+      },
+      {
+       "vi": "Hỏi bác có bị thương không",
+       "hint": "Are you hurt? Does it hurt anywhere?",
+       "keywords": [
+        "are you hurt",
+        "are you okay",
+        "are you alright",
+        "injured",
+        "does it hurt"
+       ]
+      },
+      {
+       "vi": "Đề nghị đưa đi khám",
+       "hint": "Shall I take you to see a doctor?",
+       "keywords": [
+        "doctor",
+        "clinic",
+        "hospital"
+       ]
+      },
+      {
+       "vi": "Đề nghị bồi thường túi rau",
+       "hint": "Let me pay for your vegetables.",
+       "keywords": [
+        "pay for",
+        "vegetables",
+        "buy you new",
+        "compensate"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-overcharged",
+     "emoji": "🧾",
+     "title": "Bị tính sai tiền",
+     "scene": "Ăn xong ở nhà hàng, bạn thấy hóa đơn có món bạn không gọi.",
+     "sceneForTutor": "Bạn đóng vai phục vụ nhà hàng hải sản ở Singapore. Hóa đơn bị tính thêm một phần chilli crab (60 dollars) của bàn khác. Lúc đầu nói không sai, kiểm tra lại thì xin lỗi.",
+     "missions": [
+      {
+       "vi": "Nói hóa đơn có vấn đề",
+       "hint": "Excuse me, there seems to be a problem with the bill.",
+       "keywords": [
+        "problem with the bill",
+        "the bill",
+        "mistake",
+        "wrong"
+       ]
+      },
+      {
+       "vi": "Chỉ ra món bạn không gọi",
+       "hint": "We didn't order the chilli crab.",
+       "keywords": [
+        "didn't order",
+        "didnt order",
+        "did not order",
+        "not ours"
+       ]
+      },
+      {
+       "vi": "Đề nghị kiểm tra lại",
+       "hint": "Could you check it again, please?",
+       "keywords": [
+        "check",
+        "look again",
+        "have a look"
+       ]
+      },
+      {
+       "vi": "Chấp nhận lời xin lỗi nhẹ nhàng",
+       "hint": "That's alright, as long as it's corrected.",
+       "keywords": [
+        "alright",
+        "that's okay",
+        "it's fine",
+        "no problem",
+        "don't worry"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-review-bad-day",
+     "emoji": "🌧️",
+     "title": "Ôn: Ngày xui xẻo",
+     "scene": "Một ngày toàn chuyện xui: mất ví, bị tính sai tiền rồi chuyến bay bị hoãn.",
+     "sceneForTutor": "Emily nghe học viên gọi kể khổ, rồi lần lượt đóng vai cảnh sát và nhân viên hãng bay. Bất ngờ nhỏ: cuối cùng cảnh sát gọi lại báo đã tìm thấy ví.",
+     "missions": [
+      {
+       "vi": "Kể với Emily hôm nay xui thế nào",
+       "hint": "Today has been such a bad day; nothing has gone right.",
+       "keywords": [
+        "bad day",
+        "unlucky",
+        "gone right",
+        "terrible day",
+        "went wrong"
+       ]
+      },
+      {
+       "vi": "Báo mất ví với cảnh sát",
+       "hint": "I lost my wallet on the bus.",
+       "keywords": [
+        "wallet",
+        "purse"
+       ]
+      },
+      {
+       "vi": "Đổi chuyến bay bị hoãn",
+       "hint": "Could you move me to tomorrow's flight?",
+       "keywords": [
+        "tomorrow",
+        "change my",
+        "rebook",
+        "another flight"
+       ]
+      },
+      {
+       "vi": "Phản ứng khi tìm lại được ví",
+       "hint": "That's wonderful! Thank you so much!",
+       "keywords": [
+        "wonderful",
+        "thank",
+        "great news",
+        "amazing"
+       ]
+      },
+      {
+       "vi": "Rút ra bài học",
+       "hint": "From now on, I'll definitely be more careful.",
+       "keywords": [
+        "more careful",
+        "from now on",
+        "be careful"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Kể và tả",
+   "lessons": [
+    {
+     "id": "en-b1plus-describe-person",
+     "emoji": "🧑",
+     "title": "Tả người: ngoại hình, tính cách",
+     "scene": "Emily hỏi về người bạn thân nhất của bạn ở Việt Nam.",
+     "sceneForTutor": "Emily tò mò về bạn thân của học viên: ngoại hình, tính cách, quen nhau thế nào. Dẫn dắt học viên dùng \"both … and\", \"looks\", \"although …\".",
+     "missions": [
+      {
+       "vi": "Tả ngoại hình",
+       "hint": "He's quite tall and he wears glasses.",
+       "keywords": [
+        "quite tall",
+        "very tall",
+        "short hair",
+        "glasses",
+        "hair",
+        "looks like"
+       ]
+      },
+      {
+       "vi": "Tả tính cách",
+       "hint": "He's both friendly and funny.",
+       "keywords": [
+        "friendly",
+        "funny",
+        "kind",
+        "outgoing",
+        "both"
+       ]
+      },
+      {
+       "vi": "Dùng \"although\" để nói một điểm chưa tốt",
+       "hint": "Although he's a bit careless, he's really good to his friends.",
+       "keywords": [
+        "although",
+        "even though"
+       ]
+      },
+      {
+       "vi": "Kể hai người quen nhau thế nào",
+       "hint": "We were classmates at university and we've known each other for ten years.",
+       "keywords": [
+        "known each other",
+        "classmates",
+        "we met",
+        "met at"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-describe-city",
+     "emoji": "🏙️",
+     "title": "Tả nơi ở, thành phố",
+     "scene": "Emily muốn biết bạn thấy Singapore thế nào so với thành phố của bạn.",
+     "sceneForTutor": "Emily hỏi học viên nhận xét Singapore: cảnh quan, khí hậu, giao thông, giá cả, so với thành phố ở Việt Nam.",
+     "missions": [
+      {
+       "vi": "Tả cảnh quan Singapore",
+       "hint": "Singapore is so green and clean; there are parks everywhere.",
+       "keywords": [
+        "green",
+        "clean",
+        "parks",
+        "beautiful",
+        "modern"
+       ]
+      },
+      {
+       "vi": "Nói về khí hậu",
+       "hint": "It's much hotter and more humid here than in my hometown.",
+       "keywords": [
+        "hotter",
+        "humid",
+        "weather",
+        "climate",
+        "rains"
+       ]
+      },
+      {
+       "vi": "Nói một điểm bất tiện",
+       "hint": "The only inconvenient thing is that everything is quite expensive.",
+       "keywords": [
+        "inconvenient",
+        "expensive",
+        "the only",
+        "downside"
+       ]
+      },
+      {
+       "vi": "Nói bạn có muốn ở lâu không",
+       "hint": "If I get the chance, I'd like to stay here for a few more years.",
+       "keywords": [
+        "stay here",
+        "get the chance",
+        "live here",
+        "few more years"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-movie",
+     "emoji": "🎬",
+     "title": "Kể một bộ phim vừa xem",
+     "scene": "Bạn vừa xem một bộ phim hay. Kể cho Emily nghe.",
+     "sceneForTutor": "Emily hỏi học viên xem phim gì, nội dung, nhân vật, cảm nhận. Gợi ý dùng \"it's about\", \"later\", \"in the end\", \"it made me…\".",
+     "missions": [
+      {
+       "vi": "Nói tên và thể loại phim",
+       "hint": "Yesterday I watched a romantic film called …",
+       "keywords": [
+        "watched",
+        "film",
+        "movie",
+        "called"
+       ]
+      },
+      {
+       "vi": "Kể nội dung chính",
+       "hint": "It's about a girl who moves to a big city to follow her dream.",
+       "keywords": [
+        "it's about",
+        "about a",
+        "the story",
+        "tells the story"
+       ]
+      },
+      {
+       "vi": "Kể diễn biến bằng \"later / in the end\"",
+       "hint": "Later she faced lots of difficulties, but in the end she finally succeeded.",
+       "keywords": [
+        "later",
+        "in the end",
+        "finally",
+        "after that"
+       ]
+      },
+      {
+       "vi": "Nói cảm nhận",
+       "hint": "The film really touched me.",
+       "keywords": [
+        "touched me",
+        "moved me",
+        "made me",
+        "moving",
+        "touching"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-memorable",
+     "emoji": "🌟",
+     "title": "Kể một lần đáng nhớ",
+     "scene": "Emily hỏi: lần nào trong đời làm bạn nhớ nhất?",
+     "sceneForTutor": "Emily muốn nghe một chuyện đáng nhớ của học viên. Dẫn dắt kể theo trình tự thời gian và cảm xúc, dùng \"I remember\", \"at that time\", \"since then\".",
+     "missions": [
+      {
+       "vi": "Mở đầu câu chuyện",
+       "hint": "I remember it was one summer, five years ago.",
+       "keywords": [
+        "i remember",
+        "years ago",
+        "once",
+        "one summer"
+       ]
+      },
+      {
+       "vi": "Kể chuyện gì đã xảy ra",
+       "hint": "At that time I travelled abroad on my own for the first time.",
+       "keywords": [
+        "first time",
+        "at that time",
+        "travelled",
+        "traveled",
+        "on my own"
+       ]
+      },
+      {
+       "vi": "Kể cảm xúc lúc đó",
+       "hint": "I felt both nervous and excited.",
+       "keywords": [
+        "nervous",
+        "excited",
+        "i felt",
+        "scared",
+        "happy"
+       ]
+      },
+      {
+       "vi": "Kể điều thay đổi sau đó",
+       "hint": "Since then, I've become more independent.",
+       "keywords": [
+        "since then",
+        "after that",
+        "become more",
+        "changed"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-future-plan",
+     "emoji": "🗺️",
+     "title": "Kể kế hoạch tương lai",
+     "scene": "Emily hỏi học xong bạn định làm gì.",
+     "sceneForTutor": "Emily hỏi kế hoạch sau khi học xong: ở lại Singapore hay về nước, làm nghề gì, vì sao. Hỏi thêm về khó khăn có thể gặp.",
+     "missions": [
+      {
+       "vi": "Nói kế hoạch sau khi học xong",
+       "hint": "After I finish my course, I'm planning to go back to Vietnam and run an import-export business.",
+       "keywords": [
+        "i'm planning",
+        "planning to",
+        "going to",
+        "i plan",
+        "import"
+       ]
+      },
+      {
+       "vi": "Giải thích vì sao",
+       "hint": "Because trade between Vietnam and other Asian countries is growing fast.",
+       "keywords": [
+        "because",
+        "trade",
+        "growing"
+       ]
+      },
+      {
+       "vi": "Nói khó khăn có thể gặp",
+       "hint": "But I might face quite a few difficulties at the beginning.",
+       "keywords": [
+        "difficult",
+        "problems",
+        "challenges",
+        "at the beginning"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ chuẩn bị thế nào",
+       "hint": "So now I need to study English really hard.",
+       "keywords": [
+        "study",
+        "prepare",
+        "practise",
+        "practice",
+        "improve"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-review-new-friend",
+     "emoji": "🗣️",
+     "title": "Ôn: Kể chuyện cho bạn mới quen",
+     "scene": "Gặp một bạn mới ở câu lạc bộ tiếng Anh. Giới thiệu mình, kể chuyện và hỏi lại.",
+     "sceneForTutor": "Bạn đóng vai Daniel, sinh viên Singapore mới gặp ở câu lạc bộ giao tiếp tiếng Anh, hỏi học viên tới từ đâu, thấy Singapore thế nào, sở thích, kế hoạch. Bất ngờ nhỏ: Daniel cũng sắp đi Việt Nam, xin học viên gợi ý.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân và người thân",
+       "hint": "I'm Vietnamese; my wife and daughter are still in Vietnam.",
+       "keywords": [
+        "vietnamese",
+        "from vietnam",
+        "my wife",
+        "my daughter",
+        "my family"
+       ]
+      },
+      {
+       "vi": "Nhận xét về Singapore",
+       "hint": "I think Singapore is even more beautiful than I imagined.",
+       "keywords": [
+        "singapore is",
+        "than i imagined",
+        "than i expected",
+        "i think singapore"
+       ]
+      },
+      {
+       "vi": "Kể một bộ phim hoặc chuyện gần đây",
+       "hint": "Recently I watched a really interesting film.",
+       "keywords": [
+        "recently",
+        "watched",
+        "film",
+        "movie"
+       ]
+      },
+      {
+       "vi": "Nói kế hoạch tương lai",
+       "hint": "I'm planning to do business between Vietnam and Singapore in the future.",
+       "keywords": [
+        "planning",
+        "in the future",
+        "business",
+        "going to"
+       ]
+      },
+      {
+       "vi": "Gợi ý cho bạn đi Việt Nam",
+       "hint": "You should definitely visit Ha Long Bay.",
+       "keywords": [
+        "you should",
+        "ha long",
+        "halong",
+        "must visit",
+        "must go"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Ý kiến",
+   "lessons": [
+    {
+     "id": "en-b1plus-agree",
+     "emoji": "🤔",
+     "title": "Đồng ý, không đồng ý lịch sự",
+     "scene": "Emily nói: \"Học ngoại ngữ thì chỉ cần học từ vựng là đủ.\" Bạn phản hồi.",
+     "sceneForTutor": "Emily đưa ra vài ý kiến hơi một chiều về học ngoại ngữ. Dẫn dắt học viên đồng ý một phần, không đồng ý lịch sự, nêu lý do và ví dụ.",
+     "missions": [
+      {
+       "vi": "Đồng ý một phần",
+       "hint": "You have a point; vocabulary is really important.",
+       "keywords": [
+        "you have a point",
+        "youre right",
+        "i agree",
+        "good point"
+       ]
+      },
+      {
+       "vi": "Phản đối lịch sự",
+       "hint": "But I don't really agree that vocabulary alone is enough.",
+       "keywords": [
+        "don't really agree",
+        "dont agree",
+        "don't agree",
+        "disagree",
+        "not sure"
+       ]
+      },
+      {
+       "vi": "Nêu lý do",
+       "hint": "Because if you don't practise speaking, you'll still be afraid to open your mouth.",
+       "keywords": [
+        "because",
+        "speaking",
+        "practise",
+        "practice"
+       ]
+      },
+      {
+       "vi": "Đưa ví dụ của bạn",
+       "hint": "For example, I used to learn lots of words, but I couldn't understand native speakers.",
+       "keywords": [
+        "for example",
+        "for instance",
+        "such as"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-big-city",
+     "emoji": "🌆",
+     "title": "Ưu và nhược điểm của sống ở thành phố lớn",
+     "scene": "Bàn với Emily: nên sống ở thành phố lớn hay thành phố nhỏ?",
+     "sceneForTutor": "Emily muốn sau này sang London làm việc. Hỏi học viên nghĩ gì; nêu cả mặt tốt và mặt xấu của thành phố lớn.",
+     "missions": [
+      {
+       "vi": "Nêu ưu điểm",
+       "hint": "The advantage of a big city is that there are more opportunities and life is convenient.",
+       "keywords": [
+        "advantage",
+        "opportunities",
+        "convenient",
+        "the good thing"
+       ]
+      },
+      {
+       "vi": "Nêu nhược điểm",
+       "hint": "But housing is too expensive, and there's a lot of pressure.",
+       "keywords": [
+        "expensive",
+        "pressure",
+        "stress",
+        "disadvantage",
+        "downside"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích nơi nào hơn",
+       "hint": "Personally, I prefer living in a smaller city.",
+       "keywords": [
+        "i prefer",
+        "personally",
+        "i would rather",
+        "i'd rather"
+       ]
+      },
+      {
+       "vi": "Kết luận",
+       "hint": "Overall, each has its own advantages.",
+       "keywords": [
+        "overall",
+        "in conclusion",
+        "all in all",
+        "each has"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-online",
+     "emoji": "💻",
+     "title": "Nên học online hay đi học",
+     "scene": "Emily hỏi bạn thích học online hay học trên lớp hơn.",
+     "sceneForTutor": "Emily thích học trên lớp vì có bạn bè. Dẫn dắt học viên so sánh hai cách, dùng \"on the one hand … on the other hand\", \"rather than\" (nếu được).",
+     "missions": [
+      {
+       "vi": "Nêu điểm tốt của học online",
+       "hint": "The good thing about studying online is that the timing is flexible.",
+       "keywords": [
+        "flexible",
+        "online",
+        "convenient",
+        "at home"
+       ]
+      },
+      {
+       "vi": "Nêu điểm tốt của học trên lớp",
+       "hint": "In a classroom you can talk to the teacher and your classmates.",
+       "keywords": [
+        "classroom",
+        "in class",
+        "teacher",
+        "classmates"
+       ]
+      },
+      {
+       "vi": "So sánh hai mặt",
+       "hint": "On the one hand, online classes are convenient; on the other hand, it's easy to get distracted.",
+       "keywords": [
+        "on the one hand",
+        "on the other hand",
+        "distracted"
+       ]
+      },
+      {
+       "vi": "Nói lựa chọn của bạn",
+       "hint": "I think combining the two is the best.",
+       "keywords": [
+        "combining",
+        "combine",
+        "both",
+        "mix of",
+        "the best"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-social-media",
+     "emoji": "📲",
+     "title": "Mạng xã hội tốt hay xấu",
+     "scene": "Bàn với Emily về TikTok, Instagram: mạng xã hội tốt hay xấu?",
+     "sceneForTutor": "Emily hay lướt TikTok tới khuya và hơi lo. Hỏi học viên thấy mạng xã hội tốt hay xấu, có lời khuyên gì.",
+     "missions": [
+      {
+       "vi": "Nói mặt tốt của mạng xã hội",
+       "hint": "Social media helps us keep in touch with our families.",
+       "keywords": [
+        "keep in touch",
+        "stay in touch",
+        "connect",
+        "social media helps"
+       ]
+      },
+      {
+       "vi": "Nói mặt xấu",
+       "hint": "But spending too much time on it can affect your studies and your sleep.",
+       "keywords": [
+        "too much time",
+        "affect",
+        "sleep",
+        "waste time"
+       ]
+      },
+      {
+       "vi": "Kể thói quen của bạn",
+       "hint": "I spend an hour a day on it at most.",
+       "keywords": [
+        "at most",
+        "an hour",
+        "hour a day",
+        "every day"
+       ]
+      },
+      {
+       "vi": "Khuyên Emily",
+       "hint": "I suggest you put your phone further away before going to bed.",
+       "keywords": [
+        "i suggest",
+        "you should",
+        "put your phone",
+        "my advice"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-comfort",
+     "emoji": "🫂",
+     "title": "Khuyên bạn đang buồn",
+     "scene": "Emily thi trượt môn và đang buồn. Bạn an ủi và khuyên.",
+     "sceneForTutor": "Emily thi trượt môn Statistics, buồn và tự trách. Phản ứng tự nhiên, dần vui lên khi được an ủi.",
+     "missions": [
+      {
+       "vi": "Hỏi thăm chuyện gì xảy ra",
+       "hint": "What's wrong? You don't look very happy.",
+       "keywords": [
+        "what's wrong",
+        "whats wrong",
+        "what happened",
+        "don't look",
+        "are you okay"
+       ]
+      },
+      {
+       "vi": "An ủi",
+       "hint": "Don't be sad; one exam doesn't prove anything.",
+       "keywords": [
+        "don't be sad",
+        "dont be sad",
+        "don't worry",
+        "one exam",
+        "it's okay"
+       ]
+      },
+      {
+       "vi": "Khuyên cách cải thiện",
+       "hint": "You could ask your lecturer where you went wrong.",
+       "keywords": [
+        "you could",
+        "you should",
+        "ask your",
+        "lecturer",
+        "teacher"
+       ]
+      },
+      {
+       "vi": "Đề nghị giúp hoặc rủ đi chơi",
+       "hint": "Let's go hiking this weekend to relax.",
+       "keywords": [
+        "let's go",
+        "lets go",
+        "relax",
+        "this weekend",
+        "help you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-review-debate",
+     "emoji": "⚖️",
+     "title": "Ôn: Tranh luận nhẹ với Emily",
+     "scene": "Emily cho rằng \"Người trẻ nên ra thành phố lớn lập nghiệp\". Bạn nêu ý kiến.",
+     "sceneForTutor": "Emily giữ quan điểm người trẻ nên lên thành phố lớn. Phản bác từng lý do của học viên một cách vui vẻ. Bất ngờ nhỏ: Emily hỏi ngược \"Thế còn bạn, sao bạn lại sang Singapore?\"",
+     "missions": [
+      {
+       "vi": "Đồng ý một phần",
+       "hint": "What you say makes some sense.",
+       "keywords": [
+        "makes some sense",
+        "makes sense",
+        "you have a point",
+        "partly agree",
+        "some truth"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến khác",
+       "hint": "However, I think you can also build a good career in a small city.",
+       "keywords": [
+        "however",
+        "but i think",
+        "small city",
+        "small town"
+       ]
+      },
+      {
+       "vi": "Đưa lý do và ví dụ",
+       "hint": "For example, these days you can do business online from anywhere.",
+       "keywords": [
+        "for example",
+        "for instance",
+        "online",
+        "anywhere"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi ngược",
+       "hint": "I came to Singapore because I wanted to improve my English and do trade later on.",
+       "keywords": [
+        "i came",
+        "came to singapore",
+        "because i wanted"
+       ]
+      },
+      {
+       "vi": "Kết luận",
+       "hint": "In short, the most important thing is what suits you.",
+       "keywords": [
+        "in short",
+        "most important",
+        "suits you",
+        "overall",
+        "in conclusion"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Sức khỏe, môi trường",
+   "lessons": [
+    {
+     "id": "en-b1plus-doctor",
+     "emoji": "🩺",
+     "title": "Đi khám, mô tả bệnh chi tiết",
+     "scene": "Bạn bị ho và sốt mấy ngày. Đi khám ở phòng khám.",
+     "sceneForTutor": "Bạn đóng vai bác sĩ đa khoa ở một clinic tại Singapore. Hỏi triệu chứng, từ bao giờ, có dị ứng thuốc không; chẩn đoán cảm cúm hơi nặng, kê thuốc uống ngày 3 lần.",
+     "missions": [
+      {
+       "vi": "Kể triệu chứng chính",
+       "hint": "I've got a cough and a fever, and my throat really hurts.",
+       "keywords": [
+        "cough",
+        "fever",
+        "sore throat",
+        "throat",
+        "headache"
+       ]
+      },
+      {
+       "vi": "Nói bị từ bao giờ",
+       "hint": "It's been three days, and it got worse last night.",
+       "keywords": [
+        "three days",
+        "two days",
+        "since",
+        "got worse",
+        "days now"
+       ]
+      },
+      {
+       "vi": "Nói về dị ứng thuốc",
+       "hint": "I'm allergic to penicillin.",
+       "keywords": [
+        "allergic",
+        "allergy"
+       ]
+      },
+      {
+       "vi": "Hỏi cách uống thuốc",
+       "hint": "How should I take this medicine?",
+       "keywords": [
+        "how should i take",
+        "how often",
+        "medicine",
+        "how do i take"
+       ]
+      },
+      {
+       "vi": "Hỏi cần kiêng gì",
+       "hint": "Is there anything I should avoid?",
+       "keywords": [
+        "avoid",
+        "anything i should",
+        "careful",
+        "should not"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-fitness",
+     "emoji": "🏋️",
+     "title": "Tập thể dục, ăn kiêng",
+     "scene": "Bạn tăng 5 cân từ khi sang Singapore. Hỏi Emily cách giảm cân.",
+     "sceneForTutor": "Emily đang tập gym và ăn uống lành mạnh. Chia sẻ kinh nghiệm, rủ học viên cùng chạy bộ buổi sáng ở East Coast Park.",
+     "missions": [
+      {
+       "vi": "Nói bạn tăng cân",
+       "hint": "Since I came to Singapore, I've put on five kilos.",
+       "keywords": [
+        "put on",
+        "gained",
+        "kilos",
+        "weight"
+       ]
+      },
+      {
+       "vi": "Nói nguyên nhân",
+       "hint": "Because the food here is so delicious, and I hardly ever exercise.",
+       "keywords": [
+        "because",
+        "hardly",
+        "delicious",
+        "exercise"
+       ]
+      },
+      {
+       "vi": "Hỏi kinh nghiệm của Emily",
+       "hint": "How do you keep fit?",
+       "keywords": [
+        "keep fit",
+        "stay in shape",
+        "stay fit",
+        "how do you"
+       ]
+      },
+      {
+       "vi": "Đặt kế hoạch",
+       "hint": "Starting tomorrow, I'll go running for half an hour every day.",
+       "keywords": [
+        "starting tomorrow",
+        "from tomorrow",
+        "every day",
+        "running",
+        "half an hour"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-recycling",
+     "emoji": "♻️",
+     "title": "Phân loại rác, tiết kiệm",
+     "scene": "Khu chung cư HDB nơi bạn ở bắt đầu phân loại rác kỹ hơn. Hỏi cô Wong hàng xóm cách phân loại.",
+     "sceneForTutor": "Bạn đóng vai Aunty Wong, hàng xóm nhiệt tình ở chung cư HDB, giải thích 4 loại rác: recyclables (thùng xanh dương: giấy, nhựa, kim loại, thủy tinh), food waste, e-waste, general waste. Nhắc tiết kiệm nước điện.",
+     "missions": [
+      {
+       "vi": "Hỏi cách phân loại rác",
+       "hint": "Aunty, how should I sort the rubbish?",
+       "keywords": [
+        "sort",
+        "separate",
+        "rubbish",
+        "recycle",
+        "garbage"
+       ]
+      },
+      {
+       "vi": "Hỏi một món cụ thể bỏ vào đâu",
+       "hint": "Where should I throw away leftover food?",
+       "keywords": [
+        "leftover",
+        "throw away",
+        "where should i",
+        "which bin"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở Việt Nam làm thế nào",
+       "hint": "In Vietnam, many places haven't started sorting yet.",
+       "keywords": [
+        "in vietnam",
+        "my country",
+        "back home"
+       ]
+      },
+      {
+       "vi": "Nói một cách bạn tiết kiệm",
+       "hint": "I always switch off the lights when I go out.",
+       "keywords": [
+        "switch off",
+        "turn off",
+        "save",
+        "lights"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-weather-disaster",
+     "emoji": "🌀",
+     "title": "Thời tiết thay đổi, thiên tai",
+     "scene": "Có tin mưa giông lớn và ngập cục bộ sắp tới Singapore. Bạn gọi Emily hỏi nên chuẩn bị gì.",
+     "sceneForTutor": "Emily nghe dự báo mưa giông rất lớn (thunderstorm, flash floods) trong hai ngày. Khuyên mua đồ ăn, nước, sạc pin, không ra ngoài. Hỏi ở Việt Nam có hay bị bão không.",
+     "missions": [
+      {
+       "vi": "Nói bạn nghe tin thời tiết xấu",
+       "hint": "I heard there's going to be a big storm tomorrow.",
+       "keywords": [
+        "storm",
+        "i heard",
+        "heavy rain",
+        "flood"
+       ]
+      },
+      {
+       "vi": "Hỏi nên chuẩn bị gì",
+       "hint": "What do I need to prepare?",
+       "keywords": [
+        "prepare",
+        "get ready",
+        "what should i buy",
+        "what do i need"
+       ]
+      },
+      {
+       "vi": "Kể ở quê bạn có hay bị bão không",
+       "hint": "In my hometown there are several typhoons every year.",
+       "keywords": [
+        "typhoon",
+        "hometown",
+        "every year",
+        "storms"
+       ]
+      },
+      {
+       "vi": "Nói kế hoạch tránh bão",
+       "hint": "I'll just stay at home for the next two days and not go out.",
+       "keywords": [
+        "stay at home",
+        "stay home",
+        "stay inside",
+        "not go out"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-green-travel",
+     "emoji": "🌿",
+     "title": "Du lịch xanh",
+     "scene": "Emily rủ đi đảo Pulau Ubin bằng xe đạp, ở homestay, không dùng đồ nhựa.",
+     "sceneForTutor": "Emily thích du lịch xanh (green travel): đạp xe quanh Pulau Ubin, mang bình nước, không mua đồ nhựa. Hỏi học viên nghĩ sao và cùng lên kế hoạch nhỏ.",
+     "missions": [
+      {
+       "vi": "Nói bạn ủng hộ ý tưởng",
+       "hint": "That's a great idea; I'm all for it.",
+       "keywords": [
+        "great idea",
+        "good idea",
+        "i'm all for it",
+        "i support"
+       ]
+      },
+      {
+       "vi": "Đề nghị cách đi",
+       "hint": "We could cycle around the island; it's both eco-friendly and healthy.",
+       "keywords": [
+        "cycle",
+        "bike",
+        "cycling",
+        "eco-friendly"
+       ]
+      },
+      {
+       "vi": "Nói nên mang gì để bớt rác",
+       "hint": "We'll bring our own water bottles instead of buying plastic ones.",
+       "keywords": [
+        "water bottle",
+        "own bottle",
+        "plastic",
+        "reusable"
+       ]
+      },
+      {
+       "vi": "Nói một lo lắng",
+       "hint": "But won't it be too tiring if we cycle that far?",
+       "keywords": [
+        "tiring",
+        "tired",
+        "too far",
+        "worried",
+        "too hot"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-review-green-trip",
+     "emoji": "🚴",
+     "title": "Ôn: Lên kế hoạch chuyến đi xanh",
+     "scene": "Cùng Emily lên kế hoạch hai ngày đi Pulau Ubin thật xanh và khỏe.",
+     "sceneForTutor": "Emily bàn kế hoạch: phương tiện (MRT + thuyền bumboat ra đảo, thuê xe đạp), chỗ ở, ăn uống, đồ mang theo. Bất ngờ nhỏ: dự báo ngày thứ hai có mưa to, phải đổi kế hoạch.",
+     "missions": [
+      {
+       "vi": "Đề nghị phương tiện",
+       "hint": "Let's take the MRT and the boat there, and then rent bikes on the island.",
+       "keywords": [
+        "rent bikes",
+        "rent a bike",
+        "take the boat",
+        "mrt",
+        "ferry"
+       ]
+      },
+      {
+       "vi": "Nói đồ cần mang",
+       "hint": "Remember to bring water bottles and sunscreen.",
+       "keywords": [
+        "sunscreen",
+        "remember to bring",
+        "water bottle",
+        "a hat"
+       ]
+      },
+      {
+       "vi": "Nói về ăn uống lành mạnh",
+       "hint": "Let's not eat too much fried food.",
+       "keywords": [
+        "fried food",
+        "healthy",
+        "vegetables",
+        "fruit"
+       ]
+      },
+      {
+       "vi": "Đổi kế hoạch khi trời mưa",
+       "hint": "If it rains heavily on the second day, we'll go to a museum instead.",
+       "keywords": [
+        "if it rains",
+        "museum",
+        "instead",
+        "change the plan"
+       ]
+      },
+      {
+       "vi": "Chốt kế hoạch",
+       "hint": "Right, that's settled then!",
+       "keywords": [
+        "settled",
+        "it's a deal",
+        "let's do it",
+        "sounds good"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Nhập hàng 1",
+   "lessons": [
+    {
+     "id": "en-b1plus-wholesale-price",
+     "emoji": "💡",
+     "title": "Hỏi giá sỉ đồ điện nước gia dụng",
+     "scene": "Bạn bắt đầu nhập đồ điện nước về Việt Nam bán. Gọi cho một nhà xưởng ở Malaysia hỏi giá sỉ.",
+     "sceneForTutor": "Bạn đóng vai chị Linda Chua, phòng kinh doanh xưởng sản xuất ổ cắm, công tắc, vòi nước ở Johor (Malaysia, sát Singapore). Báo giá bằng US dollars: ổ cắm giá lẻ 1.50 USD, giá sỉ từ 1000 cái là 0.95 USD.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bạn và công ty",
+       "hint": "Hello, I'm a distributor from Vietnam, and I'd like to order a batch of goods.",
+       "keywords": [
+        "distributor",
+        "from vietnam",
+        "my company",
+        "order a batch",
+        "importer"
+       ]
+      },
+      {
+       "vi": "Hỏi những sản phẩm xưởng làm",
+       "hint": "What are your main products?",
+       "keywords": [
+        "main products",
+        "what do you make",
+        "what products",
+        "produce"
+       ]
+      },
+      {
+       "vi": "Hỏi giá sỉ",
+       "hint": "What's the wholesale price for the sockets?",
+       "keywords": [
+        "wholesale price",
+        "wholesale",
+        "unit price"
+       ]
+      },
+      {
+       "vi": "Hỏi mua nhiều có rẻ hơn không",
+       "hint": "If we buy a large quantity, could you give us a better price?",
+       "keywords": [
+        "large quantity",
+        "better price",
+        "discount",
+        "cheaper",
+        "buy more"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-moq",
+     "emoji": "📦",
+     "title": "Số lượng tối thiểu, giảm giá theo số lượng",
+     "scene": "Thương lượng số lượng đặt tối thiểu (MOQ) với xưởng.",
+     "sceneForTutor": "Bạn đóng vai Linda Chua. MOQ 1000 cái mỗi mẫu; 3000 cái giảm 5%, 5000 cái giảm 8%. Có thể cho 500 cái nếu học viên chịu giá cao hơn 10 cents.",
+     "missions": [
+      {
+       "vi": "Hỏi số lượng đặt tối thiểu",
+       "hint": "What's your minimum order quantity?",
+       "keywords": [
+        "minimum order",
+        "moq",
+        "at least",
+        "minimum"
+       ]
+      },
+      {
+       "vi": "Nói lần đầu bạn chỉ muốn đặt ít",
+       "hint": "For our first order, we'd only like to try five hundred.",
+       "keywords": [
+        "first order",
+        "five hundred",
+        "only like",
+        "small order",
+        "trial order"
+       ]
+      },
+      {
+       "vi": "Hỏi mức giảm theo số lượng",
+       "hint": "If we order three thousand, what discount can you give us?",
+       "keywords": [
+        "discount",
+        "three thousand",
+        "percent off"
+       ]
+      },
+      {
+       "vi": "Đề nghị một mức giá",
+       "hint": "How about ninety cents each?",
+       "keywords": [
+        "how about",
+        "cents each",
+        "can you do",
+        "would you accept"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-sample",
+     "emoji": "🧪",
+     "title": "Xin hàng mẫu, hỏi bảo hành",
+     "scene": "Trước khi đặt lô lớn, bạn xin hàng mẫu và hỏi chính sách bảo hành.",
+     "sceneForTutor": "Bạn đóng vai Linda Chua. Hàng mẫu miễn phí, khách trả phí gửi; bảo hành 1 năm; có chứng nhận an toàn CE. Hàng lỗi trên 1% sẽ đổi.",
+     "missions": [
+      {
+       "vi": "Xin hàng mẫu",
+       "hint": "Could you send us a few samples first?",
+       "keywords": [
+        "sample",
+        "samples"
+       ]
+      },
+      {
+       "vi": "Hỏi hàng mẫu có mất phí không",
+       "hint": "Do you charge for the samples?",
+       "keywords": [
+        "charge",
+        "free",
+        "cost",
+        "pay for"
+       ]
+      },
+      {
+       "vi": "Hỏi bảo hành bao lâu",
+       "hint": "How long is the warranty?",
+       "keywords": [
+        "warranty",
+        "guarantee"
+       ]
+      },
+      {
+       "vi": "Hỏi xử lý hàng lỗi thế nào",
+       "hint": "If there are quality problems, how will you deal with them?",
+       "keywords": [
+        "quality problem",
+        "defective",
+        "deal with",
+        "faulty",
+        "quality issue"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-market-trip",
+     "emoji": "🏬",
+     "title": "Đi hội chợ thương mại ở Singapore",
+     "scene": "Bạn đi hội chợ hàng gia dụng ở Singapore Expo, hỏi một gian hàng đồ điện.",
+     "sceneForTutor": "Bạn đóng vai chủ gian hàng ở hội chợ thương mại Singapore Expo, nói nhanh, hay chào hàng. Ấm đun nước điện (electric kettle) giá sỉ 8 USD, lấy từ 100 cái. Chấp nhận gửi hàng tới cảng Hải Phòng.",
+     "missions": [
+      {
+       "vi": "Hỏi giá sỉ của món hàng",
+       "hint": "What's the wholesale price of this electric kettle?",
+       "keywords": [
+        "wholesale",
+        "how much",
+        "price"
+       ]
+      },
+      {
+       "vi": "Hỏi lấy bao nhiêu mới có giá sỉ",
+       "hint": "How many do I need to buy to get the wholesale price?",
+       "keywords": [
+        "how many",
+        "minimum",
+        "at least"
+       ]
+      },
+      {
+       "vi": "Mặc cả",
+       "hint": "If I take three hundred, could you do seven dollars each?",
+       "keywords": [
+        "could you do",
+        "how about",
+        "three hundred",
+        "cheaper",
+        "discount"
+       ]
+      },
+      {
+       "vi": "Hỏi có gửi hàng về Việt Nam không",
+       "hint": "Can you ship the goods to Hai Phong port?",
+       "keywords": [
+        "ship the",
+        "ship to",
+        "hai phong",
+        "deliver",
+        "send the goods"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-deposit",
+     "emoji": "💰",
+     "title": "Đặt cọc, hình thức thanh toán",
+     "scene": "Chốt đơn đầu tiên: thương lượng đặt cọc và cách thanh toán.",
+     "sceneForTutor": "Bạn đóng vai Linda Chua. Yêu cầu cọc 30% (deposit), còn lại trả trước khi giao hàng; nhận chuyển khoản ngân hàng (bank transfer) hoặc PayPal. Giao hàng sau 15 ngày.",
+     "missions": [
+      {
+       "vi": "Hỏi phải đặt cọc bao nhiêu",
+       "hint": "How much deposit do we need to pay first?",
+       "keywords": [
+        "deposit",
+        "pay first"
+       ]
+      },
+      {
+       "vi": "Hỏi các cách thanh toán",
+       "hint": "Which payment methods do you accept?",
+       "keywords": [
+        "payment method",
+        "how can we pay",
+        "accept",
+        "pay by"
+       ]
+      },
+      {
+       "vi": "Đề nghị trả phần còn lại khi nhận hàng",
+       "hint": "Could we pay the rest after we receive the goods?",
+       "keywords": [
+        "pay the rest",
+        "the balance",
+        "after we receive",
+        "on delivery"
+       ]
+      },
+      {
+       "vi": "Hỏi khi nào giao hàng",
+       "hint": "After we pay the deposit, how long will it take to ship?",
+       "keywords": [
+        "how long",
+        "when will you ship",
+        "delivery time",
+        "lead time"
+       ]
+      },
+      {
+       "vi": "Xin hợp đồng",
+       "hint": "Please send me the contract to confirm.",
+       "keywords": [
+        "contract",
+        "agreement"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-b1plus-review-first-order",
+     "emoji": "🚛",
+     "title": "Ôn: Chuyến đi lấy hàng đầu tiên",
+     "scene": "Chuyến lấy hàng đầu tiên: hỏi giá, thương lượng số lượng, xin mẫu, đặt cọc.",
+     "sceneForTutor": "Bạn đóng vai Linda Chua. Bất ngờ nhỏ: giá đồng tăng nên xưởng muốn tăng giá 5 cents mỗi cái; học viên phải thương lượng giữ giá cũ hoặc đổi điều kiện.",
+     "missions": [
+      {
+       "vi": "Hỏi giá sỉ",
+       "hint": "What's the wholesale price of this socket?",
+       "keywords": [
+        "wholesale",
+        "price",
+        "how much"
+       ]
+      },
+      {
+       "vi": "Thương lượng số lượng",
+       "hint": "For the first order, we'll take one thousand.",
+       "keywords": [
+        "first order",
+        "one thousand",
+        "we will take",
+        "we'll take",
+        "quantity"
+       ]
+      },
+      {
+       "vi": "Phản ứng khi xưởng tăng giá",
+       "hint": "We agreed on a price last time, so why has it gone up again?",
+       "keywords": [
+        "gone up",
+        "we agreed",
+        "why",
+        "increase",
+        "last time"
+       ]
+      },
+      {
+       "vi": "Đưa ra điều kiện đổi lại",
+       "hint": "If the price stays the same, we can pay a larger deposit.",
+       "keywords": [
+        "stays the same",
+        "larger deposit",
+        "bigger deposit",
+        "if the price"
+       ]
+      },
+      {
+       "vi": "Chốt đơn",
+       "hint": "OK, let's sign the contract then.",
+       "keywords": [
+        "sign the contract",
+        "contract",
+        "it's a deal"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-b1plus-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 4 · B1+ · IELTS 5.0",
+  "scene": "Nêu và bảo vệ ý kiến về một chủ đề đời sống, kèm vài câu kể chuyện. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 4 · B1+ · IELTS 5.0: Emily là giám khảo, chọn chủ đề \"Sinh viên có nên đi làm thêm khi còn đi học không?\" Hỏi ý kiến, phản biện nhẹ, rồi hỏi thêm vài câu kể chuyện và xử lý tình huống. Mỗi câu trả lời cần 2–3 câu có cấu trúc B1+ (although, on the one hand… on the other hand, for example, if… then, overall).",
+  "missions": [
+   {
+    "vi": "Nêu rõ ý kiến của bạn",
+    "hint": "I believe students can do a reasonable amount of part-time work.",
+    "keywords": [
+     "i believe",
+     "i think",
+     "in my opinion",
+     "in my view"
+    ]
+   },
+   {
+    "vi": "Đưa lý do và ví dụ",
+    "hint": "For example, working part-time helps you gain experience and improve your language skills.",
+    "keywords": [
+     "for example",
+     "for instance",
+     "because"
+    ]
+   },
+   {
+    "vi": "Thừa nhận mặt trái",
+    "hint": "Although part-time work has benefits, it can also affect your studies.",
+    "keywords": [
+     "although",
+     "even though",
+     "however"
+    ]
+   },
+   {
+    "vi": "Phản hồi khi giám khảo phản biện",
+    "hint": "You have a point, but as long as you manage your time well, it's not a problem.",
+    "keywords": [
+     "you have a point",
+     "as long as",
+     "good point",
+     "i see what you mean"
+    ]
+   },
+   {
+    "vi": "Kể một lần bạn xử lý sự cố",
+    "hint": "Once I lost my wallet, so I went straight to the police station to report it.",
+    "keywords": [
+     "once",
+     "one time",
+     "lost my"
+    ]
+   },
+   {
+    "vi": "Kết luận",
+    "hint": "Overall, the advantages of part-time work outweigh the disadvantages.",
+    "keywords": [
+     "overall",
+     "in conclusion",
+     "all in all",
+     "to sum up"
+    ]
+   }
+  ]
+ }
+}
