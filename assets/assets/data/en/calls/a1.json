@@ -1,0 +1,1173 @@
+{
+ "level": "Cấp 1 · A1",
+ "title": "Lần đầu tới Singapore",
+ "chapters": [
+  {
+   "title": "1. Xin chào",
+   "lessons": [
+    {
+     "id": "en-a1-hello",
+     "emoji": "👋",
+     "title": "Làm quen với Emily",
+     "scene": "Bạn vừa tới Singapore, gặp Emily ở ký túc xá. Chào hỏi và giới thiệu bản thân.",
+     "sceneForTutor": "Hai người lần đầu gặp nhau ở ký túc xá trường đại học NUS tại Singapore.",
+     "missions": [
+      {
+       "vi": "Chào Emily",
+       "hint": "Hello!",
+       "keywords": [
+        "hello",
+        "hi emily",
+        "hey emily",
+        "good morning",
+        "good afternoon"
+       ]
+      },
+      {
+       "vi": "Nói tên của bạn",
+       "hint": "My name is …",
+       "keywords": [
+        "my name",
+        "i am",
+        "i'm",
+        "call me"
+       ]
+      },
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "I'm from Vietnam.",
+       "keywords": [
+        "vietnam"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "Goodbye!",
+       "keywords": [
+        "bye",
+        "see you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-country",
+     "emoji": "🌏",
+     "title": "Bạn là người nước nào",
+     "scene": "Emily hỏi bạn từ đâu tới. Nói quốc tịch, thành phố bạn sống và hỏi lại cô ấy.",
+     "sceneForTutor": "Emily tò mò hỏi học viên là người nước nào, sống ở đâu, có biết nói tiếng Anh không. Emily là người Singapore.",
+     "missions": [
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "I'm Vietnamese.",
+       "keywords": [
+        "vietnam"
+       ]
+      },
+      {
+       "vi": "Hỏi Emily là người ở đâu",
+       "hint": "Where are you from?",
+       "keywords": [
+        "where are you from",
+        "where do you live",
+        "where you from"
+       ]
+      },
+      {
+       "vi": "Nói bạn sống ở Thành phố Hồ Chí Minh",
+       "hint": "I live in Ho Chi Minh City.",
+       "keywords": [
+        "i live",
+        "ho chi minh",
+        "hanoi",
+        "saigon"
+       ]
+      },
+      {
+       "vi": "Nói bạn biết nói một chút tiếng Anh",
+       "hint": "I speak a little English.",
+       "keywords": [
+        "a little",
+        "speak english",
+        "little english"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-family",
+     "emoji": "👨‍👩‍👧",
+     "title": "Gia đình tôi",
+     "scene": "Emily xem ảnh gia đình bạn trên điện thoại. Giới thiệu nhà bạn có những ai.",
+     "sceneForTutor": "Emily đang xem ảnh gia đình của học viên trên điện thoại và hỏi về các thành viên.",
+     "missions": [
+      {
+       "vi": "Nói nhà bạn có mấy người",
+       "hint": "There are three people in my family.",
+       "keywords": [
+        "people in my family",
+        "in my family",
+        "three people"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bố mẹ",
+       "hint": "This is my father and my mother.",
+       "keywords": [
+        "father",
+        "mother",
+        "dad",
+        "mom",
+        "mum",
+        "parents"
+       ]
+      },
+      {
+       "vi": "Nói bạn có một cô con gái",
+       "hint": "I have a daughter.",
+       "keywords": [
+        "daughter",
+        "son",
+        "brother",
+        "sister"
+       ]
+      },
+      {
+       "vi": "Hỏi nhà Emily có mấy người",
+       "hint": "How many people are in your family?",
+       "keywords": [
+        "how many people",
+        "your family"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-numbers",
+     "emoji": "🔢",
+     "title": "Đếm số và số điện thoại",
+     "scene": "Emily muốn lưu số điện thoại của bạn. Đếm số, đọc số điện thoại và nói tuổi.",
+     "sceneForTutor": "Emily muốn trao đổi số điện thoại với học viên, trước tiên đố học viên đếm từ 1 đến 5, sau đó hỏi tuổi.",
+     "missions": [
+      {
+       "vi": "Đếm từ 1 đến 5",
+       "hint": "One, two, three, four, five.",
+       "keywords": [
+        "onetwothree",
+        "threefourfive",
+        "123",
+        "345"
+       ]
+      },
+      {
+       "vi": "Đọc số điện thoại của bạn",
+       "hint": "My phone number is …",
+       "keywords": [
+        "my number",
+        "phone number",
+        "my phone"
+       ]
+      },
+      {
+       "vi": "Hỏi số điện thoại của Emily",
+       "hint": "What's your phone number?",
+       "keywords": [
+        "your number",
+        "your phone"
+       ]
+      },
+      {
+       "vi": "Nói tuổi của bạn",
+       "hint": "I'm forty-two years old.",
+       "keywords": [
+        "years old",
+        "year old"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-polite",
+     "emoji": "🙏",
+     "title": "Cảm ơn, xin lỗi, không sao",
+     "scene": "Emily giúp bạn xách đồ, rồi cô ấy lỡ làm đổ nước lên bàn. Cảm ơn, xin lỗi và đáp lại cho lịch sự.",
+     "sceneForTutor": "Emily giúp học viên xách đồ lên phòng. Sau đó chính học viên lỡ đụng vào cốc nước, rồi Emily cũng lỡ làm rơi sách của học viên. Tạo tình huống để học viên cảm ơn, đáp lại lời cảm ơn, xin lỗi và nói không sao.",
+     "missions": [
+      {
+       "vi": "Cảm ơn Emily",
+       "hint": "Thank you!",
+       "keywords": [
+        "thank",
+        "thanks"
+       ]
+      },
+      {
+       "vi": "Đáp lại khi được cảm ơn",
+       "hint": "You're welcome.",
+       "keywords": [
+        "welcome",
+        "no problem",
+        "my pleasure"
+       ]
+      },
+      {
+       "vi": "Xin lỗi",
+       "hint": "I'm sorry!",
+       "keywords": [
+        "sorry",
+        "excuse me"
+       ]
+      },
+      {
+       "vi": "Nói không sao",
+       "hint": "That's OK.",
+       "keywords": [
+        "that's ok",
+        "thatsok",
+        "it's ok",
+        "its ok",
+        "no problem",
+        "don't worry",
+        "okay"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-review-roommate",
+     "emoji": "🏠",
+     "title": "Ôn: Gặp bạn cùng phòng mới",
+     "scene": "Bạn cùng phòng mới tên Lily dọn tới. Làm quen, kể về gia đình và trao số điện thoại.",
+     "sceneForTutor": "Bạn đóng vai Lily, bạn cùng phòng mới vừa dọn tới (không phải Emily). Bất ngờ nhỏ: giữa chừng Lily ngồi nhầm lên giường của học viên rồi xin lỗi.",
+     "missions": [
+      {
+       "vi": "Chào và nói tên",
+       "hint": "Hi, my name is …",
+       "keywords": [
+        "hello",
+        "my name",
+        "hi lily"
+       ]
+      },
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "I'm from Vietnam.",
+       "keywords": [
+        "vietnam"
+       ]
+      },
+      {
+       "vi": "Nói nhà bạn có mấy người",
+       "hint": "There are three people in my family.",
+       "keywords": [
+        "my family",
+        "father",
+        "mother"
+       ]
+      },
+      {
+       "vi": "Cho số điện thoại",
+       "hint": "My phone number is …",
+       "keywords": [
+        "my number",
+        "phone number"
+       ]
+      },
+      {
+       "vi": "Đáp lại khi Lily xin lỗi",
+       "hint": "That's OK!",
+       "keywords": [
+        "that's ok",
+        "it's ok",
+        "no problem",
+        "don't worry",
+        "okay"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Ăn uống",
+   "lessons": [
+    {
+     "id": "en-a1-chicken-rice",
+     "emoji": "🍗",
+     "title": "Gọi cơm gà ở hawker centre",
+     "scene": "Emily dẫn bạn đi ăn cơm gà Hải Nam ở hawker centre. Gọi món, hỏi giá và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai cô chủ quầy cơm gà Hải Nam (chicken rice) ở hawker centre, một phần giá 5 dollars, trà đá 2 dollars.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn ăn cơm gà",
+       "hint": "I'd like chicken rice.",
+       "keywords": [
+        "chicken rice",
+        "i want",
+        "i'd like",
+        "i would like"
+       ]
+      },
+      {
+       "vi": "Gọi 1 phần",
+       "hint": "One plate, please.",
+       "keywords": [
+        "one plate",
+        "one please",
+        "a plate",
+        "one portion"
+       ]
+      },
+      {
+       "vi": "Hỏi bao nhiêu tiền",
+       "hint": "How much is it?",
+       "keywords": [
+        "how much"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thank you!",
+       "keywords": [
+        "thank",
+        "thanks"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-drinks",
+     "emoji": "🧋",
+     "title": "Uống gì: trà, nước, cà phê",
+     "scene": "Emily dẫn bạn vào quán nước. Gọi đồ uống cho hai người.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quán nước, có tea, coffee, water, milk. Hỏi học viên uống gì, mấy cốc, uống nóng hay đá.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn uống trà",
+       "hint": "I'd like some tea.",
+       "keywords": [
+        "tea"
+       ]
+      },
+      {
+       "vi": "Hỏi có cà phê không",
+       "hint": "Do you have coffee?",
+       "keywords": [
+        "coffee"
+       ]
+      },
+      {
+       "vi": "Gọi hai cốc",
+       "hint": "Two cups, please.",
+       "keywords": [
+        "two cups",
+        "cups",
+        "two teas",
+        "two coffees"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích uống nóng",
+       "hint": "I like it hot.",
+       "keywords": [
+        "hot"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-price",
+     "emoji": "💰",
+     "title": "Bao nhiêu tiền",
+     "scene": "Bạn vào cửa hàng tiện lợi mua nước và bánh mì. Hỏi giá và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai cô bán hàng ở cửa hàng tiện lợi: water 1 dollar một chai, bread 3 dollars một cái.",
+     "missions": [
+      {
+       "vi": "Hỏi giá chai nước",
+       "hint": "How much is this?",
+       "keywords": [
+        "how much"
+       ]
+      },
+      {
+       "vi": "Mua hai chai nước",
+       "hint": "Two bottles of water, please.",
+       "keywords": [
+        "two bottles",
+        "bottles",
+        "two water"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng cộng bao nhiêu",
+       "hint": "How much is it altogether?",
+       "keywords": [
+        "altogether",
+        "in total",
+        "total"
+       ]
+      },
+      {
+       "vi": "Đưa tiền",
+       "hint": "Here is ten dollars.",
+       "keywords": [
+        "here is",
+        "here's",
+        "ten dollars"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-tasty",
+     "emoji": "😋",
+     "title": "Ngon không, thích không",
+     "scene": "Emily nấu cơm mời bạn. Khen món ăn và nói bạn thích ăn gì.",
+     "sceneForTutor": "Emily tự nấu cơm, có fish, eggs, rice, và hỏi học viên thấy ngon không, thích món nào, ăn thêm không.",
+     "missions": [
+      {
+       "vi": "Khen món ăn ngon",
+       "hint": "It's delicious!",
+       "keywords": [
+        "delicious",
+        "tasty",
+        "yummy",
+        "so good",
+        "very good"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích món này",
+       "hint": "I like this.",
+       "keywords": [
+        "i like",
+        "i love"
+       ]
+      },
+      {
+       "vi": "Nói món bạn không thích",
+       "hint": "I don't like meat.",
+       "keywords": [
+        "don't like",
+        "dont like",
+        "do not like",
+        "don't eat"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn ăn thêm",
+       "hint": "I want some more.",
+       "keywords": [
+        "more"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-bill",
+     "emoji": "🧾",
+     "title": "Gọi thêm và tính tiền",
+     "scene": "Ăn ở quán cơm với Emily. Gọi phục vụ, gọi thêm cơm rồi tính tiền.",
+     "sceneForTutor": "Bạn đóng vai phục vụ quán cơm. Học viên gọi bạn, gọi thêm một bát cơm, rồi tính tiền; tổng 25 dollars, trả bằng điện thoại (PayNow) hoặc tiền mặt.",
+     "missions": [
+      {
+       "vi": "Gọi phục vụ",
+       "hint": "Excuse me!",
+       "keywords": [
+        "excuse me",
+        "waiter",
+        "hello"
+       ]
+      },
+      {
+       "vi": "Gọi thêm một bát cơm",
+       "hint": "One more bowl of rice, please.",
+       "keywords": [
+        "more rice",
+        "one more",
+        "another"
+       ]
+      },
+      {
+       "vi": "Xin tính tiền",
+       "hint": "The bill, please.",
+       "keywords": [
+        "bill",
+        "check",
+        "how much"
+       ]
+      },
+      {
+       "vi": "Nói trả bằng điện thoại",
+       "hint": "I'll pay by phone.",
+       "keywords": [
+        "by phone",
+        "phone",
+        "paynow",
+        "card"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-review-soldout",
+     "emoji": "🍽️",
+     "title": "Ôn: Quán hết món bạn gọi",
+     "scene": "Ở hawker centre, món bạn muốn đã hết. Chọn món khác, gọi đồ uống và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai cô chủ quầy. Bất ngờ nhỏ: món học viên gọi đầu tiên đã hết (sold out), gợi ý fried rice hoặc noodles thay thế.",
+     "missions": [
+      {
+       "vi": "Gọi cơm gà",
+       "hint": "I'd like chicken rice.",
+       "keywords": [
+        "chicken rice",
+        "i want",
+        "i'd like"
+       ]
+      },
+      {
+       "vi": "Chọn món khác khi hết",
+       "hint": "OK, I'll have noodles then.",
+       "keywords": [
+        "noodles",
+        "fried rice",
+        "i'll have"
+       ]
+      },
+      {
+       "vi": "Gọi đồ uống",
+       "hint": "And a cup of tea.",
+       "keywords": [
+        "tea",
+        "water",
+        "coffee",
+        "drink"
+       ]
+      },
+      {
+       "vi": "Hỏi bao nhiêu tiền",
+       "hint": "How much is it?",
+       "keywords": [
+        "how much"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "Thank you, bye!",
+       "keywords": [
+        "thank",
+        "bye"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Thời gian",
+   "lessons": [
+    {
+     "id": "en-a1-time",
+     "emoji": "⏰",
+     "title": "Bây giờ mấy giờ",
+     "scene": "Emily gọi hỏi giờ giấc sinh hoạt của bạn. Hỏi và nói giờ.",
+     "sceneForTutor": "Emily gọi điện, hỏi giờ hiện tại và hỏi học viên mấy giờ đi làm, mấy giờ đi ngủ.",
+     "missions": [
+      {
+       "vi": "Hỏi bây giờ mấy giờ",
+       "hint": "What time is it?",
+       "keywords": [
+        "what time"
+       ]
+      },
+      {
+       "vi": "Nói giờ bây giờ",
+       "hint": "It's eight o'clock.",
+       "keywords": [
+        "oclock",
+        "half past",
+        "quarter"
+       ]
+      },
+      {
+       "vi": "Hỏi Emily mấy giờ đi học",
+       "hint": "What time do you go to class?",
+       "keywords": [
+        "class",
+        "school",
+        "go to"
+       ]
+      },
+      {
+       "vi": "Nói bạn ngủ lúc mấy giờ",
+       "hint": "I go to bed at eleven.",
+       "keywords": [
+        "bed",
+        "sleep"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-date",
+     "emoji": "📆",
+     "title": "Hôm nay thứ mấy, ngày mấy",
+     "scene": "Bạn quên mất hôm nay là ngày nào. Hỏi Emily thứ, ngày và nói sinh nhật bạn.",
+     "sceneForTutor": "Học viên quên hôm nay thứ mấy ngày mấy. Emily trả lời rồi hỏi sinh nhật của học viên.",
+     "missions": [
+      {
+       "vi": "Hỏi hôm nay thứ mấy",
+       "hint": "What day is it today?",
+       "keywords": [
+        "what day"
+       ]
+      },
+      {
+       "vi": "Hỏi hôm nay ngày mấy",
+       "hint": "What's the date today?",
+       "keywords": [
+        "date"
+       ]
+      },
+      {
+       "vi": "Nói sinh nhật của bạn",
+       "hint": "My birthday is May tenth.",
+       "keywords": [
+        "my birthday"
+       ]
+      },
+      {
+       "vi": "Hỏi sinh nhật Emily",
+       "hint": "When is your birthday?",
+       "keywords": [
+        "your birthday"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-weekend",
+     "emoji": "📅",
+     "title": "Hẹn đi chơi cuối tuần",
+     "scene": "Emily rủ bạn đi Gardens by the Bay. Nói ngày, giờ và đồng ý đi.",
+     "sceneForTutor": "Bạn rủ học viên cuối tuần đi chơi Gardens by the Bay ở Singapore.",
+     "missions": [
+      {
+       "vi": "Hỏi đi lúc mấy giờ",
+       "hint": "What time shall we go?",
+       "keywords": [
+        "what time",
+        "when"
+       ]
+      },
+      {
+       "vi": "Nói một ngày trong tuần",
+       "hint": "On Saturday.",
+       "keywords": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "tomorrow",
+        "weekend"
+       ]
+      },
+      {
+       "vi": "Đồng ý đi",
+       "hint": "OK, let's go!",
+       "keywords": [
+        "okay",
+        "let's go",
+        "sure",
+        "yes",
+        "great"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "See you tomorrow!",
+       "keywords": [
+        "see you",
+        "bye"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-days",
+     "emoji": "🗓️",
+     "title": "Hôm qua, hôm nay, ngày mai",
+     "scene": "Emily hỏi bạn hôm qua làm gì, hôm nay và ngày mai thế nào.",
+     "sceneForTutor": "Emily hỏi chuyện hằng ngày: hôm qua học viên ở đâu, hôm nay có bận không, ngày mai đi đâu.",
+     "missions": [
+      {
+       "vi": "Nói hôm qua bạn ở nhà",
+       "hint": "Yesterday I was at home.",
+       "keywords": [
+        "yesterday"
+       ]
+      },
+      {
+       "vi": "Nói hôm nay bạn rất bận",
+       "hint": "Today I'm very busy.",
+       "keywords": [
+        "busy"
+       ]
+      },
+      {
+       "vi": "Nói ngày mai bạn đi đâu",
+       "hint": "Tomorrow I'm going to the shop.",
+       "keywords": [
+        "tomorrow"
+       ]
+      },
+      {
+       "vi": "Hỏi Emily ngày mai làm gì",
+       "hint": "What are you doing tomorrow?",
+       "keywords": [
+        "what are you doing",
+        "what do you do",
+        "what will you do"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-weather",
+     "emoji": "🌦️",
+     "title": "Thời tiết: nóng, lạnh, mưa",
+     "scene": "Emily hỏi thời tiết ở Việt Nam. Nói chuyện trời nóng, lạnh, mưa.",
+     "sceneForTutor": "Emily nói Singapore hôm nay nóng và hơi mưa (hot and a bit rainy) và hỏi thời tiết ở chỗ học viên.",
+     "missions": [
+      {
+       "vi": "Hỏi thời tiết hôm nay",
+       "hint": "How's the weather today?",
+       "keywords": [
+        "weather"
+       ]
+      },
+      {
+       "vi": "Nói ở chỗ bạn trời nóng",
+       "hint": "It's very hot here.",
+       "keywords": [
+        "hot"
+       ]
+      },
+      {
+       "vi": "Nói ngày mai trời mưa",
+       "hint": "It will rain tomorrow.",
+       "keywords": [
+        "rain"
+       ]
+      },
+      {
+       "vi": "Nói Sài Gòn không lạnh",
+       "hint": "Saigon isn't cold.",
+       "keywords": [
+        "isn't cold",
+        "not cold",
+        "cold"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-review-rain",
+     "emoji": "☔",
+     "title": "Ôn: Đổi giờ hẹn vì trời mưa",
+     "scene": "Emily gọi báo ngày mai trời mưa. Đổi sang ngày khác, chốt giờ hẹn.",
+     "sceneForTutor": "Emily gọi vì kế hoạch đi Gardens by the Bay ngày mai: dự báo trời mưa to. Bất ngờ nhỏ: khi học viên đề nghị giờ mới, Emily nói giờ đó bận và xin giờ khác.",
+     "missions": [
+      {
+       "vi": "Hỏi thời tiết ngày mai",
+       "hint": "How's the weather tomorrow?",
+       "keywords": [
+        "weather",
+        "rain"
+       ]
+      },
+      {
+       "vi": "Đề nghị đi ngày khác",
+       "hint": "Let's go on Sunday.",
+       "keywords": [
+        "sunday",
+        "saturday",
+        "monday",
+        "another day",
+        "next"
+       ]
+      },
+      {
+       "vi": "Nói giờ hẹn mới",
+       "hint": "At three o'clock in the afternoon.",
+       "keywords": [
+        "oclock",
+        "afternoon",
+        "morning",
+        "half past"
+       ]
+      },
+      {
+       "vi": "Đồng ý",
+       "hint": "Okay, sure!",
+       "keywords": [
+        "okay",
+        "sure",
+        "yes",
+        "fine",
+        "good idea"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "See you on Sunday!",
+       "keywords": [
+        "see you",
+        "bye"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Đi lại",
+   "lessons": [
+    {
+     "id": "en-a1-where",
+     "emoji": "🧭",
+     "title": "Đi đâu",
+     "scene": "Gặp Emily ngoài đường. Hỏi cô ấy đi đâu và rủ đi cùng.",
+     "sceneForTutor": "Emily tình cờ gặp học viên ngoài đường, đang đi tới siêu thị (supermarket). Hỏi qua lại đi đâu, đi bằng gì.",
+     "missions": [
+      {
+       "vi": "Hỏi Emily đi đâu",
+       "hint": "Where are you going?",
+       "keywords": [
+        "where are you going",
+        "where you going",
+        "where to"
+       ]
+      },
+      {
+       "vi": "Nói bạn đi đâu",
+       "hint": "I'm going to the supermarket.",
+       "keywords": [
+        "i'm going",
+        "im going",
+        "i go to"
+       ]
+      },
+      {
+       "vi": "Rủ đi cùng",
+       "hint": "Let's go together.",
+       "keywords": [
+        "together",
+        "with you",
+        "with me"
+       ]
+      },
+      {
+       "vi": "Hỏi đi bằng gì",
+       "hint": "How do we get there?",
+       "keywords": [
+        "how do we",
+        "how do you",
+        "how to go",
+        "by bus",
+        "by mrt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-directions",
+     "emoji": "➡️",
+     "title": "Ở đâu: trái, phải, phía trước",
+     "scene": "Bạn tìm ga MRT. Hỏi đường người đi đường (Emily đóng vai).",
+     "sceneForTutor": "Bạn đóng vai người đi đường. Ga MRT ở phía trước, rẽ phải, không xa, đi bộ 10 phút.",
+     "missions": [
+      {
+       "vi": "Hỏi ga MRT ở đâu",
+       "hint": "Excuse me, where is the MRT station?",
+       "keywords": [
+        "where is",
+        "where's",
+        "excuse me"
+       ]
+      },
+      {
+       "vi": "Hỏi bên trái hay bên phải",
+       "hint": "Left or right?",
+       "keywords": [
+        "left",
+        "right"
+       ]
+      },
+      {
+       "vi": "Hỏi có xa không",
+       "hint": "Is it far?",
+       "keywords": [
+        "far",
+        "near"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "Thank you!",
+       "keywords": [
+        "thank",
+        "thanks"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-taxi",
+     "emoji": "🚕",
+     "title": "Đi taxi, đi xe buýt",
+     "scene": "Bạn lên taxi (Emily đóng vai tài xế). Nói nơi đến, hỏi bao lâu và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai tài xế taxi ở Singapore. Từ đây tới Marina Bay mất 20 phút, giá 15 dollars.",
+     "missions": [
+      {
+       "vi": "Nói nơi bạn muốn đến",
+       "hint": "To Marina Bay, please.",
+       "keywords": [
+        "to marina",
+        "marina bay",
+        "go to",
+        "take me"
+       ]
+      },
+      {
+       "vi": "Hỏi đi mất bao lâu",
+       "hint": "How long does it take?",
+       "keywords": [
+        "how long",
+        "how many minutes"
+       ]
+      },
+      {
+       "vi": "Nói dừng ở đây",
+       "hint": "Stop here, please.",
+       "keywords": [
+        "stop here",
+        "here please",
+        "stop"
+       ]
+      },
+      {
+       "vi": "Trả tiền và cảm ơn",
+       "hint": "Here you are, thank you!",
+       "keywords": [
+        "thank",
+        "here you are",
+        "here you go"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-ticket",
+     "emoji": "🚡",
+     "title": "Mua vé, hỏi giờ cáp treo",
+     "scene": "Mua vé cáp treo đi đảo Sentosa. Hỏi giờ chạy và giá vé.",
+     "sceneForTutor": "Bạn đóng vai nhân viên bán vé cáp treo đi Sentosa. Có chuyến lúc 9 giờ và 11 giờ, vé 35 dollars một người.",
+     "missions": [
+      {
+       "vi": "Nói muốn mua vé đi Sentosa",
+       "hint": "I'd like a ticket to Sentosa.",
+       "keywords": [
+        "ticket",
+        "sentosa"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ có chuyến",
+       "hint": "What time does it leave?",
+       "keywords": [
+        "what time",
+        "when"
+       ]
+      },
+      {
+       "vi": "Hỏi giá vé",
+       "hint": "How much is one ticket?",
+       "keywords": [
+        "how much"
+       ]
+      },
+      {
+       "vi": "Mua hai vé",
+       "hint": "Two tickets, please.",
+       "keywords": [
+        "two tickets",
+        "tickets"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-hotel",
+     "emoji": "🏨",
+     "title": "Ở khách sạn: phòng, chìa khóa",
+     "scene": "Bạn nhận phòng khách sạn. Nói muốn phòng, ở mấy đêm, hỏi số phòng và giờ ăn sáng.",
+     "sceneForTutor": "Bạn đóng vai lễ tân khách sạn. Phòng 308, ăn sáng từ 7 giờ đến 9 giờ.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn một phòng",
+       "hint": "I'd like a room, please.",
+       "keywords": [
+        "room"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở hai đêm",
+       "hint": "For two nights.",
+       "keywords": [
+        "two nights",
+        "nights",
+        "two days"
+       ]
+      },
+      {
+       "vi": "Hỏi phòng số mấy",
+       "hint": "What's my room number?",
+       "keywords": [
+        "room number",
+        "which room",
+        "what room"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ ăn sáng",
+       "hint": "What time is breakfast?",
+       "keywords": [
+        "breakfast"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-a1-review-lost",
+     "emoji": "🗺️",
+     "title": "Ôn: Lạc đường gọi Emily",
+     "scene": "Bạn bị lạc ở Singapore và gọi Emily. Tả chỗ bạn đứng và hỏi cách về.",
+     "sceneForTutor": "Học viên bị lạc đường và gọi điện cho Emily. Emily hỏi học viên đang ở đâu, gần đó có gì, rồi khuyên đi taxi về khách sạn. Bất ngờ nhỏ: điện thoại học viên sắp hết pin (my phone is dying), cần nói nhanh.",
+     "missions": [
+      {
+       "vi": "Nói bạn không biết đây là đâu",
+       "hint": "I don't know where I am.",
+       "keywords": [
+        "don't know",
+        "dont know",
+        "i am lost",
+        "i'm lost",
+        "lost"
+       ]
+      },
+      {
+       "vi": "Tả chỗ bạn đứng",
+       "hint": "I'm in front of a shop.",
+       "keywords": [
+        "in front of",
+        "near",
+        "next to"
+       ]
+      },
+      {
+       "vi": "Hỏi đi về thế nào",
+       "hint": "How do I get back?",
+       "keywords": [
+        "how do i",
+        "get back",
+        "go back"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ đi taxi",
+       "hint": "I'll take a taxi.",
+       "keywords": [
+        "taxi",
+        "grab"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "Thank you, bye!",
+       "keywords": [
+        "thank",
+        "bye"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-a1-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 1 · A1",
+  "scene": "Emily làm giám khảo, hỏi trộn chào hỏi, gia đình, ăn uống, giờ giấc và đường đi. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 1 · A1. Emily hỏi trộn các chủ đề đã học: giới thiệu bản thân, gia đình, món ăn thích, thứ ngày giờ, đi đâu bằng gì.",
+  "missions": [
+   {
+    "vi": "Giới thiệu tên và quốc tịch",
+    "hint": "My name is …, I'm from Vietnam.",
+    "keywords": [
+     "vietnam",
+     "my name"
+    ]
+   },
+   {
+    "vi": "Nói nhà bạn có mấy người",
+    "hint": "There are three people in my family.",
+    "keywords": [
+     "my family",
+     "father",
+     "mother"
+    ]
+   },
+   {
+    "vi": "Nói món bạn thích ăn",
+    "hint": "I like chicken rice.",
+    "keywords": [
+     "i like",
+     "i love",
+     "delicious"
+    ]
+   },
+   {
+    "vi": "Nói hôm nay thứ mấy",
+    "hint": "Today is Friday.",
+    "keywords": [
+     "monday",
+     "tuesday",
+     "wednesday",
+     "thursday",
+     "friday",
+     "saturday",
+     "sunday"
+    ]
+   },
+   {
+    "vi": "Nói bạn đi đâu bằng gì",
+    "hint": "I take a taxi to the station.",
+    "keywords": [
+     "taxi",
+     "by bus",
+     "by mrt",
+     "take the"
+    ]
+   }
+  ]
+ }
+}
