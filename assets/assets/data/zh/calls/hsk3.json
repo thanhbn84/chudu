@@ -1,0 +1,1684 @@
+{
+ "level": "HSK 3",
+ "title": "Ở lại học và sống",
+ "chapters": [
+  {
+   "title": "1. Nhập học",
+   "lessons": [
+    {
+     "id": "zh-hsk3-dorm",
+     "emoji": "🏫",
+     "title": "Làm thủ tục ký túc xá",
+     "scene": "Bạn tới Đại học Sư phạm Quảng Tây nhập học. Làm thủ tục nhận phòng ký túc xá.",
+     "sceneForTutor": "Bạn đóng vai cô quản lý ký túc xá 留学生宿舍. Phòng 305, hai người một phòng, phải nộp ảnh và hộ chiếu, tiền phòng trả theo học kỳ. Giờ đóng cửa 十一点.",
+     "missions": [
+      {
+       "vi": "Nói bạn là du học sinh mới tới làm thủ tục",
+       "hint": "我是新来的留学生，来办住宿手续。",
+       "keywords": [
+        "留学生",
+        "手续",
+        "新来"
+       ]
+      },
+      {
+       "vi": "Hỏi phòng một người hay hai người",
+       "hint": "一个房间住几个人？",
+       "keywords": [
+        "几个人",
+        "两个人",
+        "一个人"
+       ]
+      },
+      {
+       "vi": "Hỏi cần mang giấy tờ gì",
+       "hint": "我需要带什么材料？",
+       "keywords": [
+        "材料",
+        "护照",
+        "需要带"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ ký túc xá đóng cửa",
+       "hint": "宿舍晚上几点关门？",
+       "keywords": [
+        "关门",
+        "几点"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-courses",
+     "emoji": "📚",
+     "title": "Chọn môn, hỏi lịch học",
+     "scene": "Bạn hỏi Tiểu Mỹ nên chọn môn nào và lịch học trong tuần.",
+     "sceneForTutor": "Tiểu Mỹ là sinh viên năm hai, giúp học viên chọn môn. Có 口语课 (thứ Hai, thứ Tư), 听力课 (thứ Ba), 汉字课 (thứ Năm). Tiểu Mỹ khuyên chọn 口语课 vì thầy dạy rất hay.",
+     "missions": [
+      {
+       "vi": "Hỏi nên chọn môn nào",
+       "hint": "你觉得我应该选什么课？",
+       "keywords": [
+        "选",
+        "应该"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn luyện nói nhiều hơn",
+       "hint": "我想多练习口语。",
+       "keywords": [
+        "口语",
+        "练习",
+        "说"
+       ]
+      },
+      {
+       "vi": "Hỏi môn đó học vào thứ mấy",
+       "hint": "这门课星期几上？",
+       "keywords": [
+        "星期几",
+        "星期"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ chọn môn đó",
+       "hint": "那我就选这门课吧。",
+       "keywords": [
+        "选这门",
+        "就选",
+        "选"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-homework",
+     "emoji": "✏️",
+     "title": "Hỏi thầy cô bài tập",
+     "scene": "Bạn chưa hiểu bài tập về nhà. Gọi cho cô giáo Lưu để hỏi.",
+     "sceneForTutor": "Bạn đóng vai cô giáo 刘老师, dạy tiếng Trung, hiền và kiên nhẫn. Bài tập: viết 一篇小作文 100 chữ về gia đình, nộp thứ Sáu.",
+     "missions": [
+      {
+       "vi": "Chào cô và nói bạn có câu hỏi",
+       "hint": "刘老师好，我有一个问题想问您。",
+       "keywords": [
+        "问题",
+        "问您",
+        "老师"
+       ]
+      },
+      {
+       "vi": "Nói bạn chưa hiểu bài tập",
+       "hint": "作业我没听懂。",
+       "keywords": [
+        "没听懂",
+        "不明白",
+        "不懂"
+       ]
+      },
+      {
+       "vi": "Hỏi khi nào phải nộp",
+       "hint": "什么时候要交？",
+       "keywords": [
+        "什么时候",
+        "交"
+       ]
+      },
+      {
+       "vi": "Cảm ơn cô đã giải thích",
+       "hint": "谢谢老师，我明白了。",
+       "keywords": [
+        "明白了",
+        "懂了",
+        "谢谢"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-classmate",
+     "emoji": "🤝",
+     "title": "Làm quen bạn cùng lớp",
+     "scene": "Giờ ra chơi bạn làm quen với Đại Vệ, bạn cùng lớp người Anh.",
+     "sceneForTutor": "Bạn đóng vai 大卫 (David), du học sinh người Anh, học cùng lớp với học viên. Đại Vệ học tiếng Trung một năm rồi, thích đá bóng, ở ký túc xá tầng 4.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy học tiếng Trung bao lâu rồi",
+       "hint": "你学汉语学了多长时间了？",
+       "keywords": [
+        "多长时间",
+        "多久",
+        "学了"
+       ]
+      },
+      {
+       "vi": "Nói bạn mới học được bao lâu",
+       "hint": "我才学了半年。",
+       "keywords": [
+        "半年",
+        "学了",
+        "才"
+       ]
+      },
+      {
+       "vi": "Hỏi bạn ấy thích làm gì",
+       "hint": "你平时喜欢做什么？",
+       "keywords": [
+        "喜欢",
+        "平时"
+       ]
+      },
+      {
+       "vi": "Rủ bạn ấy cùng học",
+       "hint": "以后我们一起练习吧。",
+       "keywords": [
+        "一起"
+       ]
+      },
+      {
+       "vi": "Xin WeChat",
+       "hint": "我们加个微信吧。",
+       "keywords": [
+        "微信"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-library",
+     "emoji": "📖",
+     "title": "Mượn sách thư viện",
+     "scene": "Bạn tới thư viện mượn sách luyện thi HSK 3.",
+     "sceneForTutor": "Bạn đóng vai thủ thư thư viện trường. Sách HSK ở tầng 2; mỗi lần mượn tối đa 5 quyển, mượn 一个月; cần thẻ sinh viên. Quyển học viên muốn đã bị người khác mượn, còn quyển khác tương tự.",
+     "missions": [
+      {
+       "vi": "Hỏi sách luyện thi HSK ở đâu",
+       "hint": "请问，HSK的书在哪儿？",
+       "keywords": [
+        "在哪儿",
+        "在哪里"
+       ]
+      },
+      {
+       "vi": "Hỏi được mượn mấy quyển",
+       "hint": "一次可以借几本？",
+       "keywords": [
+        "借几本",
+        "几本",
+        "借"
+       ]
+      },
+      {
+       "vi": "Hỏi được mượn bao lâu",
+       "hint": "可以借多长时间？",
+       "keywords": [
+        "多长时间",
+        "多久"
+       ]
+      },
+      {
+       "vi": "Nói quyển đó bị mượn rồi thì lấy quyển khác",
+       "hint": "那我借别的吧。",
+       "keywords": [
+        "别的",
+        "另外"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-review-firstday",
+     "emoji": "🎒",
+     "title": "Ôn: Ngày đầu đi học",
+     "scene": "Ngày đầu đi học: nhận phòng, gặp bạn cùng lớp, hỏi thầy và lên thư viện.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai quản lý ký túc xá, bạn cùng lớp, rồi thủ thư. Bất ngờ nhỏ: học viên quên mang thẻ sinh viên nên không mượn sách được, phải hỏi cách khác.",
+     "missions": [
+      {
+       "vi": "Nói bạn là du học sinh mới",
+       "hint": "我是新来的留学生。",
+       "keywords": [
+        "留学生",
+        "新来"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ ký túc xá đóng cửa",
+       "hint": "宿舍几点关门？",
+       "keywords": [
+        "关门"
+       ]
+      },
+      {
+       "vi": "Làm quen bạn cùng lớp",
+       "hint": "你好，我们是同学，认识你很高兴。",
+       "keywords": [
+        "同学",
+        "认识"
+       ]
+      },
+      {
+       "vi": "Nói bạn quên mang thẻ sinh viên",
+       "hint": "我忘了带学生证。",
+       "keywords": [
+        "忘了",
+        "学生证"
+       ]
+      },
+      {
+       "vi": "Hỏi có cách nào khác không",
+       "hint": "还有别的办法吗？",
+       "keywords": [
+        "办法",
+        "怎么办"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Thuê nhà",
+   "lessons": [
+    {
+     "id": "zh-hsk3-viewing",
+     "emoji": "🏠",
+     "title": "Xem nhà với chủ nhà",
+     "scene": "Bạn muốn ra ngoài thuê nhà. Đi xem căn hộ với cô Vương, chủ nhà.",
+     "sceneForTutor": "Bạn đóng vai 王阿姨, chủ nhà ngoài 50 tuổi, nói nhiều, tốt bụng. Căn hộ một phòng ngủ, có 空调 và 洗衣机, gần trạm xe buýt, đi bộ tới trường 十分钟. Phòng hơi tối.",
+     "missions": [
+      {
+       "vi": "Hỏi căn hộ có mấy phòng",
+       "hint": "这个房子有几个房间？",
+       "keywords": [
+        "几个房间",
+        "房间"
+       ]
+      },
+      {
+       "vi": "Hỏi có máy lạnh, máy giặt không",
+       "hint": "有空调和洗衣机吗？",
+       "keywords": [
+        "空调",
+        "洗衣机"
+       ]
+      },
+      {
+       "vi": "Hỏi đi tới trường mất bao lâu",
+       "hint": "走到学校要多长时间？",
+       "keywords": [
+        "多长时间",
+        "多久",
+        "学校"
+       ]
+      },
+      {
+       "vi": "Nhận xét phòng (so sánh với phòng khác)",
+       "hint": "这个房间比那个房间亮一点儿。",
+       "keywords": [
+        "比",
+        "亮",
+        "暗",
+        "大"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-rent",
+     "emoji": "💴",
+     "title": "Hỏi tiền nhà, tiền điện nước",
+     "scene": "Bạn hỏi cô Vương về tiền thuê, tiền điện nước và cách trả.",
+     "sceneForTutor": "Bạn đóng vai 王阿姨. Tiền nhà 一千二百块一个月, trả ba tháng một lần, đặt cọc một tháng. Điện nước tự trả theo đồng hồ. Có thể bớt 一百 nếu thuê một năm.",
+     "missions": [
+      {
+       "vi": "Hỏi tiền nhà một tháng bao nhiêu",
+       "hint": "房租一个月多少钱？",
+       "keywords": [
+        "房租",
+        "多少钱"
+       ]
+      },
+      {
+       "vi": "Hỏi điện nước tính thế nào",
+       "hint": "水电费怎么算？",
+       "keywords": [
+        "水电",
+        "电费",
+        "水费"
+       ]
+      },
+      {
+       "vi": "Hỏi có phải đặt cọc không",
+       "hint": "要交押金吗？",
+       "keywords": [
+        "押金"
+       ]
+      },
+      {
+       "vi": "Hỏi nếu thuê lâu có rẻ hơn không",
+       "hint": "如果住一年，能便宜一点儿吗？",
+       "keywords": [
+        "便宜",
+        "如果"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-repair",
+     "emoji": "🔧",
+     "title": "Báo hỏng vòi nước, bóng đèn",
+     "scene": "Vòi nước trong bếp bị rỉ và bóng đèn phòng tắm bị hỏng. Gọi cô Vương.",
+     "sceneForTutor": "Bạn đóng vai 王阿姨, nhận điện thoại báo hỏng. Hỏi hỏng từ bao giờ, hẹn thợ sửa chiều mai 两点到四点 tới.",
+     "missions": [
+      {
+       "vi": "Nói vòi nước bị rỉ",
+       "hint": "厨房的水龙头坏了，一直漏水。",
+       "keywords": [
+        "水龙头",
+        "漏水",
+        "坏了"
+       ]
+      },
+      {
+       "vi": "Nói bóng đèn phòng tắm hỏng",
+       "hint": "洗手间的灯也不亮了。",
+       "keywords": [
+        "灯"
+       ]
+      },
+      {
+       "vi": "Nói hỏng từ hôm qua",
+       "hint": "从昨天开始就坏了。",
+       "keywords": [
+        "昨天"
+       ]
+      },
+      {
+       "vi": "Hỏi khi nào thợ tới sửa",
+       "hint": "师傅什么时候能来修？",
+       "keywords": [
+        "什么时候",
+        "修"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-neighbor",
+     "emoji": "🔊",
+     "title": "Hàng xóm ồn ào",
+     "scene": "Hàng xóm tầng trên mở nhạc to tới khuya. Bạn lên gõ cửa nói chuyện lịch sự.",
+     "sceneForTutor": "Bạn đóng vai 小张, hàng xóm tầng trên, sinh viên vui tính, không biết mình làm ồn. Lúc đầu hơi ngạc nhiên rồi xin lỗi và hứa vặn nhỏ.",
+     "missions": [
+      {
+       "vi": "Chào và giới thiệu bạn ở tầng dưới",
+       "hint": "你好，我住在楼下。",
+       "keywords": [
+        "楼下"
+       ]
+      },
+      {
+       "vi": "Nói lịch sự là nhạc hơi to",
+       "hint": "不好意思，你们的音乐有点儿大。",
+       "keywords": [
+        "有点儿",
+        "声音",
+        "音乐"
+       ]
+      },
+      {
+       "vi": "Nói mai bạn phải dậy sớm",
+       "hint": "我明天要早起上课。",
+       "keywords": [
+        "早起",
+        "上课",
+        "明天"
+       ]
+      },
+      {
+       "vi": "Nhờ vặn nhỏ lại",
+       "hint": "能不能小声一点儿？",
+       "keywords": [
+        "小声",
+        "小一点"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chúc ngủ ngon",
+       "hint": "谢谢你，晚安！",
+       "keywords": [
+        "谢谢",
+        "晚安"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-moving",
+     "emoji": "🚚",
+     "title": "Chuyển nhà, gọi xe chở đồ",
+     "scene": "Bạn chuyển từ ký túc xá ra nhà mới. Gọi dịch vụ chuyển nhà.",
+     "sceneForTutor": "Bạn đóng vai nhân viên dịch vụ chuyển nhà 搬家公司. Hỏi từ đâu tới đâu, có thang máy không, đồ nhiều không, ngày nào; giá 三百块.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn chuyển nhà",
+       "hint": "我想搬家。",
+       "keywords": [
+        "搬家"
+       ]
+      },
+      {
+       "vi": "Nói chuyển từ đâu tới đâu",
+       "hint": "从学校宿舍搬到七星区。",
+       "keywords": [
+        "从",
+        "搬到"
+       ]
+      },
+      {
+       "vi": "Nói đồ không nhiều",
+       "hint": "东西不太多，只有两个箱子和一些书。",
+       "keywords": [
+        "不太多",
+        "不多",
+        "箱子"
+       ]
+      },
+      {
+       "vi": "Hẹn ngày giờ",
+       "hint": "星期六上午九点可以吗？",
+       "keywords": [
+        "星期六",
+        "上午",
+        "几点"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-review-contract",
+     "emoji": "📝",
+     "title": "Ôn: Ký hợp đồng thuê nhà",
+     "scene": "Đi xem nhà, hỏi giá, rồi ký hợp đồng với cô Vương.",
+     "sceneForTutor": "Bạn đóng vai 王阿姨. Bất ngờ nhỏ: lúc ký hợp đồng cô nói tiền nhà tăng thêm 一百 so với hôm trước, học viên phải hỏi lại cho rõ và thương lượng.",
+     "missions": [
+      {
+       "vi": "Hỏi tiền nhà",
+       "hint": "房租一个月多少钱？",
+       "keywords": [
+        "房租",
+        "多少钱"
+       ]
+      },
+      {
+       "vi": "Nói hôm trước cô nói giá khác",
+       "hint": "您上次说的是一千二。",
+       "keywords": [
+        "上次",
+        "说的"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá",
+       "hint": "能不能还按一千二算？",
+       "keywords": [
+        "能不能",
+        "便宜",
+        "按"
+       ]
+      },
+      {
+       "vi": "Hỏi tiền điện nước",
+       "hint": "水电费怎么算？",
+       "keywords": [
+        "水电"
+       ]
+      },
+      {
+       "vi": "Đồng ý ký hợp đồng",
+       "hint": "好，我们签合同吧。",
+       "keywords": [
+        "签",
+        "合同"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Dịch vụ",
+   "lessons": [
+    {
+     "id": "zh-hsk3-bank",
+     "emoji": "🏦",
+     "title": "Mở tài khoản ngân hàng",
+     "scene": "Bạn tới ngân hàng mở tài khoản để nhận tiền học bổng.",
+     "sceneForTutor": "Bạn đóng vai nhân viên ngân hàng 中国银行. Cần hộ chiếu và số điện thoại Trung Quốc; cho học viên điền 表格, đặt 密码 sáu số, làm 银行卡 ngay.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mở tài khoản",
+       "hint": "我想办一张银行卡。",
+       "keywords": [
+        "银行卡",
+        "开户",
+        "办"
+       ]
+      },
+      {
+       "vi": "Hỏi cần giấy tờ gì",
+       "hint": "需要什么证件？",
+       "keywords": [
+        "证件",
+        "需要",
+        "护照"
+       ]
+      },
+      {
+       "vi": "Hỏi điền bảng này thế nào",
+       "hint": "这个表怎么填？",
+       "keywords": [
+        "填",
+        "表"
+       ]
+      },
+      {
+       "vi": "Hỏi có thể dùng thẻ để trả bằng điện thoại không",
+       "hint": "这张卡可以绑微信吗？",
+       "keywords": [
+        "绑",
+        "微信",
+        "支付宝"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-sim",
+     "emoji": "📶",
+     "title": "Mua sim, nạp tiền điện thoại",
+     "scene": "Bạn mua sim điện thoại và hỏi gói cước có nhiều dung lượng mạng.",
+     "sceneForTutor": "Bạn đóng vai nhân viên cửa hàng 中国移动. Gói 五十八块 một tháng có 30G mạng và 100 phút gọi; gói 八十八 có 60G. Cần hộ chiếu.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua sim",
+       "hint": "我想买一张手机卡。",
+       "keywords": [
+        "手机卡",
+        "电话卡"
+       ]
+      },
+      {
+       "vi": "Hỏi gói nào có nhiều mạng",
+       "hint": "哪个套餐流量多？",
+       "keywords": [
+        "流量",
+        "套餐"
+       ]
+      },
+      {
+       "vi": "So sánh hai gói",
+       "hint": "八十八的比五十八的多多少流量？",
+       "keywords": [
+        "比",
+        "多多少"
+       ]
+      },
+      {
+       "vi": "Nói bạn chọn gói nào",
+       "hint": "我要五十八的那个。",
+       "keywords": [
+        "我要",
+        "就要"
+       ]
+      },
+      {
+       "vi": "Hỏi cách nạp tiền",
+       "hint": "以后怎么充值？",
+       "keywords": [
+        "充值",
+        "充钱"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-express",
+     "emoji": "📦",
+     "title": "Gửi đồ chuyển phát nhanh",
+     "scene": "Bạn gửi một hộp trà về Việt Nam cho bố mẹ.",
+     "sceneForTutor": "Bạn đóng vai nhân viên bưu cục 顺丰快递. Gửi về Việt Nam mất 七到十天, tính theo cân, không gửi được chất lỏng. Hộp trà 两公斤, phí 一百五十块.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn gửi đồ về Việt Nam",
+       "hint": "我想把这个寄到越南。",
+       "keywords": [
+        "寄",
+        "越南"
+       ]
+      },
+      {
+       "vi": "Nói bên trong là gì",
+       "hint": "里面是茶叶。",
+       "keywords": [
+        "里面",
+        "茶叶"
+       ]
+      },
+      {
+       "vi": "Hỏi mất mấy ngày",
+       "hint": "要几天能到？",
+       "keywords": [
+        "几天",
+        "多长时间",
+        "多久"
+       ]
+      },
+      {
+       "vi": "Hỏi phí bao nhiêu",
+       "hint": "运费多少钱？",
+       "keywords": [
+        "运费",
+        "多少钱"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-haircut",
+     "emoji": "💇",
+     "title": "Cắt tóc: mô tả kiểu tóc",
+     "scene": "Bạn đi cắt tóc. Mô tả kiểu tóc bạn muốn cho thợ.",
+     "sceneForTutor": "Bạn đóng vai thợ cắt tóc 托尼老师 nói nhiều, hay mời làm thêm dịch vụ (染发, 烫发). Giá cắt 三十八块.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn cắt tóc",
+       "hint": "我想剪头发。",
+       "keywords": [
+        "剪"
+       ]
+      },
+      {
+       "vi": "Nói cắt ngắn một chút",
+       "hint": "两边剪短一点儿，上面不要太短。",
+       "keywords": [
+        "短一点",
+        "剪短",
+        "不要太短"
+       ]
+      },
+      {
+       "vi": "Từ chối nhuộm tóc lịch sự",
+       "hint": "谢谢，我不想染发。",
+       "keywords": [
+        "不想",
+        "不用",
+        "不要"
+       ]
+      },
+      {
+       "vi": "Khen sau khi cắt xong",
+       "hint": "剪得很好，我很满意。",
+       "keywords": [
+        "满意",
+        "剪得",
+        "很好"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-phone-repair",
+     "emoji": "📱",
+     "title": "Sửa điện thoại",
+     "scene": "Điện thoại bạn bị rơi, màn hình vỡ. Mang ra tiệm sửa.",
+     "sceneForTutor": "Bạn đóng vai thợ sửa điện thoại. Thay màn hình 三百块, mất 一个小时; nếu dùng màn hình chính hãng thì 六百.",
+     "missions": [
+      {
+       "vi": "Nói điện thoại bị rơi, màn hình vỡ",
+       "hint": "我的手机摔坏了，屏幕碎了。",
+       "keywords": [
+        "摔",
+        "屏幕",
+        "坏了"
+       ]
+      },
+      {
+       "vi": "Hỏi sửa hết bao nhiêu tiền",
+       "hint": "修一下要多少钱？",
+       "keywords": [
+        "多少钱",
+        "修"
+       ]
+      },
+      {
+       "vi": "Hỏi mất bao lâu",
+       "hint": "要等多长时间？",
+       "keywords": [
+        "多长时间",
+        "多久"
+       ]
+      },
+      {
+       "vi": "Hỏi hai loại màn hình khác nhau thế nào",
+       "hint": "这两种有什么不一样？",
+       "keywords": [
+        "不一样",
+        "区别",
+        "有什么"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-review-errands",
+     "emoji": "🏃",
+     "title": "Ôn: Một buổi chiều đi làm thủ tục",
+     "scene": "Một buổi chiều chạy việc: ngân hàng, mua sim, gửi đồ.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai nhân viên ngân hàng, cửa hàng điện thoại, bưu cục. Bất ngờ nhỏ: ngân hàng sắp đóng cửa (còn 十分钟), học viên phải nói nhanh việc cần làm.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn làm thẻ ngân hàng",
+       "hint": "我想办一张银行卡。",
+       "keywords": [
+        "银行卡",
+        "办"
+       ]
+      },
+      {
+       "vi": "Hỏi còn kịp không",
+       "hint": "现在还来得及吗？",
+       "keywords": [
+        "来得及",
+        "还可以"
+       ]
+      },
+      {
+       "vi": "Mua sim, hỏi gói cước",
+       "hint": "哪个套餐流量多？",
+       "keywords": [
+        "套餐",
+        "流量",
+        "手机卡"
+       ]
+      },
+      {
+       "vi": "Gửi đồ về Việt Nam",
+       "hint": "我想把茶叶寄到越南。",
+       "keywords": [
+        "寄"
+       ]
+      },
+      {
+       "vi": "Hỏi mất mấy ngày",
+       "hint": "要几天能到？",
+       "keywords": [
+        "几天",
+        "多久"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Kết bạn",
+   "lessons": [
+    {
+     "id": "zh-hsk3-hometown",
+     "emoji": "🇻🇳",
+     "title": "Kể về quê hương Việt Nam",
+     "scene": "Tiểu Mỹ hỏi về quê bạn. Kể về thành phố, thời tiết và món ngon.",
+     "sceneForTutor": "Tiểu Mỹ tò mò về Việt Nam, hỏi quê học viên ở đâu, thời tiết thế nào, có gì nổi tiếng. Tiểu Mỹ muốn đi Việt Nam du lịch.",
+     "missions": [
+      {
+       "vi": "Nói quê bạn ở đâu",
+       "hint": "我的老家在胡志明市，在越南南方。",
+       "keywords": [
+        "老家",
+        "在越南",
+        "南方",
+        "北方"
+       ]
+      },
+      {
+       "vi": "Tả thời tiết quê bạn",
+       "hint": "那儿一年四季都很热。",
+       "keywords": [
+        "热",
+        "天气",
+        "四季"
+       ]
+      },
+      {
+       "vi": "Kể nơi đó nổi tiếng gì",
+       "hint": "那儿的咖啡很有名。",
+       "keywords": [
+        "有名",
+        "出名"
+       ]
+      },
+      {
+       "vi": "Mời Tiểu Mỹ tới chơi",
+       "hint": "欢迎你来越南玩儿！",
+       "keywords": [
+        "欢迎"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-food-compare",
+     "emoji": "🍜",
+     "title": "So sánh món ăn Việt và Trung",
+     "scene": "Nói chuyện với Tiểu Mỹ: phở Việt và bún gạo Quế Lâm khác nhau thế nào.",
+     "sceneForTutor": "Tiểu Mỹ so sánh 越南河粉 với 桂林米粉. Tiểu Mỹ thấy món Trung cay và nhiều dầu hơn. Dẫn dắt để học viên dùng 比, 没有…那么, 一样.",
+     "missions": [
+      {
+       "vi": "Nói món nào bạn thích hơn",
+       "hint": "我觉得河粉比米粉更好吃。",
+       "keywords": [
+        "比",
+        "更"
+       ]
+      },
+      {
+       "vi": "Nói món Việt không cay bằng",
+       "hint": "越南菜没有中国菜那么辣。",
+       "keywords": [
+        "没有",
+        "那么"
+       ]
+      },
+      {
+       "vi": "Nói điểm giống nhau",
+       "hint": "这两种都是用米做的。",
+       "keywords": [
+        "都是",
+        "一样"
+       ]
+      },
+      {
+       "vi": "Hỏi Tiểu Mỹ thích món Việt nào",
+       "hint": "你最喜欢哪个越南菜？",
+       "keywords": [
+        "最喜欢",
+        "哪个"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-invite-home",
+     "emoji": "🍚",
+     "title": "Mời bạn đến ăn cơm nhà",
+     "scene": "Bạn mời Tiểu Mỹ cuối tuần tới nhà ăn cơm Việt do bạn nấu.",
+     "sceneForTutor": "Tiểu Mỹ được mời tới nhà ăn cơm. Tiểu Mỹ hỏi có cần mang gì không, không ăn được 香菜, hỏi địa chỉ.",
+     "missions": [
+      {
+       "vi": "Mời Tiểu Mỹ tới ăn cơm",
+       "hint": "这个周末来我家吃饭吧。",
+       "keywords": [
+        "来我家",
+        "吃饭"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ nấu món Việt",
+       "hint": "我给你做越南菜。",
+       "keywords": [
+        "做",
+        "越南菜"
+       ]
+      },
+      {
+       "vi": "Nói không cần mang gì",
+       "hint": "你什么都不用带。",
+       "keywords": [
+        "不用带",
+        "不用"
+       ]
+      },
+      {
+       "vi": "Nói sẽ không cho rau mùi",
+       "hint": "放心，我不放香菜。",
+       "keywords": [
+        "不放",
+        "香菜"
+       ]
+      },
+      {
+       "vi": "Nói địa chỉ hoặc cách tới",
+       "hint": "我家在学校东门旁边。",
+       "keywords": [
+        "我家在",
+        "旁边",
+        "附近"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-birthday",
+     "emoji": "🎂",
+     "title": "Sinh nhật bạn: chúc mừng, tặng quà",
+     "scene": "Hôm nay sinh nhật Đại Vệ. Bạn gọi chúc mừng và hẹn tặng quà.",
+     "sceneForTutor": "Bạn đóng vai 大卫, hôm nay sinh nhật 二十二岁, tối nay có tiệc nhỏ ở quán lẩu. Rất vui khi được gọi.",
+     "missions": [
+      {
+       "vi": "Chúc mừng sinh nhật",
+       "hint": "祝你生日快乐！",
+       "keywords": [
+        "生日快乐"
+       ]
+      },
+      {
+       "vi": "Hỏi năm nay bao nhiêu tuổi",
+       "hint": "你今年多大了？",
+       "keywords": [
+        "多大",
+        "几岁"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã chuẩn bị quà",
+       "hint": "我给你准备了一个小礼物。",
+       "keywords": [
+        "礼物",
+        "准备"
+       ]
+      },
+      {
+       "vi": "Hỏi tối nay ăn mừng ở đâu",
+       "hint": "今天晚上在哪儿庆祝？",
+       "keywords": [
+        "在哪儿",
+        "庆祝"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-misunderstanding",
+     "emoji": "😅",
+     "title": "Hiểu lầm nhỏ và làm lành",
+     "scene": "Hôm qua bạn quên cuộc hẹn với Tiểu Mỹ. Cô ấy hơi giận. Gọi xin lỗi.",
+     "sceneForTutor": "Tiểu Mỹ hơi giận vì hôm qua chờ học viên 一个小时 ở cổng công viên mà học viên không tới, điện thoại cũng không nghe. Sau khi nghe giải thích và xin lỗi thật lòng thì vui lại.",
+     "missions": [
+      {
+       "vi": "Xin lỗi chân thành",
+       "hint": "对不起，昨天是我不好。",
+       "keywords": [
+        "对不起",
+        "不好意思"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do",
+       "hint": "因为手机没电了，所以没接到你的电话。",
+       "keywords": [
+        "因为",
+        "所以"
+       ]
+      },
+      {
+       "vi": "Nói bạn không cố ý",
+       "hint": "我不是故意的。",
+       "keywords": [
+        "故意"
+       ]
+      },
+      {
+       "vi": "Đề nghị bù lại",
+       "hint": "明天我请你喝奶茶，好吗？",
+       "keywords": [
+        "请你",
+        "好吗",
+        "怎么样"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-review-party",
+     "emoji": "🎉",
+     "title": "Ôn: Tiệc sinh nhật Tiểu Mỹ",
+     "scene": "Tiệc sinh nhật Tiểu Mỹ: chúc mừng, tặng quà, kể về Việt Nam với bạn của cô ấy.",
+     "sceneForTutor": "Tiểu Mỹ tổ chức sinh nhật. Bất ngờ nhỏ: bạn của Tiểu Mỹ hỏi học viên về Việt Nam và hỏi so sánh món ăn hai nước.",
+     "missions": [
+      {
+       "vi": "Chúc mừng sinh nhật",
+       "hint": "小美，祝你生日快乐！",
+       "keywords": [
+        "生日快乐"
+       ]
+      },
+      {
+       "vi": "Tặng quà",
+       "hint": "这是我送给你的礼物。",
+       "keywords": [
+        "礼物",
+        "送给"
+       ]
+      },
+      {
+       "vi": "Kể về quê bạn",
+       "hint": "我的老家在越南，那儿很漂亮。",
+       "keywords": [
+        "老家",
+        "越南"
+       ]
+      },
+      {
+       "vi": "So sánh món ăn hai nước",
+       "hint": "越南菜没有中国菜那么辣。",
+       "keywords": [
+        "没有",
+        "比",
+        "一样"
+       ]
+      },
+      {
+       "vi": "Cảm ơn đã mời",
+       "hint": "谢谢你请我来。",
+       "keywords": [
+        "谢谢",
+        "请我"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Lễ Tết",
+   "lessons": [
+    {
+     "id": "zh-hsk3-new-year",
+     "emoji": "🧧",
+     "title": "Tết Nguyên Đán: chúc Tết",
+     "scene": "Mồng một Tết, bạn gọi chúc Tết Tiểu Mỹ và gia đình cô ấy.",
+     "sceneForTutor": "Tiểu Mỹ đang ở nhà ăn Tết với bố mẹ, rất vui. Hỏi học viên Tết ở Trung Quốc thấy thế nào, có nhận 红包 không.",
+     "missions": [
+      {
+       "vi": "Chúc mừng năm mới",
+       "hint": "新年快乐！",
+       "keywords": [
+        "新年快乐",
+        "过年好"
+       ]
+      },
+      {
+       "vi": "Chúc sức khỏe, mọi sự như ý",
+       "hint": "祝你们身体健康，万事如意！",
+       "keywords": [
+        "身体健康",
+        "万事如意",
+        "祝"
+       ]
+      },
+      {
+       "vi": "Kể bạn ăn Tết thế nào",
+       "hint": "我跟朋友一起包了饺子。",
+       "keywords": [
+        "饺子",
+        "一起"
+       ]
+      },
+      {
+       "vi": "Nói bạn nhận được lì xì",
+       "hint": "我还收到了红包！",
+       "keywords": [
+        "红包"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-mid-autumn",
+     "emoji": "🥮",
+     "title": "Trung Thu, bánh trung thu",
+     "scene": "Tối Trung Thu, Tiểu Mỹ mời bạn ra bờ sông ngắm trăng, ăn bánh.",
+     "sceneForTutor": "Tiểu Mỹ kể về 中秋节: ngắm trăng, ăn 月饼, nhớ nhà. Có 月饼 nhân 莲蓉 và nhân 五仁. Hỏi Việt Nam có Trung Thu không.",
+     "missions": [
+      {
+       "vi": "Nói trăng hôm nay rất tròn, rất đẹp",
+       "hint": "今天的月亮又圆又亮。",
+       "keywords": [
+        "月亮",
+        "圆"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn nếm bánh nhân nào",
+       "hint": "我想尝尝莲蓉的。",
+       "keywords": [
+        "尝",
+        "莲蓉",
+        "五仁"
+       ]
+      },
+      {
+       "vi": "Kể Trung Thu ở Việt Nam",
+       "hint": "在越南，中秋节孩子们会提灯笼。",
+       "keywords": [
+        "灯笼",
+        "孩子"
+       ]
+      },
+      {
+       "vi": "Nói bạn nhớ nhà",
+       "hint": "中秋节我很想家。",
+       "keywords": [
+        "想家"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-flower-market",
+     "emoji": "🌸",
+     "title": "Đi chợ hoa, mua đồ Tết",
+     "scene": "Trước Tết, bạn cùng Tiểu Mỹ đi chợ hoa mua quất và câu đối.",
+     "sceneForTutor": "Bạn đóng vai người bán ở chợ hoa Tết 花市. Cây quất 金桔 一百二十块, câu đối 对联 二十块. Đông người, có thể mặc cả nhẹ.",
+     "missions": [
+      {
+       "vi": "Hỏi giá cây quất",
+       "hint": "这盆金桔多少钱？",
+       "keywords": [
+        "多少钱",
+        "金桔"
+       ]
+      },
+      {
+       "vi": "Mặc cả",
+       "hint": "便宜点儿吧，一百块行吗？",
+       "keywords": [
+        "便宜",
+        "行吗"
+       ]
+      },
+      {
+       "vi": "Mua thêm câu đối",
+       "hint": "我还要买一副对联。",
+       "keywords": [
+        "对联",
+        "还要"
+       ]
+      },
+      {
+       "vi": "Hỏi có giao về nhà không",
+       "hint": "能送到家吗？",
+       "keywords": [
+        "送到",
+        "送"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-video-call",
+     "emoji": "📹",
+     "title": "Gọi video chúc Tết gia đình",
+     "scene": "Bạn giới thiệu Tiểu Mỹ với bố mẹ qua cuộc gọi video và dịch giùm.",
+     "sceneForTutor": "Tiểu Mỹ chúc Tết bố mẹ học viên qua video. Học viên phải giới thiệu Tiểu Mỹ và kể bố mẹ ở nhà đang làm gì (dùng 正在…呢).",
+     "missions": [
+      {
+       "vi": "Giới thiệu Tiểu Mỹ với bố mẹ",
+       "hint": "爸爸妈妈，这是我的朋友小美。",
+       "keywords": [
+        "这是",
+        "朋友"
+       ]
+      },
+      {
+       "vi": "Nói bố mẹ đang làm gì",
+       "hint": "我妈妈正在做饭呢。",
+       "keywords": [
+        "正在",
+        "呢"
+       ]
+      },
+      {
+       "vi": "Dịch lời chúc của bố mẹ",
+       "hint": "我爸爸说祝你新年快乐。",
+       "keywords": [
+        "说",
+        "祝"
+       ]
+      },
+      {
+       "vi": "Nói bố mẹ mời Tiểu Mỹ sang Việt Nam",
+       "hint": "他们欢迎你来越南。",
+       "keywords": [
+        "欢迎"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-tet-memory",
+     "emoji": "🏮",
+     "title": "Kể kỷ niệm Tết ở Việt Nam",
+     "scene": "Tiểu Mỹ hỏi Tết ở Việt Nam thế nào. Kể một kỷ niệm Tết của bạn.",
+     "sceneForTutor": "Tiểu Mỹ hỏi Tết ở Việt Nam. Dẫn dắt học viên kể bằng 以前, 每年, 一边…一边, 最难忘. Hỏi Tết Việt và Tết Trung giống khác nhau thế nào.",
+     "missions": [
+      {
+       "vi": "Kể mỗi năm nhà bạn làm gì",
+       "hint": "每年春节我们全家都回老家。",
+       "keywords": [
+        "每年",
+        "回老家",
+        "全家"
+       ]
+      },
+      {
+       "vi": "Kể vừa làm cái này vừa làm cái kia",
+       "hint": "我们一边包粽子一边聊天。",
+       "keywords": [
+        "一边"
+       ]
+      },
+      {
+       "vi": "Kể kỷ niệm khó quên nhất",
+       "hint": "最难忘的是小时候放鞭炮。",
+       "keywords": [
+        "难忘",
+        "小时候"
+       ]
+      },
+      {
+       "vi": "So sánh Tết hai nước",
+       "hint": "越南的春节跟中国的差不多。",
+       "keywords": [
+        "差不多",
+        "一样",
+        "不一样"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-review-tet",
+     "emoji": "🧨",
+     "title": "Ôn: Ăn Tết nhà Tiểu Mỹ",
+     "scene": "Bạn được mời về quê Tiểu Mỹ ăn Tết. Chúc Tết bố mẹ cô ấy và trò chuyện.",
+     "sceneForTutor": "Bạn đóng vai mẹ Tiểu Mỹ, nhiệt tình, gắp đồ ăn liên tục. Bất ngờ nhỏ: mẹ Tiểu Mỹ đưa 红包 cho học viên, học viên phải từ chối khéo rồi nhận và cảm ơn.",
+     "missions": [
+      {
+       "vi": "Chúc Tết mẹ Tiểu Mỹ",
+       "hint": "阿姨，新年快乐，身体健康！",
+       "keywords": [
+        "新年快乐",
+        "身体健康",
+        "过年好"
+       ]
+      },
+      {
+       "vi": "Khen món ăn",
+       "hint": "阿姨做的菜太好吃了！",
+       "keywords": [
+        "好吃"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo khi được gắp nhiều",
+       "hint": "谢谢阿姨，我已经吃饱了。",
+       "keywords": [
+        "吃饱",
+        "已经"
+       ]
+      },
+      {
+       "vi": "Nhận lì xì và cảm ơn",
+       "hint": "那我就收下了，谢谢阿姨！",
+       "keywords": [
+        "收下",
+        "谢谢"
+       ]
+      },
+      {
+       "vi": "Kể Tết ở Việt Nam",
+       "hint": "在越南我们也过春节。",
+       "keywords": [
+        "越南",
+        "春节"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Sống bằng app",
+   "lessons": [
+    {
+     "id": "zh-hsk3-didi",
+     "emoji": "🚕",
+     "title": "Gọi xe Didi, nói điểm đón",
+     "scene": "Bạn đặt xe Didi đi ga tàu. Tài xế gọi điện hỏi bạn đứng ở đâu.",
+     "sceneForTutor": "Bạn đóng vai tài xế 滴滴, gọi cho học viên vì không thấy người. Xe màu trắng, biển số 桂C 12345. Tài xế đang ở cổng Nam.",
+     "missions": [
+      {
+       "vi": "Nói bạn đang đứng ở đâu",
+       "hint": "我在学校东门门口。",
+       "keywords": [
+        "门口",
+        "我在"
+       ]
+      },
+      {
+       "vi": "Nói bạn mặc gì để tài xế nhận ra",
+       "hint": "我穿着红色的衣服。",
+       "keywords": [
+        "穿着",
+        "穿"
+       ]
+      },
+      {
+       "vi": "Nhờ tài xế chờ một chút",
+       "hint": "麻烦您等我一下，我马上过去。",
+       "keywords": [
+        "等",
+        "马上"
+       ]
+      },
+      {
+       "vi": "Hỏi tới ga mất bao lâu",
+       "hint": "到火车站要多长时间？",
+       "keywords": [
+        "多长时间",
+        "多久",
+        "火车站"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-meituan",
+     "emoji": "🛵",
+     "title": "Đặt đồ ăn Meituan, gọi shipper",
+     "scene": "Bạn đặt cơm qua Meituan. Shipper gọi vì không vào được tòa nhà.",
+     "sceneForTutor": "Bạn đóng vai shipper 外卖小哥 của 美团, vội, không vào được cổng ký túc xá, đề nghị học viên xuống lấy. Hộp cơm còn thiếu đôi đũa.",
+     "missions": [
+      {
+       "vi": "Nói bạn ở tòa mấy, tầng mấy",
+       "hint": "我在三号楼五层。",
+       "keywords": [
+        "号楼",
+        "层"
+       ]
+      },
+      {
+       "vi": "Nói bạn xuống lấy ngay",
+       "hint": "好的，我马上下来拿。",
+       "keywords": [
+        "下来",
+        "马上"
+       ]
+      },
+      {
+       "vi": "Nói thiếu đũa",
+       "hint": "外卖里没有筷子。",
+       "keywords": [
+        "筷子"
+       ]
+      },
+      {
+       "vi": "Cảm ơn shipper vất vả",
+       "hint": "辛苦了，谢谢！",
+       "keywords": [
+        "辛苦"
+       ]
+      },
+      {
+       "vi": "Nói sẽ đánh giá tốt",
+       "hint": "我会给你好评的。",
+       "keywords": [
+        "好评"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-pay-error",
+     "emoji": "💳",
+     "title": "Quét mã trả tiền, bị lỗi thanh toán",
+     "scene": "Bạn quét mã trả tiền ở cửa hàng nhưng điện thoại báo lỗi.",
+     "sceneForTutor": "Bạn đóng vai chủ cửa hàng tiện lợi. Học viên quét mã nhưng tiền không trừ được; đề nghị đổi sang 支付宝 hoặc để chủ quán quét mã của học viên.",
+     "missions": [
+      {
+       "vi": "Nói bạn đã quét nhưng không trả được",
+       "hint": "我扫了，可是付不了。",
+       "keywords": [
+        "付不了",
+        "失败",
+        "付不了钱"
+       ]
+      },
+      {
+       "vi": "Hỏi có thể trả cách khác không",
+       "hint": "可以用支付宝吗？",
+       "keywords": [
+        "支付宝",
+        "现金",
+        "别的"
+       ]
+      },
+      {
+       "vi": "Nhờ chủ quán quét mã của bạn",
+       "hint": "你扫我的码吧。",
+       "keywords": [
+        "扫我",
+        "码"
+       ]
+      },
+      {
+       "vi": "Hỏi đã nhận được tiền chưa",
+       "hint": "你收到钱了吗？",
+       "keywords": [
+        "收到"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-train-ticket",
+     "emoji": "🚄",
+     "title": "Đặt vé tàu cao tốc, đổi vé",
+     "scene": "Bạn đặt vé tàu cao tốc đi Quảng Châu nhưng muốn đổi sang chuyến sớm hơn.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quầy vé ga 桂林北站. Chuyến 九点 đã hết vé, còn chuyến 十点半; đổi vé miễn phí nếu trước giờ chạy, ghế hạng hai 二等座.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn đổi vé",
+       "hint": "我想改签。",
+       "keywords": [
+        "改签",
+        "换"
+       ]
+      },
+      {
+       "vi": "Hỏi có chuyến nào sớm hơn không",
+       "hint": "有没有早一点儿的车？",
+       "keywords": [
+        "早一点",
+        "早一些"
+       ]
+      },
+      {
+       "vi": "Hỏi đổi vé có mất phí không",
+       "hint": "改签要收费吗？",
+       "keywords": [
+        "收费",
+        "手续费",
+        "要钱"
+       ]
+      },
+      {
+       "vi": "Xin chỗ ngồi cạnh cửa sổ",
+       "hint": "我想要靠窗的座位。",
+       "keywords": [
+        "靠窗"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-taobao",
+     "emoji": "🛒",
+     "title": "Mua trên Taobao, chat với shop",
+     "scene": "Bạn gọi cho shop trên Taobao hỏi về chiếc áo khoác trước khi mua.",
+     "sceneForTutor": "Bạn đóng vai nhân viên chăm sóc khách hàng shop Taobao, rất ngọt (亲). Áo khoác 一百九十九, có 黑色, 灰色; giao hàng 三天; 七天无理由退货.",
+     "missions": [
+      {
+       "vi": "Hỏi áo khoác có màu gì",
+       "hint": "这件外套有什么颜色？",
+       "keywords": [
+        "颜色"
+       ]
+      },
+      {
+       "vi": "Hỏi cỡ nào hợp với bạn",
+       "hint": "我一米七，穿多大号？",
+       "keywords": [
+        "大号",
+        "号",
+        "尺码"
+       ]
+      },
+      {
+       "vi": "Hỏi bao lâu thì nhận được",
+       "hint": "几天能到？",
+       "keywords": [
+        "几天",
+        "多久"
+       ]
+      },
+      {
+       "vi": "Hỏi không vừa có đổi trả được không",
+       "hint": "如果不合适，可以退吗？",
+       "keywords": [
+        "退",
+        "换",
+        "如果"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk3-review-phone-day",
+     "emoji": "🔋",
+     "title": "Ôn: Một ngày chỉ dùng điện thoại",
+     "scene": "Một ngày chỉ dùng app: gọi xe, đặt cơm, trả tiền, đặt vé.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai tài xế Didi, shipper, chủ quán và nhân viên ga. Bất ngờ nhỏ: điện thoại học viên sắp hết pin, phải nói nhanh và nhờ người giúp.",
+     "missions": [
+      {
+       "vi": "Nói điểm đón với tài xế",
+       "hint": "我在学校东门门口。",
+       "keywords": [
+        "门口",
+        "我在"
+       ]
+      },
+      {
+       "vi": "Nói shipper bạn xuống lấy",
+       "hint": "我马上下来拿。",
+       "keywords": [
+        "下来",
+        "马上"
+       ]
+      },
+      {
+       "vi": "Báo lỗi thanh toán",
+       "hint": "我扫了，可是付不了。",
+       "keywords": [
+        "付不了",
+        "失败"
+       ]
+      },
+      {
+       "vi": "Nói điện thoại sắp hết pin",
+       "hint": "我的手机快没电了。",
+       "keywords": [
+        "没电"
+       ]
+      },
+      {
+       "vi": "Nhờ người khác giúp",
+       "hint": "能借你的充电宝用一下吗？",
+       "keywords": [
+        "充电宝",
+        "借",
+        "帮"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "zh-hsk3-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 3",
+  "scene": "Kể chuyện một tháng sống ở Trung Quốc và trả lời câu hỏi của Tiểu Mỹ. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 3: Tiểu Mỹ hỏi học viên về một tháng sống ở Quế Lâm: học hành, nhà ở, dịch vụ, bạn bè, lễ Tết, dùng app. Mỗi câu hỏi cần học viên trả lời 1–2 câu có cấu trúc HSK 3 (比, 因为…所以, 一边…一边, 了, 过).",
+  "missions": [
+   {
+    "vi": "Kể bạn học gì ở trường",
+    "hint": "我在学校学口语和听力。",
+    "keywords": [
+     "学",
+     "课"
+    ]
+   },
+   {
+    "vi": "Tả chỗ ở và so sánh với ký túc xá",
+    "hint": "现在的房子比宿舍大一点儿。",
+    "keywords": [
+     "比"
+    ]
+   },
+   {
+    "vi": "Kể một việc bạn đã làm thủ tục",
+    "hint": "上个星期我去银行办了银行卡。",
+    "keywords": [
+     "办了",
+     "去了"
+    ]
+   },
+   {
+    "vi": "Nói vì sao bạn thích Quế Lâm",
+    "hint": "因为这儿风景很美，所以我很喜欢。",
+    "keywords": [
+     "因为",
+     "所以"
+    ]
+   },
+   {
+    "vi": "Kể một ngày lễ bạn đã trải qua",
+    "hint": "我在中国过了中秋节。",
+    "keywords": [
+     "过了",
+     "过节"
+    ]
+   },
+   {
+    "vi": "Nói kế hoạch tháng tới",
+    "hint": "下个月我打算去广州旅游。",
+    "keywords": [
+     "打算",
+     "下个月"
+    ]
+   }
+  ]
+ }
+}
