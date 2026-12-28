@@ -1,0 +1,1550 @@
+{
+ "level": "HSK 9",
+ "title": "Thuyết trình và nghiên cứu chuyên sâu",
+ "chapters": [
+  {
+   "title": "1. Thuyết trình",
+   "lessons": [
+    {
+     "id": "zh-hsk9-keynote",
+     "emoji": "🎤",
+     "title": "Keynote 10 phút",
+     "scene": "Bạn có bài keynote 10 phút tại Hội chợ ASEAN – Trung Quốc (Nam Ninh) về tương lai thương mại song phương.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai người điều phối sự kiện và khán giả. Lắng nghe bài keynote dài, chỉ chen vào khi học viên dừng lâu; cuối cùng hỏi 1 câu. Đánh giá cấu trúc: mở đầu ấn tượng, 3 luận điểm, kết thúc có sức gợi.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng một câu chuyện hoặc con số gây ấn tượng",
+       "hint": "十年前，从河内到南宁的货车要排队三天；今天，只需要三个小时。",
+       "keywords": [
+        "十年前",
+        "今天"
+       ]
+      },
+      {
+       "vi": "Nêu thông điệp chính",
+       "hint": "我今天想讲的只有一句话：数字化正在重新定义中越贸易。",
+       "keywords": [
+        "今天想讲",
+        "重新定义"
+       ]
+      },
+      {
+       "vi": "Triển khai luận điểm thứ nhất có dẫn chứng",
+       "hint": "第一，通关效率的提升带来了成本的大幅下降。",
+       "keywords": [
+        "第一",
+        "提升"
+       ]
+      },
+      {
+       "vi": "Chuyển ý mạch lạc sang luận điểm tiếp theo",
+       "hint": "如果说效率是基础，那么信任就是关键。",
+       "keywords": [
+        "如果说",
+        "那么"
+       ]
+      },
+      {
+       "vi": "Kết thúc có sức gợi",
+       "hint": "让我们一起，把边境线变成合作线。",
+       "keywords": [
+        "让我们",
+        "一起"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-data-story",
+     "emoji": "📈",
+     "title": "Kể chuyện bằng dữ liệu",
+     "scene": "Biến một bảng số liệu khô khan về xuất khẩu trái cây thành câu chuyện thuyết phục.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai khán giả là doanh nhân không thích con số. Nếu học viên đọc số liệu liên tục, Tiểu Mỹ tỏ ra chán và hỏi \"Vậy điều đó có nghĩa gì với tôi?\".",
+     "missions": [
+      {
+       "vi": "Mở bằng một nhân vật cụ thể",
+       "hint": "我想先讲一个榴莲农户的故事。",
+       "keywords": [
+        "故事",
+        "农户"
+       ]
+      },
+      {
+       "vi": "Đưa con số vào trong câu chuyện",
+       "hint": "五年前他一年只能卖出十吨，去年卖到了一百二十吨。",
+       "keywords": [
+        "五年前",
+        "去年"
+       ]
+      },
+      {
+       "vi": "Giải thích con số có nghĩa gì",
+       "hint": "这意味着他的收入翻了十倍。",
+       "keywords": [
+        "意味着",
+        "翻了"
+       ]
+      },
+      {
+       "vi": "Nối từ cá nhân tới bức tranh lớn",
+       "hint": "像他这样的农户，在越南有几十万户。",
+       "keywords": [
+        "像他这样",
+        "几十万"
+       ]
+      },
+      {
+       "vi": "Rút ra hàm ý cho khán giả",
+       "hint": "对在座各位来说，这就是下一个增长点。",
+       "keywords": [
+        "在座各位",
+        "增长点"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-impromptu",
+     "emoji": "⚡",
+     "title": "Thuyết trình ứng biến",
+     "scene": "Diễn giả vắng mặt, ban tổ chức nhờ bạn nói ứng biến 5 phút về \"Người trẻ và khởi nghiệp\".",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC, đưa chủ đề bất ngờ và đếm ngược thời gian. Giữa chừng đổi chủ đề phụ: \"Hãy nói thêm về thất bại\".",
+     "missions": [
+      {
+       "vi": "Nhận lời và tạo thiện cảm",
+       "hint": "非常荣幸临时救场，希望不让大家失望。",
+       "keywords": [
+        "临时",
+        "荣幸"
+       ]
+      },
+      {
+       "vi": "Dựng khung nhanh (quá khứ – hiện tại – tương lai)",
+       "hint": "我想从三个时间点来谈：过去、现在和未来。",
+       "keywords": [
+        "三个",
+        "过去"
+       ]
+      },
+      {
+       "vi": "Lồng trải nghiệm cá nhân",
+       "hint": "我自己第一次创业就失败了。",
+       "keywords": [
+        "我自己",
+        "失败"
+       ]
+      },
+      {
+       "vi": "Xử lý khi bị đổi chủ đề phụ",
+       "hint": "说到失败，我觉得它是创业者最好的老师。",
+       "keywords": [
+        "说到",
+        "最好的老师"
+       ]
+      },
+      {
+       "vi": "Kết thúc gọn gàng đúng giờ",
+       "hint": "时间关系，我就讲到这里，谢谢大家！",
+       "keywords": [
+        "时间关系",
+        "讲到这里"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-long-qa",
+     "emoji": "🙋‍♀️",
+     "title": "Hỏi đáp kéo dài",
+     "scene": "Sau bài thuyết trình, phần hỏi đáp kéo dài 15 phút với nhiều câu hỏi khó và cả câu hỏi khiêu khích.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai nhiều người hỏi: một người hỏi rất dài lan man, một người khiêu khích \"Công ty Việt Nam có đủ năng lực không?\", một người hỏi ngoài chuyên môn.",
+     "missions": [
+      {
+       "vi": "Tóm gọn câu hỏi dài trước khi trả lời",
+       "hint": "如果我理解得没错，您的问题主要是关于风险控制的。",
+       "keywords": [
+        "如果我理解得没错",
+        "主要是"
+       ]
+      },
+      {
+       "vi": "Trả lời bình tĩnh câu hỏi khiêu khích",
+       "hint": "这是一个很直接的问题，我也直接回答。",
+       "keywords": [
+        "直接",
+        "回答"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng thay vì cảm xúc",
+       "hint": "我们的产品已经出口到十二个国家，退货率低于百分之一。",
+       "keywords": [
+        "已经",
+        "退货率"
+       ]
+      },
+      {
+       "vi": "Thừa nhận khi câu hỏi ngoài chuyên môn",
+       "hint": "这个问题超出了我的专业范围，我不想随便回答。",
+       "keywords": [
+        "超出",
+        "专业范围"
+       ]
+      },
+      {
+       "vi": "Điều phối thời gian hỏi đáp",
+       "hint": "因为时间有限，最后再回答一个问题。",
+       "keywords": [
+        "时间有限",
+        "最后"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-leaders",
+     "emoji": "🏛️",
+     "title": "Thuyết trình trước lãnh đạo",
+     "scene": "Bạn có 7 phút báo cáo đề án với lãnh đạo cấp cao của tập đoàn đối tác.",
+     "sceneForTutor": "Bạn đóng vai 董事长 tập đoàn, rất bận, thích nghe kết luận trước, ngắt lời sau 2 phút nếu học viên vòng vo, hỏi thẳng \"Anh cần tôi quyết định điều gì?\".",
+     "missions": [
+      {
+       "vi": "Nói kết luận và đề nghị ngay từ đầu",
+       "hint": "我先说结论：建议集团今年在越南投资建设区域物流中心。",
+       "keywords": [
+        "先说结论",
+        "建议"
+       ]
+      },
+      {
+       "vi": "Nêu ba lý do ngắn gọn",
+       "hint": "理由有三点：市场、成本和政策。",
+       "keywords": [
+        "理由",
+        "三点"
+       ]
+      },
+      {
+       "vi": "Trả lời thẳng câu hỏi \"cần tôi quyết định gì\"",
+       "hint": "今天需要您决定的是是否批准第一期两亿元的预算。",
+       "keywords": [
+        "需要您决定",
+        "批准"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro lớn nhất và phương án",
+       "hint": "最大的风险是汇率，我们已经准备了对冲方案。",
+       "keywords": [
+        "最大的风险",
+        "对冲"
+       ]
+      },
+      {
+       "vi": "Kết thúc trong thời gian quy định",
+       "hint": "以上是我的汇报，请董事长指示。",
+       "keywords": [
+        "汇报",
+        "指示"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-review-annual",
+     "emoji": "🏆",
+     "title": "Ôn: Thuyết trình kết quả năm",
+     "scene": "Thuyết trình kết quả kinh doanh cả năm trước toàn công ty và hội đồng quản trị.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai chủ tịch và nhân viên đặt câu hỏi. Bất ngờ nhỏ: máy chiếu hỏng giữa chừng, học viên phải trình bày tiếp không cần slide.",
+     "missions": [
+      {
+       "vi": "Mở đầu tổng quan năm",
+       "hint": "过去的一年，是充满挑战也充满收获的一年。",
+       "keywords": [
+        "过去的一年",
+        "挑战"
+       ]
+      },
+      {
+       "vi": "Trình bày số liệu chính",
+       "hint": "全年营收同比增长百分之三十五，利润首次突破一亿。",
+       "keywords": [
+        "同比增长",
+        "突破"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi máy chiếu hỏng",
+       "hint": "没有幻灯片也没关系，数字都在我心里。",
+       "keywords": [
+        "没关系",
+        "幻灯片"
+       ]
+      },
+      {
+       "vi": "Ghi nhận công sức tập thể",
+       "hint": "这些成绩属于每一位同事。",
+       "keywords": [
+        "属于",
+        "每一位"
+       ]
+      },
+      {
+       "vi": "Nêu mục tiêu năm tới",
+       "hint": "明年我们的目标是进入三个新市场。",
+       "keywords": [
+        "明年",
+        "目标"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Ngôn ngữ trang trọng",
+   "lessons": [
+    {
+     "id": "zh-hsk9-ceremony",
+     "emoji": "🎖️",
+     "title": "Phát biểu nghi lễ",
+     "scene": "Phát biểu tại lễ kỷ niệm 30 năm thiết lập quan hệ hợp tác giữa hai thành phố kết nghĩa.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC và đại biểu phía Trung Quốc. Đánh giá văn phong trang trọng, cách xưng hô, nhịp điệu câu.",
+     "missions": [
+      {
+       "vi": "Xưng hô trang trọng đúng thứ tự",
+       "hint": "尊敬的市长先生，尊敬的各位来宾：",
+       "keywords": [
+        "尊敬的"
+       ]
+      },
+      {
+       "vi": "Nhìn lại chặng đường",
+       "hint": "三十年来，两座城市携手同行，结下了深厚的友谊。",
+       "keywords": [
+        "三十年来",
+        "携手"
+       ]
+      },
+      {
+       "vi": "Dùng câu đối xứng nhịp nhàng",
+       "hint": "我们共享发展机遇，共担时代责任。",
+       "keywords": [
+        "共享",
+        "共担"
+       ]
+      },
+      {
+       "vi": "Hướng tới tương lai",
+       "hint": "站在新的起点上，我们对未来充满信心。",
+       "keywords": [
+        "新的起点",
+        "信心"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời chúc trang trọng",
+       "hint": "祝两市友谊万古长青！",
+       "keywords": [
+        "友谊",
+        "长青"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-idioms",
+     "emoji": "📜",
+     "title": "Thành ngữ, điển cố trong diễn văn",
+     "scene": "Tiểu Mỹ giúp bạn dùng thành ngữ, điển cố cho bài phát biểu thêm sâu sắc.",
+     "sceneForTutor": "Tiểu Mỹ dạy cách dùng thành ngữ đúng ngữ cảnh: 同舟共济, 水滴石穿, 千里之行始于足下, 授人以鱼不如授人以渔. Hỏi học viên tự đặt câu và giải thích ý nghĩa.",
+     "missions": [
+      {
+       "vi": "Dùng thành ngữ về đoàn kết vượt khó",
+       "hint": "面对困难，我们应该同舟共济。",
+       "keywords": [
+        "同舟共济"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ về kiên trì",
+       "hint": "合作需要水滴石穿的耐心。",
+       "keywords": [
+        "水滴石穿"
+       ]
+      },
+      {
+       "vi": "Dùng điển cố về bắt đầu từ việc nhỏ",
+       "hint": "千里之行，始于足下。",
+       "keywords": [
+        "始于足下"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ về chuyển giao năng lực",
+       "hint": "授人以鱼，不如授人以渔，所以我们重视技术培训。",
+       "keywords": [
+        "授人以渔"
+       ]
+      },
+      {
+       "vi": "Giải thích một thành ngữ bằng lời của bạn",
+       "hint": "这句话的意思是，教会方法比直接给结果更重要。",
+       "keywords": [
+        "意思是"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-diplomatic-letter",
+     "emoji": "✉️",
+     "title": "Thư từ ngoại giao nói lại",
+     "scene": "Bạn đọc và tóm tắt bằng lời một thư mời hợp tác chính thức từ một bộ ngành Trung Quốc.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai thư ký phía Việt Nam, nhờ học viên đọc to các đoạn chính của thư bằng giọng trang trọng, rồi tóm tắt cho sếp nghe bằng ngôn ngữ thường ngày.",
+     "missions": [
+      {
+       "vi": "Đọc lời mở đầu trang trọng",
+       "hint": "值此新春佳节之际，谨向贵方致以诚挚的问候。",
+       "keywords": [
+        "值此",
+        "谨向"
+       ]
+      },
+      {
+       "vi": "Đọc nội dung chính của thư",
+       "hint": "我方诚邀贵方派代表团出席明年三月的合作论坛。",
+       "keywords": [
+        "诚邀",
+        "出席"
+       ]
+      },
+      {
+       "vi": "Tóm tắt bằng lời thường ngày",
+       "hint": "简单来说，他们请我们三月去参加一个论坛。",
+       "keywords": [
+        "简单来说"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần phản hồi",
+       "hint": "我们需要在月底以前确认代表团名单。",
+       "keywords": [
+        "确认",
+        "名单"
+       ]
+      },
+      {
+       "vi": "Soạn câu trả lời trang trọng",
+       "hint": "我方荣幸地接受邀请，并将派五人代表团出席。",
+       "keywords": [
+        "荣幸",
+        "接受邀请"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-host-signing",
+     "emoji": "🖊️",
+     "title": "Chủ trì lễ ký kết",
+     "scene": "Bạn làm MC chủ trì lễ ký kết hợp tác chiến lược song ngữ.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai các đại biểu và ê-kíp. Bất ngờ: đại biểu phía Trung Quốc đến muộn 5 phút, bút ký không ra mực.",
+     "missions": [
+      {
+       "vi": "Mở màn và giới thiệu đại biểu",
+       "hint": "女士们，先生们，签约仪式现在开始。首先介绍出席今天仪式的嘉宾。",
+       "keywords": [
+        "现在开始",
+        "介绍"
+       ]
+      },
+      {
+       "vi": "Mời hai bên ký kết",
+       "hint": "有请双方代表上台签约。",
+       "keywords": [
+        "有请",
+        "签约"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi có sự cố nhỏ",
+       "hint": "请工作人员递一支笔，好事多磨嘛。",
+       "keywords": [
+        "好事多磨"
+       ]
+      },
+      {
+       "vi": "Mời chụp ảnh lưu niệm",
+       "hint": "请双方代表握手，合影留念。",
+       "keywords": [
+        "合影留念",
+        "握手"
+       ]
+      },
+      {
+       "vi": "Tuyên bố kết thúc trang trọng",
+       "hint": "签约仪式到此结束，谢谢各位！",
+       "keywords": [
+        "到此结束"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-formal-toast",
+     "emoji": "🍷",
+     "title": "Chúc rượu trang trọng",
+     "scene": "Bạn chúc rượu tại quốc yến chiêu đãi đoàn doanh nghiệp hai nước.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai chủ tiệc và khách quý. Đánh giá lời chúc ngắn gọn, trang trọng, có hình ảnh, biết dừng đúng lúc.",
+     "missions": [
+      {
+       "vi": "Xin phép nâng ly",
+       "hint": "请允许我借主人的美酒，表达我的敬意。",
+       "keywords": [
+        "请允许我",
+        "敬意"
+       ]
+      },
+      {
+       "vi": "Nhắc tới mối quan hệ hai bên",
+       "hint": "中越两国山水相连，两国人民情谊深厚。",
+       "keywords": [
+        "山水相连",
+        "情谊"
+       ]
+      },
+      {
+       "vi": "Chúc mừng thành quả",
+       "hint": "为我们今天取得的成果，",
+       "keywords": [
+        "成果"
+       ]
+      },
+      {
+       "vi": "Nâng ly chúc tương lai",
+       "hint": "为两国企业更加美好的明天，干杯！",
+       "keywords": [
+        "干杯",
+        "明天"
+       ]
+      },
+      {
+       "vi": "Đáp lễ khi được chúc lại",
+       "hint": "谢谢您的美意，我也借这杯酒祝您身体健康！",
+       "keywords": [
+        "美意",
+        "身体健康"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-review-anniversary",
+     "emoji": "🎆",
+     "title": "Ôn: Lễ kỷ niệm thành lập công ty",
+     "scene": "Lễ kỷ niệm 20 năm thành lập công ty: phát biểu, dùng thành ngữ, chúc rượu.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC, đối tác lâu năm, và một nhân viên lâu năm. Bất ngờ nhỏ: MC đề nghị học viên kể một kỷ niệm khó quên với đối tác Trung Quốc ngay tại chỗ.",
+     "missions": [
+      {
+       "vi": "Phát biểu mở đầu trang trọng",
+       "hint": "尊敬的各位来宾，欢迎出席公司成立二十周年庆典。",
+       "keywords": [
+        "尊敬的",
+        "周年"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ phù hợp",
+       "hint": "二十年来，我们同舟共济，一路走来。",
+       "keywords": [
+        "同舟共济"
+       ]
+      },
+      {
+       "vi": "Kể kỷ niệm khó quên",
+       "hint": "我永远记得第一次去深圳谈判的那个雨夜。",
+       "keywords": [
+        "永远记得"
+       ]
+      },
+      {
+       "vi": "Cảm ơn đối tác và nhân viên",
+       "hint": "感谢每一位合作伙伴和同事的信任。",
+       "keywords": [
+        "感谢",
+        "信任"
+       ]
+      },
+      {
+       "vi": "Chúc rượu kết thúc",
+       "hint": "为下一个二十年，干杯！",
+       "keywords": [
+        "干杯"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Nghiên cứu",
+   "lessons": [
+    {
+     "id": "zh-hsk9-thesis-defense",
+     "emoji": "🎓",
+     "title": "Bảo vệ luận văn",
+     "scene": "Bạn bảo vệ luận án tiến sĩ về AI trong thương mại biên giới Việt – Trung.",
+     "sceneForTutor": "Bạn đóng vai chủ tịch hội đồng 王教授, nghiêm khắc, hỏi đóng góp mới, giới hạn, tính tổng quát. Yêu cầu trả lời ngắn gọn và đúng trọng tâm.",
+     "missions": [
+      {
+       "vi": "Tóm tắt luận án trong một phút",
+       "hint": "本论文研究人工智能如何降低中越边境贸易的交易成本。",
+       "keywords": [
+        "本论文",
+        "研究"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp lý thuyết",
+       "hint": "理论上，本文把交易成本理论扩展到了数字边境的情境。",
+       "keywords": [
+        "理论上",
+        "扩展"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp thực tiễn",
+       "hint": "实践上，研究结论已被两个口岸采纳。",
+       "keywords": [
+        "实践上",
+        "采纳"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về tính tổng quát",
+       "hint": "这些结论是否适用于其他国家，还需要进一步验证。",
+       "keywords": [
+        "是否适用",
+        "进一步验证"
+       ]
+      },
+      {
+       "vi": "Cảm ơn hội đồng",
+       "hint": "衷心感谢各位评委老师的宝贵意见。",
+       "keywords": [
+        "衷心感谢",
+        "宝贵意见"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-critique-thesis",
+     "emoji": "🧾",
+     "title": "Phản biện luận văn người khác",
+     "scene": "Bạn là phản biện cho luận văn của một nghiên cứu sinh trẻ.",
+     "sceneForTutor": "Bạn đóng vai nghiên cứu sinh 小周, căng thẳng, bảo vệ luận văn về livestream bán nông sản. Luận văn có dữ liệu tốt nhưng khung lý thuyết yếu và kết luận vội.",
+     "missions": [
+      {
+       "vi": "Mở đầu ghi nhận điểm mạnh",
+       "hint": "这篇论文的数据收集非常扎实，值得肯定。",
+       "keywords": [
+        "值得肯定",
+        "扎实"
+       ]
+      },
+      {
+       "vi": "Chỉ ra vấn đề khung lý thuyết",
+       "hint": "不过理论框架和研究问题之间的联系还不够紧密。",
+       "keywords": [
+        "理论框架",
+        "不够"
+       ]
+      },
+      {
+       "vi": "Chỉ ra kết luận vội vàng",
+       "hint": "第五章的结论有些过于绝对。",
+       "keywords": [
+        "过于绝对",
+        "结论"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi mở cho tác giả",
+       "hint": "你怎么解释那些直播以后销量反而下降的案例？",
+       "keywords": [
+        "怎么解释",
+        "反而"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất sửa cụ thể",
+       "hint": "建议补充一个对比案例，让结论更有说服力。",
+       "keywords": [
+        "建议",
+        "说服力"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-policy",
+     "emoji": "🏛️",
+     "title": "Bình luận chính sách",
+     "scene": "Bạn bình luận trên truyền hình về chính sách khuyến khích xe điện ở Trung Quốc và bài học cho Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai người dẫn chương trình 李主持, hỏi nhanh, đòi quan điểm rõ ràng, phản biện bằng ý kiến trái chiều.",
+     "missions": [
+      {
+       "vi": "Nêu nhận định tổng quan về chính sách",
+       "hint": "总体来看，中国的新能源汽车政策是成功的。",
+       "keywords": [
+        "总体来看",
+        "政策"
+       ]
+      },
+      {
+       "vi": "Phân tích yếu tố thành công",
+       "hint": "成功的关键在于补贴、充电设施和产业链三者配合。",
+       "keywords": [
+        "关键在于",
+        "配合"
+       ]
+      },
+      {
+       "vi": "Chỉ ra mặt trái của chính sách",
+       "hint": "但补贴也带来了产能过剩的问题。",
+       "keywords": [
+        "产能过剩",
+        "但"
+       ]
+      },
+      {
+       "vi": "Rút ra bài học cho Việt Nam",
+       "hint": "越南不能简单复制，而应该先建好充电网络。",
+       "keywords": [
+        "不能简单复制",
+        "而应该"
+       ]
+      },
+      {
+       "vi": "Trả lời ý kiến trái chiều",
+       "hint": "我理解这种担心，但数据并不支持这个说法。",
+       "keywords": [
+        "理解",
+        "并不支持"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-culture-history",
+     "emoji": "🏯",
+     "title": "Phân tích văn hóa, lịch sử",
+     "scene": "Thảo luận với Tiểu Mỹ về con đường giao thương cổ giữa Việt Nam và Quảng Tây.",
+     "sceneForTutor": "Tiểu Mỹ học thạc sĩ lịch sử, thảo luận về tuyến giao thương cổ qua 友谊关 và sông Tây Giang, ảnh hưởng tới văn hóa ẩm thực, ngôn ngữ hai bên. Đặt câu hỏi phân tích, không chỉ kể sự kiện.",
+     "missions": [
+      {
+       "vi": "Nêu bối cảnh lịch sử",
+       "hint": "早在汉代，广西和越南北部就有频繁的贸易往来。",
+       "keywords": [
+        "早在",
+        "往来"
+       ]
+      },
+      {
+       "vi": "Phân tích ảnh hưởng văn hóa",
+       "hint": "贸易不仅带来了商品，也带来了饮食和语言的交流。",
+       "keywords": [
+        "不仅",
+        "也"
+       ]
+      },
+      {
+       "vi": "Đưa ví dụ cụ thể",
+       "hint": "比如越南语里有很多汉越词。",
+       "keywords": [
+        "比如",
+        "汉越词"
+       ]
+      },
+      {
+       "vi": "So sánh xưa và nay",
+       "hint": "古代靠马帮，今天靠跨境电商，本质都是互通有无。",
+       "keywords": [
+        "本质",
+        "古代"
+       ]
+      },
+      {
+       "vi": "Nêu nhận định của riêng bạn",
+       "hint": "在我看来，历史上的交流是今天合作的基础。",
+       "keywords": [
+        "在我看来",
+        "基础"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-interdisciplinary",
+     "emoji": "🔗",
+     "title": "Hội thảo liên ngành",
+     "scene": "Bạn tham gia hội thảo liên ngành: kinh tế, công nghệ, xã hội học bàn về tác động của AI tới lao động.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai hai chuyên gia: nhà kinh tế (lạc quan) và nhà xã hội học (bi quan). Học viên phải kết nối góc nhìn liên ngành, không đứng hẳn về một phía.",
+     "missions": [
+      {
+       "vi": "Nêu góc nhìn của ngành mình",
+       "hint": "从贸易实务的角度看，AI主要替代的是重复性工作。",
+       "keywords": [
+        "角度",
+        "重复性"
+       ]
+      },
+      {
+       "vi": "Kết nối với góc nhìn kinh tế",
+       "hint": "这跟经济学家说的生产率提升是一致的。",
+       "keywords": [
+        "一致",
+        "生产率"
+       ]
+      },
+      {
+       "vi": "Ghi nhận lo ngại xã hội học",
+       "hint": "但社会学家指出的收入差距扩大也不能忽视。",
+       "keywords": [
+        "不能忽视",
+        "差距"
+       ]
+      },
+      {
+       "vi": "Đề xuất khung kết hợp",
+       "hint": "我们需要一个把效率和公平结合起来的框架。",
+       "keywords": [
+        "结合",
+        "框架"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi cho nghiên cứu chung",
+       "hint": "我们能不能一起设计一个跨学科的调查？",
+       "keywords": [
+        "跨学科",
+        "一起"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-review-committee",
+     "emoji": "⚖️",
+     "title": "Ôn: Hội đồng bảo vệ",
+     "scene": "Bạn vừa là người bảo vệ, vừa phản biện cho đồng nghiệp trong cùng một buổi hội đồng.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai chủ tịch hội đồng và đồng nghiệp. Bất ngờ nhỏ: chủ tịch hội đồng hỏi học viên về một nghiên cứu mới công bố tuần trước mâu thuẫn với kết quả của học viên.",
+     "missions": [
+      {
+       "vi": "Tóm tắt luận án ngắn gọn",
+       "hint": "我的研究核心是AI与边境贸易成本。",
+       "keywords": [
+        "核心"
+       ]
+      },
+      {
+       "vi": "Phản hồi nghiên cứu mâu thuẫn",
+       "hint": "那项研究的样本是大型企业，跟我的研究对象不同。",
+       "keywords": [
+        "样本",
+        "不同"
+       ]
+      },
+      {
+       "vi": "Thừa nhận và nêu hướng mở rộng",
+       "hint": "这确实值得我在后续研究中进一步讨论。",
+       "keywords": [
+        "确实",
+        "后续研究"
+       ]
+      },
+      {
+       "vi": "Phản biện cho đồng nghiệp",
+       "hint": "你的模型很好，但变量的选择需要更多理论支持。",
+       "keywords": [
+        "但",
+        "理论支持"
+       ]
+      },
+      {
+       "vi": "Kết thúc chuyên nghiệp",
+       "hint": "感谢各位老师，我的回答完毕。",
+       "keywords": [
+        "回答完毕",
+        "感谢"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Xu hướng mới ở Trung Quốc",
+   "lessons": [
+    {
+     "id": "zh-hsk9-genai-keynote",
+     "emoji": "✨",
+     "title": "Keynote: AI tạo sinh và thương mại Việt – Trung",
+     "scene": "Keynote tại hội nghị công nghệ Thâm Quyến về AI tạo sinh thay đổi thương mại xuyên biên giới.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai khán giả là kỹ sư và nhà đầu tư Trung Quốc, hỏi sắc về chi phí, ảo giác của mô hình, AI agent, và vì sao doanh nghiệp Việt Nam cần quan tâm.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng một thay đổi thực tế",
+       "hint": "去年，我们一个十个人的团队，用AI完成了过去五十个人的跨境客服工作。",
+       "keywords": [
+        "去年",
+        "AI"
+       ]
+      },
+      {
+       "vi": "Nêu ba ứng dụng chính của AI tạo sinh",
+       "hint": "生成式AI主要改变了三件事：沟通、合规和营销。",
+       "keywords": [
+        "生成式AI",
+        "三件事"
+       ]
+      },
+      {
+       "vi": "Thừa nhận giới hạn kỹ thuật",
+       "hint": "当然，大模型的幻觉问题还没有完全解决。",
+       "keywords": [
+        "幻觉",
+        "当然"
+       ]
+      },
+      {
+       "vi": "Nêu cách doanh nghiệp kiểm soát rủi ro",
+       "hint": "所以关键环节一定要有人工审核。",
+       "keywords": [
+        "人工审核",
+        "关键环节"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng tầm nhìn",
+       "hint": "未来的竞争，不是人和AI的竞争，而是会用AI的人和不会用AI的人的竞争。",
+       "keywords": [
+        "不是",
+        "而是"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-ev-export",
+     "emoji": "🔋",
+     "title": "Xe điện Trung Quốc ra biển lớn",
+     "scene": "Một hãng xe điện Trung Quốc muốn mở đại lý và trạm sạc ở Việt Nam. Bạn đàm phán làm nhà phân phối.",
+     "sceneForTutor": "Bạn đóng vai 邓总, phó tổng hãng xe điện (新能源汽车) đang 出海 mạnh sang Đông Nam Á. Muốn đối tác Việt đầu tư 10 showroom và tự xây trạm sạc. Lo ngại cạnh tranh với hãng xe điện Việt Nam. Mở lòng nếu học viên đề xuất mô hình chia sẻ chi phí hạ tầng sạc và dịch vụ hậu mãi.",
+     "missions": [
+      {
+       "vi": "Phân tích cơ hội thị trường xe điện Việt Nam",
+       "hint": "越南的电动摩托车已经很普及，电动汽车正在起步。",
+       "keywords": [
+        "电动",
+        "起步",
+        "普及"
+       ]
+      },
+      {
+       "vi": "Nêu thách thức lớn nhất",
+       "hint": "最大的难点是充电设施不足和消费者的续航焦虑。",
+       "keywords": [
+        "充电",
+        "续航焦虑",
+        "难点"
+       ]
+      },
+      {
+       "vi": "Đề xuất chia sẻ chi phí hạ tầng sạc",
+       "hint": "充电站的投资我们希望双方按比例分担。",
+       "keywords": [
+        "分担",
+        "充电站"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về cạnh tranh với hãng Việt Nam",
+       "hint": "本地品牌有情怀优势，我们要靠性价比和智能座舱来竞争。",
+       "keywords": [
+        "性价比",
+        "竞争"
+       ]
+      },
+      {
+       "vi": "Thương lượng chỉ tiêu và ưu đãi",
+       "hint": "第一年开五家店，完成目标后再开五家，返利能不能提高？",
+       "keywords": [
+        "返利",
+        "目标"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-low-altitude",
+     "emoji": "🚁",
+     "title": "Kinh tế tầm thấp: drone giao hàng, taxi bay",
+     "scene": "Bạn tới Thâm Quyến tìm hiểu \"kinh tế tầm thấp\" (低空经济): drone giao đồ ăn, taxi bay, và khả năng đưa về Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 许经理, công ty drone giao hàng ở 深圳 đã giao hàng triệu đơn bằng drone. Giải thích mô hình, chi phí mỗi đơn, quy định bay. Hỏi học viên Việt Nam có hành lang pháp lý chưa.",
+     "missions": [
+      {
+       "vi": "Hỏi về mô hình vận hành",
+       "hint": "无人机送外卖一单的成本大概是多少？",
+       "keywords": [
+        "成本",
+        "一单",
+        "无人机"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn và quy định bay",
+       "hint": "在城市上空飞行，安全和审批是怎么解决的？",
+       "keywords": [
+        "安全",
+        "审批"
+       ]
+      },
+      {
+       "vi": "Nêu tình hình pháp lý ở Việt Nam",
+       "hint": "越南目前对无人机商业飞行的管理还比较严格。",
+       "keywords": [
+        "越南",
+        "严格",
+        "管理"
+       ]
+      },
+      {
+       "vi": "Đề xuất thí điểm phù hợp",
+       "hint": "我们可以先在工业园区或者海岛做物流试点。",
+       "keywords": [
+        "试点",
+        "海岛",
+        "工业园区"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về triển vọng",
+       "hint": "我认为低空经济在越南最先落地的会是农业无人机。",
+       "keywords": [
+        "低空经济",
+        "落地"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-silver-economy",
+     "emoji": "🧓",
+     "title": "Kinh tế bạc: kinh doanh cho người cao tuổi",
+     "scene": "Bàn với một quỹ đầu tư về \"kinh tế bạc\" (银发经济): du lịch, giáo dục, sản phẩm thông minh cho người cao tuổi.",
+     "sceneForTutor": "Bạn đóng vai 方总, nhà đầu tư chuyên mảng 银发经济. Kể về trường đại học cho người cao tuổi kín chỗ, tour du lịch dành cho người già, 'con cái thuê người chăm sóc qua app'. Hỏi học viên thị trường Việt Nam có tiềm năng không.",
+     "missions": [
+      {
+       "vi": "Nêu nhận định về xu hướng",
+       "hint": "中国的银发经济正在从“养老”转向“享老”。",
+       "keywords": [
+        "银发经济",
+        "转向"
+       ]
+      },
+      {
+       "vi": "Phân tích nhu cầu người cao tuổi hiện nay",
+       "hint": "现在的老人更重视健康、社交和学习。",
+       "keywords": [
+        "重视",
+        "社交"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "越南的老人大多跟子女住在一起，所以需求不太一样。",
+       "keywords": [
+        "跟子女",
+        "不太一样"
+       ]
+      },
+      {
+       "vi": "Đề xuất một mô hình kinh doanh",
+       "hint": "我觉得针对老人的短途旅游和健康课程很有潜力。",
+       "keywords": [
+        "潜力",
+        "针对"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần tránh",
+       "hint": "最重要的是不能把老人当成“好骗”的对象。",
+       "keywords": [
+        "不能",
+        "最重要"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-guochao-travel",
+     "emoji": "🏮",
+     "title": "Du lịch văn hoá, quốc triều và tiêu dùng cảm xúc",
+     "scene": "Tiểu Mỹ kể về các thành phố \"nổi tiếng nhờ mạng\" và trào lưu quốc triều. Bạn bàn ý tưởng quảng bá du lịch Việt Nam cho giới trẻ Trung Quốc.",
+     "sceneForTutor": "Tiểu Mỹ kể: 淄博烧烤, 哈尔滨 \"尔滨\" nổi tiếng nhờ mạng, giải bóng đá làng 村超 ở Quý Châu, trào lưu 国潮 và tiêu dùng cảm xúc (情绪消费, mua gấu bông, blind box). Hỏi học viên vì sao các trào lưu này thành công, Việt Nam có thể học gì để hút khách trẻ Trung Quốc.",
+     "missions": [
+      {
+       "vi": "Phân tích vì sao một thành phố bỗng nổi tiếng",
+       "hint": "这些城市走红，靠的是真诚的服务和网友的自发传播。",
+       "keywords": [
+        "走红",
+        "传播"
+       ]
+      },
+      {
+       "vi": "Giải thích tiêu dùng cảm xúc",
+       "hint": "年轻人花钱买的不只是东西，更是快乐和陪伴。",
+       "keywords": [
+        "不只是",
+        "情绪"
+       ]
+      },
+      {
+       "vi": "Đề xuất ý tưởng quảng bá du lịch Việt Nam",
+       "hint": "我们可以邀请中国博主来拍越南的街头美食。",
+       "keywords": [
+        "博主",
+        "邀请"
+       ]
+      },
+      {
+       "vi": "Đề xuất sản phẩm văn hoá mang bản sắc Việt",
+       "hint": "比如把越南的斗笠和咖啡做成有设计感的文创产品。",
+       "keywords": [
+        "文创",
+        "设计"
+       ]
+      },
+      {
+       "vi": "Cảnh báo rủi ro của trào lưu",
+       "hint": "网红效应来得快去得也快，关键是留住回头客。",
+       "keywords": [
+        "来得快",
+        "回头客"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-review-trend-forum",
+     "emoji": "🌏",
+     "title": "Ôn: Diễn đàn xu hướng Trung Quốc 2030",
+     "scene": "Bạn là diễn giả tại diễn đàn \"Trung Quốc 2030\": nói về AI, xe điện, kinh tế bạc, du lịch và cơ hội cho doanh nghiệp Việt.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai MC, diễn giả khác và nhà đầu tư. Bất ngờ nhỏ: một diễn giả cho rằng doanh nghiệp Việt chỉ nên làm gia công, không theo kịp các xu hướng này.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng bức tranh tổng thể",
+       "hint": "从人工智能到新能源，从银发经济到文旅，中国的新趋势层出不穷。",
+       "keywords": [
+        "新趋势",
+        "层出不穷"
+       ]
+      },
+      {
+       "vi": "Phản bác quan điểm \"chỉ làm gia công\"",
+       "hint": "我不同意。越南有年轻的人口，也有独特的文化。",
+       "keywords": [
+        "不同意",
+        "独特"
+       ]
+      },
+      {
+       "vi": "Đề xuất mô hình hợp tác bổ trợ",
+       "hint": "中国有技术和产业链，越南有市场和人才，可以互补。",
+       "keywords": [
+        "互补"
+       ]
+      },
+      {
+       "vi": "Chọn một xu hướng và phân tích sâu",
+       "hint": "我认为对越南企业最现实的机会是新能源汽车的售后服务。",
+       "keywords": [
+        "最现实",
+        "机会"
+       ]
+      },
+      {
+       "vi": "Tổng kết một câu thông điệp",
+       "hint": "抓住趋势的不是最大的企业，而是反应最快的企业。",
+       "keywords": [
+        "不是",
+        "而是"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Tổng hợp",
+   "lessons": [
+    {
+     "id": "zh-hsk9-tv-interview",
+     "emoji": "📺",
+     "title": "Phỏng vấn truyền hình",
+     "scene": "Bạn được mời lên chương trình truyền hình kinh tế trực tiếp.",
+     "sceneForTutor": "Bạn đóng vai MC chương trình trực tiếp 财经访谈, hỏi nhanh, cắt ngang, đặt câu hỏi bẫy về chính trị và cạnh tranh. Chỉ có 10 giây cho mỗi câu trả lời ngắn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân súc tích",
+       "hint": "我是一名在中越之间做了十五年贸易的企业家。",
+       "keywords": [
+        "十五年",
+        "企业家"
+       ]
+      },
+      {
+       "vi": "Trả lời ngắn gọn, có thông điệp",
+       "hint": "我的答案很简单：合作比竞争更重要。",
+       "keywords": [
+        "答案很简单"
+       ]
+      },
+      {
+       "vi": "Né khéo câu hỏi bẫy chính trị",
+       "hint": "这个问题我更愿意从企业的角度来回答。",
+       "keywords": [
+        "企业的角度"
+       ]
+      },
+      {
+       "vi": "Dùng ví dụ sinh động",
+       "hint": "就像一条河，上游下游都要好，才能一起发展。",
+       "keywords": [
+        "就像"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời nhắn tới khán giả",
+       "hint": "希望更多年轻人来学中文、学越南语。",
+       "keywords": [
+        "希望",
+        "年轻人"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-crisis-negotiation",
+     "emoji": "🆘",
+     "title": "Đàm phán khủng hoảng",
+     "scene": "Hàng trăm container bị kẹt ở cửa khẩu vì quy định kiểm dịch mới. Bạn đàm phán với cơ quan và đối tác.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai cán bộ hải quan phía Trung Quốc (giữ nguyên tắc), đối tác nhập khẩu (giận dữ, đòi bồi thường), và hiệp hội ngành hàng. Thời gian gấp: hàng sẽ hỏng trong 48 giờ.",
+     "missions": [
+      {
+       "vi": "Nắm rõ yêu cầu của cơ quan quản lý",
+       "hint": "请问新的检疫标准具体要求哪些文件？",
+       "keywords": [
+        "具体要求",
+        "文件"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp khẩn cấp hợp quy định",
+       "hint": "能否在补交文件期间先安排冷库暂存？",
+       "keywords": [
+        "暂存",
+        "能否"
+       ]
+      },
+      {
+       "vi": "Trấn an đối tác đang giận",
+       "hint": "我完全理解您的心情，我们正在全力解决。",
+       "keywords": [
+        "理解",
+        "全力"
+       ]
+      },
+      {
+       "vi": "Phân chia trách nhiệm và chi phí",
+       "hint": "损失由保险先赔付，其余部分双方协商。",
+       "keywords": [
+        "保险",
+        "协商"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế phòng ngừa",
+       "hint": "以后政策变化，协会要提前通知所有会员。",
+       "keywords": [
+        "提前通知",
+        "以后"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-intl-forum",
+     "emoji": "🌐",
+     "title": "Dẫn dắt hội thảo quốc tế",
+     "scene": "Bạn là người dẫn chính một hội thảo quốc tế ba ngôn ngữ về kinh tế số ASEAN – Trung Quốc.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai diễn giả từ nhiều nước; một diễn giả nói quá giờ, một diễn giả hiểu lầm câu hỏi do phiên dịch. Học viên phải điều phối khéo, làm rõ hiểu lầm.",
+     "missions": [
+      {
+       "vi": "Khai mạc và nêu quy tắc thảo luận",
+       "hint": "欢迎来自十一个国家的嘉宾，每位发言请控制在八分钟以内。",
+       "keywords": [
+        "欢迎",
+        "控制在"
+       ]
+      },
+      {
+       "vi": "Làm rõ hiểu lầm do phiên dịch",
+       "hint": "我想澄清一下，刚才的问题是关于数据标准，而不是数据安全。",
+       "keywords": [
+        "澄清",
+        "而不是"
+       ]
+      },
+      {
+       "vi": "Tổng hợp ý kiến của nhiều nước",
+       "hint": "几位嘉宾的观点虽然不同，但都强调了规则统一的重要性。",
+       "keywords": [
+        "虽然",
+        "但都"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi gợi mở cho cả hội trường",
+       "hint": "我想请在座各位思考一个问题。",
+       "keywords": [
+        "思考",
+        "在座各位"
+       ]
+      },
+      {
+       "vi": "Tổng kết và bế mạc",
+       "hint": "本次论坛达成了三点共识。",
+       "keywords": [
+        "共识",
+        "达成"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-strategic-advice",
+     "emoji": "♟️",
+     "title": "Cố vấn chiến lược",
+     "scene": "Một tập đoàn Trung Quốc thuê bạn tư vấn chiến lược vào thị trường Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 韩总, CEO tập đoàn hàng tiêu dùng, tự tin thái quá, muốn vào Việt Nam bằng giá rẻ. Cần được thuyết phục bằng phân tích sắc bén, không nể nang.",
+     "missions": [
+      {
+       "vi": "Chỉ ra sai lầm trong giả định",
+       "hint": "恕我直言，越南消费者并不只看价格。",
+       "keywords": [
+        "恕我直言",
+        "并不只"
+       ]
+      },
+      {
+       "vi": "Phân tích thị trường bằng khung rõ ràng",
+       "hint": "我从消费者、渠道和竞争三个层面来分析。",
+       "keywords": [
+        "三个层面",
+        "分析"
+       ]
+      },
+      {
+       "vi": "Đưa khuyến nghị chiến lược cụ thể",
+       "hint": "建议以合资方式进入，借助本地品牌的信任度。",
+       "keywords": [
+        "建议",
+        "合资"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nếu làm theo cách cũ",
+       "hint": "如果只打价格战，三年内可能会亏损两亿。",
+       "keywords": [
+        "价格战",
+        "亏损"
+       ]
+      },
+      {
+       "vi": "Đề xuất các bước 100 ngày đầu",
+       "hint": "前一百天的重点是找对合作伙伴。",
+       "keywords": [
+        "前一百天",
+        "重点"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-graduation",
+     "emoji": "🎓",
+     "title": "Phát biểu tốt nghiệp",
+     "scene": "Bạn được mời phát biểu đại diện cựu học viên tại lễ tốt nghiệp của trường đại học ở Quế Lâm.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC và một tân cử nhân hỏi lời khuyên sau bài phát biểu. Đánh giá cảm xúc, câu chuyện cá nhân, thông điệp truyền cảm hứng.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng kỷ niệm ở trường",
+       "hint": "十年前，我第一次走进这个校园，连“你好”都说不清楚。",
+       "keywords": [
+        "十年前",
+        "第一次"
+       ]
+      },
+      {
+       "vi": "Kể hành trình học tiếng Trung",
+       "hint": "从一个字一个字地学，到今天站在这里用中文演讲。",
+       "keywords": [
+        "从",
+        "到"
+       ]
+      },
+      {
+       "vi": "Gửi thông điệp cho tân cử nhân",
+       "hint": "不要害怕犯错，每一次犯错都是成长。",
+       "keywords": [
+        "不要害怕",
+        "成长"
+       ]
+      },
+      {
+       "vi": "Cảm ơn thầy cô và bạn bè",
+       "hint": "感谢老师们的耐心，也感谢一路陪伴我的朋友。",
+       "keywords": [
+        "感谢",
+        "陪伴"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi xin lời khuyên",
+       "hint": "我的建议是：选择一个方向，然后坚持十年。",
+       "keywords": [
+        "建议",
+        "坚持"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk9-review-final-call",
+     "emoji": "💖",
+     "title": "Ôn: Cuộc gọi cuối cùng với Tiểu Mỹ",
+     "scene": "Cuộc gọi cuối cùng của hành trình. Bạn và Tiểu Mỹ nhìn lại chặng đường từ \"你好\" tới hôm nay.",
+     "sceneForTutor": "Tiểu Mỹ giờ đã đi làm ở Quảng Châu, gọi điện chúc mừng học viên hoàn thành chặng HSK 9. Hai người nhìn lại kỷ niệm (bún gạo Quế Lâm, núi Tượng Tỵ, Tết nhà Tiểu Mỹ, chuyến lấy hàng đầu tiên, sản phẩm AI). Bất ngờ nhỏ: Tiểu Mỹ hỏi học viên về dự định 10 năm tới. Kết thúc ấm áp, cảm động.",
+     "missions": [
+      {
+       "vi": "Nhắc lại kỷ niệm ngày đầu",
+       "hint": "还记得我们第一次通话吗？我只会说“你好，我叫…”。",
+       "keywords": [
+        "还记得",
+        "第一次"
+       ]
+      },
+      {
+       "vi": "Kể chặng đường đã đi qua",
+       "hint": "从点米粉到谈合同，从旅游到做人工智能产品，这一路真不容易。",
+       "keywords": [
+        "从",
+        "到"
+       ]
+      },
+      {
+       "vi": "Cảm ơn Tiểu Mỹ bằng lời trang trọng mà chân thành",
+       "hint": "小美，谢谢你一直陪着我，你是我最好的老师和朋友。",
+       "keywords": [
+        "谢谢你",
+        "陪着我"
+       ]
+      },
+      {
+       "vi": "Nói dự định 10 năm tới",
+       "hint": "未来十年，我想把越南和中国的科技合作做得更大。",
+       "keywords": [
+        "未来十年",
+        "想"
+       ]
+      },
+      {
+       "vi": "Lời chào tạm biệt ấm áp",
+       "hint": "山水有相逢，我们后会有期！",
+       "keywords": [
+        "后会有期",
+        "有相逢"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "zh-hsk9-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 9",
+  "scene": "Thuyết trình 15 phút kèm hỏi đáp phản biện trước hội đồng. Hoàn thành chặng cuối của hành trình. Đạt 2⭐ để tốt nghiệp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 9: học viên thuyết trình khoảng 10 phút về đề tài \"Hợp tác Việt – Trung trước các xu hướng mới (AI, xe điện, kinh tế bạc, du lịch văn hoá): cơ hội và thách thức\", sau đó Tiểu Mỹ là hội đồng ba người (chuyên gia công nghệ, nhà kinh tế, nhà hoạch định chính sách) hỏi phản biện gay gắt. Đánh giá cấu trúc, lập luận, dẫn chứng, văn phong trang trọng, khả năng ứng biến. Mỗi lượt của học viên cần đoạn dài 6–10 câu.",
+  "missions": [
+   {
+    "vi": "Mở đầu thu hút và nêu luận đề",
+    "hint": "今天我想论证一个观点：中越科技合作正处在最好的窗口期。",
+    "keywords": [
+     "论证",
+     "窗口期"
+    ]
+   },
+   {
+    "vi": "Trình bày cơ hội có dẫn chứng",
+    "hint": "首先，从产业链来看，两国具有很强的互补性。",
+    "keywords": [
+     "首先",
+     "互补"
+    ]
+   },
+   {
+    "vi": "Phân tích thách thức một cách khách quan",
+    "hint": "当然，人才缺口和过度依赖是不能回避的挑战。",
+    "keywords": [
+     "挑战",
+     "不能回避"
+    ]
+   },
+   {
+    "vi": "Đề xuất giải pháp chính sách cụ thể",
+    "hint": "为此，我提出三点建议。",
+    "keywords": [
+     "建议",
+     "为此"
+    ]
+   },
+   {
+    "vi": "Trả lời phản biện sắc bén mà điềm tĩnh",
+    "hint": "您提出的问题非常关键，我从两个方面来回应。",
+    "keywords": [
+     "回应",
+     "两个方面"
+    ]
+   },
+   {
+    "vi": "Kết thúc trang trọng, truyền cảm hứng",
+    "hint": "合作共赢，是我们这一代人的责任，也是机遇。谢谢！",
+    "keywords": [
+     "合作共赢",
+     "责任"
+    ]
+   }
+  ]
+ }
+}
