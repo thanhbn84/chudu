@@ -1,0 +1,99 @@
+{
+ "id": "en-placement",
+ "level": "Cấp 1–4",
+ "emoji": "🧭",
+ "title": "Bài xếp lớp",
+ "scene": "Emily hỏi vài câu từ dễ tới khó để biết bạn nên bắt đầu từ cấp nào. Không dùng gợi ý nếu muốn kết quả đúng.",
+ "sceneForTutor": "Emily trò chuyện làm quen để xếp lớp: bắt đầu bằng câu rất dễ, rồi hỏi khó dần theo thứ tự nhiệm vụ. Lượt đầu nói thật đơn giản; khi học viên trả lời tốt thì nâng dần độ khó của câu hỏi.",
+ "minutes": 5,
+ "turn": "1 câu ngắn lúc đầu, dài dần tới 2–3 câu ở các nhiệm vụ cuối",
+ "missions": [
+  {
+   "vi": "Cấp 1: Giới thiệu tên và quốc tịch",
+   "hint": "My name is …, I'm from Vietnam.",
+   "keywords": [
+    "vietnam",
+    "my name"
+   ],
+   "level": 1
+  },
+  {
+   "vi": "Cấp 1: Nói nhà bạn có mấy người",
+   "hint": "There are three people in my family.",
+   "keywords": [
+    "my family",
+    "people in"
+   ],
+   "level": 1
+  },
+  {
+   "vi": "Cấp 2: Kể hôm qua bạn đã làm gì",
+   "hint": "Yesterday I went to the supermarket.",
+   "keywords": [
+    "yesterday",
+    "went to",
+    "i went",
+    "i bought",
+    "i watched"
+   ],
+   "level": 2
+  },
+  {
+   "vi": "Cấp 2: Nói cuối tuần bạn thường làm gì",
+   "hint": "At the weekend I usually go running.",
+   "keywords": [
+    "usually",
+    "often",
+    "every weekend",
+    "at the weekend",
+    "on weekends"
+   ],
+   "level": 2
+  },
+  {
+   "vi": "Cấp 3: So sánh món Việt và món Singapore",
+   "hint": "Vietnamese food is a bit sweeter than Singaporean food.",
+   "keywords": [
+    "than",
+    "more",
+    "less",
+    "not as"
+   ],
+   "level": 3
+  },
+  {
+   "vi": "Cấp 3: Nói bạn học tiếng Anh bao lâu rồi",
+   "hint": "I've been learning English for half a year.",
+   "keywords": [
+    "been learning",
+    "i've learned",
+    "ive learned",
+    "have learned",
+    "for half a year",
+    "years"
+   ],
+   "level": 3
+  },
+  {
+   "vi": "Cấp 4: Nêu ý kiến và lý do",
+   "hint": "I think learning on my phone is convenient, because I can study anytime.",
+   "keywords": [
+    "because",
+    "so that",
+    "the reason"
+   ],
+   "level": 4
+  },
+  {
+   "vi": "Cấp 4: Nói nếu có cơ hội bạn muốn làm gì",
+   "hint": "If I had the chance, I would like to work abroad.",
+   "keywords": [
+    "if i had",
+    "if i have",
+    "would like",
+    "i would"
+   ],
+   "level": 4
+  }
+ ]
+}

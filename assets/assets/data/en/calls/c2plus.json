@@ -1,0 +1,1880 @@
+{
+ "level": "Cấp 9 · C2+ · IELTS 9.0",
+ "title": "Thuyết trình và nghiên cứu chuyên sâu cùng Singapore và châu Á",
+ "chapters": [
+  {
+   "title": "1. Thuyết trình",
+   "lessons": [
+    {
+     "id": "en-c2plus-keynote",
+     "emoji": "🎤",
+     "title": "Keynote 10 phút",
+     "scene": "Bạn có bài keynote 10 phút tại Diễn đàn Kinh tế ASEAN ở Singapore về tương lai thương mại Việt Nam – Singapore.",
+     "sceneForTutor": "Emily đóng vai người điều phối sự kiện và khán giả. Lắng nghe bài keynote dài, chỉ chen vào khi học viên dừng lâu; cuối cùng hỏi 1 câu. Đánh giá cấu trúc: mở đầu ấn tượng (hook), 3 luận điểm, kết thúc có sức gợi (memorable close).",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng một câu chuyện hoặc con số gây ấn tượng",
+       "hint": "Ten years ago, a container from Ho Chi Minh City sat in Singapore's paperwork queue for three days; today, it clears in under three hours.",
+       "keywords": [
+        "ten years ago",
+        "three hours",
+        "today it",
+        "a decade ago"
+       ]
+      },
+      {
+       "vi": "Nêu thông điệp chính",
+       "hint": "If I could leave you with just one idea today, it would be this: digitalisation is quietly redefining trade between Vietnam and Singapore.",
+       "keywords": [
+        "one idea",
+        "redefining",
+        "redefine",
+        "my message",
+        "one thing"
+       ]
+      },
+      {
+       "vi": "Triển khai luận điểm thứ nhất có dẫn chứng",
+       "hint": "First, faster customs clearance has driven logistics costs down by almost a third.",
+       "keywords": [
+        "first",
+        "customs clearance",
+        "driven down",
+        "by almost"
+       ]
+      },
+      {
+       "vi": "Chuyển ý mạch lạc sang luận điểm tiếp theo",
+       "hint": "If efficiency is the foundation, then trust is the keystone.",
+       "keywords": [
+        "if efficiency",
+        "then trust",
+        "which brings me to",
+        "keystone",
+        "foundation"
+       ]
+      },
+      {
+       "vi": "Kết thúc có sức gợi",
+       "hint": "So let us, together, turn a line on the map into a line of partnership.",
+       "keywords": [
+        "let us",
+        "together",
+        "lets turn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-data-story",
+     "emoji": "📈",
+     "title": "Kể chuyện bằng dữ liệu",
+     "scene": "Biến một bảng số liệu khô khan về xuất khẩu trái cây thành câu chuyện thuyết phục.",
+     "sceneForTutor": "Emily đóng vai khán giả là doanh nhân Singapore không thích con số. Nếu học viên đọc số liệu liên tục, Emily tỏ ra chán và hỏi \"So what does that mean for me?\".",
+     "missions": [
+      {
+       "vi": "Mở bằng một nhân vật cụ thể",
+       "hint": "Let me begin not with a chart, but with a durian farmer called Mr Hai.",
+       "keywords": [
+        "durian farmer",
+        "let me begin",
+        "a farmer",
+        "story of",
+        "called mr"
+       ]
+      },
+      {
+       "vi": "Đưa con số vào trong câu chuyện",
+       "hint": "Five years ago he could barely sell ten tonnes a year; last year he shipped a hundred and twenty.",
+       "keywords": [
+        "ten tonnes",
+        "hundred and twenty",
+        "five years ago",
+        "last year"
+       ]
+      },
+      {
+       "vi": "Giải thích con số có nghĩa gì",
+       "hint": "In other words, his income has grown tenfold.",
+       "keywords": [
+        "tenfold",
+        "ten times",
+        "in other words",
+        "what this means"
+       ]
+      },
+      {
+       "vi": "Nối từ cá nhân tới bức tranh lớn",
+       "hint": "And Mr Hai is far from unique: there are hundreds of thousands of farmers just like him across Vietnam.",
+       "keywords": [
+        "hundreds of thousands",
+        "far from unique",
+        "just like him",
+        "across vietnam"
+       ]
+      },
+      {
+       "vi": "Rút ra hàm ý cho khán giả",
+       "hint": "For everyone in this room, that is where your next wave of growth lies.",
+       "keywords": [
+        "next wave",
+        "for everyone in this room",
+        "growth",
+        "for you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-impromptu",
+     "emoji": "⚡",
+     "title": "Thuyết trình ứng biến",
+     "scene": "Diễn giả vắng mặt, ban tổ chức nhờ bạn nói ứng biến 5 phút về \"Người trẻ và khởi nghiệp\".",
+     "sceneForTutor": "Emily đóng vai MC, đưa chủ đề bất ngờ và đếm ngược thời gian. Giữa chừng đổi chủ đề phụ: \"Tell us more about failure\".",
+     "missions": [
+      {
+       "vi": "Nhận lời và tạo thiện cảm",
+       "hint": "It's an honour to step in at such short notice – I'll do my best not to let you down.",
+       "keywords": [
+        "step in",
+        "short notice",
+        "honour",
+        "honor",
+        "let you down"
+       ]
+      },
+      {
+       "vi": "Dựng khung nhanh (quá khứ – hiện tại – tương lai)",
+       "hint": "I'd like to look at this through three lenses: the past, the present and the future.",
+       "keywords": [
+        "three lenses",
+        "the past",
+        "the present",
+        "the future"
+       ]
+      },
+      {
+       "vi": "Lồng trải nghiệm cá nhân",
+       "hint": "My own first start-up, I should confess, failed spectacularly.",
+       "keywords": [
+        "first startup",
+        "first start-up",
+        "my own",
+        "failed",
+        "i should confess"
+       ]
+      },
+      {
+       "vi": "Xử lý khi bị đổi chủ đề phụ",
+       "hint": "Speaking of failure, I'd argue it's the finest teacher an entrepreneur will ever have.",
+       "keywords": [
+        "speaking of failure",
+        "finest teacher",
+        "best teacher",
+        "failure"
+       ]
+      },
+      {
+       "vi": "Kết thúc gọn gàng đúng giờ",
+       "hint": "I'm conscious of the time, so I'll leave it there. Thank you all.",
+       "keywords": [
+        "conscious of the time",
+        "leave it there",
+        "thank you all",
+        "out of time"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-long-qa",
+     "emoji": "🙋‍♀️",
+     "title": "Hỏi đáp kéo dài",
+     "scene": "Sau bài thuyết trình, phần hỏi đáp kéo dài 15 phút với nhiều câu hỏi khó và cả câu hỏi khiêu khích.",
+     "sceneForTutor": "Emily đóng vai nhiều người hỏi: một người hỏi rất dài lan man, một người khiêu khích \"Are Vietnamese companies really up to the job?\", một người hỏi ngoài chuyên môn.",
+     "missions": [
+      {
+       "vi": "Tóm gọn câu hỏi dài trước khi trả lời",
+       "hint": "If I've understood you correctly, your question is essentially about risk control.",
+       "keywords": [
+        "understood you correctly",
+        "essentially about",
+        "if i understand",
+        "your question is"
+       ]
+      },
+      {
+       "vi": "Trả lời bình tĩnh câu hỏi khiêu khích",
+       "hint": "That's a very direct question, so let me give you an equally direct answer.",
+       "keywords": [
+        "direct question",
+        "direct answer",
+        "fair question",
+        "equally direct"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng thay vì cảm xúc",
+       "hint": "Our products are already exported to twelve countries, with a return rate below one percent.",
+       "keywords": [
+        "twelve countries",
+        "return rate",
+        "below one percent",
+        "exported to"
+       ]
+      },
+      {
+       "vi": "Thừa nhận khi câu hỏi ngoài chuyên môn",
+       "hint": "That falls outside my area of expertise, and I'd rather not speculate.",
+       "keywords": [
+        "outside my area",
+        "expertise",
+        "rather not speculate",
+        "not my field"
+       ]
+      },
+      {
+       "vi": "Điều phối thời gian hỏi đáp",
+       "hint": "As time is limited, I'll take one final question.",
+       "keywords": [
+        "time is limited",
+        "one final question",
+        "last question",
+        "one more question"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-leaders",
+     "emoji": "🏛️",
+     "title": "Thuyết trình trước lãnh đạo",
+     "scene": "Bạn có 7 phút báo cáo đề án với lãnh đạo cấp cao của tập đoàn đối tác ở Singapore.",
+     "sceneForTutor": "Bạn đóng vai Mr Goh, chủ tịch (chairman) tập đoàn Singapore, rất bận, thích nghe kết luận trước, ngắt lời sau 2 phút nếu học viên vòng vo, hỏi thẳng \"What exactly do you need me to decide?\".",
+     "missions": [
+      {
+       "vi": "Nói kết luận và đề nghị ngay từ đầu",
+       "hint": "Let me start with the bottom line: we recommend the group builds a regional logistics hub in Vietnam this year.",
+       "keywords": [
+        "bottom line",
+        "we recommend",
+        "logistics hub",
+        "let me start with"
+       ]
+      },
+      {
+       "vi": "Nêu ba lý do ngắn gọn",
+       "hint": "There are three reasons: the market, cost and policy.",
+       "keywords": [
+        "three reasons",
+        "the market",
+        "cost and policy"
+       ]
+      },
+      {
+       "vi": "Trả lời thẳng câu hỏi \"cần tôi quyết định gì\"",
+       "hint": "What we need from you today is approval for a first-phase budget of forty million dollars.",
+       "keywords": [
+        "need from you",
+        "approval",
+        "first-phase",
+        "firstphase",
+        "budget"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro lớn nhất và phương án",
+       "hint": "The biggest risk is currency exposure, and we already have a hedging plan in place.",
+       "keywords": [
+        "biggest risk",
+        "hedging",
+        "currency",
+        "exchange rate"
+       ]
+      },
+      {
+       "vi": "Kết thúc trong thời gian quy định",
+       "hint": "That concludes my briefing, Chairman. I'd welcome your guidance.",
+       "keywords": [
+        "that concludes",
+        "your guidance",
+        "end of my briefing",
+        "welcome your"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-review-annual",
+     "emoji": "🏆",
+     "title": "Ôn: Thuyết trình kết quả năm",
+     "scene": "Thuyết trình kết quả kinh doanh cả năm trước toàn công ty và hội đồng quản trị.",
+     "sceneForTutor": "Emily đóng vai chủ tịch và nhân viên đặt câu hỏi. Bất ngờ nhỏ: máy chiếu hỏng giữa chừng, học viên phải trình bày tiếp không cần slide.",
+     "missions": [
+      {
+       "vi": "Mở đầu tổng quan năm",
+       "hint": "The past year has been one of real challenges – and even greater rewards.",
+       "keywords": [
+        "past year",
+        "challenges",
+        "rewards"
+       ]
+      },
+      {
+       "vi": "Trình bày số liệu chính",
+       "hint": "Revenue rose thirty-five percent year on year, and profit broke the hundred-million mark for the first time.",
+       "keywords": [
+        "year on year",
+        "thirty-five percent",
+        "thirtyfive percent",
+        "revenue",
+        "profit"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi máy chiếu hỏng",
+       "hint": "No slides? No problem – I know these figures by heart.",
+       "keywords": [
+        "no slides",
+        "no problem",
+        "by heart",
+        "without slides"
+       ]
+      },
+      {
+       "vi": "Ghi nhận công sức tập thể",
+       "hint": "These results belong to every single one of my colleagues.",
+       "keywords": [
+        "belong to",
+        "colleagues",
+        "every single one",
+        "whole team"
+       ]
+      },
+      {
+       "vi": "Nêu mục tiêu năm tới",
+       "hint": "Next year, our goal is to break into three new markets.",
+       "keywords": [
+        "next year",
+        "three new markets",
+        "our goal",
+        "break into"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Ngôn ngữ trang trọng",
+   "lessons": [
+    {
+     "id": "en-c2plus-ceremony",
+     "emoji": "🎖️",
+     "title": "Phát biểu nghi lễ",
+     "scene": "Phát biểu tại lễ kỷ niệm 30 năm thiết lập quan hệ hợp tác giữa hai thành phố kết nghĩa Việt Nam – Singapore.",
+     "sceneForTutor": "Emily đóng vai MC và đại biểu phía Singapore. Đánh giá văn phong trang trọng, cách xưng hô (Your Excellency, distinguished guests), nhịp điệu câu.",
+     "missions": [
+      {
+       "vi": "Xưng hô trang trọng đúng thứ tự",
+       "hint": "Your Excellency the Mayor, distinguished guests, ladies and gentlemen.",
+       "keywords": [
+        "your excellency",
+        "distinguished guests",
+        "ladies and gentlemen"
+       ]
+      },
+      {
+       "vi": "Nhìn lại chặng đường",
+       "hint": "For thirty years, our two cities have walked side by side and forged a deep and lasting friendship.",
+       "keywords": [
+        "thirty years",
+        "side by side",
+        "forged",
+        "lasting friendship"
+       ]
+      },
+      {
+       "vi": "Dùng câu đối xứng nhịp nhàng",
+       "hint": "We share the opportunities of growth, and we share the responsibilities of our time.",
+       "keywords": [
+        "we share",
+        "opportunities",
+        "responsibilities"
+       ]
+      },
+      {
+       "vi": "Hướng tới tương lai",
+       "hint": "Standing at this new starting point, we look to the future with every confidence.",
+       "keywords": [
+        "starting point",
+        "with every confidence",
+        "look to the future",
+        "confidence"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời chúc trang trọng",
+       "hint": "May the friendship between our two cities endure for generations to come.",
+       "keywords": [
+        "may the friendship",
+        "endure",
+        "generations to come",
+        "long live"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-idioms",
+     "emoji": "📜",
+     "title": "Thành ngữ, điển cố trong diễn văn",
+     "scene": "Emily giúp bạn dùng thành ngữ, câu nói nổi tiếng tiếng Anh cho bài phát biểu thêm sâu sắc.",
+     "sceneForTutor": "Emily dạy cách dùng thành ngữ đúng ngữ cảnh: \"in the same boat\", \"constant dripping wears away the stone\", \"a journey of a thousand miles begins with a single step\", \"give a man a fish… teach a man to fish\". Hỏi học viên tự đặt câu và giải thích ý nghĩa.",
+     "missions": [
+      {
+       "vi": "Dùng thành ngữ về đoàn kết vượt khó",
+       "hint": "In the face of adversity, we are all in the same boat, and we must row together.",
+       "keywords": [
+        "same boat",
+        "row together",
+        "weather the storm",
+        "stand together"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ về kiên trì",
+       "hint": "Partnership demands patience – after all, constant dripping wears away the stone.",
+       "keywords": [
+        "constant dripping",
+        "wears away",
+        "rome was not built",
+        "rome wasnt built"
+       ]
+      },
+      {
+       "vi": "Dùng điển cố về bắt đầu từ việc nhỏ",
+       "hint": "As the saying goes, a journey of a thousand miles begins with a single step.",
+       "keywords": [
+        "thousand miles",
+        "single step",
+        "as the saying goes"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ về chuyển giao năng lực",
+       "hint": "Give a man a fish and you feed him for a day; teach him to fish and you feed him for a lifetime – which is why we invest so heavily in technical training.",
+       "keywords": [
+        "teach him to fish",
+        "give a man a fish",
+        "for a lifetime",
+        "technical training"
+       ]
+      },
+      {
+       "vi": "Giải thích một thành ngữ bằng lời của bạn",
+       "hint": "What it really means is that teaching the method matters far more than handing over the result.",
+       "keywords": [
+        "what it really means",
+        "what it means",
+        "in other words",
+        "matters more",
+        "matters far more"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-diplomatic-letter",
+     "emoji": "✉️",
+     "title": "Thư từ ngoại giao nói lại",
+     "scene": "Bạn đọc và tóm tắt bằng lời một thư mời hợp tác chính thức từ Bộ Thương mại và Công nghiệp Singapore.",
+     "sceneForTutor": "Emily đóng vai thư ký phía Việt Nam, nhờ học viên đọc to các đoạn chính của thư bằng giọng trang trọng, rồi tóm tắt cho sếp nghe bằng ngôn ngữ thường ngày (plain English).",
+     "missions": [
+      {
+       "vi": "Đọc lời mở đầu trang trọng",
+       "hint": "On the occasion of the New Year, we extend to you our warmest and most sincere greetings.",
+       "keywords": [
+        "on the occasion",
+        "sincere greetings",
+        "warmest",
+        "we extend"
+       ]
+      },
+      {
+       "vi": "Đọc nội dung chính của thư",
+       "hint": "We cordially invite your esteemed organisation to send a delegation to our cooperation forum next March.",
+       "keywords": [
+        "cordially invite",
+        "delegation",
+        "esteemed",
+        "cooperation forum"
+       ]
+      },
+      {
+       "vi": "Tóm tắt bằng lời thường ngày",
+       "hint": "Put simply, they're asking us to attend a forum in March.",
+       "keywords": [
+        "put simply",
+        "in short",
+        "basically",
+        "simply put",
+        "in plain english"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần phản hồi",
+       "hint": "We need to confirm the names of our delegation by the end of the month.",
+       "keywords": [
+        "confirm the names",
+        "end of the month",
+        "need to confirm",
+        "by the end"
+       ]
+      },
+      {
+       "vi": "Soạn câu trả lời trang trọng",
+       "hint": "We are honoured to accept your kind invitation and will send a delegation of five.",
+       "keywords": [
+        "honoured to accept",
+        "honored to accept",
+        "kind invitation",
+        "delegation of five"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-host-signing",
+     "emoji": "🖊️",
+     "title": "Chủ trì lễ ký kết",
+     "scene": "Bạn làm MC chủ trì lễ ký kết hợp tác chiến lược song ngữ Anh – Việt.",
+     "sceneForTutor": "Emily đóng vai các đại biểu và ê-kíp. Bất ngờ: đại biểu phía Singapore đến muộn 5 phút, bút ký không ra mực.",
+     "missions": [
+      {
+       "vi": "Mở màn và giới thiệu đại biểu",
+       "hint": "Ladies and gentlemen, the signing ceremony will now begin. Allow me first to introduce today's distinguished guests.",
+       "keywords": [
+        "signing ceremony",
+        "now begin",
+        "allow me",
+        "introduce"
+       ]
+      },
+      {
+       "vi": "Mời hai bên ký kết",
+       "hint": "May I now invite the representatives of both parties to the stage to sign the agreement.",
+       "keywords": [
+        "may i now invite",
+        "both parties",
+        "to sign",
+        "invite the representatives"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi có sự cố nhỏ",
+       "hint": "Could someone kindly bring another pen? Good things, as they say, are worth waiting for.",
+       "keywords": [
+        "another pen",
+        "worth waiting for",
+        "worth the wait",
+        "small hitch"
+       ]
+      },
+      {
+       "vi": "Mời chụp ảnh lưu niệm",
+       "hint": "Please shake hands and remain on stage for a commemorative photograph.",
+       "keywords": [
+        "shake hands",
+        "commemorative",
+        "photograph",
+        "photo"
+       ]
+      },
+      {
+       "vi": "Tuyên bố kết thúc trang trọng",
+       "hint": "This concludes our signing ceremony. Thank you all for joining us.",
+       "keywords": [
+        "this concludes",
+        "concludes",
+        "thank you all"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-formal-toast",
+     "emoji": "🍷",
+     "title": "Chúc rượu trang trọng",
+     "scene": "Bạn chúc rượu tại quốc yến chiêu đãi đoàn doanh nghiệp Việt Nam và Singapore.",
+     "sceneForTutor": "Emily đóng vai chủ tiệc và khách quý. Đánh giá lời chúc ngắn gọn, trang trọng, có hình ảnh, biết dừng đúng lúc.",
+     "missions": [
+      {
+       "vi": "Xin phép nâng ly",
+       "hint": "Allow me to borrow our host's fine wine to express my deepest respect.",
+       "keywords": [
+        "allow me",
+        "raise my glass",
+        "deepest respect",
+        "fine wine"
+       ]
+      },
+      {
+       "vi": "Nhắc tới mối quan hệ hai bên",
+       "hint": "Vietnam and Singapore may be separated by the sea, yet our peoples are bound by a deep and enduring friendship.",
+       "keywords": [
+        "separated by the sea",
+        "bound by",
+        "our peoples",
+        "enduring friendship"
+       ]
+      },
+      {
+       "vi": "Chúc mừng thành quả",
+       "hint": "To everything we have achieved together today…",
+       "keywords": [
+        "achieved together",
+        "to everything",
+        "achievements"
+       ]
+      },
+      {
+       "vi": "Nâng ly chúc tương lai",
+       "hint": "And to an even brighter future for the businesses of our two countries – cheers!",
+       "keywords": [
+        "brighter future",
+        "cheers",
+        "to the future"
+       ]
+      },
+      {
+       "vi": "Đáp lễ khi được chúc lại",
+       "hint": "Thank you for your kind words. Allow me, in turn, to raise this glass to your good health!",
+       "keywords": [
+        "kind words",
+        "in turn",
+        "good health",
+        "your health"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-review-anniversary",
+     "emoji": "🎆",
+     "title": "Ôn: Lễ kỷ niệm thành lập công ty",
+     "scene": "Lễ kỷ niệm 20 năm thành lập công ty: phát biểu, dùng thành ngữ, chúc rượu.",
+     "sceneForTutor": "Emily đóng vai MC, đối tác lâu năm, và một nhân viên lâu năm. Bất ngờ nhỏ: MC đề nghị học viên kể một kỷ niệm khó quên với đối tác Singapore ngay tại chỗ.",
+     "missions": [
+      {
+       "vi": "Phát biểu mở đầu trang trọng",
+       "hint": "Distinguished guests, welcome to the twentieth anniversary celebration of our company.",
+       "keywords": [
+        "distinguished guests",
+        "twentieth anniversary",
+        "welcome to",
+        "anniversary"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ phù hợp",
+       "hint": "For twenty years, we have stood together through thick and thin.",
+       "keywords": [
+        "through thick and thin",
+        "same boat",
+        "weathered",
+        "stood together"
+       ]
+      },
+      {
+       "vi": "Kể kỷ niệm khó quên",
+       "hint": "I will never forget that rainy night in Singapore, during our very first negotiation.",
+       "keywords": [
+        "never forget",
+        "rainy night",
+        "first negotiation",
+        "i still remember"
+       ]
+      },
+      {
+       "vi": "Cảm ơn đối tác và nhân viên",
+       "hint": "My heartfelt thanks to every partner and colleague who placed their trust in us.",
+       "keywords": [
+        "heartfelt thanks",
+        "trust in us",
+        "every partner",
+        "thank"
+       ]
+      },
+      {
+       "vi": "Chúc rượu kết thúc",
+       "hint": "Here's to the next twenty years – cheers!",
+       "keywords": [
+        "next twenty years",
+        "cheers",
+        "heres to"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Nghiên cứu",
+   "lessons": [
+    {
+     "id": "en-c2plus-thesis-defense",
+     "emoji": "🎓",
+     "title": "Bảo vệ luận văn",
+     "scene": "Bạn bảo vệ luận án tiến sĩ về AI trong thương mại đường biển Việt Nam – Singapore.",
+     "sceneForTutor": "Bạn đóng vai chủ tịch hội đồng Professor Richard Lee (Singapore), nghiêm khắc, hỏi đóng góp mới (contribution), giới hạn (limitations), tính tổng quát (generalisability). Yêu cầu trả lời ngắn gọn và đúng trọng tâm.",
+     "missions": [
+      {
+       "vi": "Tóm tắt luận án trong một phút",
+       "hint": "This thesis examines how artificial intelligence lowers transaction costs in seaborne trade between Vietnam and Singapore.",
+       "keywords": [
+        "this thesis",
+        "transaction costs",
+        "examines",
+        "artificial intelligence"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp lý thuyết",
+       "hint": "Theoretically, it extends transaction cost theory to the context of digital borders.",
+       "keywords": [
+        "theoretically",
+        "extends",
+        "transaction cost theory",
+        "theoretical contribution"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp thực tiễn",
+       "hint": "In practical terms, its findings have already been adopted by two ports.",
+       "keywords": [
+        "in practical terms",
+        "practically",
+        "adopted by",
+        "two ports"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về tính tổng quát",
+       "hint": "Whether these findings generalise to other countries remains to be tested.",
+       "keywords": [
+        "generalise",
+        "generalize",
+        "remains to be",
+        "other countries",
+        "further research"
+       ]
+      },
+      {
+       "vi": "Cảm ơn hội đồng",
+       "hint": "I am sincerely grateful to the committee for its invaluable feedback.",
+       "keywords": [
+        "sincerely grateful",
+        "invaluable",
+        "the committee",
+        "grateful"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-critique-thesis",
+     "emoji": "🧾",
+     "title": "Phản biện luận văn người khác",
+     "scene": "Bạn là phản biện cho luận văn của một nghiên cứu sinh trẻ.",
+     "sceneForTutor": "Bạn đóng vai nghiên cứu sinh Wei Ling, căng thẳng, bảo vệ luận văn về livestream bán nông sản. Luận văn có dữ liệu tốt nhưng khung lý thuyết yếu và kết luận vội.",
+     "missions": [
+      {
+       "vi": "Mở đầu ghi nhận điểm mạnh",
+       "hint": "The data collection in this thesis is remarkably rigorous, and that deserves recognition.",
+       "keywords": [
+        "rigorous",
+        "deserves recognition",
+        "data collection",
+        "commendable",
+        "solid"
+       ]
+      },
+      {
+       "vi": "Chỉ ra vấn đề khung lý thuyết",
+       "hint": "That said, the link between the theoretical framework and the research questions is rather tenuous.",
+       "keywords": [
+        "theoretical framework",
+        "that said",
+        "tenuous",
+        "research questions"
+       ]
+      },
+      {
+       "vi": "Chỉ ra kết luận vội vàng",
+       "hint": "The conclusions in chapter five strike me as somewhat overstated.",
+       "keywords": [
+        "overstated",
+        "chapter five",
+        "too absolute",
+        "sweeping"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi mở cho tác giả",
+       "hint": "How would you account for the cases where sales actually fell after the livestreams?",
+       "keywords": [
+        "how would you account",
+        "how would you explain",
+        "sales actually fell",
+        "sales fell"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất sửa cụ thể",
+       "hint": "I'd suggest adding a contrasting case to make your conclusions more persuasive.",
+       "keywords": [
+        "contrasting case",
+        "comparative case",
+        "i would suggest",
+        "more persuasive"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-policy",
+     "emoji": "🏛️",
+     "title": "Bình luận chính sách",
+     "scene": "Bạn bình luận trên truyền hình về chính sách khuyến khích xe điện ở Singapore và bài học cho Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai người dẫn chương trình Rachel Ong (kênh thời sự Singapore), hỏi nhanh, đòi quan điểm rõ ràng, phản biện bằng ý kiến trái chiều. Bối cảnh: Singapore đặt mục tiêu loại bỏ xe chạy xăng dầu thuần vào 2040, phủ trạm sạc khắp các khu HDB, có ưu đãi thuế mua xe điện (EV rebate).",
+     "missions": [
+      {
+       "vi": "Nêu nhận định tổng quan về chính sách",
+       "hint": "On the whole, Singapore's electric vehicle policy has been a clear success.",
+       "keywords": [
+        "on the whole",
+        "overall",
+        "clear success",
+        "by and large"
+       ]
+      },
+      {
+       "vi": "Phân tích yếu tố thành công",
+       "hint": "The key to its success lies in how rebates, charging infrastructure and long-term targets reinforce one another.",
+       "keywords": [
+        "key to its success",
+        "charging infrastructure",
+        "rebates",
+        "reinforce"
+       ]
+      },
+      {
+       "vi": "Chỉ ra mặt trái của chính sách",
+       "hint": "That said, the rebates have largely benefited wealthier buyers and put strain on public finances.",
+       "keywords": [
+        "that said",
+        "downside",
+        "wealthier buyers",
+        "strain on"
+       ]
+      },
+      {
+       "vi": "Rút ra bài học cho Việt Nam",
+       "hint": "Vietnam cannot simply copy this model; it should build a reliable charging network first.",
+       "keywords": [
+        "cannot simply copy",
+        "charging network",
+        "lesson for vietnam",
+        "should build"
+       ]
+      },
+      {
+       "vi": "Trả lời ý kiến trái chiều",
+       "hint": "I understand that concern, but the data simply don't bear it out.",
+       "keywords": [
+        "understand that concern",
+        "bear it out",
+        "the data",
+        "evidence does not"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-culture-history",
+     "emoji": "🏯",
+     "title": "Phân tích văn hóa, lịch sử",
+     "scene": "Thảo luận với Emily về con đường giao thương biển cổ giữa Việt Nam và Singapore (Temasek xưa).",
+     "sceneForTutor": "Emily học thạc sĩ lịch sử, thảo luận về tuyến thương mại biển cổ nối Hội An, Temasek (Singapore xưa) và Con đường tơ lụa trên biển; ảnh hưởng tới ẩm thực (Peranakan), ngôn ngữ hai bên. Đặt câu hỏi phân tích, không chỉ kể sự kiện.",
+     "missions": [
+      {
+       "vi": "Nêu bối cảnh lịch sử",
+       "hint": "As early as the fourteenth century, Temasek and the ports of central Vietnam were linked by a busy maritime trade.",
+       "keywords": [
+        "as early as",
+        "fourteenth century",
+        "temasek",
+        "maritime trade"
+       ]
+      },
+      {
+       "vi": "Phân tích ảnh hưởng văn hóa",
+       "hint": "Trade brought not only goods, but also an exchange of cuisines and languages.",
+       "keywords": [
+        "not only goods",
+        "exchange of",
+        "cuisines",
+        "languages"
+       ]
+      },
+      {
+       "vi": "Đưa ví dụ cụ thể",
+       "hint": "Take Peranakan cooking, for instance: it is itself the product of centuries of trade.",
+       "keywords": [
+        "for instance",
+        "for example",
+        "peranakan",
+        "such as"
+       ]
+      },
+      {
+       "vi": "So sánh xưa và nay",
+       "hint": "Back then it was junk ships and monsoon winds; today it is cross-border e-commerce – but the essence is the same.",
+       "keywords": [
+        "back then",
+        "cross-border",
+        "crossborder",
+        "essence",
+        "monsoon"
+       ]
+      },
+      {
+       "vi": "Nêu nhận định của riêng bạn",
+       "hint": "As I see it, the exchanges of the past laid the foundations for today's cooperation.",
+       "keywords": [
+        "as i see it",
+        "in my view",
+        "laid the foundations",
+        "foundation"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-interdisciplinary",
+     "emoji": "🔗",
+     "title": "Hội thảo liên ngành",
+     "scene": "Bạn tham gia hội thảo liên ngành: kinh tế, công nghệ, xã hội học bàn về tác động của AI tới lao động.",
+     "sceneForTutor": "Emily đóng vai hai chuyên gia: nhà kinh tế (lạc quan) và nhà xã hội học (bi quan). Học viên phải kết nối góc nhìn liên ngành, không đứng hẳn về một phía.",
+     "missions": [
+      {
+       "vi": "Nêu góc nhìn của ngành mình",
+       "hint": "From a trade-practice perspective, AI mainly replaces repetitive, routine tasks.",
+       "keywords": [
+        "perspective",
+        "repetitive",
+        "routine tasks",
+        "from the angle of"
+       ]
+      },
+      {
+       "vi": "Kết nối với góc nhìn kinh tế",
+       "hint": "That is entirely consistent with the productivity gains the economists describe.",
+       "keywords": [
+        "consistent with",
+        "productivity",
+        "economists",
+        "in line with"
+       ]
+      },
+      {
+       "vi": "Ghi nhận lo ngại xã hội học",
+       "hint": "Yet the widening income gap that sociologists point to cannot be ignored.",
+       "keywords": [
+        "income gap",
+        "sociologists",
+        "cannot be ignored",
+        "inequality"
+       ]
+      },
+      {
+       "vi": "Đề xuất khung kết hợp",
+       "hint": "What we need is a framework that reconciles efficiency with fairness.",
+       "keywords": [
+        "framework",
+        "reconciles",
+        "efficiency",
+        "fairness"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi cho nghiên cứu chung",
+       "hint": "Might we design an interdisciplinary survey together?",
+       "keywords": [
+        "interdisciplinary",
+        "design",
+        "together",
+        "joint study"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-review-committee",
+     "emoji": "⚖️",
+     "title": "Ôn: Hội đồng bảo vệ",
+     "scene": "Bạn vừa là người bảo vệ, vừa phản biện cho đồng nghiệp trong cùng một buổi hội đồng.",
+     "sceneForTutor": "Emily đóng vai chủ tịch hội đồng và đồng nghiệp. Bất ngờ nhỏ: chủ tịch hội đồng hỏi học viên về một nghiên cứu mới công bố tuần trước mâu thuẫn với kết quả của học viên.",
+     "missions": [
+      {
+       "vi": "Tóm tắt luận án ngắn gọn",
+       "hint": "At its core, my research is about AI and the cost of cross-border trade.",
+       "keywords": [
+        "at its core",
+        "my research",
+        "cross-border",
+        "crossborder"
+       ]
+      },
+      {
+       "vi": "Phản hồi nghiên cứu mâu thuẫn",
+       "hint": "That study sampled large corporations, whereas my research focuses on small firms.",
+       "keywords": [
+        "that study",
+        "sampled",
+        "whereas",
+        "different sample",
+        "large corporations"
+       ]
+      },
+      {
+       "vi": "Thừa nhận và nêu hướng mở rộng",
+       "hint": "It certainly merits further discussion in my future research.",
+       "keywords": [
+        "merits further",
+        "further discussion",
+        "future research",
+        "worth exploring"
+       ]
+      },
+      {
+       "vi": "Phản biện cho đồng nghiệp",
+       "hint": "Your model is elegant, but the choice of variables needs stronger theoretical grounding.",
+       "keywords": [
+        "choice of variables",
+        "theoretical grounding",
+        "theoretical support",
+        "your model"
+       ]
+      },
+      {
+       "vi": "Kết thúc chuyên nghiệp",
+       "hint": "Thank you, members of the committee. That concludes my response.",
+       "keywords": [
+        "that concludes",
+        "members of the committee",
+        "thank you"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Xu hướng mới ở Singapore và châu Á",
+   "lessons": [
+    {
+     "id": "en-c2plus-genai-keynote",
+     "emoji": "✨",
+     "title": "Keynote: AI tạo sinh và thương mại Việt Nam – Singapore",
+     "scene": "Keynote tại hội nghị công nghệ Asia Tech x Singapore về AI tạo sinh thay đổi thương mại xuyên biên giới.",
+     "sceneForTutor": "Emily đóng vai khán giả là kỹ sư và nhà đầu tư Singapore (nơi chính phủ đẩy mạnh National AI Strategy 2.0), hỏi sắc về chi phí, ảo giác của mô hình (hallucination), AI agent, và vì sao doanh nghiệp Việt Nam cần quan tâm.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng một thay đổi thực tế",
+       "hint": "Last year, a team of ten of ours used AI to handle the cross-border customer service that once took fifty people.",
+       "keywords": [
+        "team of ten",
+        "fifty people",
+        "last year",
+        "used ai"
+       ]
+      },
+      {
+       "vi": "Nêu ba ứng dụng chính của AI tạo sinh",
+       "hint": "Generative AI has transformed three things above all: communication, compliance and marketing.",
+       "keywords": [
+        "generative ai",
+        "three things",
+        "communication",
+        "compliance",
+        "marketing"
+       ]
+      },
+      {
+       "vi": "Thừa nhận giới hạn kỹ thuật",
+       "hint": "Admittedly, the hallucination problem in large models is far from solved.",
+       "keywords": [
+        "admittedly",
+        "hallucination",
+        "far from solved",
+        "limitation"
+       ]
+      },
+      {
+       "vi": "Nêu cách doanh nghiệp kiểm soát rủi ro",
+       "hint": "That's why every critical step must keep a human in the loop.",
+       "keywords": [
+        "human in the loop",
+        "human review",
+        "critical step",
+        "human oversight"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng tầm nhìn",
+       "hint": "The real competition ahead won't be humans versus AI, but people who use AI versus people who don't.",
+       "keywords": [
+        "humans versus ai",
+        "who use ai",
+        "versus",
+        "competition ahead"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-ev-export",
+     "emoji": "🔋",
+     "title": "Xe điện châu Á vươn ra Đông Nam Á",
+     "scene": "Một hãng xe điện châu Á có trụ sở khu vực ở Singapore muốn mở đại lý và trạm sạc ở Việt Nam. Bạn đàm phán làm nhà phân phối.",
+     "sceneForTutor": "Bạn đóng vai Mr Daniel Ng, phó tổng giám đốc khu vực Đông Nam Á của một hãng xe điện châu Á đang mở rộng mạnh ra Thái Lan, Indonesia, Việt Nam (đặt trụ sở khu vực ở Singapore). Muốn đối tác Việt đầu tư 10 showroom và tự xây trạm sạc. Lo ngại cạnh tranh với hãng xe điện Việt Nam. Mở lòng nếu học viên đề xuất mô hình chia sẻ chi phí hạ tầng sạc và dịch vụ hậu mãi (after-sales).",
+     "missions": [
+      {
+       "vi": "Phân tích cơ hội thị trường xe điện Việt Nam",
+       "hint": "Electric scooters are already commonplace in Vietnam, and the electric car market is just taking off.",
+       "keywords": [
+        "electric scooters",
+        "commonplace",
+        "taking off",
+        "electric car"
+       ]
+      },
+      {
+       "vi": "Nêu thách thức lớn nhất",
+       "hint": "The biggest hurdles are the shortage of charging points and consumers' range anxiety.",
+       "keywords": [
+        "range anxiety",
+        "charging points",
+        "biggest hurdle",
+        "shortage"
+       ]
+      },
+      {
+       "vi": "Đề xuất chia sẻ chi phí hạ tầng sạc",
+       "hint": "We'd like the investment in charging stations to be shared proportionally between us.",
+       "keywords": [
+        "shared proportionally",
+        "share the cost",
+        "charging stations",
+        "split the investment"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về cạnh tranh với hãng Việt Nam",
+       "hint": "Local brands enjoy strong emotional loyalty, so we'll compete on value for money and smart in-car technology.",
+       "keywords": [
+        "value for money",
+        "local brands",
+        "compete on",
+        "emotional loyalty"
+       ]
+      },
+      {
+       "vi": "Thương lượng chỉ tiêu và ưu đãi",
+       "hint": "We'll open five showrooms in year one and another five once we hit the target – could you raise the rebate?",
+       "keywords": [
+        "five showrooms",
+        "raise the rebate",
+        "hit the target",
+        "year one"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-low-altitude",
+     "emoji": "🚁",
+     "title": "Kinh tế tầm thấp: drone giao hàng, taxi bay",
+     "scene": "Bạn tới Singapore tìm hiểu \"kinh tế tầm thấp\" (low-altitude economy): drone giao hàng ra tàu ngoài khơi, taxi bay thử nghiệm, và khả năng đưa về Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai Ms Priya Nair, quản lý một công ty drone logistics ở Singapore đã giao hàng chục nghìn kiện bằng drone từ bờ ra tàu neo ngoài khơi và trong các khu công nghiệp. Giải thích mô hình, chi phí mỗi đơn, quy định bay (cấp phép của Cục Hàng không dân dụng Singapore – CAAS). Hỏi học viên Việt Nam có hành lang pháp lý chưa.",
+     "missions": [
+      {
+       "vi": "Hỏi về mô hình vận hành",
+       "hint": "Roughly how much does a single drone delivery cost you?",
+       "keywords": [
+        "how much does",
+        "single drone delivery",
+        "cost per delivery",
+        "per delivery"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn và quy định bay",
+       "hint": "How do you handle safety and regulatory approval when flying over a city?",
+       "keywords": [
+        "safety",
+        "regulatory approval",
+        "flying over",
+        "approval"
+       ]
+      },
+      {
+       "vi": "Nêu tình hình pháp lý ở Việt Nam",
+       "hint": "In Vietnam, commercial drone flights are still fairly tightly regulated.",
+       "keywords": [
+        "tightly regulated",
+        "commercial drone",
+        "regulated",
+        "regulation"
+       ]
+      },
+      {
+       "vi": "Đề xuất thí điểm phù hợp",
+       "hint": "We could start with logistics pilots in industrial parks or on islands.",
+       "keywords": [
+        "pilot",
+        "industrial parks",
+        "on islands",
+        "start with"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về triển vọng",
+       "hint": "In my view, the first part of the low-altitude economy to take root in Vietnam will be agricultural drones.",
+       "keywords": [
+        "agricultural drones",
+        "take root",
+        "in my view",
+        "low-altitude",
+        "lowaltitude"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-silver-economy",
+     "emoji": "🧓",
+     "title": "Kinh tế bạc: kinh doanh cho người cao tuổi",
+     "scene": "Bàn với một quỹ đầu tư Singapore về \"kinh tế bạc\" (silver economy): du lịch, giáo dục, sản phẩm thông minh cho người cao tuổi.",
+     "sceneForTutor": "Bạn đóng vai Mrs Margaret Wong, nhà đầu tư chuyên mảng silver economy. Kể: Singapore bước vào xã hội siêu già (super-aged, hơn 21% dân số trên 65 tuổi từ 2026), chương trình Age Well SG, các khóa học cho người cao tuổi kín chỗ, tour du lịch dành cho người già, \"con cái thuê người chăm sóc qua app\". Hỏi học viên thị trường Việt Nam có tiềm năng không.",
+     "missions": [
+      {
+       "vi": "Nêu nhận định về xu hướng",
+       "hint": "Singapore's silver economy is shifting from simply caring for the elderly to helping them age well.",
+       "keywords": [
+        "silver economy",
+        "age well",
+        "ageing well",
+        "aging well",
+        "shifting from"
+       ]
+      },
+      {
+       "vi": "Phân tích nhu cầu người cao tuổi hiện nay",
+       "hint": "Today's seniors care far more about health, social connection and lifelong learning.",
+       "keywords": [
+        "seniors",
+        "social connection",
+        "lifelong learning",
+        "health"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "In Vietnam, most older people live with their children, so their needs are rather different.",
+       "keywords": [
+        "live with their children",
+        "rather different",
+        "in vietnam",
+        "older people"
+       ]
+      },
+      {
+       "vi": "Đề xuất một mô hình kinh doanh",
+       "hint": "I think short trips and wellness courses designed for seniors have real potential.",
+       "keywords": [
+        "real potential",
+        "wellness courses",
+        "short trips",
+        "designed for seniors"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần tránh",
+       "hint": "Above all, we must never treat older people as easy targets.",
+       "keywords": [
+        "easy targets",
+        "above all",
+        "never treat",
+        "exploit"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-asia-trends-travel",
+     "emoji": "🏮",
+     "title": "Du lịch văn hoá, trào lưu châu Á và tiêu dùng cảm xúc",
+     "scene": "Emily kể về các trào lưu châu Á gần đây: điểm đến \"nổi nhờ mạng\", du lịch theo concert, cơn sốt Labubu. Bạn bàn ý tưởng quảng bá du lịch Việt Nam cho giới trẻ Singapore và châu Á.",
+     "sceneForTutor": "Emily kể: concert Taylor Swift ở Singapore kéo hàng trăm nghìn khách khu vực (\"Swiftonomics\"), cơn sốt Labubu/blind box của Pop Mart khắp châu Á, các điểm đến bỗng nổi nhờ TikTok, và tiêu dùng cảm xúc (emotional spending: mua niềm vui, sự đồng hành). Hỏi học viên vì sao các trào lưu này thành công, Việt Nam có thể học gì để hút khách trẻ Singapore và châu Á.",
+     "missions": [
+      {
+       "vi": "Phân tích vì sao một điểm đến bỗng nổi tiếng",
+       "hint": "These places went viral thanks to genuine hospitality and word of mouth that spread organically online.",
+       "keywords": [
+        "went viral",
+        "word of mouth",
+        "genuine hospitality",
+        "organically"
+       ]
+      },
+      {
+       "vi": "Giải thích tiêu dùng cảm xúc",
+       "hint": "Young people aren't just buying things; they're buying joy, comfort and a sense of companionship.",
+       "keywords": [
+        "buying joy",
+        "companionship",
+        "emotional",
+        "not just buying",
+        "arent just buying"
+       ]
+      },
+      {
+       "vi": "Đề xuất ý tưởng quảng bá du lịch Việt Nam",
+       "hint": "We could invite Singaporean content creators to film Vietnam's street food scene.",
+       "keywords": [
+        "content creators",
+        "street food",
+        "invite",
+        "influencers"
+       ]
+      },
+      {
+       "vi": "Đề xuất sản phẩm văn hoá mang bản sắc Việt",
+       "hint": "For example, we could turn the conical hat and Vietnamese coffee into beautifully designed cultural merchandise.",
+       "keywords": [
+        "conical hat",
+        "vietnamese coffee",
+        "merchandise",
+        "designed"
+       ]
+      },
+      {
+       "vi": "Cảnh báo rủi ro của trào lưu",
+       "hint": "Viral fame comes and goes quickly; the real challenge is turning visitors into repeat customers.",
+       "keywords": [
+        "comes and goes",
+        "repeat customers",
+        "viral fame",
+        "fade"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-review-trend-forum",
+     "emoji": "🌏",
+     "title": "Ôn: Diễn đàn xu hướng Singapore và châu Á 2030",
+     "scene": "Bạn là diễn giả tại diễn đàn \"Asia 2030\" ở Singapore: nói về AI, xe điện, kinh tế bạc, tài chính xanh, du lịch và cơ hội cho doanh nghiệp Việt.",
+     "sceneForTutor": "Emily lần lượt đóng vai MC, diễn giả khác và nhà đầu tư. Bối cảnh: Smart Nation 2.0 của Singapore, tài chính xanh (green finance), kinh tế gig. Bất ngờ nhỏ: một diễn giả cho rằng doanh nghiệp Việt chỉ nên làm gia công, không theo kịp các xu hướng này.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng bức tranh tổng thể",
+       "hint": "From artificial intelligence to green finance, from the silver economy to cultural tourism, Asia's new trends are emerging one after another.",
+       "keywords": [
+        "from artificial intelligence",
+        "green finance",
+        "one after another",
+        "new trends"
+       ]
+      },
+      {
+       "vi": "Phản bác quan điểm \"chỉ làm gia công\"",
+       "hint": "I respectfully disagree. Vietnam has a young population and a culture all its own.",
+       "keywords": [
+        "respectfully disagree",
+        "i disagree",
+        "young population",
+        "beg to differ"
+       ]
+      },
+      {
+       "vi": "Đề xuất mô hình hợp tác bổ trợ",
+       "hint": "Singapore brings capital, technology and governance; Vietnam brings markets and talent – the two are complementary.",
+       "keywords": [
+        "complementary",
+        "complement each other",
+        "capital",
+        "talent"
+       ]
+      },
+      {
+       "vi": "Chọn một xu hướng và phân tích sâu",
+       "hint": "To my mind, the most realistic opportunity for Vietnamese firms is after-sales service for electric vehicles.",
+       "keywords": [
+        "most realistic opportunity",
+        "after-sales",
+        "aftersales",
+        "to my mind"
+       ]
+      },
+      {
+       "vi": "Tổng kết một câu thông điệp",
+       "hint": "It isn't the biggest companies that seize a trend, but the fastest.",
+       "keywords": [
+        "biggest companies",
+        "the fastest",
+        "seize a trend",
+        "seize"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Tổng hợp",
+   "lessons": [
+    {
+     "id": "en-c2plus-tv-interview",
+     "emoji": "📺",
+     "title": "Phỏng vấn truyền hình",
+     "scene": "Bạn được mời lên chương trình truyền hình kinh tế trực tiếp ở Singapore.",
+     "sceneForTutor": "Bạn đóng vai MC chương trình phỏng vấn tài chính trực tiếp (live business talk show), hỏi nhanh, cắt ngang, đặt câu hỏi bẫy về chính trị và cạnh tranh. Chỉ có 10 giây cho mỗi câu trả lời ngắn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân súc tích",
+       "hint": "I'm an entrepreneur who has spent fifteen years building trade between Vietnam and Singapore.",
+       "keywords": [
+        "entrepreneur",
+        "fifteen years",
+        "building trade"
+       ]
+      },
+      {
+       "vi": "Trả lời ngắn gọn, có thông điệp",
+       "hint": "My answer is simple: cooperation matters more than competition.",
+       "keywords": [
+        "my answer is simple",
+        "cooperation",
+        "more than competition"
+       ]
+      },
+      {
+       "vi": "Né khéo câu hỏi bẫy chính trị",
+       "hint": "I'd prefer to answer that from a business perspective.",
+       "keywords": [
+        "business perspective",
+        "prefer to answer",
+        "from a business",
+        "leave politics"
+       ]
+      },
+      {
+       "vi": "Dùng ví dụ sinh động",
+       "hint": "It's like a river: both upstream and downstream have to thrive for anyone to prosper.",
+       "keywords": [
+        "like a river",
+        "upstream",
+        "downstream"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời nhắn tới khán giả",
+       "hint": "I hope more young people will learn English – and perhaps a little Vietnamese too.",
+       "keywords": [
+        "young people",
+        "learn english",
+        "learn vietnamese",
+        "i hope"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-crisis-negotiation",
+     "emoji": "🆘",
+     "title": "Đàm phán khủng hoảng",
+     "scene": "Hàng trăm container trái cây bị kẹt ở cảng Singapore vì quy định kiểm dịch mới. Bạn đàm phán với cơ quan và đối tác.",
+     "sceneForTutor": "Emily lần lượt đóng vai cán bộ Cơ quan Thực phẩm Singapore (Singapore Food Agency, giữ nguyên tắc), đối tác nhập khẩu (giận dữ, đòi bồi thường), và hiệp hội ngành hàng. Thời gian gấp: hàng sẽ hỏng trong 48 giờ.",
+     "missions": [
+      {
+       "vi": "Nắm rõ yêu cầu của cơ quan quản lý",
+       "hint": "Could you tell me precisely which documents the new quarantine standard requires?",
+       "keywords": [
+        "which documents",
+        "quarantine",
+        "precisely",
+        "new standard"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp khẩn cấp hợp quy định",
+       "hint": "While we submit the missing paperwork, could the goods be held in cold storage?",
+       "keywords": [
+        "cold storage",
+        "missing paperwork",
+        "in the meantime",
+        "held in"
+       ]
+      },
+      {
+       "vi": "Trấn an đối tác đang giận",
+       "hint": "I completely understand your frustration, and we're doing everything we can to resolve this.",
+       "keywords": [
+        "completely understand",
+        "frustration",
+        "doing everything",
+        "resolve this"
+       ]
+      },
+      {
+       "vi": "Phân chia trách nhiệm và chi phí",
+       "hint": "Insurance will cover the losses first, and we'll negotiate the remainder between us.",
+       "keywords": [
+        "insurance",
+        "cover the losses",
+        "remainder",
+        "negotiate"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế phòng ngừa",
+       "hint": "Going forward, the association should alert all members to policy changes in advance.",
+       "keywords": [
+        "going forward",
+        "in advance",
+        "alert all members",
+        "early warning"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-intl-forum",
+     "emoji": "🌐",
+     "title": "Dẫn dắt hội thảo quốc tế",
+     "scene": "Bạn là người dẫn chính một hội thảo quốc tế đa ngôn ngữ ở Singapore về kinh tế số ASEAN (Hiệp định khung kinh tế số ASEAN – DEFA).",
+     "sceneForTutor": "Emily đóng vai diễn giả từ nhiều nước; một diễn giả nói quá giờ, một diễn giả hiểu lầm câu hỏi do phiên dịch. Học viên phải điều phối khéo, làm rõ hiểu lầm.",
+     "missions": [
+      {
+       "vi": "Khai mạc và nêu quy tắc thảo luận",
+       "hint": "A warm welcome to our guests from eleven countries. May I ask each speaker to keep to eight minutes.",
+       "keywords": [
+        "warm welcome",
+        "eleven countries",
+        "eight minutes",
+        "keep to"
+       ]
+      },
+      {
+       "vi": "Làm rõ hiểu lầm do phiên dịch",
+       "hint": "If I may clarify, the question was about data standards, not data security.",
+       "keywords": [
+        "clarify",
+        "data standards",
+        "not data security",
+        "misunderstanding"
+       ]
+      },
+      {
+       "vi": "Tổng hợp ý kiến của nhiều nước",
+       "hint": "While our speakers differ in their views, they all stress the importance of common rules.",
+       "keywords": [
+        "differ in their views",
+        "common rules",
+        "all stress",
+        "while our speakers"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi gợi mở cho cả hội trường",
+       "hint": "I'd like to leave everyone in the room with a question to ponder.",
+       "keywords": [
+        "question to ponder",
+        "everyone in the room",
+        "leave you with",
+        "ask you all"
+       ]
+      },
+      {
+       "vi": "Tổng kết và bế mạc",
+       "hint": "This forum has reached consensus on three points.",
+       "keywords": [
+        "consensus",
+        "three points",
+        "to conclude",
+        "in closing"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-strategic-advice",
+     "emoji": "♟️",
+     "title": "Cố vấn chiến lược",
+     "scene": "Một tập đoàn hàng tiêu dùng Singapore thuê bạn tư vấn chiến lược vào thị trường Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai Mr Raymond Koh, CEO tập đoàn hàng tiêu dùng Singapore, tự tin thái quá, muốn vào Việt Nam bằng giá rẻ. Cần được thuyết phục bằng phân tích sắc bén, không nể nang.",
+     "missions": [
+      {
+       "vi": "Chỉ ra sai lầm trong giả định",
+       "hint": "With respect, Vietnamese consumers don't decide on price alone.",
+       "keywords": [
+        "with respect",
+        "price alone",
+        "not just price",
+        "dont decide"
+       ]
+      },
+      {
+       "vi": "Phân tích thị trường bằng khung rõ ràng",
+       "hint": "I'll break this down on three levels: consumers, channels and competition.",
+       "keywords": [
+        "break this down",
+        "three levels",
+        "consumers",
+        "channels",
+        "competition"
+       ]
+      },
+      {
+       "vi": "Đưa khuyến nghị chiến lược cụ thể",
+       "hint": "My recommendation is a joint venture that leverages the trust local brands already enjoy.",
+       "keywords": [
+        "joint venture",
+        "my recommendation",
+        "leverages",
+        "local brands"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nếu làm theo cách cũ",
+       "hint": "If you rely solely on a price war, you could lose fifty million dollars within three years.",
+       "keywords": [
+        "price war",
+        "within three years",
+        "could lose",
+        "million"
+       ]
+      },
+      {
+       "vi": "Đề xuất các bước 100 ngày đầu",
+       "hint": "Your first hundred days should focus on finding the right partner.",
+       "keywords": [
+        "first hundred days",
+        "100 days",
+        "right partner",
+        "should focus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-graduation",
+     "emoji": "🎓",
+     "title": "Phát biểu tốt nghiệp",
+     "scene": "Bạn được mời phát biểu đại diện cựu học viên tại lễ tốt nghiệp của một trường đại học ở Singapore.",
+     "sceneForTutor": "Emily đóng vai MC và một tân cử nhân hỏi lời khuyên sau bài phát biểu. Đánh giá cảm xúc, câu chuyện cá nhân, thông điệp truyền cảm hứng.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng kỷ niệm ở trường",
+       "hint": "Ten years ago, I walked onto this campus barely able to say 'Nice to meet you'.",
+       "keywords": [
+        "ten years ago",
+        "this campus",
+        "nice to meet you",
+        "barely able"
+       ]
+      },
+      {
+       "vi": "Kể hành trình học tiếng Anh",
+       "hint": "From learning one word at a time to standing here today, giving a speech in English.",
+       "keywords": [
+        "one word at a time",
+        "standing here",
+        "speech in english"
+       ]
+      },
+      {
+       "vi": "Gửi thông điệp cho tân cử nhân",
+       "hint": "Don't be afraid of making mistakes; every mistake is a chance to grow.",
+       "keywords": [
+        "afraid of making mistakes",
+        "every mistake",
+        "chance to grow",
+        "dont be afraid"
+       ]
+      },
+      {
+       "vi": "Cảm ơn thầy cô và bạn bè",
+       "hint": "Thank you to my teachers for their patience, and to the friends who walked beside me.",
+       "keywords": [
+        "my teachers",
+        "patience",
+        "friends",
+        "thank you to"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi xin lời khuyên",
+       "hint": "My advice is this: choose a direction, then stick with it for ten years.",
+       "keywords": [
+        "my advice",
+        "choose a direction",
+        "stick with it",
+        "ten years"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2plus-review-final-call",
+     "emoji": "💖",
+     "title": "Ôn: Cuộc gọi cuối cùng với Emily",
+     "scene": "Cuộc gọi cuối cùng của hành trình. Bạn và Emily nhìn lại chặng đường từ \"Hello\" tới hôm nay.",
+     "sceneForTutor": "Emily giờ đã tốt nghiệp và đi làm ở một công ty công nghệ ở Singapore, gọi điện chúc mừng học viên hoàn thành chặng IELTS 9.0. Hai người nhìn lại kỷ niệm (cơm gà ở hawker centre, Gardens by the Bay, Tết nhà Emily, chuyến kiểm hàng đầu tiên ở Johor Bahru, sản phẩm AI). Bất ngờ nhỏ: Emily hỏi học viên về dự định 10 năm tới. Kết thúc ấm áp, cảm động.",
+     "missions": [
+      {
+       "vi": "Nhắc lại kỷ niệm ngày đầu",
+       "hint": "Do you remember our very first call? All I could say was 'Hello, my name is…'",
+       "keywords": [
+        "first call",
+        "do you remember",
+        "all i could say"
+       ]
+      },
+      {
+       "vi": "Kể chặng đường đã đi qua",
+       "hint": "From ordering chicken rice to negotiating contracts, from sightseeing to building AI products – what a journey it has been.",
+       "keywords": [
+        "chicken rice",
+        "what a journey",
+        "negotiating contracts",
+        "ai products"
+       ]
+      },
+      {
+       "vi": "Cảm ơn Emily bằng lời trang trọng mà chân thành",
+       "hint": "Emily, thank you for being with me every step of the way. You've been my finest teacher and a true friend.",
+       "keywords": [
+        "thank you for being",
+        "every step of the way",
+        "true friend",
+        "finest teacher",
+        "best teacher"
+       ]
+      },
+      {
+       "vi": "Nói dự định 10 năm tới",
+       "hint": "Over the next ten years, I want to take tech cooperation between Vietnam and Singapore to the next level.",
+       "keywords": [
+        "next ten years",
+        "next decade",
+        "tech cooperation",
+        "next level"
+       ]
+      },
+      {
+       "vi": "Lời chào tạm biệt ấm áp",
+       "hint": "Our paths will cross again, I'm sure of it. Until we meet again!",
+       "keywords": [
+        "paths will cross",
+        "until we meet again",
+        "see you again",
+        "take care"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-c2plus-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 9 · C2+ · IELTS 9.0",
+  "scene": "Thuyết trình 15 phút kèm hỏi đáp phản biện trước hội đồng. Hoàn thành chặng cuối của hành trình. Đạt 2⭐ để tốt nghiệp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 9 · C2+ · IELTS 9.0: học viên thuyết trình khoảng 10 phút về đề tài \"Hợp tác Việt Nam – Singapore và châu Á trước các xu hướng mới (AI, xe điện, kinh tế bạc, du lịch văn hoá, tài chính xanh): cơ hội và thách thức\", sau đó Emily là hội đồng ba người (chuyên gia công nghệ, nhà kinh tế, nhà hoạch định chính sách) hỏi phản biện gay gắt. Đánh giá cấu trúc, lập luận, dẫn chứng, văn phong trang trọng, khả năng ứng biến. Mỗi lượt của học viên cần đoạn dài 6–10 câu.",
+  "missions": [
+   {
+    "vi": "Mở đầu thu hút và nêu luận đề",
+    "hint": "Today I want to make one case: technology cooperation between Vietnam and Singapore has reached its window of opportunity.",
+    "keywords": [
+     "make one case",
+     "window of opportunity",
+     "today i want",
+     "my thesis"
+    ]
+   },
+   {
+    "vi": "Trình bày cơ hội có dẫn chứng",
+    "hint": "First, in terms of supply chains, our two economies are highly complementary.",
+    "keywords": [
+     "supply chains",
+     "complementary",
+     "in terms of",
+     "first"
+    ]
+   },
+   {
+    "vi": "Phân tích thách thức một cách khách quan",
+    "hint": "Of course, talent shortages and over-dependence are challenges we cannot sidestep.",
+    "keywords": [
+     "talent shortages",
+     "over-dependence",
+     "overdependence",
+     "cannot sidestep",
+     "challenges"
+    ]
+   },
+   {
+    "vi": "Đề xuất giải pháp chính sách cụ thể",
+    "hint": "To that end, I would put forward three recommendations.",
+    "keywords": [
+     "to that end",
+     "three recommendations",
+     "put forward",
+     "i propose"
+    ]
+   },
+   {
+    "vi": "Trả lời phản biện sắc bén mà điềm tĩnh",
+    "hint": "You've raised a crucial point, and I'd like to respond on two fronts.",
+    "keywords": [
+     "crucial point",
+     "two fronts",
+     "respond",
+     "you raise"
+    ]
+   },
+   {
+    "vi": "Kết thúc trang trọng, truyền cảm hứng",
+    "hint": "Shared prosperity is both the responsibility and the opportunity of our generation. Thank you.",
+    "keywords": [
+     "shared prosperity",
+     "our generation",
+     "thank you",
+     "win-win",
+     "winwin"
+    ]
+   }
+  ]
+ }
+}

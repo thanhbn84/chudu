@@ -1,0 +1,5082 @@
+{
+ "level": "Xu hướng",
+ "title": "🔥 Anh, Mỹ và châu Á đang hot",
+ "chapters": [
+  {
+   "title": "🇬🇧🇺🇸 AI ở chỗ làm (Cấp 5–8)",
+   "lessons": [
+    {
+     "id": "en-trend-ai-copilot",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "💻",
+     "title": "Bạn ở London làm việc cùng AI",
+     "scene": "Emily gọi video ba người với Olivia, bạn cô ấy làm marketing ở London. Olivia kể ngày nào cũng dùng trợ lý AI (AI copilot) ở chỗ làm.",
+     "sceneForTutor": "Emily đóng vai Olivia, 26 tuổi, làm marketing ở London. Kể dùng AI để tóm tắt email, viết nháp bài đăng, tạo slide, ghi biên bản họp; tiết kiệm khoảng 1 giờ mỗi ngày, nhưng đôi khi AI \"bịa\" số liệu. Hỏi học viên có dùng AI không.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy dùng AI làm gì",
+       "hint": "What do you actually use AI for at work?",
+       "keywords": [
+        "use ai for",
+        "at work",
+        "what do you use",
+        "tasks"
+       ]
+      },
+      {
+       "vi": "Hỏi tiết kiệm được bao nhiêu thời gian",
+       "hint": "How much time does it save you each day?",
+       "keywords": [
+        "how much time",
+        "save",
+        "each day",
+        "per day",
+        "saves you"
+       ]
+      },
+      {
+       "vi": "Hỏi có nhược điểm gì",
+       "hint": "Are there any downsides, like mistakes or made-up facts?",
+       "keywords": [
+        "downsides",
+        "mistakes",
+        "made-up",
+        "disadvantages",
+        "problems"
+       ]
+      },
+      {
+       "vi": "Kể bạn dùng AI thế nào",
+       "hint": "I mostly use AI to check my English and to summarise long articles.",
+       "keywords": [
+        "i mostly use",
+        "i use ai",
+        "check my english",
+        "summarise",
+        "summarize"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ai-interview",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🧑‍💼",
+     "title": "Phỏng vấn: \"Bạn dùng AI thế nào?\"",
+     "scene": "Bạn phỏng vấn online cho một vị trí thực tập ở New York. Người phỏng vấn hỏi bạn dùng công cụ AI ra sao.",
+     "sceneForTutor": "Bạn đóng vai Ms Parker, HR manager một công ty công nghệ ở New York. Câu hỏi mới phổ biến 2025–2026: \"How do you use AI tools in your work?\", \"How do you check AI output?\", \"Is there anything AI shouldn't do?\". Đánh giá trung thực, có ví dụ cụ thể.",
+     "missions": [
+      {
+       "vi": "Nêu công cụ AI bạn dùng",
+       "hint": "I use AI assistants daily, mainly for research, drafting and analysing data.",
+       "keywords": [
+        "ai assistants",
+        "daily",
+        "drafting",
+        "research",
+        "analysing"
+       ]
+      },
+      {
+       "vi": "Đưa ví dụ cụ thể",
+       "hint": "For example, in my last project I used AI to clean a spreadsheet of two thousand customer reviews.",
+       "keywords": [
+        "for example",
+        "for instance",
+        "in my last project",
+        "spreadsheet",
+        "i used ai"
+       ]
+      },
+      {
+       "vi": "Nói cách kiểm tra kết quả của AI",
+       "hint": "I always double-check the facts and figures before I share anything AI has produced.",
+       "keywords": [
+        "double-check",
+        "double check",
+        "verify",
+        "facts and figures",
+        "check the facts"
+       ]
+      },
+      {
+       "vi": "Nêu giới hạn đạo đức",
+       "hint": "I'd never paste confidential client data into a public AI tool.",
+       "keywords": [
+        "confidential",
+        "never paste",
+        "privacy",
+        "client data",
+        "sensitive"
+       ]
+      },
+      {
+       "vi": "Hỏi lại về văn hoá dùng AI của công ty",
+       "hint": "Could you tell me how your team uses AI in its daily workflow?",
+       "keywords": [
+        "your team",
+        "workflow",
+        "could you tell me",
+        "company policy",
+        "how does your team"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ai-agents-rollout",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🤖",
+     "title": "Đưa AI agent vào chăm sóc khách hàng",
+     "scene": "Bạn làm cho một startup ở New York. Họp với trưởng nhóm về kế hoạch dùng AI agent trả lời khách hàng.",
+     "sceneForTutor": "Bạn đóng vai Tyler, head of operations, muốn thay 70% nhân viên chăm sóc khách hàng bằng AI agent trong 3 tháng để tiết kiệm chi phí. Học viên ủng hộ AI nhưng đề xuất làm dần, giữ người cho ca khó, đo mức hài lòng.",
+     "missions": [
+      {
+       "vi": "Ủng hộ có điều kiện",
+       "hint": "I'm all for using AI agents, provided we roll them out gradually.",
+       "keywords": [
+        "i'm all for",
+        "im all for",
+        "provided",
+        "gradually",
+        "in principle"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nếu thay người quá nhanh",
+       "hint": "If we cut seventy percent of the team overnight, we risk frustrating customers with complex problems.",
+       "keywords": [
+        "overnight",
+        "frustrating",
+        "complex problems",
+        "we risk",
+        "too fast"
+       ]
+      },
+      {
+       "vi": "Đề xuất mô hình kết hợp",
+       "hint": "Let the AI handle routine questions and escalate tricky cases to human agents.",
+       "keywords": [
+        "routine questions",
+        "escalate",
+        "human agents",
+        "human in the loop",
+        "hybrid"
+       ]
+      },
+      {
+       "vi": "Đề xuất chỉ số đo lường",
+       "hint": "We should track customer satisfaction and resolution rates every week.",
+       "keywords": [
+        "customer satisfaction",
+        "resolution rate",
+        "track",
+        "metrics",
+        "kpi"
+       ]
+      },
+      {
+       "vi": "Nói về đào tạo lại nhân viên",
+       "hint": "Rather than letting people go, we could retrain some of them to supervise the AI.",
+       "keywords": [
+        "retrain",
+        "reskill",
+        "upskill",
+        "supervise",
+        "letting people go"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ai-jobs",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🎓",
+     "title": "AI và việc làm cho sinh viên mới ra trường",
+     "scene": "Jake, bạn của Emily ở New York, vừa tốt nghiệp và lo vì các vị trí entry-level đang ít đi do AI.",
+     "sceneForTutor": "Emily đóng vai Jake, 22 tuổi, tốt nghiệp ngành truyền thông ở New York, gửi 150 đơn chưa được nhận, nghe nói công ty dùng AI thay cho việc của nhân viên mới. Học viên an ủi, phân tích và cho lời khuyên thực tế.",
+     "missions": [
+      {
+       "vi": "Thể hiện đồng cảm",
+       "hint": "That sounds really tough – it must be so frustrating after all that effort.",
+       "keywords": [
+        "sounds really tough",
+        "must be",
+        "frustrating",
+        "i understand",
+        "sorry to hear"
+       ]
+      },
+      {
+       "vi": "Hỏi về tình hình xin việc",
+       "hint": "What kinds of roles have you been applying for so far?",
+       "keywords": [
+        "applying for",
+        "what kinds of roles",
+        "so far",
+        "applications"
+       ]
+      },
+      {
+       "vi": "Nêu nhận định về AI và việc làm",
+       "hint": "AI is replacing some routine tasks, but it's also creating new roles that didn't exist before.",
+       "keywords": [
+        "replacing",
+        "routine tasks",
+        "new roles",
+        "creating",
+        "didn't exist"
+       ]
+      },
+      {
+       "vi": "Khuyên học kỹ năng mới",
+       "hint": "Maybe you could learn to use AI tools well – employers really value that now.",
+       "keywords": [
+        "learn",
+        "ai tools",
+        "employers",
+        "skills",
+        "value that"
+       ]
+      },
+      {
+       "vi": "Khuyên xây dựng portfolio",
+       "hint": "It might also help to build a portfolio of real projects to show what you can do.",
+       "keywords": [
+        "portfolio",
+        "real projects",
+        "show what you can do",
+        "side project"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ai-regulation-debate",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "⚖️",
+     "title": "Tranh luận: Có nên bắt buộc ghi rõ \"làm bằng AI\"?",
+     "scene": "Emily và bạn bè ở London tranh luận: nội dung, báo cáo, quảng cáo làm bằng AI có bắt buộc phải ghi rõ không? EU đã có AI Act, Anh và Mỹ đang tranh cãi.",
+     "sceneForTutor": "Emily đóng vai bạn Oliver, phản đối bắt buộc gắn nhãn (gây phiền, khó kiểm soát, cản đổi mới). Học viên lập luận ủng hộ minh bạch nhưng thừa nhận khó khăn, đề xuất giải pháp cân bằng. Dùng tiếng Anh học thuật, chính xác.",
+     "missions": [
+      {
+       "vi": "Nêu quan điểm",
+       "hint": "I'd contend that people have a right to know when content has been generated by AI.",
+       "keywords": [
+        "contend",
+        "right to know",
+        "transparency",
+        "generated by ai",
+        "i would argue"
+       ]
+      },
+      {
+       "vi": "Đưa lý do về niềm tin",
+       "hint": "Without disclosure, deepfakes and synthetic reviews will erode public trust even further.",
+       "keywords": [
+        "disclosure",
+        "deepfakes",
+        "erode",
+        "public trust",
+        "misinformation"
+       ]
+      },
+      {
+       "vi": "Thừa nhận khó khăn",
+       "hint": "Granted, it's hard to draw a line when almost every document is now partly AI-assisted.",
+       "keywords": [
+        "granted",
+        "draw a line",
+        "admittedly",
+        "partly",
+        "ai-assisted"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp cân bằng",
+       "hint": "A sensible compromise would be mandatory labels only for political ads, news and realistic images.",
+       "keywords": [
+        "compromise",
+        "mandatory labels",
+        "political ads",
+        "only for",
+        "proportionate"
+       ]
+      },
+      {
+       "vi": "So sánh cách làm Anh, Mỹ và EU",
+       "hint": "Whereas the EU has opted for binding rules, the UK and the US favour a lighter-touch approach.",
+       "keywords": [
+        "whereas",
+        "binding rules",
+        "lighter-touch",
+        "light-touch",
+        "the eu"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-ai-work",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🔁",
+     "title": "Ôn: Tuần đầu thực tập ở công ty dùng AI",
+     "scene": "Tuần đầu bạn thực tập (từ xa) cho một công ty ở London dùng AI khắp nơi: họp, viết báo cáo, xử lý sự cố.",
+     "sceneForTutor": "Emily lần lượt đóng vai quản lý (Olivia), đồng nghiệp và khách hàng. Bất ngờ nhỏ: báo cáo AI viết có một con số sai đã gửi cho khách hàng, học viên phải nhận lỗi và sửa.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân trong buổi họp đầu",
+       "hint": "Hi everyone, I'm the new intern, and I'm really excited to work with you all.",
+       "keywords": [
+        "new intern",
+        "excited",
+        "hi everyone",
+        "work with you"
+       ]
+      },
+      {
+       "vi": "Hỏi quy định dùng AI của công ty",
+       "hint": "Are there any guidelines on which AI tools we're allowed to use with client data?",
+       "keywords": [
+        "guidelines",
+        "allowed to use",
+        "policy",
+        "client data",
+        "rules"
+       ]
+      },
+      {
+       "vi": "Nhận lỗi về con số sai",
+       "hint": "I'm afraid the report contained an error – I relied on an AI summary without checking it.",
+       "keywords": [
+        "i'm afraid",
+        "contained an error",
+        "my mistake",
+        "relied on",
+        "without checking"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách sửa",
+       "hint": "I'll send the client a corrected version today and double-check every figure.",
+       "keywords": [
+        "corrected version",
+        "double-check",
+        "double check",
+        "every figure",
+        "fix it"
+       ]
+      },
+      {
+       "vi": "Rút ra bài học",
+       "hint": "Lesson learned: AI speeds things up, but the responsibility is still mine.",
+       "keywords": [
+        "lesson learned",
+        "responsibility",
+        "still mine",
+        "from now on",
+        "i learned"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇬🇧🇺🇸 Kinh tế sáng tạo & nghề tay trái (Cấp 3–6)",
+   "lessons": [
+    {
+     "id": "en-trend-etsy-candles",
+     "level": "Cấp 3 · B1 · IELTS 4.5",
+     "emoji": "🕯️",
+     "title": "Bán nến handmade trên mạng",
+     "scene": "Hannah, bạn của Emily ở New York, đi làm văn phòng nhưng tối về làm nến thơm bán trên Etsy. Bạn hỏi chuyện.",
+     "sceneForTutor": "Emily đóng vai Hannah, 24 tuổi, làm nến thơm handmade, bán $18 một cây trên Etsy, mỗi tháng kiếm thêm khoảng $400. Gọi đây là \"side hustle\" (nghề tay trái). Nói 1–2 câu mỗi lượt, tiếng Anh đơn giản.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy bán gì",
+       "hint": "What do you sell online?",
+       "keywords": [
+        "what do you sell",
+        "sell online",
+        "what do you make"
+       ]
+      },
+      {
+       "vi": "Hỏi giá",
+       "hint": "How much is one candle?",
+       "keywords": [
+        "how much",
+        "price",
+        "one candle",
+        "cost"
+       ]
+      },
+      {
+       "vi": "Hỏi làm vào lúc nào",
+       "hint": "When do you have time to make them?",
+       "keywords": [
+        "when do you",
+        "have time",
+        "evenings",
+        "weekends"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn có nghề tay trái gì",
+       "hint": "I'd like to start a side hustle too, maybe selling handmade bags.",
+       "keywords": [
+        "side hustle",
+        "i'd like to",
+        "handmade",
+        "start a"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-creator-life",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🎬",
+     "title": "Làm content creator ở London",
+     "scene": "Ben, bạn của Emily ở London, bỏ việc ngân hàng để làm YouTuber/TikToker về ẩm thực đường phố. Bạn hỏi về cuộc sống của creator.",
+     "sceneForTutor": "Emily đóng vai Ben, 27 tuổi, có 200.000 người theo dõi, thu nhập từ quảng cáo, brand deal (hợp đồng với nhãn hàng), affiliate link. Thu nhập không ổn định, áp lực phải đăng mỗi ngày. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao bỏ việc ổn định",
+       "hint": "Why did you leave your bank job to become a creator?",
+       "keywords": [
+        "why did you leave",
+        "bank job",
+        "become a creator",
+        "quit"
+       ]
+      },
+      {
+       "vi": "Hỏi creator kiếm tiền thế nào",
+       "hint": "How do creators actually make money?",
+       "keywords": [
+        "make money",
+        "earn money",
+        "income",
+        "brand deals"
+       ]
+      },
+      {
+       "vi": "Hỏi về khó khăn",
+       "hint": "What's the hardest part of being a full-time creator?",
+       "keywords": [
+        "hardest part",
+        "difficult",
+        "pressure",
+        "full-time creator"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến của bạn",
+       "hint": "It sounds exciting, but I would be worried about not having a regular salary.",
+       "keywords": [
+        "sounds exciting",
+        "worried",
+        "regular salary",
+        "stable income",
+        "i would"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-newsletter",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "📰",
+     "title": "Mở newsletter và podcast riêng",
+     "scene": "Emily muốn mở một newsletter (bản tin email) trả phí về du học, giống trào lưu Substack ở Anh – Mỹ. Bạn góp ý.",
+     "sceneForTutor": "Emily kể ở Anh – Mỹ nhiều nhà báo, chuyên gia mở newsletter trả phí ($5/tháng) và podcast. Cô định viết về du học Singapore. Hỏi học viên: nên viết gì, bao lâu một số, làm sao có người đăng ký trả phí.",
+     "missions": [
+      {
+       "vi": "Hỏi newsletter là gì và kiếm tiền thế nào",
+       "hint": "How does a paid newsletter work, and how do writers get paid?",
+       "keywords": [
+        "paid newsletter",
+        "how does",
+        "get paid",
+        "subscribers",
+        "substack"
+       ]
+      },
+      {
+       "vi": "Gợi ý chủ đề",
+       "hint": "You could write about real costs and tips for students moving to Singapore.",
+       "keywords": [
+        "you could write about",
+        "real costs",
+        "tips for students",
+        "topic",
+        "moving to singapore"
+       ]
+      },
+      {
+       "vi": "Gợi ý tần suất",
+       "hint": "I think one issue a week is enough to keep readers interested.",
+       "keywords": [
+        "one issue a week",
+        "once a week",
+        "every week",
+        "weekly",
+        "keep readers"
+       ]
+      },
+      {
+       "vi": "Gợi ý cách có người trả phí",
+       "hint": "Keep most posts free at first, then offer extra content to paying subscribers.",
+       "keywords": [
+        "free at first",
+        "paying subscribers",
+        "extra content",
+        "paywall",
+        "premium"
+       ]
+      },
+      {
+       "vi": "Gợi ý làm thêm podcast",
+       "hint": "You could also turn each issue into a short podcast episode.",
+       "keywords": [
+        "podcast",
+        "episode",
+        "audio",
+        "turn each issue"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-side-hustle-tax",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🧾",
+     "title": "Nghề tay trái và thuế ở Anh",
+     "scene": "Bạn của Emily ở Manchester lo vì từ 2024 các sàn bán đồ online ở Anh phải báo thu nhập người bán cho cơ quan thuế (HMRC). Bạn cùng tìm hiểu.",
+     "sceneForTutor": "Emily đóng vai Sophie, bán đồ cũ và đồ handmade trên mạng ở Anh, nghe đồn \"side hustle tax\" nên hoảng. Giải thích: sàn báo cáo nếu bán từ 30 món hoặc khoảng £1,700/năm; bán đồ cá nhân không lãi thường không bị thuế; có khoản miễn thuế £1,000 (trading allowance) cho thu nhập kinh doanh nhỏ. Học viên hỏi, tóm tắt và khuyên.",
+     "missions": [
+      {
+       "vi": "Trấn an bạn",
+       "hint": "Calm down – it isn't a new tax, it's just new reporting rules.",
+       "keywords": [
+        "calm down",
+        "isn't a new tax",
+        "reporting rules",
+        "don't panic",
+        "not a new tax"
+       ]
+      },
+      {
+       "vi": "Hỏi ngưỡng bị báo cáo",
+       "hint": "How many items do you have to sell before the platform reports you?",
+       "keywords": [
+        "how many items",
+        "reports you",
+        "threshold",
+        "before the platform"
+       ]
+      },
+      {
+       "vi": "Phân biệt bán đồ cũ và kinh doanh",
+       "hint": "Selling your own old clothes is different from buying things to resell for profit.",
+       "keywords": [
+        "old clothes",
+        "resell for profit",
+        "different from",
+        "trading",
+        "personal items"
+       ]
+      },
+      {
+       "vi": "Hỏi về khoản miễn thuế",
+       "hint": "Doesn't everyone get a tax-free allowance of a thousand pounds for small earnings?",
+       "keywords": [
+        "allowance",
+        "tax-free",
+        "thousand pounds",
+        "tax free"
+       ]
+      },
+      {
+       "vi": "Khuyên giữ hồ sơ",
+       "hint": "To be safe, I'd keep a record of everything you buy and sell this year.",
+       "keywords": [
+        "keep a record",
+        "records",
+        "receipts",
+        "to be safe",
+        "keep track"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-brand-deal",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🤝",
+     "title": "Thương lượng brand deal đầu tiên",
+     "scene": "Kênh TikTok về ẩm thực Việt của bạn có 50.000 người theo dõi. Một nhãn nước sốt ở Mỹ muốn hợp tác.",
+     "sceneForTutor": "Bạn đóng vai Ashley, influencer marketing manager của một nhãn nước sốt ở Los Angeles. Đề nghị $300 cho 1 video, được dùng video quảng cáo vô thời hạn (usage rights). Chấp nhận $600 nếu giới hạn usage rights 3 tháng hoặc thêm 2 story.",
+     "missions": [
+      {
+       "vi": "Cảm ơn và thể hiện quan tâm",
+       "hint": "Thanks for reaching out – I really like your brand and think it fits my audience.",
+       "keywords": [
+        "thanks for reaching out",
+        "fits my audience",
+        "interested",
+        "like your brand"
+       ]
+      },
+      {
+       "vi": "Hỏi chi tiết sản phẩm và yêu cầu",
+       "hint": "Could you tell me what exactly you'd need from me?",
+       "keywords": [
+        "what exactly",
+        "deliverables",
+        "need from me",
+        "requirements",
+        "brief"
+       ]
+      },
+      {
+       "vi": "Nêu mức giá của bạn",
+       "hint": "Based on my engagement rate, my rate for one video is six hundred dollars.",
+       "keywords": [
+        "engagement rate",
+        "my rate",
+        "six hundred",
+        "based on"
+       ]
+      },
+      {
+       "vi": "Thương lượng quyền sử dụng video",
+       "hint": "Unlimited usage rights would cost extra, but I could offer three months instead.",
+       "keywords": [
+        "usage rights",
+        "three months",
+        "cost extra",
+        "unlimited"
+       ]
+      },
+      {
+       "vi": "Chốt thỏa thuận",
+       "hint": "Great, please send over the contract and I'll review it this week.",
+       "keywords": [
+        "send over the contract",
+        "contract",
+        "review it",
+        "it's a deal",
+        "agreement"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-creator",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🔁",
+     "title": "Ôn: Một tháng làm nghề tay trái",
+     "scene": "Bạn kể với Emily và Hannah (New York) về tháng đầu tiên vừa đi học vừa bán hàng online và làm content.",
+     "sceneForTutor": "Emily lần lượt đóng vai Hannah, một khách hàng khó tính và một nhãn hàng. Bất ngờ nhỏ: một video của học viên bỗng viral, đơn hàng tăng gấp 10, không kịp làm.",
+     "missions": [
+      {
+       "vi": "Kể kết quả tháng đầu",
+       "hint": "In my first month I made about three hundred dollars on the side.",
+       "keywords": [
+        "first month",
+        "i made",
+        "on the side",
+        "dollars",
+        "earned"
+       ]
+      },
+      {
+       "vi": "Xử lý khi video viral, đơn quá nhiều",
+       "hint": "My video went viral, so I've had to pause new orders for a week.",
+       "keywords": [
+        "went viral",
+        "pause new orders",
+        "too many orders",
+        "waiting list"
+       ]
+      },
+      {
+       "vi": "Trả lời khách phàn nàn giao chậm",
+       "hint": "I'm really sorry for the delay – your order will ship by Friday with a small gift.",
+       "keywords": [
+        "sorry for the delay",
+        "will ship",
+        "by friday",
+        "small gift"
+       ]
+      },
+      {
+       "vi": "Trả lời nhãn hàng muốn hợp tác",
+       "hint": "I'd love to work with you, but I can only start next month.",
+       "keywords": [
+        "work with you",
+        "next month",
+        "i'd love to",
+        "collaborate"
+       ]
+      },
+      {
+       "vi": "Nói về cân bằng học và làm",
+       "hint": "I need to find a better balance, because my studies still come first.",
+       "keywords": [
+        "balance",
+        "studies still come first",
+        "come first",
+        "burnout",
+        "time management"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇬🇧🇺🇸 Làm hybrid & tuần làm 4 ngày (Cấp 4–7)",
+   "lessons": [
+    {
+     "id": "en-trend-hybrid-week",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🏠",
+     "title": "Một tuần làm việc hybrid ở London",
+     "scene": "Olivia (London) kể tuần của cô ấy: 3 ngày lên văn phòng, 2 ngày làm ở nhà. Bạn hỏi chuyện.",
+     "sceneForTutor": "Emily đóng vai Olivia, làm hybrid: thứ Ba, Tư, Năm lên văn phòng (\"anchor days\"), thứ Hai và Sáu làm ở nhà. Thích tiết kiệm tiền tàu điện, nhưng thấy cô đơn. Công ty đang muốn tăng lên 4 ngày ở văn phòng. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi lịch làm việc",
+       "hint": "Which days do you go into the office?",
+       "keywords": [
+        "which days",
+        "into the office",
+        "office days",
+        "go to the office"
+       ]
+      },
+      {
+       "vi": "Hỏi ưu điểm làm ở nhà",
+       "hint": "What do you like most about working from home?",
+       "keywords": [
+        "working from home",
+        "work from home",
+        "like most",
+        "advantages"
+       ]
+      },
+      {
+       "vi": "Hỏi nhược điểm",
+       "hint": "Do you ever feel lonely when you work from home?",
+       "keywords": [
+        "lonely",
+        "isolated",
+        "miss your colleagues",
+        "disadvantages"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích kiểu nào hơn",
+       "hint": "I think I'd prefer hybrid work, because I need both quiet time and people.",
+       "keywords": [
+        "i would prefer",
+        "i'd prefer",
+        "hybrid",
+        "i prefer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ask-wfh",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🙋",
+     "title": "Xin thêm ngày làm ở nhà",
+     "scene": "Bạn làm cho một công ty ở New York, muốn xin sếp cho làm ở nhà 2 ngày/tuần thay vì 1 ngày.",
+     "sceneForTutor": "Bạn đóng vai Mr Coleman, manager, lo rằng làm ở nhà nhiều sẽ giảm hợp tác. Chịu đồng ý thử 1 tháng nếu học viên chứng minh kết quả công việc và luôn online trong giờ làm.",
+     "missions": [
+      {
+       "vi": "Mở lời xin gặp",
+       "hint": "Do you have a few minutes? I'd like to talk about my working arrangements.",
+       "keywords": [
+        "a few minutes",
+        "working arrangements",
+        "i'd like to talk",
+        "quick chat"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu",
+       "hint": "I'd like to work from home two days a week instead of one.",
+       "keywords": [
+        "work from home",
+        "two days a week",
+        "instead of one",
+        "remote"
+       ]
+      },
+      {
+       "vi": "Đưa lý do",
+       "hint": "I'm more focused at home, and I'd save nearly two hours of commuting each day.",
+       "keywords": [
+        "more focused",
+        "commuting",
+        "commute",
+        "save",
+        "productive"
+       ]
+      },
+      {
+       "vi": "Trả lời lo ngại của sếp",
+       "hint": "I'll be online during core hours and join every team meeting on camera.",
+       "keywords": [
+        "online",
+        "core hours",
+        "on camera",
+        "available",
+        "team meeting"
+       ]
+      },
+      {
+       "vi": "Đề xuất thử nghiệm",
+       "hint": "Could we try it for a month and then review how it's going?",
+       "keywords": [
+        "try it for a month",
+        "review",
+        "trial",
+        "for a month"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-four-day-week",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "📆",
+     "title": "Tuần làm việc 4 ngày",
+     "scene": "Emily đọc tin nhiều công ty ở Anh đã chuyển hẳn sang tuần làm 4 ngày sau đợt thử nghiệm lớn năm 2022. Hai bạn bàn về chuyện này.",
+     "sceneForTutor": "Emily kể đợt thử nghiệm ở Anh: khoảng 60 công ty, lương giữ nguyên, làm 4 ngày; phần lớn giữ luôn mô hình này, nhân viên ít kiệt sức hơn, doanh thu gần như không giảm. Nhưng ngành bệnh viện, nhà hàng thì khó áp dụng. Hỏi học viên có muốn làm 4 ngày không.",
+     "missions": [
+      {
+       "vi": "Hỏi thử nghiệm diễn ra thế nào",
+       "hint": "How did the trial work – did people get paid the same for fewer hours?",
+       "keywords": [
+        "the trial",
+        "paid the same",
+        "fewer hours",
+        "how did"
+       ]
+      },
+      {
+       "vi": "Hỏi kết quả",
+       "hint": "What were the results – did productivity actually drop?",
+       "keywords": [
+        "results",
+        "productivity",
+        "did it drop",
+        "outcome"
+       ]
+      },
+      {
+       "vi": "Nêu ưu điểm",
+       "hint": "A three-day weekend would give people more time for family and reduce burnout.",
+       "keywords": [
+        "three-day weekend",
+        "burnout",
+        "more time",
+        "work-life balance"
+       ]
+      },
+      {
+       "vi": "Nêu ngành khó áp dụng",
+       "hint": "It would be much harder in hospitals or restaurants, where someone always has to be there.",
+       "keywords": [
+        "hospitals",
+        "restaurants",
+        "much harder",
+        "always has to be"
+       ]
+      },
+      {
+       "vi": "Liên hệ Việt Nam",
+       "hint": "In Vietnam many people still work six days a week, so this would be a huge change.",
+       "keywords": [
+        "in vietnam",
+        "six days a week",
+        "huge change",
+        "saturday"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-digital-nomad",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🌴",
+     "title": "Làm từ xa cho công ty Mỹ khi sống ở châu Á",
+     "scene": "Jake (New York) tìm được việc remote và muốn sống ở Đà Nẵng hoặc Bali như một \"digital nomad\". Bạn tư vấn.",
+     "sceneForTutor": "Emily đóng vai Jake, làm remote cho công ty Mỹ, lương $4,000/tháng. Lo: chênh múi giờ 11–12 tiếng, visa, internet, bảo hiểm, cô đơn. Hỏi học viên về Đà Nẵng.",
+     "missions": [
+      {
+       "vi": "Giới thiệu Đà Nẵng",
+       "hint": "Da Nang is great for remote workers: fast internet, the beach and a low cost of living.",
+       "keywords": [
+        "da nang",
+        "remote workers",
+        "cost of living",
+        "fast internet",
+        "beach"
+       ]
+      },
+      {
+       "vi": "Nói về chênh múi giờ",
+       "hint": "The time difference is huge, so you'd probably have meetings late at night.",
+       "keywords": [
+        "time difference",
+        "late at night",
+        "time zone",
+        "timezone"
+       ]
+      },
+      {
+       "vi": "Nhắc về visa",
+       "hint": "Make sure you check which visa allows you to stay and work legally.",
+       "keywords": [
+        "visa",
+        "legally",
+        "make sure",
+        "work permit"
+       ]
+      },
+      {
+       "vi": "Gợi ý chỗ làm việc",
+       "hint": "There are lots of co-working spaces where you can meet other nomads.",
+       "keywords": [
+        "co-working",
+        "coworking",
+        "meet other",
+        "nomads",
+        "cafés"
+       ]
+      },
+      {
+       "vi": "Ước tính chi phí",
+       "hint": "You could live comfortably on about a thousand dollars a month there.",
+       "keywords": [
+        "a thousand dollars",
+        "a month",
+        "live comfortably",
+        "budget"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-rto-debate",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🏢",
+     "title": "Tranh luận: Có nên bắt đi làm 5 ngày ở văn phòng?",
+     "scene": "Nhiều tập đoàn lớn ở Mỹ đã bắt nhân viên quay lại văn phòng 5 ngày/tuần (return to office). Bạn tranh luận với Emily.",
+     "sceneForTutor": "Emily đóng vai phía công ty, ủng hộ quay lại văn phòng: văn hoá, sáng tạo, đào tạo người mới, khó quản lý từ xa. Học viên phản biện có lý lẽ (thời gian đi lại, giữ nhân tài, năng suất), thừa nhận điểm đúng, đưa giải pháp dung hoà.",
+     "missions": [
+      {
+       "vi": "Nêu quan điểm",
+       "hint": "I'd argue that forcing everyone back five days a week is a step backwards.",
+       "keywords": [
+        "i would argue",
+        "i'd argue",
+        "step backwards",
+        "five days a week",
+        "forcing"
+       ]
+      },
+      {
+       "vi": "Đưa lý lẽ về giữ nhân tài",
+       "hint": "Companies that insist on full-time office work risk losing their best people to more flexible rivals.",
+       "keywords": [
+        "losing their best",
+        "flexible rivals",
+        "talent",
+        "retention",
+        "risk losing"
+       ]
+      },
+      {
+       "vi": "Thừa nhận điểm đúng của đối phương",
+       "hint": "I do accept that junior staff learn faster when they sit next to experienced colleagues.",
+       "keywords": [
+        "i do accept",
+        "junior staff",
+        "learn faster",
+        "fair point",
+        "admittedly"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "Several studies suggest that hybrid workers are just as productive but far less likely to quit.",
+       "keywords": [
+        "studies suggest",
+        "just as productive",
+        "less likely to quit",
+        "evidence",
+        "research"
+       ]
+      },
+      {
+       "vi": "Đề xuất dung hoà",
+       "hint": "A sensible middle ground would be fixed team days in the office and flexibility for the rest.",
+       "keywords": [
+        "middle ground",
+        "team days",
+        "compromise",
+        "flexibility"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-hybrid",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🔁",
+     "title": "Ôn: Đề xuất chính sách làm việc mới",
+     "scene": "Công ty nhỏ của bạn ở TP.HCM có khách hàng ở Anh và Mỹ. Bạn trình bày với ban giám đốc đề xuất làm hybrid và thử tuần 4 ngày.",
+     "sceneForTutor": "Emily đóng vai giám đốc, trưởng phòng nhân sự và một nhân viên. Bất ngờ nhỏ: giám đốc hỏi \"What if clients in London need us on a Friday?\".",
+     "missions": [
+      {
+       "vi": "Nêu đề xuất",
+       "hint": "I'd like to propose a hybrid model with a four-day week trial.",
+       "keywords": [
+        "propose",
+        "hybrid model",
+        "four-day week",
+        "trial"
+       ]
+      },
+      {
+       "vi": "Đưa lý do",
+       "hint": "Our staff turnover is high, and flexibility is now the top thing candidates ask for.",
+       "keywords": [
+        "staff turnover",
+        "flexibility",
+        "candidates",
+        "top thing",
+        "retain"
+       ]
+      },
+      {
+       "vi": "Trả lời về khách hàng làm việc thứ Sáu",
+       "hint": "We'd stagger the days off, so someone is always available for our clients on Fridays.",
+       "keywords": [
+        "stagger",
+        "always available",
+        "on fridays",
+        "rota",
+        "take turns"
+       ]
+      },
+      {
+       "vi": "Nêu cách đo hiệu quả",
+       "hint": "We'll measure output, client satisfaction and sick days before and after the trial.",
+       "keywords": [
+        "measure",
+        "client satisfaction",
+        "sick days",
+        "before and after",
+        "output"
+       ]
+      },
+      {
+       "vi": "Kết thúc và xin quyết định",
+       "hint": "So I'm asking for your approval to run a three-month pilot from next quarter.",
+       "keywords": [
+        "approval",
+        "three-month pilot",
+        "next quarter",
+        "go ahead"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇬🇧🇺🇸 Sống khỏe: run club, pickleball, GLP-1 (Cấp 3–8)",
+   "lessons": [
+    {
+     "id": "en-trend-run-club",
+     "level": "Cấp 3 · B1 · IELTS 4.5",
+     "emoji": "🏃",
+     "title": "Câu lạc bộ chạy bộ ở London",
+     "scene": "Olivia kể ở London giới trẻ đi \"run club\" mỗi tối để chạy bộ, kết bạn, thậm chí hẹn hò. Bạn hỏi chuyện.",
+     "sceneForTutor": "Emily đóng vai Olivia, tham gia một run club miễn phí: 5 km mỗi tối thứ Tư, chạy chậm, sau đó cả nhóm đi uống cà phê. Rất hot vì nhiều người muốn gặp bạn mới ngoài đời, không chỉ trên app. Nói 1–2 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi run club là gì",
+       "hint": "What is a run club?",
+       "keywords": [
+        "run club",
+        "what is",
+        "what do you do"
+       ]
+      },
+      {
+       "vi": "Hỏi chạy bao xa",
+       "hint": "How far do you run?",
+       "keywords": [
+        "how far",
+        "kilometres",
+        "kilometers",
+        "how long"
+       ]
+      },
+      {
+       "vi": "Hỏi có mất tiền không",
+       "hint": "Do you have to pay to join?",
+       "keywords": [
+        "pay",
+        "free",
+        "to join",
+        "cost"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn thử",
+       "hint": "I want to join a run club too and make new friends.",
+       "keywords": [
+        "want to join",
+        "new friends",
+        "run club",
+        "want to try"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-pickleball",
+     "level": "Cấp 3 · B1 · IELTS 4.5",
+     "emoji": "🏓",
+     "title": "Pickleball – môn thể thao hot nhất nước Mỹ",
+     "scene": "Jake (New York) rủ bạn chơi pickleball khi bạn sang Mỹ. Bạn hỏi về môn này.",
+     "sceneForTutor": "Emily đóng vai Jake, mê pickleball: giống tennis nhưng sân nhỏ, vợt nhựa, bóng nhựa có lỗ, dễ học, người già người trẻ đều chơi. Đang lan sang Việt Nam và Singapore. Nói 1–2 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi pickleball là gì",
+       "hint": "What is pickleball? Is it like tennis?",
+       "keywords": [
+        "pickleball",
+        "like tennis",
+        "what is"
+       ]
+      },
+      {
+       "vi": "Hỏi có khó không",
+       "hint": "Is it difficult to learn?",
+       "keywords": [
+        "difficult",
+        "easy to learn",
+        "hard to learn",
+        "is it hard"
+       ]
+      },
+      {
+       "vi": "Hỏi cần mua gì",
+       "hint": "What do I need to buy to play?",
+       "keywords": [
+        "need to buy",
+        "paddle",
+        "racket",
+        "what do i need"
+       ]
+      },
+      {
+       "vi": "Hẹn ngày chơi",
+       "hint": "Let's play together on Sunday morning!",
+       "keywords": [
+        "play together",
+        "sunday",
+        "let's play",
+        "lets play"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-strength-protein",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🏋️",
+     "title": "Tập tạ và cơn sốt protein",
+     "scene": "Hannah (New York) giờ tập tạ 3 buổi/tuần và cái gì cũng chọn loại \"high-protein\". Bạn hỏi chuyện.",
+     "sceneForTutor": "Emily đóng vai Hannah. Ở Mỹ giới trẻ, nhất là phụ nữ, chuyển từ chạy bộ sang tập tạ (strength training) để khỏe và sống lâu; siêu thị đầy đồ \"high-protein\": sữa chua, bánh, cà phê protein. Hannah hơi lo mình mê quá. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao chuyển sang tập tạ",
+       "hint": "Why did you start lifting weights instead of just running?",
+       "keywords": [
+        "lifting weights",
+        "strength training",
+        "why did you start",
+        "instead of"
+       ]
+      },
+      {
+       "vi": "Hỏi tập bao nhiêu buổi",
+       "hint": "How many times a week do you go to the gym?",
+       "keywords": [
+        "how many times",
+        "a week",
+        "go to the gym",
+        "how often"
+       ]
+      },
+      {
+       "vi": "Hỏi về đồ ăn nhiều protein",
+       "hint": "Do you really need all those high-protein snacks?",
+       "keywords": [
+        "high-protein",
+        "protein",
+        "snacks",
+        "really need"
+       ]
+      },
+      {
+       "vi": "Đưa lời khuyên",
+       "hint": "I think normal food like eggs, fish and tofu is enough for most people.",
+       "keywords": [
+        "normal food",
+        "eggs",
+        "tofu",
+        "is enough",
+        "i think"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-sleep-detox",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "😴",
+     "title": "Ngủ đủ và \"cai\" điện thoại",
+     "scene": "Ben (London) kể đang theo trào lưu ngủ thật ngon (theo dõi giấc ngủ bằng nhẫn/đồng hồ) và thử \"digital detox\" cuối tuần không điện thoại.",
+     "sceneForTutor": "Emily đóng vai Ben. Ở Anh – Mỹ nhiều người dùng nhẫn thông minh đo giấc ngủ, uống trà thảo mộc, tắt màn hình trước khi ngủ; có người còn bỏ smartphone, dùng điện thoại \"cục gạch\" (dumbphone). Hỏi học viên thói quen ngủ và dùng điện thoại.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy theo dõi giấc ngủ thế nào",
+       "hint": "How exactly does your ring track your sleep?",
+       "keywords": [
+        "track your sleep",
+        "sleep tracker",
+        "how exactly",
+        "your ring"
+       ]
+      },
+      {
+       "vi": "Kể thói quen ngủ của bạn",
+       "hint": "To be honest, I usually scroll on my phone until midnight, so I don't sleep enough.",
+       "keywords": [
+        "scroll",
+        "until midnight",
+        "don't sleep enough",
+        "to be honest",
+        "stay up late"
+       ]
+      },
+      {
+       "vi": "Hỏi về digital detox",
+       "hint": "What was it like to spend a whole weekend without your phone?",
+       "keywords": [
+        "without your phone",
+        "digital detox",
+        "whole weekend",
+        "what was it like"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về dumbphone",
+       "hint": "Switching to a dumbphone sounds extreme, but I can see why people are tempted.",
+       "keywords": [
+        "dumbphone",
+        "sounds extreme",
+        "i can see why",
+        "tempted"
+       ]
+      },
+      {
+       "vi": "Đặt mục tiêu cho bản thân",
+       "hint": "I'm going to put my phone away an hour before bed from now on.",
+       "keywords": [
+        "put my phone away",
+        "before bed",
+        "from now on",
+        "i'm going to"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-glp1-debate",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "💉",
+     "title": "Tranh luận: Thuốc giảm cân GLP-1",
+     "scene": "Ở Anh – Mỹ, thuốc tiêm giảm cân nhóm GLP-1 (Ozempic, Wegovy, Mounjaro) bùng nổ, gây tranh cãi. Bạn và Emily thảo luận.",
+     "sceneForTutor": "Emily đóng vai phía hoài nghi: người khoẻ dùng để giảm vài cân cho đẹp, thiếu thuốc cho bệnh nhân tiểu đường, tác dụng phụ, bỏ thuốc là tăng cân lại, giá cao (khoảng $1,000/tháng ở Mỹ). Học viên lập luận cân bằng: lợi ích y tế thực sự, nhưng cần kiểm soát. Dùng tiếng Anh học thuật, chính xác.",
+     "missions": [
+      {
+       "vi": "Nêu bối cảnh",
+       "hint": "GLP-1 drugs have gone from a niche diabetes treatment to a cultural phenomenon in just a few years.",
+       "keywords": [
+        "glp-1",
+        "cultural phenomenon",
+        "diabetes",
+        "niche",
+        "in just a few years"
+       ]
+      },
+      {
+       "vi": "Nêu lợi ích y tế",
+       "hint": "For people with severe obesity, the evidence of reduced heart disease risk is compelling.",
+       "keywords": [
+        "obesity",
+        "heart disease",
+        "compelling",
+        "evidence",
+        "health benefits"
+       ]
+      },
+      {
+       "vi": "Thừa nhận lo ngại",
+       "hint": "That said, prescribing them for purely cosmetic reasons is ethically questionable.",
+       "keywords": [
+        "cosmetic",
+        "ethically questionable",
+        "that said",
+        "i concede",
+        "questionable"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề công bằng và chi phí",
+       "hint": "The price puts them out of reach for many, which could widen existing health inequalities.",
+       "keywords": [
+        "out of reach",
+        "inequalities",
+        "inequality",
+        "price",
+        "affordability"
+       ]
+      },
+      {
+       "vi": "Kết luận cân bằng",
+       "hint": "On balance, they're a genuine breakthrough, provided they're prescribed responsibly and alongside lifestyle support.",
+       "keywords": [
+        "on balance",
+        "breakthrough",
+        "responsibly",
+        "lifestyle",
+        "provided"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-wellness",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🔁",
+     "title": "Ôn: Cuối tuần sống khỏe ở London",
+     "scene": "Bạn sang London thăm Olivia. Hai ngày cuối tuần: chạy run club, chơi pickleball, ngủ sớm, bỏ điện thoại.",
+     "sceneForTutor": "Emily lần lượt đóng vai Olivia, huấn luyện viên pickleball và Ben. Bất ngờ nhỏ: trời mưa to đúng sáng chạy bộ, phải đổi kế hoạch.",
+     "missions": [
+      {
+       "vi": "Lên kế hoạch cuối tuần",
+       "hint": "On Saturday morning we'll do the run club, then play pickleball in the afternoon.",
+       "keywords": [
+        "saturday",
+        "run club",
+        "pickleball",
+        "then",
+        "plan"
+       ]
+      },
+      {
+       "vi": "Xử lý khi trời mưa",
+       "hint": "Since it's pouring with rain, why don't we swap and play indoor pickleball first?",
+       "keywords": [
+        "pouring",
+        "rain",
+        "swap",
+        "indoor",
+        "instead"
+       ]
+      },
+      {
+       "vi": "Hỏi huấn luyện viên mẹo chơi",
+       "hint": "Could you give me a few tips for my serve?",
+       "keywords": [
+        "tips",
+        "my serve",
+        "could you give me",
+        "how do i"
+       ]
+      },
+      {
+       "vi": "Đề nghị cả nhóm bỏ điện thoại",
+       "hint": "How about we all leave our phones at home on Sunday and just enjoy the day?",
+       "keywords": [
+        "leave our phones",
+        "how about",
+        "enjoy the day",
+        "no phones",
+        "digital detox"
+       ]
+      },
+      {
+       "vi": "Nhận xét về lối sống ở London",
+       "hint": "It's interesting how much young Londoners care about wellness and real-life friendships.",
+       "keywords": [
+        "wellness",
+        "londoners",
+        "interesting",
+        "real-life",
+        "lifestyle"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇬🇧🇺🇸 Đồ cũ & sống tiết kiệm khi giá cả tăng (Cấp 4–7)",
+   "lessons": [
+    {
+     "id": "en-trend-thrift-vinted",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "👗",
+     "title": "Mua đồ cũ trên Vinted/Depop",
+     "scene": "Bạn đang ở London và muốn mua một chiếc áo khoác cũ trên app Vinted. Bạn nhắn/gọi người bán.",
+     "sceneForTutor": "Bạn đóng vai Grace, người bán trên Vinted ở London: áo khoác len hiệu, mặc 3 lần, giá £40. Chịu bớt còn £32 nếu người mua lấy luôn hôm nay. Hỏi lại người mua muốn gửi hàng hay gặp trực tiếp. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi tình trạng món đồ",
+       "hint": "Is the jacket still in good condition?",
+       "keywords": [
+        "good condition",
+        "condition",
+        "any damage",
+        "still available"
+       ]
+      },
+      {
+       "vi": "Hỏi kích cỡ",
+       "hint": "What size is it, and does it fit true to size?",
+       "keywords": [
+        "what size",
+        "true to size",
+        "size"
+       ]
+      },
+      {
+       "vi": "Trả giá",
+       "hint": "Would you take thirty pounds for it?",
+       "keywords": [
+        "would you take",
+        "thirty pounds",
+        "lower the price",
+        "discount",
+        "best price"
+       ]
+      },
+      {
+       "vi": "Chọn cách nhận hàng",
+       "hint": "Could we meet in person near King's Cross instead of posting it?",
+       "keywords": [
+        "meet in person",
+        "posting it",
+        "post it",
+        "collect",
+        "delivery"
+       ]
+      },
+      {
+       "vi": "Nói vì sao bạn thích đồ cũ",
+       "hint": "I love buying second-hand because it's cheaper and better for the planet.",
+       "keywords": [
+        "second-hand",
+        "second hand",
+        "better for the planet",
+        "sustainable",
+        "thrift"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-food-waste-app",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🥐",
+     "title": "App mua đồ ăn thừa giá rẻ",
+     "scene": "Olivia chỉ bạn dùng app \"Too Good To Go\": cuối ngày, tiệm bánh và quán ăn bán \"túi bất ngờ\" đồ ăn còn thừa với giá chỉ bằng 1/3.",
+     "sceneForTutor": "Emily đóng vai Olivia. Giải thích: đặt túi đồ ăn (surprise bag) trên app khoảng £4, đến lấy đúng giờ (thường 8–9 giờ tối), không biết trước bên trong có gì; vừa tiết kiệm vừa giảm lãng phí. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi app hoạt động thế nào",
+       "hint": "How does the app work?",
+       "keywords": [
+        "how does",
+        "the app",
+        "work"
+       ]
+      },
+      {
+       "vi": "Hỏi giá một túi",
+       "hint": "How much does one surprise bag cost?",
+       "keywords": [
+        "surprise bag",
+        "how much",
+        "cost",
+        "price"
+       ]
+      },
+      {
+       "vi": "Hỏi khi nào đến lấy",
+       "hint": "What time do we have to pick it up?",
+       "keywords": [
+        "what time",
+        "pick it up",
+        "collect",
+        "pickup"
+       ]
+      },
+      {
+       "vi": "Nói ý kiến của bạn",
+       "hint": "I think it's a great idea, because it saves money and reduces food waste.",
+       "keywords": [
+        "great idea",
+        "food waste",
+        "saves money",
+        "reduces waste"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-loud-budgeting",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "💷",
+     "title": "Chi tiêu thông minh khi giá cả tăng",
+     "scene": "Ben (London) kể về trào lưu \"loud budgeting\" và \"no-buy challenge\": nói thẳng \"mình đang tiết kiệm\" thay vì ngại. Bạn bàn với Ben cách tiêu tiền khi giá cả tăng.",
+     "sceneForTutor": "Emily đóng vai Ben. Ở Anh – Mỹ giá thuê nhà, đồ ăn tăng mạnh; giới trẻ nói thẳng \"I'm on a budget\", thử \"no-buy month\", nấu cơm mang đi làm, dùng app theo dõi chi tiêu. Hỏi học viên tiết kiệm thế nào.",
+     "missions": [
+      {
+       "vi": "Hỏi loud budgeting là gì",
+       "hint": "What does loud budgeting actually mean?",
+       "keywords": [
+        "loud budgeting",
+        "what does",
+        "actually mean"
+       ]
+      },
+      {
+       "vi": "Nói bạn đồng ý với trào lưu",
+       "hint": "I like it, because it's okay to say no when friends want to go somewhere expensive.",
+       "keywords": [
+        "say no",
+        "expensive",
+        "i like it",
+        "it's okay",
+        "honest"
+       ]
+      },
+      {
+       "vi": "Kể cách bạn tiết kiệm",
+       "hint": "I usually cook at home and bring my own lunch to save money.",
+       "keywords": [
+        "cook at home",
+        "bring my own lunch",
+        "save money",
+        "packed lunch"
+       ]
+      },
+      {
+       "vi": "Hỏi về thử thách không mua sắm",
+       "hint": "How did your no-buy month go – did you manage to stick to it?",
+       "keywords": [
+        "no-buy",
+        "no buy",
+        "stick to it",
+        "did you manage"
+       ]
+      },
+      {
+       "vi": "Đưa lời khuyên",
+       "hint": "My advice is to track every expense with an app for a month.",
+       "keywords": [
+        "my advice",
+        "track every expense",
+        "budgeting app",
+        "track",
+        "expense"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-flatshare",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🏘️",
+     "title": "Tìm phòng ở ghép ở London",
+     "scene": "Bạn sắp sang London học trao đổi một học kỳ. Giá thuê nhà quá cao nên bạn gọi xem một phòng ở ghép (flatshare).",
+     "sceneForTutor": "Bạn đóng vai Tom, đang ở một căn hộ 4 người ở Zone 2, cho thuê lại phòng £950/tháng đã gồm hoá đơn (bills included), đặt cọc 5 tuần, gần ga tàu điện. Hỏi người thuê làm nghề gì, có nấu ăn không, có hút thuốc không.",
+     "missions": [
+      {
+       "vi": "Hỏi phòng còn trống không",
+       "hint": "Hi, is the room in your flat still available?",
+       "keywords": [
+        "still available",
+        "the room",
+        "available",
+        "is it free"
+       ]
+      },
+      {
+       "vi": "Hỏi giá đã gồm hoá đơn chưa",
+       "hint": "Does the monthly price include bills like electricity and internet?",
+       "keywords": [
+        "include bills",
+        "bills included",
+        "electricity",
+        "internet",
+        "monthly price"
+       ]
+      },
+      {
+       "vi": "Hỏi về tiền cọc",
+       "hint": "How much is the deposit, and when do I need to pay it?",
+       "keywords": [
+        "deposit",
+        "how much is",
+        "when do i need to pay"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bản thân",
+       "hint": "I'm an exchange student, I don't smoke, and I'm quite tidy.",
+       "keywords": [
+        "exchange student",
+        "don't smoke",
+        "tidy",
+        "quiet"
+       ]
+      },
+      {
+       "vi": "Hẹn xem phòng qua video",
+       "hint": "Could we do a video viewing this weekend?",
+       "keywords": [
+        "video viewing",
+        "video call",
+        "this weekend",
+        "have a look"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-bnpl-debate",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "💳",
+     "title": "Tranh luận: \"Mua trước, trả sau\" có nguy hiểm?",
+     "scene": "Ở Anh – Mỹ, giới trẻ dùng \"Buy Now, Pay Later\" (Klarna, Afterpay) cho cả quần áo lẫn đồ ăn giao tận nhà. Anh đang siết quy định. Bạn và Emily tranh luận.",
+     "sceneForTutor": "Emily đóng vai bên ủng hộ BNPL: không lãi nếu trả đúng hạn, tiện, giúp người chưa có thẻ tín dụng. Học viên chỉ ra rủi ro (nợ chồng nợ, mua bốc đồng, phí trễ hạn), thừa nhận ưu điểm, đề xuất quy định hợp lý.",
+     "missions": [
+      {
+       "vi": "Thừa nhận ưu điểm",
+       "hint": "I'll grant you that it's interest-free and genuinely convenient if you pay on time.",
+       "keywords": [
+        "i'll grant you",
+        "interest-free",
+        "convenient",
+        "pay on time",
+        "admittedly"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro mua bốc đồng",
+       "hint": "The trouble is, splitting payments makes impulse buying feel painless.",
+       "keywords": [
+        "impulse",
+        "the trouble is",
+        "painless",
+        "splitting payments"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nợ chồng nợ",
+       "hint": "Many young people juggle several plans at once and end up in a debt spiral.",
+       "keywords": [
+        "debt spiral",
+        "juggle",
+        "several plans",
+        "in debt",
+        "late fees"
+       ]
+      },
+      {
+       "vi": "Đề xuất quy định",
+       "hint": "Providers should be required to run proper affordability checks, just like credit card companies.",
+       "keywords": [
+        "affordability checks",
+        "should be required",
+        "regulation",
+        "credit checks",
+        "regulated"
+       ]
+      },
+      {
+       "vi": "Kết luận",
+       "hint": "In short, it's a useful tool, but only for people who treat it as debt, not free money.",
+       "keywords": [
+        "in short",
+        "useful tool",
+        "treat it as debt",
+        "free money",
+        "to sum up"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-resale",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🔁",
+     "title": "Ôn: Một tháng sống tiết kiệm ở London",
+     "scene": "Tháng đầu học trao đổi ở London: tìm phòng, mua đồ cũ, tiết kiệm tiền ăn. Bạn kể với Emily.",
+     "sceneForTutor": "Emily lần lượt đóng vai Emily, người bán trên Vinted và chủ nhà Tom. Bất ngờ nhỏ: chủ nhà báo hoá đơn điện tăng, muốn thu thêm £50/tháng.",
+     "missions": [
+      {
+       "vi": "Kể tổng chi tiêu tháng đầu",
+       "hint": "In my first month I spent about thirteen hundred pounds, which is more than I expected.",
+       "keywords": [
+        "first month",
+        "i spent",
+        "pounds",
+        "more than i expected"
+       ]
+      },
+      {
+       "vi": "Kể món đồ cũ mua được",
+       "hint": "I got a nearly new winter coat on Vinted for just twenty-five pounds.",
+       "keywords": [
+        "vinted",
+        "nearly new",
+        "twenty-five pounds",
+        "second-hand",
+        "i got"
+       ]
+      },
+      {
+       "vi": "Thương lượng với chủ nhà về tiền điện",
+       "hint": "The advert said bills were included, so could we discuss the extra charge?",
+       "keywords": [
+        "bills were included",
+        "extra charge",
+        "the advert said",
+        "could we discuss"
+       ]
+      },
+      {
+       "vi": "Kể mẹo tiết kiệm tiền ăn",
+       "hint": "I use a food-waste app and cook in bulk on Sundays to keep my food costs down.",
+       "keywords": [
+        "cook in bulk",
+        "food-waste app",
+        "keep my food costs",
+        "surprise bag",
+        "save money"
+       ]
+      },
+      {
+       "vi": "Rút ra bài học",
+       "hint": "Overall, living in London has taught me to plan every pound.",
+       "keywords": [
+        "overall",
+        "taught me",
+        "plan every pound",
+        "i learned",
+        "budget"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇬🇧🇺🇸 Bóng đá, concert, podcast & streaming (Cấp 3–7)",
+   "lessons": [
+    {
+     "id": "en-trend-pub-football",
+     "level": "Cấp 3 · B1 · IELTS 4.5",
+     "emoji": "⚽",
+     "title": "Xem Premier League ở quán pub",
+     "scene": "Ben rủ bạn xem một trận Premier League ở quán pub gần nhà ở London. Hai bạn nói chuyện trước trận.",
+     "sceneForTutor": "Emily đóng vai Ben, fan Arsenal. Ở Anh xem bóng đá ở pub là văn hoá: gọi đồ uống ở quầy, cả quán hát, đội nhà thắng thì vui cả tuần. Hỏi học viên thích đội nào. Nói 1–2 câu mỗi lượt, tiếng Anh đơn giản.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy thích đội nào",
+       "hint": "Which team do you support?",
+       "keywords": [
+        "which team",
+        "support",
+        "your team",
+        "favourite team"
+       ]
+      },
+      {
+       "vi": "Nói đội bạn thích",
+       "hint": "I support Manchester United, but they're not doing well this season.",
+       "keywords": [
+        "i support",
+        "my team",
+        "manchester",
+        "liverpool",
+        "this season"
+       ]
+      },
+      {
+       "vi": "Gọi đồ ở quầy",
+       "hint": "Can I get a lemonade and some chips, please?",
+       "keywords": [
+        "can i get",
+        "lemonade",
+        "chips",
+        "please"
+       ]
+      },
+      {
+       "vi": "Dự đoán tỉ số",
+       "hint": "I think Arsenal will win two-one.",
+       "keywords": [
+        "will win",
+        "two-one",
+        "i think",
+        "score",
+        "draw"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-world-cup-2026",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🏟️",
+     "title": "World Cup 2026 ở Mỹ",
+     "scene": "Jake rủ bạn sang Mỹ xem World Cup 2026 (Mỹ, Canada, Mexico đồng tổ chức). Bàn kế hoạch đi xem.",
+     "sceneForTutor": "Emily đóng vai Jake ở New York. Chung kết ở sân MetLife (New Jersey); giá vé rất cao và thay đổi theo nhu cầu, khách sạn đắt; nhiều người xem ở \"fan zone\" miễn phí. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi World Cup tổ chức ở đâu",
+       "hint": "Which cities are hosting the World Cup matches?",
+       "keywords": [
+        "which cities",
+        "hosting",
+        "world cup",
+        "where"
+       ]
+      },
+      {
+       "vi": "Hỏi giá vé",
+       "hint": "How expensive are the tickets for a group match?",
+       "keywords": [
+        "how expensive",
+        "tickets",
+        "how much",
+        "ticket price"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách tiết kiệm",
+       "hint": "If tickets are too expensive, we could watch it at a fan zone instead.",
+       "keywords": [
+        "fan zone",
+        "too expensive",
+        "instead",
+        "watch it at"
+       ]
+      },
+      {
+       "vi": "Nói đội bạn muốn xem",
+       "hint": "I'd love to see Brazil or Argentina play live.",
+       "keywords": [
+        "brazil",
+        "argentina",
+        "play live",
+        "i'd love to see",
+        "england"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-podcast-culture",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🎧",
+     "title": "Văn hoá podcast ở Anh – Mỹ",
+     "scene": "Emily nghiện podcast Mỹ: nghe khi đi tàu, chạy bộ, nấu ăn. Cô muốn giới thiệu cho bạn vài podcast học tiếng Anh.",
+     "sceneForTutor": "Emily kể podcast giờ còn có video, các podcaster nổi tiếng như ngôi sao, có cả podcast true crime, phỏng vấn, hài; người nghe thường tăng tốc 1.5x. Hỏi học viên thích nội dung gì, nghe ở đâu.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy nghe podcast gì",
+       "hint": "What kind of podcasts are you into at the moment?",
+       "keywords": [
+        "podcasts",
+        "into at the moment",
+        "what kind of",
+        "listening to"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao podcast hot",
+       "hint": "Why do you think podcasts have become so popular?",
+       "keywords": [
+        "so popular",
+        "why do you think",
+        "become popular"
+       ]
+      },
+      {
+       "vi": "Nói thói quen nghe của bạn",
+       "hint": "I usually listen on the bus, but I have to slow them down to understand.",
+       "keywords": [
+        "on the bus",
+        "slow them down",
+        "i usually listen",
+        "to understand"
+       ]
+      },
+      {
+       "vi": "Xin gợi ý podcast cho người học tiếng Anh",
+       "hint": "Could you recommend a podcast that's good for English learners?",
+       "keywords": [
+        "recommend",
+        "english learners",
+        "good for",
+        "suggest"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ thử",
+       "hint": "I'll give it a try this week and tell you what I think.",
+       "keywords": [
+        "give it a try",
+        "this week",
+        "tell you what i think",
+        "i'll try"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-dynamic-pricing",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🎫",
+     "title": "Săn vé concert và \"giá động\"",
+     "scene": "Ben xếp hàng online 4 tiếng để mua vé concert ở London, đến lượt thì giá vé tự tăng gấp đôi vì \"dynamic pricing\".",
+     "sceneForTutor": "Emily đóng vai Ben, đang bực: vé £150 thành £350 khi đang chờ; vé chợ đen bán lại £1,000. Anh đang xem xét cấm kiểu tăng giá này. Học viên đồng cảm, giải thích, cho ý kiến công bằng.",
+     "missions": [
+      {
+       "vi": "Đồng cảm",
+       "hint": "Four hours in the queue only to see the price double – that's so frustrating!",
+       "keywords": [
+        "so frustrating",
+        "in the queue",
+        "price double",
+        "that's awful",
+        "annoying"
+       ]
+      },
+      {
+       "vi": "Giải thích dynamic pricing",
+       "hint": "As far as I know, dynamic pricing means the price rises automatically when demand is high.",
+       "keywords": [
+        "dynamic pricing",
+        "demand is high",
+        "as far as i know",
+        "rises automatically"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến của bạn",
+       "hint": "I think it's unfair, because real fans end up paying much more than the advertised price.",
+       "keywords": [
+        "unfair",
+        "real fans",
+        "advertised price",
+        "i think"
+       ]
+      },
+      {
+       "vi": "Khuyên tránh vé chợ đen",
+       "hint": "Whatever you do, don't buy from touts – the tickets might be fake.",
+       "keywords": [
+        "touts",
+        "scalpers",
+        "might be fake",
+        "don't buy",
+        "resale"
+       ]
+      },
+      {
+       "vi": "Gợi ý giải pháp",
+       "hint": "Maybe the government should cap resale prices at the original price.",
+       "keywords": [
+        "cap resale",
+        "original price",
+        "government should",
+        "ban resale",
+        "limit resale"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-streaming-fatigue",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "📺",
+     "title": "Quá nhiều app xem phim: \"streaming fatigue\"",
+     "scene": "Hannah (New York) đang trả 6 gói xem phim, nhạc, thể thao mỗi tháng và thấy quá đắt. Bạn giúp cô ấy cắt giảm.",
+     "sceneForTutor": "Emily đóng vai Hannah: Netflix, Disney+, Max, Spotify, gói thể thao, YouTube Premium – tổng khoảng $95/tháng; giá tăng liên tục, nhiều gói có quảng cáo. Học viên phân tích, đề xuất chiến lược \"xoay vòng\" gói (subscription cycling), nhận xét xu hướng ngành.",
+     "missions": [
+      {
+       "vi": "Phân tích tình hình",
+       "hint": "Ninety-five dollars a month adds up to over a thousand a year – that's more than old-school cable.",
+       "keywords": [
+        "adds up",
+        "a thousand a year",
+        "old-school cable",
+        "a year",
+        "per year"
+       ]
+      },
+      {
+       "vi": "Hỏi gói nào thật sự dùng",
+       "hint": "Which of these do you actually use every week, and which are just habit?",
+       "keywords": [
+        "actually use",
+        "every week",
+        "just habit",
+        "which of these"
+       ]
+      },
+      {
+       "vi": "Đề xuất xoay vòng gói",
+       "hint": "You could rotate your subscriptions – keep one or two at a time and cancel once you've binged a series.",
+       "keywords": [
+        "rotate",
+        "subscription cycling",
+        "cancel",
+        "one or two at a time",
+        "binged"
+       ]
+      },
+      {
+       "vi": "Nhận xét xu hướng ngành",
+       "hint": "Ironically, streaming is turning back into cable, with bundles, ads and rising prices.",
+       "keywords": [
+        "ironically",
+        "turning back into",
+        "bundles",
+        "rising prices",
+        "cable"
+       ]
+      },
+      {
+       "vi": "Kết luận lời khuyên",
+       "hint": "Ultimately, treat each subscription as a choice you remake every month, not a fixed bill.",
+       "keywords": [
+        "ultimately",
+        "every month",
+        "fixed bill",
+        "treat each",
+        "in the end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-events",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🔁",
+     "title": "Ôn: Một tuần sự kiện ở London",
+     "scene": "Một tuần ở London: xem bóng đá ở pub, săn vé concert, nghe podcast trên tàu. Bạn kể và lên kế hoạch với Ben.",
+     "sceneForTutor": "Emily lần lượt đóng vai Ben, nhân viên quán pub và nhân viên bán vé. Bất ngờ nhỏ: website bán vé báo lỗi đúng lúc thanh toán.",
+     "missions": [
+      {
+       "vi": "Lên lịch cho cả tuần",
+       "hint": "On Saturday we'll watch the match at the pub, and on Thursday we'll try to get concert tickets.",
+       "keywords": [
+        "saturday",
+        "thursday",
+        "the match",
+        "concert tickets",
+        "plan"
+       ]
+      },
+      {
+       "vi": "Xử lý khi web bán vé lỗi",
+       "hint": "The site crashed at checkout – should I refresh or wait for the confirmation email?",
+       "keywords": [
+        "crashed",
+        "checkout",
+        "refresh",
+        "confirmation email",
+        "error"
+       ]
+      },
+      {
+       "vi": "Gọi đồ ăn ở pub",
+       "hint": "Could we get two portions of fish and chips, please?",
+       "keywords": [
+        "fish and chips",
+        "could we get",
+        "two portions",
+        "please"
+       ]
+      },
+      {
+       "vi": "Gợi ý podcast cho Ben",
+       "hint": "You should listen to this podcast – it's really funny and only twenty minutes.",
+       "keywords": [
+        "you should listen",
+        "podcast",
+        "really funny",
+        "twenty minutes"
+       ]
+      },
+      {
+       "vi": "Nhận xét về văn hoá sự kiện ở Anh",
+       "hint": "What I love about London is how live events bring total strangers together.",
+       "keywords": [
+        "what i love",
+        "live events",
+        "strangers together",
+        "atmosphere"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🛒 Thương mại điện tử xuyên biên giới (Cấp 4–6)",
+   "lessons": [
+    {
+     "id": "en-trend-tiktok-shop",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🛒",
+     "title": "Mở gian hàng TikTok Shop",
+     "scene": "Bạn muốn bán cà phê Việt Nam trên TikTok Shop cho khách Singapore và Malaysia. Hỏi Emily cách bắt đầu.",
+     "sceneForTutor": "Emily từng làm thêm cho một gian hàng TikTok Shop ở Singapore. Giải thích cần giấy tờ gì (business registration), quay video ngắn thế nào, phí sàn (commission khoảng 5–10%). Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn bán gì trên mạng",
+       "hint": "I want to sell Vietnamese coffee online on TikTok Shop.",
+       "keywords": [
+        "sell",
+        "vietnamese coffee",
+        "tiktok shop",
+        "online shop"
+       ]
+      },
+      {
+       "vi": "Hỏi cần chuẩn bị gì",
+       "hint": "What do I need to prepare before I open a shop?",
+       "keywords": [
+        "prepare",
+        "what do i need",
+        "documents",
+        "get ready"
+       ]
+      },
+      {
+       "vi": "Hỏi cách làm video thu hút",
+       "hint": "How can I make videos that people want to watch?",
+       "keywords": [
+        "video",
+        "make videos",
+        "attractive",
+        "interesting"
+       ]
+      },
+      {
+       "vi": "Hỏi về phí của sàn",
+       "hint": "How much commission does the platform take?",
+       "keywords": [
+        "commission",
+        "platform fee",
+        "how much does",
+        "charge"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-temu-supplier",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "📦",
+     "title": "Làm nhà cung cấp cho Temu",
+     "scene": "Một sàn TMĐT giá rẻ kiểu Temu mời xưởng của bạn làm nhà cung cấp theo \"mô hình toàn ủy thác\" (fully managed). Bạn gọi văn phòng Singapore hỏi điều kiện.",
+     "sceneForTutor": "Bạn đóng vai Ryan, recruitment manager ở văn phòng Singapore của một sàn TMĐT xuyên biên giới kiểu Temu. Mô hình fully managed: nhà cung cấp chỉ giao hàng vào kho, sàn tự định giá bán và lo vận chuyển; giá nhập bị ép rất thấp, có phạt (penalty) nếu hàng lỗi.",
+     "missions": [
+      {
+       "vi": "Hỏi mô hình toàn ủy thác là gì",
+       "hint": "Could you explain what the fully managed model actually means?",
+       "keywords": [
+        "fully managed",
+        "explain",
+        "how does it work",
+        "what does it mean"
+       ]
+      },
+      {
+       "vi": "Hỏi ai quyết định giá bán",
+       "hint": "Who decides the retail price – us or the platform?",
+       "keywords": [
+        "who decides",
+        "retail price",
+        "selling price",
+        "set the price"
+       ]
+      },
+      {
+       "vi": "Nêu lo ngại về giá nhập quá thấp",
+       "hint": "I'm worried that the purchase price is too low for us to make a profit.",
+       "keywords": [
+        "too low",
+        "worried",
+        "make a profit",
+        "margin",
+        "concerned"
+       ]
+      },
+      {
+       "vi": "Hỏi về quy định phạt",
+       "hint": "What are the penalties if some products are faulty?",
+       "keywords": [
+        "penalty",
+        "penalties",
+        "faulty",
+        "defective"
+       ]
+      },
+      {
+       "vi": "Nói bạn cần cân nhắc",
+       "hint": "I need some time to think it over before I decide.",
+       "keywords": [
+        "think it over",
+        "need some time",
+        "consider",
+        "get back to you"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-live-selling",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🎥",
+     "title": "Livestream bán hàng lần đầu",
+     "scene": "Lần đầu bạn livestream bán khô gà lá chanh Việt Nam cho khán giả Singapore trên TikTok Shop.",
+     "sceneForTutor": "Emily đóng vai khán giả trong phòng live, bình luận liên tục: vị gì, có cay không, ship tới Singapore mấy ngày, có giảm giá không. Học viên phải trả lời nhanh, vui vẻ. Nói 1–2 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Chào khán giả",
+       "hint": "Hi everyone, welcome to my first live stream!",
+       "keywords": [
+        "welcome",
+        "everyone",
+        "live stream",
+        "livestream",
+        "thanks for joining"
+       ]
+      },
+      {
+       "vi": "Giới thiệu sản phẩm",
+       "hint": "This is dried chicken with lime leaves – it's a little spicy and really tasty.",
+       "keywords": [
+        "dried chicken",
+        "lime leaves",
+        "spicy",
+        "tasty",
+        "snack"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi ship bao lâu",
+       "hint": "Delivery to Singapore takes about three to five days.",
+       "keywords": [
+        "delivery",
+        "days",
+        "shipping",
+        "arrive"
+       ]
+      },
+      {
+       "vi": "Tạo ưu đãi để chốt đơn",
+       "hint": "Order in the next ten minutes and you get twenty percent off!",
+       "keywords": [
+        "percent off",
+        "discount",
+        "next ten minutes",
+        "free shipping",
+        "buy one"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-cross-logistics",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🚚",
+     "title": "Logistics TMĐT xuyên biên giới",
+     "scene": "Đơn hàng tăng gấp ba, kho ở TP.HCM quá tải. Bàn với công ty logistics Singapore về kho hải ngoại và hàng hoàn.",
+     "sceneForTutor": "Bạn đóng vai anh Lawrence, manager công ty logistics xuyên biên giới ở Singapore. Đề xuất dùng overseas warehouse ở Singapore, giao 2 ngày thay vì 7 ngày nhưng phải trữ hàng trước, phí lưu kho tính theo m³ (khoảng $30/m³/tháng). Hỏi tỷ lệ hoàn hàng (return rate).",
+     "missions": [
+      {
+       "vi": "Mô tả vấn đề hiện tại",
+       "hint": "Our orders have tripled, and our warehouse in Ho Chi Minh City simply can't cope.",
+       "keywords": [
+        "tripled",
+        "three times",
+        "can't cope",
+        "overloaded",
+        "too many orders"
+       ]
+      },
+      {
+       "vi": "Hỏi về kho hải ngoại",
+       "hint": "How would an overseas warehouse in Singapore actually work for us?",
+       "keywords": [
+        "overseas warehouse",
+        "warehouse in singapore",
+        "local warehouse",
+        "how would"
+       ]
+      },
+      {
+       "vi": "Hỏi chi phí lưu kho",
+       "hint": "How are storage fees calculated – by volume or by weight?",
+       "keywords": [
+        "storage fees",
+        "storage cost",
+        "cubic metre",
+        "by volume",
+        "per month"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề hàng hoàn",
+       "hint": "Returns are a real headache – around eight percent of our orders come back.",
+       "keywords": [
+        "returns",
+        "return rate",
+        "come back",
+        "refund",
+        "returned"
+       ]
+      },
+      {
+       "vi": "Đề xuất thử nghiệm",
+       "hint": "Could we start with a three-month trial using only our best-selling items?",
+       "keywords": [
+        "trial",
+        "pilot",
+        "start with",
+        "test it",
+        "best-selling"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-kol-deal",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🤳",
+     "title": "Thuê người nổi tiếng bán hàng",
+     "scene": "Bạn thương lượng với một streamer Singapore có 3 triệu người theo dõi để bán sản phẩm của bạn.",
+     "sceneForTutor": "Bạn đóng vai Chloe, trợ lý của streamer Jaden. Đòi phí cố định (slot fee) $4,000 + 20% hoa hồng, yêu cầu giá thấp nhất trên mạng. Chấp nhận bỏ phí cố định nếu hoa hồng lên 30%.",
+     "missions": [
+      {
+       "vi": "Giới thiệu sản phẩm và lý do chọn streamer",
+       "hint": "We make natural snacks from Vietnam, and Jaden's young audience is exactly our target market.",
+       "keywords": [
+        "our product",
+        "we make",
+        "target",
+        "audience",
+        "perfect fit"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện hợp tác",
+       "hint": "What are your terms for working with brands like us?",
+       "keywords": [
+        "terms",
+        "conditions",
+        "working with",
+        "how much do you charge"
+       ]
+      },
+      {
+       "vi": "Thương lượng bỏ phí cố định",
+       "hint": "Would you consider dropping the fixed fee if we offer a higher commission?",
+       "keywords": [
+        "fixed fee",
+        "slot fee",
+        "dropping",
+        "higher commission",
+        "without the fee"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu giá thấp nhất",
+       "hint": "We can offer a special bundle price, but we can't promise the lowest price online.",
+       "keywords": [
+        "lowest price",
+        "bundle",
+        "special price",
+        "can't promise",
+        "exclusive"
+       ]
+      },
+      {
+       "vi": "Chốt lịch live",
+       "hint": "Shall we book the live session for the twentieth of next month?",
+       "keywords": [
+        "book",
+        "schedule",
+        "next month",
+        "live session"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-ecom",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🔁",
+     "title": "Ôn: Một ngày làm TMĐT xuyên biên giới",
+     "scene": "Một ngày bận rộn: chuẩn bị live, chốt KOL, xử lý kho quá tải.",
+     "sceneForTutor": "Emily lần lượt đóng vai khán giả live, trợ lý KOL và quản lý kho. Bất ngờ nhỏ: giữa buổi live, món hot nhất hết sạch, học viên phải xử lý với khán giả.",
+     "missions": [
+      {
+       "vi": "Mở live hấp dẫn",
+       "hint": "Welcome back, everyone – today we've got a flash deal you won't want to miss!",
+       "keywords": [
+        "welcome",
+        "flash deal",
+        "everyone",
+        "won't want to miss",
+        "today only"
+       ]
+      },
+      {
+       "vi": "Xử lý khi hàng hết giữa live",
+       "hint": "I'm so sorry, that item has just sold out, but you can pre-order it with a free gift.",
+       "keywords": [
+        "sold out",
+        "out of stock",
+        "pre-order",
+        "preorder",
+        "free gift"
+       ]
+      },
+      {
+       "vi": "Thương lượng với KOL",
+       "hint": "If the first live goes well, we'd be happy to raise the commission next time.",
+       "keywords": [
+        "commission",
+        "next time",
+        "if the first",
+        "goes well",
+        "long-term"
+       ]
+      },
+      {
+       "vi": "Giải quyết kho quá tải",
+       "hint": "Let's move our fastest-selling items to the overseas warehouse straight away.",
+       "keywords": [
+        "overseas warehouse",
+        "warehouse",
+        "fastest-selling",
+        "best-selling"
+       ]
+      },
+      {
+       "vi": "Tổng kết ngày làm việc",
+       "hint": "All in all, we sold over five hundred orders today, but we need better stock planning.",
+       "keywords": [
+        "all in all",
+        "overall",
+        "today we",
+        "stock planning",
+        "orders today"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🔋 Xe điện Trung Quốc ra nước ngoài (Cấp 6–8)",
+   "lessons": [
+    {
+     "id": "en-trend-ev-test-drive",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🚗",
+     "title": "Lái thử xe điện Trung Quốc",
+     "scene": "Bạn tới showroom của một hãng xe điện Trung Quốc mới mở ở Singapore (đường Leng Kee) và hỏi nhân viên.",
+     "sceneForTutor": "Bạn đóng vai Marcus, nhân viên showroom xe điện Trung Quốc ở Singapore. Giới thiệu quãng đường 500 km một lần sạc, sạc nhanh 30 phút từ 30% lên 80%, màn hình lớn, trợ lý giọng nói, bảo hành pin 8 năm. Khách hỏi gì cũng trả lời nhiệt tình.",
+     "missions": [
+      {
+       "vi": "Hỏi quãng đường đi được",
+       "hint": "How far can it go on a single charge?",
+       "keywords": [
+        "how far",
+        "single charge",
+        "range",
+        "kilometres",
+        "kilometers"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian sạc",
+       "hint": "How long does it take to charge from thirty to eighty percent?",
+       "keywords": [
+        "how long",
+        "charge",
+        "charging time",
+        "fast charging"
+       ]
+      },
+      {
+       "vi": "Hỏi về bảo hành pin",
+       "hint": "What kind of warranty do you offer on the battery?",
+       "keywords": [
+        "warranty",
+        "battery",
+        "guarantee"
+       ]
+      },
+      {
+       "vi": "So sánh với xe xăng",
+       "hint": "Compared with a petrol car, how much would I actually save on running costs?",
+       "keywords": [
+        "compared with",
+        "petrol car",
+        "running costs",
+        "save",
+        "cheaper"
+       ]
+      },
+      {
+       "vi": "Đặt lịch lái thử",
+       "hint": "Could I book a test drive for Saturday morning?",
+       "keywords": [
+        "test drive",
+        "book",
+        "saturday",
+        "try it"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ev-dealer",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🏬",
+     "title": "Đàm phán làm đại lý xe điện",
+     "scene": "Bạn đàm phán làm đại lý cấp 1 ở miền Nam Việt Nam cho một hãng xe điện Trung Quốc, với phó tổng phụ trách Đông Nam Á ở Singapore.",
+     "sceneForTutor": "Bạn đóng vai ông Derek, phó tổng phụ trách Đông Nam Á, văn phòng Singapore. Yêu cầu showroom chuẩn 4S, tồn kho tối thiểu 30 xe, chỉ tiêu 600 xe/năm. Chấp nhận giảm tồn kho nếu học viên cam kết mở thêm điểm dịch vụ hậu mãi.",
+     "missions": [
+      {
+       "vi": "Giới thiệu năng lực của bạn",
+       "hint": "We've been distributing cars in southern Vietnam for over ten years, with a network of six showrooms.",
+       "keywords": [
+        "distributing",
+        "network",
+        "experience",
+        "showrooms",
+        "track record"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu tồn kho",
+       "hint": "Thirty vehicles in stock is a significant financial burden for a new dealer in a market that's still emerging.",
+       "keywords": [
+        "thirty vehicles",
+        "in stock",
+        "inventory",
+        "financial burden",
+        "too high"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất thay thế",
+       "hint": "Instead, we could hold fifteen cars and invest the difference in two additional service centres.",
+       "keywords": [
+        "instead",
+        "service centre",
+        "service center",
+        "alternative",
+        "fifteen cars"
+       ]
+      },
+      {
+       "vi": "Thương lượng chỉ tiêu năm",
+       "hint": "Six hundred units is ambitious; could we phase it in, starting at four hundred in the first year?",
+       "keywords": [
+        "six hundred",
+        "four hundred",
+        "phase it in",
+        "first year",
+        "target"
+       ]
+      },
+      {
+       "vi": "Hỏi chính sách hỗ trợ",
+       "hint": "What kind of marketing and training support can we expect from you?",
+       "keywords": [
+        "support",
+        "marketing",
+        "training",
+        "can we expect",
+        "subsidy"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ev-charging",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "⚡",
+     "title": "Hợp tác xây trạm sạc",
+     "scene": "Bàn với đối tác Singapore về mạng lưới trạm sạc dọc quốc lộ 1A.",
+     "sceneForTutor": "Bạn đóng vai chị Vanessa, manager công ty thiết bị sạc ở Singapore. Đề xuất mô hình: bên Singapore cung cấp thiết bị trả chậm, bên Việt Nam lo mặt bằng và vận hành, chia doanh thu 30/70 (30 cho Việt Nam). Kỹ thuật theo chuẩn CCS2.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu thị trường",
+       "hint": "EV sales in Vietnam are taking off, but there's hardly any charging infrastructure along the highways.",
+       "keywords": [
+        "taking off",
+        "charging infrastructure",
+        "demand",
+        "highways",
+        "hardly any"
+       ]
+      },
+      {
+       "vi": "Hỏi về mô hình hợp tác",
+       "hint": "Could you walk me through how the partnership model would work in practice?",
+       "keywords": [
+        "partnership model",
+        "walk me through",
+        "in practice",
+        "how would",
+        "business model"
+       ]
+      },
+      {
+       "vi": "Thương lượng tỷ lệ chia doanh thu",
+       "hint": "Since we'd be covering the land and the day-to-day operations, a fifty-fifty split seems fairer.",
+       "keywords": [
+        "fifty-fifty",
+        "split",
+        "revenue share",
+        "fairer",
+        "day-to-day"
+       ]
+      },
+      {
+       "vi": "Hỏi tiêu chuẩn kỹ thuật",
+       "hint": "Which charging standards are your units compatible with?",
+       "keywords": [
+        "standard",
+        "compatible",
+        "ccs2",
+        "technical",
+        "specification"
+       ]
+      },
+      {
+       "vi": "Đề xuất thí điểm",
+       "hint": "Why don't we pilot ten stations between Ho Chi Minh City and Nha Trang first?",
+       "keywords": [
+        "pilot",
+        "ten stations",
+        "trial",
+        "test run"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ev-aftersales",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🔧",
+     "title": "Hậu mãi và linh kiện xe điện",
+     "scene": "Khách hàng phàn nàn chờ linh kiện xe điện quá lâu. Bạn gọi trung tâm hậu mãi khu vực của hãng.",
+     "sceneForTutor": "Bạn đóng vai anh Kelvin, after-sales manager khu vực của hãng. Giải thích linh kiện gửi từ Trung Quốc mất 2–3 tuần. Đồng ý lập kho linh kiện tại Việt Nam nếu học viên đưa số liệu yêu cầu bảo hành.",
+     "missions": [
+      {
+       "vi": "Nêu phàn nàn của khách hàng",
+       "hint": "Several customers have complained that they've waited almost a month for spare parts.",
+       "keywords": [
+        "complained",
+        "waited",
+        "spare parts",
+        "too long",
+        "customers"
+       ]
+      },
+      {
+       "vi": "Đưa số liệu",
+       "hint": "Last quarter we had a hundred and twenty warranty claims, and most were for the same few parts.",
+       "keywords": [
+        "warranty claims",
+        "last quarter",
+        "hundred",
+        "percent",
+        "claims"
+       ]
+      },
+      {
+       "vi": "Đề xuất kho linh kiện tại chỗ",
+       "hint": "Setting up a local parts warehouse would cut the waiting time to a couple of days.",
+       "keywords": [
+        "parts warehouse",
+        "local",
+        "cut the waiting",
+        "in stock here",
+        "spare parts centre"
+       ]
+      },
+      {
+       "vi": "Đề nghị đào tạo kỹ thuật viên",
+       "hint": "We'd also like you to train our technicians to repair the battery system.",
+       "keywords": [
+        "train",
+        "technicians",
+        "training",
+        "mechanics"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ev-debate",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "⚖️",
+     "title": "Tranh luận: xe điện có thật sự xanh?",
+     "scene": "Emily phản biện: xe điện có thật sự thân thiện môi trường khi điện ở nhiều nước Đông Nam Á vẫn từ than đá?",
+     "sceneForTutor": "Emily cố ý giữ quan điểm hoài nghi: điện từ than, pin khó tái chế, khai thác lithium và nickel gây ô nhiễm. Học viên phải lập luận có số liệu, thừa nhận điểm đúng, đưa giải pháp. Dùng tiếng Anh học thuật, chính xác.",
+     "missions": [
+      {
+       "vi": "Nêu quan điểm",
+       "hint": "My position is that, on balance, electric vehicles are still the greener option over their lifetime.",
+       "keywords": [
+        "my position",
+        "on balance",
+        "greener",
+        "i would argue",
+        "overall"
+       ]
+      },
+      {
+       "vi": "Thừa nhận điểm hợp lý của đối phương",
+       "hint": "Admittedly, you have a point: an EV charged on a coal-heavy grid is far from emission-free.",
+       "keywords": [
+        "admittedly",
+        "you have a point",
+        "granted",
+        "fair point",
+        "i concede"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ về vòng đời sản phẩm",
+       "hint": "Lifecycle studies suggest that the emissions from battery production are usually offset within two years of driving.",
+       "keywords": [
+        "lifecycle",
+        "life cycle",
+        "offset",
+        "emissions",
+        "over its lifetime"
+       ]
+      },
+      {
+       "vi": "Đưa giải pháp",
+       "hint": "The real solution is to decarbonise the grid while scaling up battery recycling.",
+       "keywords": [
+        "decarbonise",
+        "decarbonize",
+        "recycling",
+        "renewable",
+        "solar"
+       ]
+      },
+      {
+       "vi": "Kết luận cân bằng",
+       "hint": "So EVs are no silver bullet, but they're a necessary step in the right direction.",
+       "keywords": [
+        "silver bullet",
+        "right direction",
+        "necessary step",
+        "to conclude",
+        "in short"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-ev",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "🔁",
+     "title": "Ôn: Ra mắt hãng xe điện ở Việt Nam",
+     "scene": "Lễ ra mắt hãng xe điện tại TP.HCM: phát biểu, đàm phán bên lề, trả lời báo chí.",
+     "sceneForTutor": "Emily đóng vai MC, đại diện hãng xe (ông Derek) và phóng viên. Bất ngờ nhỏ: phóng viên hỏi thẳng \"Are Chinese cars really reliable?\".",
+     "missions": [
+      {
+       "vi": "Phát biểu khai mạc",
+       "hint": "Ladies and gentlemen, it's an honour to welcome you to the launch of a new era of mobility in Vietnam.",
+       "keywords": [
+        "ladies and gentlemen",
+        "honour",
+        "honor",
+        "welcome",
+        "launch"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về độ bền",
+       "hint": "That's a fair question; these models have passed the same crash tests and reliability standards as European cars.",
+       "keywords": [
+        "fair question",
+        "crash test",
+        "reliability",
+        "reliable",
+        "standards"
+       ]
+      },
+      {
+       "vi": "Giới thiệu mạng lưới hậu mãi",
+       "hint": "Every buyer will be covered by an eight-year battery warranty and twelve service centres nationwide.",
+       "keywords": [
+        "warranty",
+        "service centres",
+        "service centers",
+        "nationwide",
+        "after-sales"
+       ]
+      },
+      {
+       "vi": "Đàm phán bên lề về chỉ tiêu",
+       "hint": "Off the record, we'd prefer a more gradual sales target in exchange for faster service expansion.",
+       "keywords": [
+        "off the record",
+        "sales target",
+        "gradual",
+        "in exchange for"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng thông điệp",
+       "hint": "Together, let's make clean transport affordable for every Vietnamese family.",
+       "keywords": [
+        "together",
+        "clean transport",
+        "affordable",
+        "every family",
+        "thank you"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🚁 Kinh tế tầm thấp: drone, taxi bay (Cấp 6–8)",
+   "lessons": [
+    {
+     "id": "en-trend-drone-food",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🍱",
+     "title": "Drone giao đồ ăn ở Singapore",
+     "scene": "Bạn thử đặt đồ ăn được giao bằng drone trong đợt thử nghiệm ở một công viên ở Punggol, Singapore, và hỏi nhân viên vận hành.",
+     "sceneForTutor": "Bạn đóng vai Hafiz, nhân viên điểm nhận hàng drone ở Punggol. Giải thích: đơn tới trong 15 phút, drone bay theo tuyến cố định đã được cấp phép, lấy hàng ở tủ nhận (pickup locker) bằng mã QR, phí ship như thường. Trời mưa giông thì tạm dừng bay.",
+     "missions": [
+      {
+       "vi": "Hỏi drone giao trong bao lâu",
+       "hint": "Roughly how long does a drone delivery take from the moment you order?",
+       "keywords": [
+        "how long",
+        "delivery take",
+        "minutes",
+        "from the moment"
+       ]
+      },
+      {
+       "vi": "Hỏi cách nhận hàng",
+       "hint": "How exactly do I collect my order once the drone has landed?",
+       "keywords": [
+        "collect",
+        "pick up",
+        "pickup",
+        "locker",
+        "qr code"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn khi trời mưa gió",
+       "hint": "What happens in a thunderstorm – are flights suspended for safety reasons?",
+       "keywords": [
+        "thunderstorm",
+        "rain",
+        "wind",
+        "safety",
+        "suspended"
+       ]
+      },
+      {
+       "vi": "Nói cảm nhận",
+       "hint": "Honestly, it was surprisingly smooth – I can imagine this becoming routine in a few years.",
+       "keywords": [
+        "surprisingly",
+        "impressive",
+        "smooth",
+        "i can imagine",
+        "amazing"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-evtol",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "🛸",
+     "title": "Taxi bay (eVTOL) và tương lai đô thị",
+     "scene": "Bạn dự hội thảo về taxi bay ở Singapore. Thảo luận với kỹ sư về chi phí, an toàn và quy hoạch.",
+     "sceneForTutor": "Bạn đóng vai kỹ sư Dr Lim, công ty máy bay điện cất hạ cánh thẳng đứng (eVTOL). Dự kiến chuyến 20 km mất 10 phút, giá ban đầu cao (khoảng $300/chuyến), cần sân đỗ trên nóc nhà (vertiport), lo ngại tiếng ồn.",
+     "missions": [
+      {
+       "vi": "Hỏi về chi phí cho người dùng",
+       "hint": "Realistically, what would a twenty-kilometre ride cost a passenger at launch?",
+       "keywords": [
+        "cost",
+        "fare",
+        "price",
+        "passenger",
+        "how much"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn",
+       "hint": "How do you guarantee passenger safety if one of the rotors fails mid-flight?",
+       "keywords": [
+        "safety",
+        "rotors",
+        "fails",
+        "redundancy",
+        "emergency"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề quy hoạch đô thị",
+       "hint": "Retrofitting rooftops into vertiports raises serious questions for urban planners.",
+       "keywords": [
+        "vertiport",
+        "urban planning",
+        "urban planners",
+        "rooftop",
+        "infrastructure"
+       ]
+      },
+      {
+       "vi": "Nêu lo ngại tiếng ồn",
+       "hint": "Residents may well object to the noise if dozens of aircraft fly over their homes every hour.",
+       "keywords": [
+        "noise",
+        "residents",
+        "object",
+        "noisy",
+        "complain"
+       ]
+      },
+      {
+       "vi": "Nêu nhận định về thời điểm phổ biến",
+       "hint": "My guess is that air taxis will remain a niche luxury for at least another decade.",
+       "keywords": [
+        "my guess",
+        "niche",
+        "decade",
+        "mainstream",
+        "in ten years"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ag-drone",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🌾",
+     "title": "Drone phun thuốc nông nghiệp",
+     "scene": "Bạn tìm mua drone phun thuốc cho hợp tác xã trồng lúa ở miền Tây, gọi nhà phân phối khu vực ở Singapore.",
+     "sceneForTutor": "Bạn đóng vai anh Jonathan, sales manager drone nông nghiệp. Một drone phun 10 ha/giờ, giá $16,000, có đào tạo người lái, bảo hành 1 năm. Hỏi diện tích ruộng. Mua từ 5 chiếc giảm 8%.",
+     "missions": [
+      {
+       "vi": "Nói nhu cầu của hợp tác xã",
+       "hint": "Our cooperative grows rice on about five hundred hectares in the Mekong Delta.",
+       "keywords": [
+        "cooperative",
+        "hectares",
+        "rice",
+        "mekong",
+        "farm"
+       ]
+      },
+      {
+       "vi": "Hỏi năng suất làm việc",
+       "hint": "How many hectares can one drone spray in an hour?",
+       "keywords": [
+        "how many hectares",
+        "per hour",
+        "in an hour",
+        "spray"
+       ]
+      },
+      {
+       "vi": "Hỏi về đào tạo người lái",
+       "hint": "Do you provide training for the pilots?",
+       "keywords": [
+        "training",
+        "pilots",
+        "learn to fly",
+        "operators"
+       ]
+      },
+      {
+       "vi": "Hỏi mua nhiều có giảm giá không",
+       "hint": "Is there a discount if we buy five or more drones?",
+       "keywords": [
+        "discount",
+        "buy five",
+        "bulk",
+        "or more",
+        "better price"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-drone-rules",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "📋",
+     "title": "Quy định bay và xin phép",
+     "scene": "Bàn với đối tác Singapore về giấy phép bay drone thương mại ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai chị Rachel, công ty drone ở Singapore, quen quy trình xin phép CAAS ở Singapore và muốn triển khai nhanh ở Việt Nam. Học viên phải giải thích quy định chặt hơn (cần phép của Bộ Quốc phòng, vùng cấm bay), đề xuất lộ trình xin phép.",
+     "missions": [
+      {
+       "vi": "Giải thích quy định ở Việt Nam",
+       "hint": "In Vietnam, every commercial flight needs prior approval from the Ministry of Defence.",
+       "keywords": [
+        "prior approval",
+        "ministry of defence",
+        "permit",
+        "regulations",
+        "licence"
+       ]
+      },
+      {
+       "vi": "So sánh với Singapore",
+       "hint": "Compared with Singapore, the process is slower and far less centralised.",
+       "keywords": [
+        "compared with singapore",
+        "compared to singapore",
+        "slower",
+        "less centralised",
+        "caas"
+       ]
+      },
+      {
+       "vi": "Đề xuất lộ trình xin phép",
+       "hint": "I'd suggest we apply for a single test zone first, then expand route by route.",
+       "keywords": [
+        "test zone",
+        "apply for",
+        "route by route",
+        "step by step",
+        "roadmap"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nếu làm sai quy định",
+       "hint": "Flying without a permit could lead to confiscated equipment and heavy fines.",
+       "keywords": [
+        "without a permit",
+        "confiscated",
+        "heavy fines",
+        "fined",
+        "risk"
+       ]
+      },
+      {
+       "vi": "Đề xuất hợp tác với cơ quan",
+       "hint": "It would be wise to partner with a local university that already works with the authorities.",
+       "keywords": [
+        "partner with",
+        "authorities",
+        "local university",
+        "government",
+        "work closely"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-low-altitude-invest",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "💹",
+     "title": "Gọi vốn startup kinh tế tầm thấp",
+     "scene": "Bạn pitch startup giao hàng bằng drone cho các đảo xa ở Việt Nam trước một quỹ đầu tư Singapore.",
+     "sceneForTutor": "Bạn đóng vai bà Victoria Ng, partner của quỹ đầu tư, đã rót vốn cho 3 công ty drone/low-altitude economy. Hỏi: thị trường đủ lớn không, rào cản pháp lý, unit economics mỗi chuyến, vì sao đội bạn làm được.",
+     "missions": [
+      {
+       "vi": "Nêu bài toán thị trường",
+       "hint": "Over a hundred thousand people live on islands that rely on a single ferry, which is cancelled whenever the sea is rough.",
+       "keywords": [
+        "islands",
+        "ferry",
+        "cancelled",
+        "rely on",
+        "the problem"
+       ]
+      },
+      {
+       "vi": "Nêu giải pháp",
+       "hint": "Our drones deliver medicine and essentials within an hour, whatever the sea conditions.",
+       "keywords": [
+        "our drones",
+        "deliver",
+        "medicine",
+        "within an hour",
+        "solution"
+       ]
+      },
+      {
+       "vi": "Trình bày kinh tế đơn vị",
+       "hint": "Each flight costs us around four dollars, and we break even at fifty flights a day.",
+       "keywords": [
+        "each flight",
+        "break even",
+        "unit economics",
+        "margin",
+        "per flight"
+       ]
+      },
+      {
+       "vi": "Trả lời về rào cản pháp lý",
+       "hint": "We've already secured a pilot licence for two island routes, which gives us a head start.",
+       "keywords": [
+        "licence",
+        "license",
+        "head start",
+        "secured",
+        "regulatory"
+       ]
+      },
+      {
+       "vi": "Nêu số vốn cần",
+       "hint": "We're raising two million dollars to scale to ten islands within eighteen months.",
+       "keywords": [
+        "raising",
+        "million dollars",
+        "scale",
+        "investment",
+        "funding"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-low-altitude",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "🔁",
+     "title": "Ôn: Triển lãm kinh tế tầm thấp",
+     "scene": "Một ngày ở triển lãm hàng không và drone ở Singapore: drone giao hàng, taxi bay, drone nông nghiệp.",
+     "sceneForTutor": "Emily lần lượt đóng vai nhân viên gian hàng, kỹ sư và nhà đầu tư. Bất ngờ nhỏ: một nhà đầu tư hỏi \"Which application will succeed first in Vietnam?\".",
+     "missions": [
+      {
+       "vi": "Hỏi về sản phẩm ở gian hàng",
+       "hint": "What sets your delivery drone apart from the others on display here?",
+       "keywords": [
+        "sets your",
+        "apart from",
+        "different from",
+        "unique",
+        "special about"
+       ]
+      },
+      {
+       "vi": "Thảo luận về an toàn",
+       "hint": "Safety will make or break public acceptance, so how do you handle a mid-air failure?",
+       "keywords": [
+        "safety",
+        "public acceptance",
+        "failure",
+        "make or break",
+        "parachute"
+       ]
+      },
+      {
+       "vi": "Trả lời ứng dụng nào thành công trước",
+       "hint": "Agricultural drones will take off first, because farmers see the savings immediately.",
+       "keywords": [
+        "agricultural",
+        "farmers",
+        "take off first",
+        "succeed first",
+        "savings"
+       ]
+      },
+      {
+       "vi": "Đề xuất hợp tác",
+       "hint": "Perhaps we could explore a joint pilot project in the Mekong Delta next year.",
+       "keywords": [
+        "joint",
+        "pilot project",
+        "explore",
+        "partnership",
+        "collaborate"
+       ]
+      },
+      {
+       "vi": "Tổng kết nhận định",
+       "hint": "Overall, the technology is ready, but regulation and public trust will set the pace.",
+       "keywords": [
+        "overall",
+        "regulation",
+        "public trust",
+        "set the pace",
+        "all in all"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧓 Kinh tế bạc (Cấp 6–8)",
+   "lessons": [
+    {
+     "id": "en-trend-senior-university",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🎓",
+     "title": "Đi học khi đã về hưu",
+     "scene": "Emily kể bà ngoại cô ấy vừa giành được một suất học ở trung tâm học tập cho người cao tuổi ở Singapore. Bàn về trào lưu này.",
+     "sceneForTutor": "Emily kể ở Singapore các lớp cho người cao tuổi (National Silver Academy, SkillsFuture) hết chỗ rất nhanh: các cụ học hát, quay video TikTok, dùng smartphone, thậm chí học AI. Hỏi ông bà học viên ở Việt Nam sống thế nào khi về hưu.",
+     "missions": [
+      {
+       "vi": "Hỏi các cụ học những môn gì",
+       "hint": "What kinds of courses are the most popular among retirees?",
+       "keywords": [
+        "courses",
+        "classes",
+        "retirees",
+        "popular",
+        "what do they learn"
+       ]
+      },
+      {
+       "vi": "Nói vì sao trào lưu này hot",
+       "hint": "I think it's booming because people are living longer and want to stay active and connected.",
+       "keywords": [
+        "living longer",
+        "stay active",
+        "booming",
+        "lonely",
+        "connected"
+       ]
+      },
+      {
+       "vi": "Kể về người cao tuổi ở Việt Nam",
+       "hint": "In Vietnam, most retired people look after their grandchildren or do morning exercises in the park.",
+       "keywords": [
+        "in vietnam",
+        "grandchildren",
+        "retired",
+        "in the park",
+        "my grandparents"
+       ]
+      },
+      {
+       "vi": "Nêu ý tưởng ở Việt Nam",
+       "hint": "It would be great to open similar classes at community centres in Vietnam.",
+       "keywords": [
+        "community centre",
+        "community center",
+        "similar classes",
+        "would be great"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-senior-travel",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🧳",
+     "title": "Tour du lịch cho người cao tuổi",
+     "scene": "Bạn làm công ty du lịch, thiết kế tour Việt Nam cho một nhóm khách cao tuổi Singapore.",
+     "sceneForTutor": "Bạn đóng vai bà Auntie Mabel Tan, trưởng nhóm 20 người về hưu ở Singapore, quan tâm: lịch trình không quá mệt, có nhân viên y tế đi cùng, ăn uống thanh đạm, ít đường, giá hợp lý, có thang máy ở khách sạn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu lịch trình nhẹ nhàng",
+       "hint": "We've designed a relaxed seven-day itinerary with plenty of rest in the afternoons.",
+       "keywords": [
+        "itinerary",
+        "relaxed",
+        "plenty of rest",
+        "not too tiring",
+        "slow pace"
+       ]
+      },
+      {
+       "vi": "Trả lời về chăm sóc sức khỏe",
+       "hint": "A trained nurse will travel with the group the whole time.",
+       "keywords": [
+        "nurse",
+        "doctor",
+        "medical",
+        "first aid",
+        "health"
+       ]
+      },
+      {
+       "vi": "Nói về ăn uống phù hợp",
+       "hint": "Meals will be light, with less salt and sugar, and vegetarian options too.",
+       "keywords": [
+        "less salt",
+        "less sugar",
+        "light",
+        "vegetarian",
+        "healthy meals"
+       ]
+      },
+      {
+       "vi": "Báo giá và ưu đãi",
+       "hint": "The price is nine hundred dollars per person, with ten percent off for groups.",
+       "keywords": [
+        "per person",
+        "price",
+        "percent off",
+        "discount",
+        "dollars"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về đi lại",
+       "hint": "We'll use a comfortable coach, and every hotel has a lift.",
+       "keywords": [
+        "coach",
+        "lift",
+        "elevator",
+        "transfer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-smart-elderly",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "⌚",
+     "title": "Thiết bị thông minh cho người già",
+     "scene": "Bạn bàn nhập đồng hồ thông minh báo té ngã cho người cao tuổi sống một mình ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai anh Eugene, manager một công ty thiết bị chăm sóc người già ở Singapore, giới thiệu đồng hồ phát hiện té ngã, đo nhịp tim, gọi SOS tự động, giá sỉ $50/chiếc. Hỏi kênh bán ở Việt Nam.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu của người cao tuổi sống một mình",
+       "hint": "More and more elderly people in Vietnamese cities live alone while their children work far away.",
+       "keywords": [
+        "live alone",
+        "living alone",
+        "elderly",
+        "children work",
+        "far away"
+       ]
+      },
+      {
+       "vi": "Hỏi tính năng cảnh báo té ngã",
+       "hint": "How reliable is the fall detection, and who gets alerted when it's triggered?",
+       "keywords": [
+        "fall detection",
+        "alerted",
+        "triggered",
+        "how reliable",
+        "sos"
+       ]
+      },
+      {
+       "vi": "Hỏi về tiếng Việt và mạng điện thoại",
+       "hint": "Does the device support Vietnamese and work on local mobile networks?",
+       "keywords": [
+        "vietnamese",
+        "mobile network",
+        "local network",
+        "sim card",
+        "language"
+       ]
+      },
+      {
+       "vi": "Đề xuất kênh bán",
+       "hint": "I'd propose selling through pharmacy chains and private hospitals rather than online alone.",
+       "keywords": [
+        "pharmacy",
+        "hospitals",
+        "sales channel",
+        "through",
+        "distribution"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá sỉ",
+       "hint": "If we commit to two thousand units, could you bring the price down to forty dollars?",
+       "keywords": [
+        "two thousand units",
+        "bring the price down",
+        "forty dollars",
+        "wholesale",
+        "commit to"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-care-app",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "📲",
+     "title": "Ứng dụng thuê người chăm sóc",
+     "scene": "Một startup Singapore có app cho con cái ở xa đặt người chăm sóc, đi khám cùng bố mẹ. Họ muốn vào Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai chị Grace Lin, nhà sáng lập app đặt người chăm sóc người già (caregiver, đi khám cùng). Hỏi học viên: người Việt có chấp nhận thuê người ngoài chăm bố mẹ không, giá bao nhiêu là hợp lý, làm sao tạo niềm tin.",
+     "missions": [
+      {
+       "vi": "Nhận định về văn hóa Việt Nam",
+       "hint": "Traditionally, Vietnamese families feel that caring for parents is the children's duty, not a stranger's.",
+       "keywords": [
+        "traditionally",
+        "duty",
+        "filial",
+        "stranger",
+        "culture"
+       ]
+      },
+      {
+       "vi": "Chỉ ra nhu cầu thật",
+       "hint": "That said, many young professionals now work in another city and simply can't be there.",
+       "keywords": [
+        "that said",
+        "another city",
+        "can't be there",
+        "young professionals",
+        "real need"
+       ]
+      },
+      {
+       "vi": "Gợi ý định vị dịch vụ",
+       "hint": "I'd position it as support for the family rather than a replacement for them.",
+       "keywords": [
+        "position",
+        "support for the family",
+        "rather than",
+        "replacement",
+        "branding"
+       ]
+      },
+      {
+       "vi": "Gợi ý mức giá",
+       "hint": "Around five dollars an hour would be acceptable for middle-class families in big cities.",
+       "keywords": [
+        "an hour",
+        "per hour",
+        "acceptable",
+        "affordable",
+        "middle-class"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu về niềm tin",
+       "hint": "Background checks and real-time updates for the children will be essential to earn trust.",
+       "keywords": [
+        "background checks",
+        "trust",
+        "real-time",
+        "verified",
+        "reviews"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-silver-debate",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "🗣️",
+     "title": "Tranh luận: Có nên tăng tuổi nghỉ hưu?",
+     "scene": "Emily kể Singapore đang tăng dần tuổi nghỉ hưu (lên 64 vào 2026, tái tuyển dụng tới 69). Bạn tranh luận về chính sách này.",
+     "sceneForTutor": "Emily đưa quan điểm ủng hộ (quỹ hưu trí áp lực, người già khỏe hơn, thiếu lao động). Sau đó đổi sang phản đối (người trẻ khó thăng tiến, lao động chân tay vất vả). Học viên phải lập luận cả hai phía, dùng tiếng Anh học thuật.",
+     "missions": [
+      {
+       "vi": "Nêu bối cảnh",
+       "hint": "With life expectancy rising and birth rates falling, many Asian countries are being forced to rethink retirement.",
+       "keywords": [
+        "life expectancy",
+        "birth rates",
+        "ageing",
+        "aging",
+        "rethink retirement"
+       ]
+      },
+      {
+       "vi": "Lập luận ủng hộ",
+       "hint": "On the one hand, keeping experienced workers longer eases labour shortages and relieves pension funds.",
+       "keywords": [
+        "on the one hand",
+        "labour shortages",
+        "labor shortages",
+        "pension",
+        "experienced workers"
+       ]
+      },
+      {
+       "vi": "Lập luận phản đối",
+       "hint": "On the other hand, it may block promotion for younger staff and is unfair to manual labourers.",
+       "keywords": [
+        "on the other hand",
+        "younger staff",
+        "manual",
+        "unfair",
+        "block promotion"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp linh hoạt",
+       "hint": "A more flexible approach would let people choose when to retire, with incentives to stay on part-time.",
+       "keywords": [
+        "flexible",
+        "choose when",
+        "part-time",
+        "incentives",
+        "gradual"
+       ]
+      },
+      {
+       "vi": "Liên hệ Việt Nam",
+       "hint": "Vietnam is ageing even faster than Singapore did, so it can't afford to postpone this debate.",
+       "keywords": [
+        "vietnam",
+        "ageing",
+        "aging",
+        "postpone",
+        "faster than"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-silver",
+     "level": "Cấp 8 · C2 · IELTS 8.0",
+     "emoji": "🔁",
+     "title": "Ôn: Khởi nghiệp kinh tế bạc",
+     "scene": "Bạn pitch ý tưởng khởi nghiệp phục vụ người cao tuổi Việt Nam trước hội đồng giám khảo Singapore – Việt Nam.",
+     "sceneForTutor": "Emily đóng vai ba giám khảo. Bất ngờ nhỏ: một giám khảo hỏi \"Will the elderly pay themselves, or will their children pay?\".",
+     "missions": [
+      {
+       "vi": "Nêu cơ hội thị trường",
+       "hint": "By 2035, one in five Vietnamese will be over sixty, yet services for them barely exist.",
+       "keywords": [
+        "one in five",
+        "over sixty",
+        "by 2035",
+        "opportunity",
+        "barely exist"
+       ]
+      },
+      {
+       "vi": "Giới thiệu mô hình",
+       "hint": "We combine a smartwatch with on-demand caregivers through a single subscription.",
+       "keywords": [
+        "subscription",
+        "we combine",
+        "caregivers",
+        "smartwatch",
+        "model"
+       ]
+      },
+      {
+       "vi": "Trả lời ai là người trả tiền",
+       "hint": "In most cases the adult children pay, while the parents are the daily users.",
+       "keywords": [
+        "adult children",
+        "children pay",
+        "who pays",
+        "daily users",
+        "the parents"
+       ]
+      },
+      {
+       "vi": "Nêu số liệu thử nghiệm",
+       "hint": "During our three-month pilot, eighty percent of families renewed their subscription.",
+       "keywords": [
+        "pilot",
+        "percent",
+        "renewed",
+        "retention",
+        "three-month"
+       ]
+      },
+      {
+       "vi": "Kết thúc ấn tượng",
+       "hint": "Ultimately, we're not just building a business – we're helping families care from afar.",
+       "keywords": [
+        "ultimately",
+        "not just",
+        "from afar",
+        "thank you",
+        "helping families"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🏮 Du lịch văn hoá, điểm đến nổi nhờ mạng (Cấp 3–6)",
+   "lessons": [
+    {
+     "id": "en-trend-viral-satay",
+     "level": "Cấp 3 · B1 · IELTS 4.5",
+     "emoji": "🍢",
+     "title": "Phố sa tế nổi tiếng nhờ mạng",
+     "scene": "Emily rủ bạn đi ăn sa tế ở Satay Street (Lau Pa Sat) đang hot trên TikTok. Hỏi han và lên kế hoạch.",
+     "sceneForTutor": "Emily hào hứng kể Satay Street ở Lau Pa Sat nổi tiếng nhờ video trên mạng: buổi tối cả con phố đóng lại, bày bàn ngoài trời, xiên thịt nướng rẻ, chấm sốt đậu phộng. Rủ học viên đi tối thứ Bảy. Nói 1–2 câu mỗi lượt, tiếng Anh đơn giản.",
+     "missions": [
+      {
+       "vi": "Hỏi đồ nướng ở đó có gì đặc biệt",
+       "hint": "What's so special about the satay there?",
+       "keywords": [
+        "special",
+        "satay",
+        "why is it famous",
+        "so popular"
+       ]
+      },
+      {
+       "vi": "Hỏi đi từ đây mất bao lâu",
+       "hint": "How long does it take to get there from here?",
+       "keywords": [
+        "how long",
+        "get there",
+        "from here",
+        "how far"
+       ]
+      },
+      {
+       "vi": "Đồng ý đi và hẹn ngày",
+       "hint": "Sure, let's go on Saturday evening!",
+       "keywords": [
+        "let's go",
+        "lets go",
+        "saturday",
+        "sounds good"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn thử món gì",
+       "hint": "I want to try the chicken satay with peanut sauce.",
+       "keywords": [
+        "want to try",
+        "peanut sauce",
+        "chicken satay",
+        "i'd like to try"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-snow-festival",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "❄️",
+     "title": "Lễ hội tuyết đang cực hot",
+     "scene": "Emily kể vì sao lễ hội tuyết Sapporo (Nhật Bản) cực hot với giới trẻ Đông Nam Á mùa đông này. Bạn muốn đi ngắm băng tuyết.",
+     "sceneForTutor": "Emily kể lễ hội tuyết Sapporo hot vì video trên mạng: tượng băng khổng lồ, đèn màu ban đêm, ăn ramen nóng giữa trời -10°C, vé máy bay giá rẻ từ Singapore. Với người Singapore và Việt Nam chưa từng thấy tuyết thì càng hấp dẫn. Khuyên học viên chuẩn bị quần áo. Nói 1–2 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao nó nổi tiếng",
+       "hint": "Why has the snow festival become so popular recently?",
+       "keywords": [
+        "why has",
+        "so popular",
+        "famous",
+        "recently"
+       ]
+      },
+      {
+       "vi": "Hỏi trời lạnh tới mức nào",
+       "hint": "How cold does it get there in February?",
+       "keywords": [
+        "how cold",
+        "temperature",
+        "degrees",
+        "freezing"
+       ]
+      },
+      {
+       "vi": "Hỏi cần mang quần áo gì",
+       "hint": "What kind of clothes should I bring?",
+       "keywords": [
+        "clothes",
+        "what should i wear",
+        "should i bring",
+        "jacket",
+        "coat"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn xem gì nhất",
+       "hint": "I really want to see the giant ice sculptures at night.",
+       "keywords": [
+        "ice sculptures",
+        "want to see",
+        "snow",
+        "at night",
+        "lights"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-village-league",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "⚽",
+     "title": "Giải bóng đá làng gây sốt mạng",
+     "scene": "Emily kể về giải bóng đá làng ở Quý Châu (Trung Quốc) – \"Village Super League\" – thu hút hàng triệu người xem trên mạng. Bàn vì sao nó hot.",
+     "sceneForTutor": "Emily kể Village Super League: cầu thủ là nông dân, giải thưởng là con bò, gà, đặc sản; cả làng hát múa giữa hiệp; video lan khắp TikTok châu Á. Hỏi Việt Nam có giải tương tự không. Nói 1–2 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi ai đá trong giải này",
+       "hint": "Who plays in this league – are they professional players?",
+       "keywords": [
+        "who plays",
+        "professional",
+        "players",
+        "farmers"
+       ]
+      },
+      {
+       "vi": "Nói vì sao bạn thấy thú vị",
+       "hint": "I love it because it's real, local and full of fun, not about money.",
+       "keywords": [
+        "i love it",
+        "interesting",
+        "full of fun",
+        "because"
+       ]
+      },
+      {
+       "vi": "Kể về bóng đá ở Việt Nam",
+       "hint": "In Vietnam, football is very popular, and people go crazy when the national team wins.",
+       "keywords": [
+        "in vietnam",
+        "national team",
+        "football",
+        "go crazy",
+        "soccer"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm tương tự ở quê bạn",
+       "hint": "We could organise a village tournament in my hometown during Tet.",
+       "keywords": [
+        "my hometown",
+        "organise",
+        "organize",
+        "tournament",
+        "village"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-citywalk",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🚶",
+     "title": "Citywalk và du lịch kiểu mới của giới trẻ",
+     "scene": "Emily rủ bạn đi \"citywalk\" khám phá Tiong Bahru và Joo Chiat theo kiểu giới trẻ, không theo tour.",
+     "sceneForTutor": "Emily kể giới trẻ châu Á thích citywalk (đi bộ khám phá phố cũ, quán cà phê), \"speed-run travel\" (đi thật nhiều chỗ trong 2 ngày) và \"reverse travel\" (đi nơi vắng khách). Hỏi học viên thích kiểu du lịch nào, Việt Nam có thể đón khách trẻ Singapore thế nào.",
+     "missions": [
+      {
+       "vi": "Hỏi citywalk là gì",
+       "hint": "What exactly do you mean by a citywalk?",
+       "keywords": [
+        "citywalk",
+        "city walk",
+        "what exactly",
+        "what do you mean"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích kiểu du lịch nào",
+       "hint": "Personally, I prefer slow travel, where I can wander around and chat with locals.",
+       "keywords": [
+        "i prefer",
+        "slow travel",
+        "wander",
+        "personally",
+        "my favourite"
+       ]
+      },
+      {
+       "vi": "Hỏi về \"du lịch tốc hành\"",
+       "hint": "Isn't speed-run travel exhausting? You'd hardly have time to enjoy anything.",
+       "keywords": [
+        "speed-run",
+        "speedrun",
+        "exhausting",
+        "tiring",
+        "hardly have time"
+       ]
+      },
+      {
+       "vi": "Gợi ý điểm đến Việt Nam cho giới trẻ",
+       "hint": "Hoi An and Da Lat would be perfect for young travellers who love cafés and old streets.",
+       "keywords": [
+        "hoi an",
+        "da lat",
+        "dalat",
+        "young travellers",
+        "perfect for"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-viral-marketing",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "📈",
+     "title": "Làm điểm đến nổi tiếng nhờ mạng",
+     "scene": "Một sở du lịch Việt Nam nhờ bạn tư vấn cách thu hút khách trẻ Singapore và Đông Nam Á qua mạng xã hội.",
+     "sceneForTutor": "Bạn đóng vai chị Michelle Yeo, chuyên gia marketing du lịch ở Singapore, giải thích công thức của các điểm đến nổi tiếng nhờ mạng: chân thành, phản hồi nhanh, giá minh bạch, khoảnh khắc dễ chụp (Instagrammable). Hỏi học viên điểm đến Việt Nam có gì đặc biệt.",
+     "missions": [
+      {
+       "vi": "Hỏi bí quyết thành công",
+       "hint": "In your view, what's the secret behind cities that suddenly go viral?",
+       "keywords": [
+        "secret",
+        "go viral",
+        "goes viral",
+        "key to success",
+        "in your view"
+       ]
+      },
+      {
+       "vi": "Nêu điểm đặc biệt của điểm đến Việt Nam",
+       "hint": "What makes Quy Nhon stand out is its untouched beaches and incredibly fresh seafood.",
+       "keywords": [
+        "stand out",
+        "untouched",
+        "unique",
+        "seafood",
+        "what makes"
+       ]
+      },
+      {
+       "vi": "Đề xuất kênh quảng bá",
+       "hint": "We should team up with travel creators on TikTok and Instagram rather than rely on traditional ads.",
+       "keywords": [
+        "tiktok",
+        "instagram",
+        "creators",
+        "influencers",
+        "team up"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro cần tránh",
+       "hint": "The biggest risk is overcharging tourists – one bad viral video can ruin a reputation overnight.",
+       "keywords": [
+        "overcharging",
+        "ripping off",
+        "reputation",
+        "biggest risk",
+        "bad review"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách giữ chân khách",
+       "hint": "To keep visitors coming back, we need festivals and new experiences every season.",
+       "keywords": [
+        "coming back",
+        "festivals",
+        "every season",
+        "loyal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-culture-travel",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🔁",
+     "title": "Ôn: Chuyến du lịch theo trend",
+     "scene": "Cùng Emily lên kế hoạch 5 ngày đi Malaysia theo trend: ăn đồ nướng nổi tiếng mạng ở Johor Bahru, citywalk ở Penang, xem một trận bóng đá địa phương.",
+     "sceneForTutor": "Emily bàn kế hoạch 5 ngày. Bất ngờ nhỏ: vé tàu shuttle từ Woodlands sang Johor Bahru đã hết, phải đổi kế hoạch.",
+     "missions": [
+      {
+       "vi": "Đề xuất lịch trình",
+       "hint": "How about two days in Johor Bahru for the food, then three days in Penang for a citywalk?",
+       "keywords": [
+        "how about",
+        "two days",
+        "three days",
+        "itinerary"
+       ]
+      },
+      {
+       "vi": "Xử lý khi hết vé tàu",
+       "hint": "Since the train is fully booked, we could take the cross-border bus instead.",
+       "keywords": [
+        "fully booked",
+        "sold out",
+        "instead",
+        "by bus",
+        "cross-border bus"
+       ]
+      },
+      {
+       "vi": "Đề xuất trải nghiệm citywalk",
+       "hint": "In George Town we could wander through the street art lanes and try some local cafés.",
+       "keywords": [
+        "street art",
+        "wander",
+        "george town",
+        "local cafés",
+        "local cafes"
+       ]
+      },
+      {
+       "vi": "Bàn ngân sách",
+       "hint": "If we share rooms, the whole trip should cost under five hundred dollars each.",
+       "keywords": [
+        "budget",
+        "share rooms",
+        "cost",
+        "dollars each",
+        "under five hundred"
+       ]
+      },
+      {
+       "vi": "Chốt kế hoạch",
+       "hint": "Great, so it's settled – I'll book the bus and the hostel tonight.",
+       "keywords": [
+        "it's settled",
+        "its settled",
+        "i'll book",
+        "ill book"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧸 Tiêu dùng cảm xúc, thương hiệu nội địa (Cấp 3–7)",
+   "lessons": [
+    {
+     "id": "en-trend-blind-box",
+     "level": "Cấp 3 · B1 · IELTS 4.5",
+     "emoji": "🎁",
+     "title": "Hộp mù và thú bông đang hot",
+     "scene": "Emily khoe vừa mua được một con thú bông Labubu hot trong hộp mù. Bạn hỏi chuyện.",
+     "sceneForTutor": "Emily là fan hộp mù (blind box) và thú bông Labubu đang hot ở Singapore, vừa mở được bản hiếm (secret edition). Một hộp khoảng $25. Giải thích vì sao giới trẻ mê: vui, bất ngờ, để sưu tầm. Nói 1–2 câu mỗi lượt, tiếng Anh đơn giản.",
+     "missions": [
+      {
+       "vi": "Hỏi hộp mù là gì",
+       "hint": "What is a blind box?",
+       "keywords": [
+        "blind box",
+        "what is",
+        "what does it mean"
+       ]
+      },
+      {
+       "vi": "Hỏi giá bao nhiêu",
+       "hint": "How much did it cost?",
+       "keywords": [
+        "how much",
+        "cost",
+        "price",
+        "expensive"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao bạn ấy thích",
+       "hint": "Why do you like them so much?",
+       "keywords": [
+        "why do you like",
+        "so much",
+        "why do you love"
+       ]
+      },
+      {
+       "vi": "Nói ý kiến của bạn",
+       "hint": "I think they're cute, but a bit too expensive for me.",
+       "keywords": [
+        "i think",
+        "cute",
+        "too expensive",
+        "in my opinion"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-homegrown-brands",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "🐉",
+     "title": "Thương hiệu nội địa châu Á lên ngôi",
+     "scene": "Emily kể giới trẻ châu Á giờ thích mua thương hiệu nội địa mang bản sắc văn hóa của mình, không chỉ chuộng hàng phương Tây.",
+     "sceneForTutor": "Emily kể về trào lưu thương hiệu nội địa ở châu Á (ở Trung Quốc gọi là guochao): giày thể thao nội địa, mỹ phẩm phong cách cổ trang, trà sữa bao bì kiểu thư pháp, thương hiệu Singapore như Charles & Keith. Lý do: chất lượng tốt hơn, tự hào văn hóa. Hỏi người Việt có chuộng hàng Việt không. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi trào lưu này là gì",
+       "hint": "What does this homegrown brand trend actually mean?",
+       "keywords": [
+        "homegrown",
+        "trend",
+        "what does",
+        "local brands",
+        "guochao"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao giới trẻ thích hàng nội địa",
+       "hint": "Why are young people choosing local brands instead of Western ones?",
+       "keywords": [
+        "why are young people",
+        "local brands",
+        "instead of",
+        "western"
+       ]
+      },
+      {
+       "vi": "Kể về hàng Việt Nam",
+       "hint": "In Vietnam, more young people are proud to buy Vietnamese brands now.",
+       "keywords": [
+        "in vietnam",
+        "vietnamese brands",
+        "proud",
+        "made in vietnam"
+       ]
+      },
+      {
+       "vi": "Nói bạn từng mua thương hiệu nào",
+       "hint": "I've bought sneakers from a Vietnamese brand called Biti's, and they're really comfortable.",
+       "keywords": [
+        "i've bought",
+        "i bought",
+        "ive bought",
+        "sneakers",
+        "brand called"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-emotional-spending",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "💗",
+     "title": "Tiêu dùng cảm xúc: mua niềm vui",
+     "scene": "Emily nói đùa cô ấy chi $60 mỗi tháng cho \"niềm vui\". Bàn về tiêu dùng cảm xúc (emotional spending).",
+     "sceneForTutor": "Emily kể giới trẻ chi tiền cho thứ làm mình vui: thú bông, cà phê đắt, concert, \"little treat culture\". Hỏi học viên có chi tiêu cảm xúc không và có lãng phí không.",
+     "missions": [
+      {
+       "vi": "Hỏi tiêu dùng cảm xúc là gì",
+       "hint": "What do people mean by emotional spending?",
+       "keywords": [
+        "emotional spending",
+        "what do people mean",
+        "what does it mean"
+       ]
+      },
+      {
+       "vi": "Kể khoản bạn chi để vui",
+       "hint": "I usually treat myself to a nice coffee or a concert ticket after a stressful week.",
+       "keywords": [
+        "treat myself",
+        "concert",
+        "stressful week",
+        "i usually spend",
+        "little treat"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về lãng phí",
+       "hint": "I don't think it's a waste as long as it doesn't affect your savings.",
+       "keywords": [
+        "waste",
+        "as long as",
+        "savings",
+        "wasteful",
+        "in my opinion"
+       ]
+      },
+      {
+       "vi": "Đưa lời khuyên chi tiêu hợp lý",
+       "hint": "It's a good idea to set a fixed 'fun budget' every month and stick to it.",
+       "keywords": [
+        "fun budget",
+        "stick to it",
+        "budget",
+        "every month"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-ip-licensing",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🧸",
+     "title": "Nhập thú bông bản quyền về Việt Nam",
+     "scene": "Bạn muốn làm nhà phân phối thú bông và hộp mù bản quyền ở Việt Nam. Gọi văn phòng Singapore của công ty sở hữu nhân vật.",
+     "sceneForTutor": "Bạn đóng vai chị Serene, licensing manager công ty sở hữu IP nhân vật đang hot. Yêu cầu: chống hàng giả (fakes), giá bán lẻ thống nhất, cửa hàng đạt chuẩn trưng bày, đơn tối thiểu $100,000.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân và mong muốn",
+       "hint": "I run a gift shop chain in Vietnam and I'd love to become your official distributor.",
+       "keywords": [
+        "official distributor",
+        "distributor",
+        "i run",
+        "gift shop",
+        "i'd love to"
+       ]
+      },
+      {
+       "vi": "Nói về tình trạng hàng giả",
+       "hint": "To be honest, fake versions are everywhere in Vietnam, and fans can't tell the difference.",
+       "keywords": [
+        "fake",
+        "counterfeit",
+        "tell the difference",
+        "knock-off"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện để được ủy quyền",
+       "hint": "What requirements would we need to meet to get an official licence?",
+       "keywords": [
+        "requirements",
+        "official licence",
+        "official license",
+        "authorised",
+        "authorized"
+       ]
+      },
+      {
+       "vi": "Thương lượng đơn tối thiểu",
+       "hint": "Would it be possible to start with a smaller first order of around fifty thousand dollars?",
+       "keywords": [
+        "smaller first order",
+        "minimum order",
+        "fifty thousand",
+        "start with",
+        "lower the minimum"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-fan-economy",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🎤",
+     "title": "Kinh tế người hâm mộ và concert",
+     "scene": "Bàn với đối tác về tổ chức fan meeting cho một nhóm nhạc châu Á ở Hà Nội.",
+     "sceneForTutor": "Bạn đóng vai anh Bryan, giám đốc công ty quản lý nghệ sĩ ở Singapore, muốn tổ chức fan meeting ở Việt Nam. Hỏi: quy mô fan, địa điểm, giá vé, bán đồ lưu niệm (merch), rủi ro (vé chợ đen, an ninh).",
+     "missions": [
+      {
+       "vi": "Đánh giá lượng fan ở Việt Nam",
+       "hint": "Judging by social media, the group has a remarkably loyal fan base in Vietnam, mostly students.",
+       "keywords": [
+        "fan base",
+        "loyal",
+        "judging by",
+        "social media",
+        "fans in vietnam"
+       ]
+      },
+      {
+       "vi": "Đề xuất địa điểm và quy mô",
+       "hint": "An indoor arena seating around five thousand would feel full without being too risky.",
+       "keywords": [
+        "indoor arena",
+        "five thousand",
+        "seating",
+        "venue",
+        "capacity"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ cấu giá vé",
+       "hint": "We could offer tiered pricing, from forty dollars for standing to two hundred for VIP packages.",
+       "keywords": [
+        "tiered",
+        "vip",
+        "ticket prices",
+        "standing",
+        "pricing"
+       ]
+      },
+      {
+       "vi": "Nói về doanh thu đồ lưu niệm",
+       "hint": "Merchandise could easily bring in as much as the tickets themselves.",
+       "keywords": [
+        "merchandise",
+        "merch",
+        "bring in",
+        "revenue",
+        "souvenirs"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro cần kiểm soát",
+       "hint": "We'll need strict controls on ticket scalping and crowd safety.",
+       "keywords": [
+        "scalping",
+        "crowd safety",
+        "scalpers",
+        "black market",
+        "security"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-emotion",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🔁",
+     "title": "Ôn: Mở cửa hàng đồ \"chữa lành\"",
+     "scene": "Bạn và Emily bàn mở cửa hàng nhỏ bán hộp mù, thú bông, đồ thương hiệu nội địa ở TP.HCM.",
+     "sceneForTutor": "Emily góp ý ý tưởng kinh doanh. Bất ngờ nhỏ: Emily hỏi \"What if the trend dies out?\".",
+     "missions": [
+      {
+       "vi": "Nêu ý tưởng cửa hàng",
+       "hint": "My idea is a small, cosy shop that sells blind boxes, plush toys and local designer goods.",
+       "keywords": [
+        "my idea",
+        "blind boxes",
+        "plush toys",
+        "cosy shop",
+        "small shop"
+       ]
+      },
+      {
+       "vi": "Nói khách hàng mục tiêu",
+       "hint": "Our target customers are students and young office workers who want a little treat.",
+       "keywords": [
+        "target customers",
+        "students",
+        "office workers",
+        "young people"
+       ]
+      },
+      {
+       "vi": "Nói cách quảng bá",
+       "hint": "We'll promote it on TikTok with unboxing videos and weekly giveaways.",
+       "keywords": [
+        "tiktok",
+        "unboxing",
+        "giveaways",
+        "promote",
+        "social media"
+       ]
+      },
+      {
+       "vi": "Trả lời khi trend hết hot",
+       "hint": "If the trend dies out, we'll switch to new characters quickly, so we won't hold much stock.",
+       "keywords": [
+        "dies out",
+        "switch to",
+        "won't hold much stock",
+        "new characters",
+        "if the trend"
+       ]
+      },
+      {
+       "vi": "Mời Emily góp vốn",
+       "hint": "Would you like to invest in it with me?",
+       "keywords": [
+        "invest",
+        "with me",
+        "partner",
+        "join me"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧋 Chuỗi trà sữa, cà phê ra nước ngoài (Cấp 3–7)",
+   "lessons": [
+    {
+     "id": "en-trend-milk-tea-order",
+     "level": "Cấp 3 · B1 · IELTS 4.5",
+     "emoji": "🧋",
+     "title": "Gọi trà sữa ở chuỗi mới mở",
+     "scene": "Một chuỗi trà sữa Trung Quốc mới mở ở Singapore, ngay gần trường Emily. Bạn gọi đồ uống bằng tiếng Anh.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quán trà sữa của một chuỗi Trung Quốc ở Singapore, hỏi: cỡ ly, độ ngọt (0%, 25%, 50%, 100% sugar), đá, thêm topping (pearls, jelly). Món hot: trà trái cây và lemon tea. Nói 1 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Gọi một ly trà",
+       "hint": "Can I have a large milk tea, please?",
+       "keywords": [
+        "can i have",
+        "milk tea",
+        "i'd like",
+        "lemon tea",
+        "fruit tea"
+       ]
+      },
+      {
+       "vi": "Nói độ ngọt",
+       "hint": "Fifty percent sugar, please.",
+       "keywords": [
+        "sugar",
+        "less sweet",
+        "percent"
+       ]
+      },
+      {
+       "vi": "Hỏi món nào ngon nhất",
+       "hint": "Which drink is the most popular here?",
+       "keywords": [
+        "most popular",
+        "best",
+        "recommend",
+        "which drink"
+       ]
+      },
+      {
+       "vi": "Hỏi có giảm giá không",
+       "hint": "Do you have any discounts today?",
+       "keywords": [
+        "discount",
+        "promotion",
+        "any deals",
+        "cheaper"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-coffee-war",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "☕",
+     "title": "Cuộc chiến cà phê giá rẻ",
+     "scene": "Emily kể về cuộc chiến giá cà phê: các chuỗi cà phê Trung Quốc mở ở Singapore bán qua app, chỉ khoảng $3 một ly. Bàn về chiến lược giá.",
+     "sceneForTutor": "Emily kể các chuỗi cà phê Trung Quốc mở hàng nghìn cửa hàng, bán qua app với coupon, giá khoảng $3, cạnh tranh với Starbucks ($7). Nay đã mở ở Singapore, Malaysia. Hỏi học viên cà phê Việt có cơ hội ở nước ngoài không.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao bán rẻ được",
+       "hint": "How can they afford to sell coffee so cheaply?",
+       "keywords": [
+        "so cheaply",
+        "so cheap",
+        "afford",
+        "how can they",
+        "low price"
+       ]
+      },
+      {
+       "vi": "Nêu điểm mạnh của cà phê Việt",
+       "hint": "Vietnamese coffee has a much stronger flavour, and drinks like salted coffee are unique.",
+       "keywords": [
+        "stronger",
+        "flavour",
+        "flavor",
+        "salted coffee",
+        "unique"
+       ]
+      },
+      {
+       "vi": "Nêu khó khăn khi cạnh tranh giá",
+       "hint": "It would be hard for a small Vietnamese brand to win a price war against such big chains.",
+       "keywords": [
+        "price war",
+        "compete",
+        "big chains",
+        "difficult"
+       ]
+      },
+      {
+       "vi": "Đề xuất chiến lược khác",
+       "hint": "Instead of competing on price, we should focus on quality and the story behind our coffee.",
+       "keywords": [
+        "instead of competing",
+        "focus on quality",
+        "story",
+        "premium",
+        "quality"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-franchise",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🏪",
+     "title": "Nhượng quyền chuỗi trà sữa",
+     "scene": "Bạn gọi văn phòng khu vực ở Singapore hỏi điều kiện nhận nhượng quyền một chuỗi trà sữa Trung Quốc ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai chị Joanne, franchise manager của chuỗi trà sữa. Phí nhượng quyền $15,000, phải mua nguyên liệu từ công ty, cửa hàng từ 30 m² trở lên, hoàn vốn dự kiến 18 tháng, có đào tạo 2 tuần.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn nhận nhượng quyền",
+       "hint": "I'm interested in opening a franchise store in Da Nang.",
+       "keywords": [
+        "franchise",
+        "interested in",
+        "opening a store",
+        "franchisee"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng chi phí",
+       "hint": "What's the total investment, including the franchise fee and equipment?",
+       "keywords": [
+        "total investment",
+        "total cost",
+        "franchise fee",
+        "equipment",
+        "how much in total"
+       ]
+      },
+      {
+       "vi": "Hỏi về nguồn nguyên liệu",
+       "hint": "Do we have to buy all the ingredients from your company, or can we source some locally?",
+       "keywords": [
+        "ingredients",
+        "source",
+        "locally",
+        "supplies",
+        "raw materials"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian hoàn vốn",
+       "hint": "How long does it usually take to break even?",
+       "keywords": [
+        "break even",
+        "payback",
+        "return on investment",
+        "how long"
+       ]
+      },
+      {
+       "vi": "Hỏi hỗ trợ từ công ty",
+       "hint": "What kind of support do you give new franchisees?",
+       "keywords": [
+        "support",
+        "training",
+        "franchisees",
+        "help with"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-store-location",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "📍",
+     "title": "Chọn mặt bằng cho cửa hàng",
+     "scene": "Bàn với giám đốc mở rộng thị trường của chuỗi đồ uống về chọn địa điểm cửa hàng đầu tiên ở TP.HCM.",
+     "sceneForTutor": "Bạn đóng vai anh Raymond, expansion director. Muốn mặt bằng trung tâm Quận 1 giá cao ($8,000/tháng); học viên đề xuất gần trường đại học, giá rẻ hơn ($3,000/tháng), nhiều khách trẻ. Đòi số liệu lưu lượng người (foot traffic).",
+     "missions": [
+      {
+       "vi": "Đề xuất địa điểm",
+       "hint": "I'd recommend a location near the university village in Thu Duc rather than District 1.",
+       "keywords": [
+        "i would recommend",
+        "i'd recommend",
+        "near the university",
+        "location",
+        "thu duc"
+       ]
+      },
+      {
+       "vi": "Đưa lý do bằng số liệu",
+       "hint": "We counted about three thousand students passing by every afternoon.",
+       "keywords": [
+        "three thousand",
+        "passing by",
+        "foot traffic",
+        "we counted",
+        "every afternoon"
+       ]
+      },
+      {
+       "vi": "So sánh chi phí thuê",
+       "hint": "The rental there is less than half the price of a shop in District 1.",
+       "keywords": [
+        "rental",
+        "less than half",
+        "cheaper",
+        "monthly cost",
+        "lease"
+       ]
+      },
+      {
+       "vi": "Thừa nhận ưu điểm của khu trung tâm",
+       "hint": "Admittedly, a District 1 store would give the brand more visibility with tourists.",
+       "keywords": [
+        "admittedly",
+        "visibility",
+        "to be fair",
+        "tourists",
+        "i agree that"
+       ]
+      },
+      {
+       "vi": "Đề xuất thỏa hiệp",
+       "hint": "How about opening near the university first, then moving into District 1 once we're profitable?",
+       "keywords": [
+        "how about",
+        "once we",
+        "compromise",
+        "later on"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-localize-menu",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "📝",
+     "title": "Bản địa hoá thực đơn",
+     "scene": "Chuỗi trà sữa muốn có món riêng cho Việt Nam. Bạn họp với đội R&D ở Singapore.",
+     "sceneForTutor": "Bạn đóng vai chị Daphne, R&D director của chuỗi trà sữa, muốn giữ nguyên thực đơn gốc. Học viên đề xuất món kết hợp vị Việt (cà phê muối, trà mãng cầu, sầu riêng), có lý do, bằng chứng thị trường và cách thử nghiệm.",
+     "missions": [
+      {
+       "vi": "Nêu vì sao cần bản địa hoá",
+       "hint": "To win over Vietnamese customers, the menu needs to reflect local tastes, not just copy the original.",
+       "keywords": [
+        "local tastes",
+        "localise",
+        "localize",
+        "win over",
+        "reflect"
+       ]
+      },
+      {
+       "vi": "Đề xuất món mới",
+       "hint": "I'd propose a salted coffee milk tea and a soursop fruit tea as limited editions.",
+       "keywords": [
+        "salted coffee",
+        "soursop",
+        "i would propose",
+        "i'd propose",
+        "durian"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng thị trường",
+       "hint": "Salted coffee has gone viral in Vietnam, and local cafés selling it have queues every evening.",
+       "keywords": [
+        "gone viral",
+        "queues",
+        "market evidence",
+        "sales data",
+        "best-seller"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách thử nghiệm",
+       "hint": "We could test them in three stores for a month before rolling them out nationwide.",
+       "keywords": [
+        "test them",
+        "three stores",
+        "rolling out",
+        "roll out",
+        "trial"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa với thương hiệu",
+       "hint": "Showing respect for local culture would strengthen our brand rather than dilute it.",
+       "keywords": [
+        "strengthen our brand",
+        "brand",
+        "local culture",
+        "dilute",
+        "respect"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-drinks",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🔁",
+     "title": "Ôn: Khai trương quán trà sữa nhượng quyền",
+     "scene": "Ngày khai trương quán trà sữa nhượng quyền: phục vụ khách, xử lý sự cố, báo cáo văn phòng khu vực.",
+     "sceneForTutor": "Emily lần lượt đóng vai khách hàng, nhân viên và quản lý vùng (anh Raymond). Bất ngờ nhỏ: máy dán nắp ly bị hỏng đúng giờ cao điểm, hàng dài chờ.",
+     "missions": [
+      {
+       "vi": "Chào đón khách khai trương",
+       "hint": "Welcome to our grand opening – every drink is buy one, get one free today!",
+       "keywords": [
+        "welcome",
+        "grand opening",
+        "get one free",
+        "opening day"
+       ]
+      },
+      {
+       "vi": "Xử lý sự cố máy móc",
+       "hint": "Our sealing machine has broken down, so we'll use lids for now while the technician is on the way.",
+       "keywords": [
+        "broken down",
+        "sealing machine",
+        "technician",
+        "for now",
+        "lids"
+       ]
+      },
+      {
+       "vi": "Xin lỗi và bù đắp cho khách",
+       "hint": "We apologise for the wait – here's a free topping voucher for your next visit.",
+       "keywords": [
+        "apologise",
+        "apologize",
+        "sorry for the wait",
+        "voucher",
+        "free topping"
+       ]
+      },
+      {
+       "vi": "Báo cáo doanh thu ngày đầu",
+       "hint": "On day one we sold over eight hundred cups, about thirty percent above our target.",
+       "keywords": [
+        "sold over",
+        "cups",
+        "above our target",
+        "day one",
+        "revenue"
+       ]
+      },
+      {
+       "vi": "Đề xuất điều chỉnh",
+       "hint": "I suggest we add a second machine and one more staff member for the peak hours.",
+       "keywords": [
+        "i suggest",
+        "second machine",
+        "peak hours",
+        "more staff",
+        "adjust"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🎬 Phim ngắn (short drama) (Cấp 4–7)",
+   "lessons": [
+    {
+     "id": "en-trend-short-drama-chat",
+     "level": "Cấp 4 · B1+ · IELTS 5.0",
+     "emoji": "📱",
+     "title": "Phim ngắn đang gây nghiện",
+     "scene": "Emily thú nhận thức tới 2 giờ sáng xem phim ngắn trên app kiểu ReelShort, mỗi tập 1 phút. Bạn hỏi chuyện.",
+     "sceneForTutor": "Emily kể về short drama / micro drama: mỗi tập 1–2 phút, xem trên điện thoại màn hình dọc, cốt truyện \"đảo ngược\" liên tục (CEO giàu có, xuyên không, trả thù), phải trả tiền hoặc xem quảng cáo để mở tập sau. Hỏi học viên có xem không. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi phim ngắn là gì",
+       "hint": "What exactly is a short drama?",
+       "keywords": [
+        "short drama",
+        "micro drama",
+        "what exactly",
+        "what is"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao lại nghiện",
+       "hint": "Why is it so addictive?",
+       "keywords": [
+        "addictive",
+        "addicted",
+        "why is it",
+        "hooked"
+       ]
+      },
+      {
+       "vi": "Hỏi xem có mất tiền không",
+       "hint": "Do you have to pay to watch the next episodes?",
+       "keywords": [
+        "pay",
+        "free",
+        "next episode",
+        "cost money",
+        "coins"
+       ]
+      },
+      {
+       "vi": "Khuyên Emily ngủ sớm",
+       "hint": "You should go to bed earlier – sleep is more important!",
+       "keywords": [
+        "go to bed",
+        "sleep",
+        "earlier",
+        "get some rest"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-drama-plot",
+     "level": "Cấp 5 · B2 · IELTS 6.0",
+     "emoji": "🎬",
+     "title": "Kể tóm tắt một phim ngắn",
+     "scene": "Bạn vừa xem một phim ngắn kiểu \"tổng tài bá đạo\" (billionaire CEO). Kể lại cho Emily, kèm nhận xét.",
+     "sceneForTutor": "Emily muốn nghe học viên kể tóm tắt phim, chú ý cách kể có mở đầu, cao trào, kết thúc. Hỏi học viên vì sao cốt truyện \"sến\" vẫn hút người xem.",
+     "missions": [
+      {
+       "vi": "Giới thiệu nhân vật chính",
+       "hint": "The main character is a poor waitress who secretly turns out to be a rich heiress.",
+       "keywords": [
+        "main character",
+        "heroine",
+        "waitress",
+        "turns out",
+        "the story is about"
+       ]
+      },
+      {
+       "vi": "Kể tình tiết đảo ngược",
+       "hint": "Then there's a big twist: the rude CEO she argued with is actually her fiancé.",
+       "keywords": [
+        "twist",
+        "actually",
+        "it turns out",
+        "suddenly",
+        "plot twist"
+       ]
+      },
+      {
+       "vi": "Kể cao trào và kết thúc",
+       "hint": "In the end, she reveals her identity at the party, and everyone is shocked.",
+       "keywords": [
+        "in the end",
+        "reveals",
+        "finally",
+        "shocked",
+        "ending"
+       ]
+      },
+      {
+       "vi": "Nhận xét vì sao vẫn hút người xem",
+       "hint": "Even though it's cheesy, the fast pace and constant twists keep you watching.",
+       "keywords": [
+        "cheesy",
+        "fast pace",
+        "keep you watching",
+        "even though",
+        "satisfying"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-drama-vietnam",
+     "level": "Cấp 6 · B2+ · IELTS 6.5",
+     "emoji": "🇻🇳",
+     "title": "Phim ngắn lồng tiếng Việt",
+     "scene": "Một công ty phim ngắn có văn phòng ở Singapore muốn đưa phim sang Việt Nam. Bạn tư vấn cách bản địa hóa.",
+     "sceneForTutor": "Bạn đóng vai anh Wesley, manager công ty phim ngắn, muốn chỉ dịch phụ đề cho nhanh. Học viên đề xuất lồng tiếng (dubbing), đổi tên nhân vật, chọn thể loại hợp khán giả Việt, giá xem phù hợp.",
+     "missions": [
+      {
+       "vi": "Đánh giá tiềm năng thị trường",
+       "hint": "Vietnam has a huge mobile-first audience, so the potential is enormous.",
+       "keywords": [
+        "potential",
+        "huge audience",
+        "mobile-first",
+        "enormous",
+        "big market"
+       ]
+      },
+      {
+       "vi": "Đề xuất lồng tiếng thay vì phụ đề",
+       "hint": "Dubbing would work far better than subtitles, because people watch on the go.",
+       "keywords": [
+        "dubbing",
+        "dubbed",
+        "subtitles",
+        "voice-over",
+        "on the go"
+       ]
+      },
+      {
+       "vi": "Gợi ý thể loại phù hợp",
+       "hint": "Family dramas and revenge stories tend to be the most popular genres here.",
+       "keywords": [
+        "family dramas",
+        "revenge",
+        "genres",
+        "romance",
+        "popular genre"
+       ]
+      },
+      {
+       "vi": "Đề xuất mức giá xem",
+       "hint": "A weekly pass of around two dollars would feel affordable to most viewers.",
+       "keywords": [
+        "weekly pass",
+        "two dollars",
+        "affordable",
+        "subscription",
+        "price"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm phim với diễn viên Việt",
+       "hint": "In the long run, shooting original series with Vietnamese actors would build real loyalty.",
+       "keywords": [
+        "vietnamese actors",
+        "original series",
+        "in the long run",
+        "local actors",
+        "loyalty"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-drama-production",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🎥",
+     "title": "Hợp tác sản xuất phim ngắn",
+     "scene": "Bàn hợp tác sản xuất 80 tập phim ngắn quay tại Việt Nam với một nhà sản xuất nước ngoài.",
+     "sceneForTutor": "Bạn đóng vai nhà sản xuất Mr Fong, muốn quay 80 tập trong 7 ngày (đúng nhịp ngành phim ngắn), ngân sách $120,000, chia lợi nhuận 60/40 (60 cho bên ông). Hỏi chi phí diễn viên, địa điểm, giấy phép ở Việt Nam.",
+     "missions": [
+      {
+       "vi": "Hỏi về kế hoạch quay",
+       "hint": "Eighty episodes in seven days is extremely tight – how many crews are you planning to use?",
+       "keywords": [
+        "eighty episodes",
+        "seven days",
+        "tight",
+        "crews",
+        "shooting schedule"
+       ]
+      },
+      {
+       "vi": "Trả lời về chi phí ở Việt Nam",
+       "hint": "Actors and locations in Vietnam cost roughly a third of what you'd pay elsewhere in the region.",
+       "keywords": [
+        "a third",
+        "one third",
+        "cost",
+        "locations",
+        "actors"
+       ]
+      },
+      {
+       "vi": "Nhắc về giấy phép",
+       "hint": "Bear in mind that every script must be approved by the film authorities before release.",
+       "keywords": [
+        "bear in mind",
+        "approved",
+        "licence",
+        "license",
+        "permit"
+       ]
+      },
+      {
+       "vi": "Thương lượng chia lợi nhuận",
+       "hint": "Given that we're handling production and local distribution, we'd expect a fifty-fifty split.",
+       "keywords": [
+        "fifty-fifty",
+        "split",
+        "given that",
+        "profit"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm thử",
+       "hint": "Why don't we start with a twenty-episode pilot to test the audience response?",
+       "keywords": [
+        "pilot",
+        "twenty-episode",
+        "start with",
+        "test the audience",
+        "trial"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-drama-ai",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🤖",
+     "title": "AI trong sản xuất phim ngắn",
+     "scene": "Đội phim muốn dùng AI viết kịch bản và lồng tiếng. Bạn thảo luận ưu nhược và giới hạn.",
+     "sceneForTutor": "Bạn đóng vai biên kịch Natalie, lo AI sẽ thay thế biên kịch nhưng chính cô cũng dùng AI để viết nháp. Thảo luận bản quyền giọng nói (voice rights), chất lượng cảm xúc, tốc độ.",
+     "missions": [
+      {
+       "vi": "Nêu lợi ích của AI",
+       "hint": "AI can draft scripts and dub episodes in several languages in a fraction of the time.",
+       "keywords": [
+        "fraction of the time",
+        "draft",
+        "faster",
+        "saves time",
+        "several languages"
+       ]
+      },
+      {
+       "vi": "Nêu giới hạn của AI",
+       "hint": "That said, AI still struggles to capture genuine emotion and cultural nuance.",
+       "keywords": [
+        "struggles",
+        "genuine emotion",
+        "nuance",
+        "limitation",
+        "that said"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề bản quyền giọng nói",
+       "hint": "Cloning an actor's voice without explicit consent raises serious legal issues.",
+       "keywords": [
+        "consent",
+        "cloning",
+        "voice rights",
+        "legal",
+        "copyright"
+       ]
+      },
+      {
+       "vi": "Trấn an biên kịch",
+       "hint": "Don't worry – AI is a tool; the story still depends on your creativity.",
+       "keywords": [
+        "don't worry",
+        "dont worry",
+        "just a tool",
+        "creativity",
+        "a tool"
+       ]
+      },
+      {
+       "vi": "Đề xuất quy trình kết hợp",
+       "hint": "Let AI handle the first draft, and then writers polish the dialogue and twists.",
+       "keywords": [
+        "first draft",
+        "polish",
+        "then writers",
+        "combine",
+        "workflow"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-trend-review-drama",
+     "level": "Cấp 7 · C1 · IELTS 7.0",
+     "emoji": "🔁",
+     "title": "Ôn: Ra mắt phim ngắn hợp tác quốc tế",
+     "scene": "Buổi ra mắt phim ngắn hợp tác Việt Nam – Singapore: phát biểu, phỏng vấn, đàm phán phát hành.",
+     "sceneForTutor": "Emily đóng vai MC, phóng viên và đại diện nền tảng phát hành. Bất ngờ nhỏ: phóng viên hỏi \"Are short dramas ruining audiences' taste?\".",
+     "missions": [
+      {
+       "vi": "Giới thiệu bộ phim",
+       "hint": "Our series follows a young chef from Hanoi who builds a restaurant empire in Singapore.",
+       "keywords": [
+        "our series",
+        "follows",
+        "the story",
+        "young chef",
+        "our drama"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về thị hiếu",
+       "hint": "I'd argue that short dramas don't ruin taste; they simply meet a different need.",
+       "keywords": [
+        "i would argue",
+        "i'd argue",
+        "different need",
+        "ruin",
+        "taste"
+       ]
+      },
+      {
+       "vi": "Nêu số liệu kỳ vọng",
+       "hint": "We're aiming for ten million views within the first month.",
+       "keywords": [
+        "million views",
+        "aiming for",
+        "first month",
+        "target",
+        "expect"
+       ]
+      },
+      {
+       "vi": "Đàm phán điều kiện phát hành",
+       "hint": "We'd like a two-month exclusive window in return for a higher revenue share.",
+       "keywords": [
+        "exclusive",
+        "revenue share",
+        "in return for",
+        "window",
+        "distribution"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và kết thúc",
+       "hint": "Thank you all for coming, and enjoy the first episode!",
+       "keywords": [
+        "thank you",
+        "thanks",
+        "enjoy",
+        "for coming"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2019 @@
+{
+ "level": "Cấp 8 · C2 · IELTS 8.0",
+ "title": "Đàm phán và phản biện với đối tác Singapore",
+ "chapters": [
+  {
+   "title": "1. Đàm phán cấp cao",
+   "lessons": [
+    {
+     "id": "en-c2-strategy",
+     "emoji": "♟️",
+     "title": "Chuẩn bị chiến lược đàm phán",
+     "scene": "Trước khi đàm phán hợp đồng phân phối độc quyền với một tập đoàn điện máy Singapore, bạn bàn chiến lược với sếp.",
+     "sceneForTutor": "Bạn đóng vai Mr Tan, sếp, hỏi học viên: mục tiêu tối đa và tối thiểu, BATNA (phương án thay thế), điểm có thể nhượng bộ, cách đọc ý đồ đối phương. Phản biện nếu kế hoạch thiếu phương án dự phòng.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu tối đa và điểm giới hạn",
+       "hint": "Ideally we'd secure a thirty percent margin, but our walk-away point is twenty.",
+       "keywords": [
+        "walk-away",
+        "walk away",
+        "bottom line",
+        "ideally",
+        "margin"
+       ]
+      },
+      {
+       "vi": "Nêu phương án thay thế",
+       "hint": "Should the talks fall through, we can always fall back on a Japanese supplier.",
+       "keywords": [
+        "fall through",
+        "fall back on",
+        "alternative",
+        "batna",
+        "plan b"
+       ]
+      },
+      {
+       "vi": "Liệt kê các điểm có thể nhượng bộ",
+       "hint": "We have some leeway on payment terms, but the price itself is non-negotiable.",
+       "keywords": [
+        "leeway",
+        "non-negotiable",
+        "concede",
+        "concession",
+        "flexible on"
+       ]
+      },
+      {
+       "vi": "Phân tích nhu cầu của đối phương",
+       "hint": "What they need most, as far as I can tell, is a foothold in the Vietnamese market.",
+       "keywords": [
+        "what they need most",
+        "foothold",
+        "their priority",
+        "their main interest",
+        "the other side"
+       ]
+      },
+      {
+       "vi": "Phân công vai trò trong đoàn đàm phán",
+       "hint": "You set the overall direction, I'll handle the fine print, and legal will take care of the wording.",
+       "keywords": [
+        "set the overall direction",
+        "fine print",
+        "i'll handle",
+        "ill handle",
+        "take care of",
+        "in charge of"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-multi-party",
+     "emoji": "🔺",
+     "title": "Đàm phán đa bên",
+     "scene": "Đàm phán ba bên: bạn (nhà phân phối Việt Nam), xưởng sản xuất ở Penang (Malaysia) và công ty logistics Singapore.",
+     "sceneForTutor": "Emily lần lượt đóng vai Mr Chong (xưởng ở Penang) và Ms Lim (công ty logistics Singapore). Hai bên đẩy trách nhiệm hàng hư hỏng cho nhau. Học viên phải điều phối, tìm lợi ích chung và phân chia rủi ro.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu chung của ba bên",
+       "hint": "At the end of the day, all three of us want the goods to reach the customer safely and on time.",
+       "keywords": [
+        "all three of us",
+        "common goal",
+        "shared goal",
+        "at the end of the day",
+        "we all want"
+       ]
+      },
+      {
+       "vi": "Ngăn hai bên đổ lỗi cho nhau",
+       "hint": "Pointing fingers won't get us anywhere, so let's look at the data first.",
+       "keywords": [
+        "pointing fingers",
+        "blame",
+        "won't get us anywhere",
+        "wont get us anywhere",
+        "look at the data"
+       ]
+      },
+      {
+       "vi": "Đề xuất phân chia rủi ro rõ ràng",
+       "hint": "Anything that goes wrong before the goods leave the factory is on the factory; anything in transit is on logistics.",
+       "keywords": [
+        "before the goods leave",
+        "in transit",
+        "is on the factory",
+        "responsible for",
+        "liable for"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế giải quyết tranh chấp",
+       "hint": "Where there's a dispute, we bring in an independent third-party inspector to settle it.",
+       "keywords": [
+        "third-party",
+        "third party",
+        "independent",
+        "inspector",
+        "dispute"
+       ]
+      },
+      {
+       "vi": "Xác nhận sự đồng thuận từng bên",
+       "hint": "Mr Chong, Ms Lim, are you both on board with this arrangement?",
+       "keywords": [
+        "on board",
+        "both agree",
+        "are you both",
+        "do you both",
+        "happy with this"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-deadlock",
+     "emoji": "🧱",
+     "title": "Xử lý bế tắc",
+     "scene": "Đàm phán giá bị bế tắc hai tiếng. Bạn tìm cách phá thế bế tắc.",
+     "sceneForTutor": "Bạn đóng vai Mr Liew, kiên quyết không giảm giá thêm, bắt đầu mất kiên nhẫn và dọa dừng đàm phán. Mềm lại nếu học viên đổi góc nhìn, đề xuất phương án sáng tạo hoặc nghỉ giải lao.",
+     "missions": [
+      {
+       "vi": "Thừa nhận bế tắc một cách bình tĩnh",
+       "hint": "It seems we've reached an impasse on price, at least for now.",
+       "keywords": [
+        "impasse",
+        "deadlock",
+        "stalemate",
+        "at an impasse",
+        "stuck on"
+       ]
+      },
+      {
+       "vi": "Đề nghị tạm dừng",
+       "hint": "Why don't we take fifteen minutes to step back and mull it over?",
+       "keywords": [
+        "take fifteen minutes",
+        "take a break",
+        "step back",
+        "mull it over",
+        "short break"
+       ]
+      },
+      {
+       "vi": "Chuyển sang lợi ích sâu hơn",
+       "hint": "What you really care about is margin and what we care about is cost; perhaps we could reframe the problem.",
+       "keywords": [
+        "really care about",
+        "reframe",
+        "what matters to you",
+        "underlying",
+        "different angle"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án sáng tạo",
+       "hint": "What if we kept the price as it is but extended the contract to two years?",
+       "keywords": [
+        "what if we",
+        "extended the contract",
+        "extend the contract",
+        "two years",
+        "creative"
+       ]
+      },
+      {
+       "vi": "Giữ cửa đàm phán mở",
+       "hint": "Even if we can't close the deal today, we'd very much like to keep the door open.",
+       "keywords": [
+        "keep the door open",
+        "keep in touch",
+        "stay in touch",
+        "even if we"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-legal",
+     "emoji": "⚖️",
+     "title": "Điều khoản pháp lý",
+     "scene": "Rà soát các điều khoản pháp lý của hợp đồng với luật sư phía đối tác Indonesia.",
+     "sceneForTutor": "Bạn đóng vai Ms Chua, luật sư phía đối tác Jakarta (Indonesia), muốn: luật áp dụng là luật Indonesia, trọng tài tại Jakarta, giới hạn bồi thường 10% giá trị hợp đồng. Chấp nhận trọng tài SIAC ở Singapore nếu học viên lập luận tốt.",
+     "missions": [
+      {
+       "vi": "Thảo luận luật áp dụng",
+       "hint": "As for the governing law, we'd propose the law of a neutral third country.",
+       "keywords": [
+        "governing law",
+        "neutral",
+        "applicable law",
+        "which law"
+       ]
+      },
+      {
+       "vi": "Đề xuất nơi giải quyết tranh chấp",
+       "hint": "Disputes could be referred to the Singapore International Arbitration Centre.",
+       "keywords": [
+        "arbitration",
+        "siac",
+        "singapore international",
+        "referred to"
+       ]
+      },
+      {
+       "vi": "Phản đối giới hạn bồi thường",
+       "hint": "A liability cap of ten percent is far too low to adequately protect our interests.",
+       "keywords": [
+        "liability cap",
+        "cap of ten percent",
+        "too low",
+        "protect our interests",
+        "compensation"
+       ]
+      },
+      {
+       "vi": "Yêu cầu điều khoản bảo mật",
+       "hint": "We'd also need a confidentiality clause that remains in force for five years.",
+       "keywords": [
+        "confidentiality",
+        "non-disclosure",
+        "five years"
+       ]
+      },
+      {
+       "vi": "Xác nhận từng điểm đã thống nhất",
+       "hint": "Let's go through what we've agreed on, clause by clause.",
+       "keywords": [
+        "clause by clause",
+        "what we've agreed",
+        "what weve agreed",
+        "point by point",
+        "go through"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-signing",
+     "emoji": "🖋️",
+     "title": "Ký kết và phát biểu",
+     "scene": "Phát biểu tại lễ ký kết hợp đồng phân phối với tập đoàn Singapore.",
+     "sceneForTutor": "Emily đóng vai MC và đại diện đối tác (Chairman Liew). Sau phát biểu có phóng viên hỏi 1 câu về kế hoạch hợp tác.",
+     "missions": [
+      {
+       "vi": "Chào khách quý trang trọng",
+       "hint": "Chairman Liew, distinguished guests, ladies and gentlemen, good morning.",
+       "keywords": [
+        "distinguished guests",
+        "ladies and gentlemen",
+        "honoured guests",
+        "honored guests"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa của hợp tác",
+       "hint": "Today's signing marks the beginning of a new chapter in our partnership.",
+       "keywords": [
+        "marks the",
+        "new chapter",
+        "milestone",
+        "new stage",
+        "new era"
+       ]
+      },
+      {
+       "vi": "Cảm ơn các bên",
+       "hint": "I'd like to thank both teams for their tireless efforts over the past few months.",
+       "keywords": [
+        "thank both teams",
+        "tireless",
+        "grateful",
+        "like to thank",
+        "efforts"
+       ]
+      },
+      {
+       "vi": "Nêu tầm nhìn chung",
+       "hint": "We firmly believe this partnership will bring better products to consumers in both countries.",
+       "keywords": [
+        "firmly believe",
+        "both countries",
+        "our vision",
+        "better products",
+        "consumers"
+       ]
+      },
+      {
+       "vi": "Trả lời phóng viên ngắn gọn",
+       "hint": "As a first step, we'll be opening twenty experience stores across Vietnam.",
+       "keywords": [
+        "first step",
+        "experience stores",
+        "twenty stores",
+        "we will open",
+        "we'll be opening",
+        "well be opening"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-review-export-contract",
+     "emoji": "📜",
+     "title": "Ôn: Đàm phán hợp đồng xuất khẩu",
+     "scene": "Đàm phán trọn vẹn hợp đồng xuất khẩu cà phê Việt Nam cho một chuỗi cà phê Singapore có 500 cửa hàng ở Đông Nam Á.",
+     "sceneForTutor": "Bạn đóng vai Mr Soon, giám đốc mua hàng một chuỗi cà phê Singapore 500 cửa hàng khắp Đông Nam Á, muốn giá thấp, độc quyền, trả chậm 90 ngày. Bất ngờ nhỏ: giữa chừng báo đối thủ Brazil chào giá thấp hơn 12%.",
+     "missions": [
+      {
+       "vi": "Mở đầu, khẳng định giá trị sản phẩm",
+       "hint": "Our Robusta has a clear edge in both quality and reliability of supply.",
+       "keywords": [
+        "clear edge",
+        "robusta",
+        "reliability of supply",
+        "consistent quality",
+        "advantage"
+       ]
+      },
+      {
+       "vi": "Phản hồi thông tin đối thủ chào giá thấp",
+       "hint": "Brazil may be cheaper on paper, but shipping takes twenty days longer, so the total cost isn't necessarily lower.",
+       "keywords": [
+        "on paper",
+        "total cost",
+        "twenty days longer",
+        "not necessarily",
+        "isn't necessarily",
+        "shipping"
+       ]
+      },
+      {
+       "vi": "Thương lượng thời hạn thanh toán",
+       "hint": "Ninety days is simply too long; forty-five days is the most we can accept.",
+       "keywords": [
+        "forty-five days",
+        "45 days",
+        "too long",
+        "payment terms",
+        "the most we can"
+       ]
+      },
+      {
+       "vi": "Xử lý yêu cầu độc quyền",
+       "hint": "Exclusivity is on the table, provided you commit to a minimum of five hundred tonnes a year.",
+       "keywords": [
+        "exclusivity",
+        "exclusive",
+        "provided you commit",
+        "minimum of",
+        "five hundred tonnes"
+       ]
+      },
+      {
+       "vi": "Chốt và xác nhận điều khoản",
+       "hint": "I'll put everything we've agreed today into a memorandum of understanding.",
+       "keywords": [
+        "memorandum",
+        "in writing",
+        "we've agreed",
+        "weve agreed"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Phản biện",
+   "lessons": [
+    {
+     "id": "en-c2-critique",
+     "emoji": "🧐",
+     "title": "Phản biện một đề xuất",
+     "scene": "Đồng nghiệp đề xuất giảm giá 20% để giành thị phần. Bạn phản biện trong cuộc họp.",
+     "sceneForTutor": "Bạn đóng vai Darren, tự tin vào đề xuất giảm giá mạnh, có số liệu về thị phần đối thủ. Phản bác lại nếu học viên không có luận cứ cụ thể.",
+     "missions": [
+      {
+       "vi": "Ghi nhận mặt hợp lý của đề xuất",
+       "hint": "Your instinct is spot on: grabbing market share really does matter.",
+       "keywords": [
+        "spot on",
+        "your instinct",
+        "you have a point",
+        "valid point",
+        "fair point",
+        "i take your point"
+       ]
+      },
+      {
+       "vi": "Chỉ ra rủi ro cốt lõi",
+       "hint": "That said, a twenty percent price cut would push our gross margin into negative territory.",
+       "keywords": [
+        "gross margin",
+        "negative territory",
+        "that said",
+        "the core risk",
+        "lose money"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ bằng dữ liệu",
+       "hint": "According to last year's figures, price cuts lifted sales volume by less than ten percent.",
+       "keywords": [
+        "according to",
+        "last year's figures",
+        "last years figures",
+        "the data shows",
+        "less than ten percent"
+       ]
+      },
+      {
+       "vi": "Nêu hậu quả dài hạn",
+       "hint": "What's more, once we cut prices, it's very hard to reposition the brand upmarket again.",
+       "keywords": [
+        "reposition",
+        "brand positioning",
+        "in the long run",
+        "long-term",
+        "hard to"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án thay thế",
+       "hint": "Rather than slashing prices, we'd be better off investing more in after-sales service.",
+       "keywords": [
+        "rather than",
+        "better off",
+        "instead of",
+        "after-sales",
+        "after sales"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-defend",
+     "emoji": "🛡️",
+     "title": "Bảo vệ quan điểm khi bị chất vấn",
+     "scene": "Bạn đề xuất chuyển 30% ngân sách quảng cáo sang thương mại điện tử. Ban giám đốc chất vấn.",
+     "sceneForTutor": "Emily đóng vai ba giám đốc chất vấn liên tiếp: \"Có bằng chứng không?\", \"Nếu thất bại thì ai chịu?\", \"Sao không làm thử nhỏ trước?\". Gây áp lực, ngắt lời.",
+     "missions": [
+      {
+       "vi": "Giữ bình tĩnh, nhắc lại luận điểm chính",
+       "hint": "My core argument is that online channels deliver twice the return on investment of offline ones.",
+       "keywords": [
+        "core argument",
+        "my main point",
+        "return on investment",
+        "twice the return"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "Here's a side-by-side comparison of the past six months.",
+       "keywords": [
+        "side-by-side",
+        "comparison",
+        "past six months",
+        "evidence",
+        "the figures"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về trách nhiệm",
+       "hint": "I'm prepared to take full responsibility, and we can set clear KPIs over three months.",
+       "keywords": [
+        "take full responsibility",
+        "responsibility",
+        "accountable",
+        "kpis",
+        "three months"
+       ]
+      },
+      {
+       "vi": "Tiếp thu một phần ý kiến",
+       "hint": "Your suggestion of a small-scale pilot first makes perfect sense, and I fully agree.",
+       "keywords": [
+        "small-scale pilot",
+        "pilot",
+        "fully agree",
+        "makes perfect sense",
+        "fair enough"
+       ]
+      },
+      {
+       "vi": "Tóm tắt lại để chốt",
+       "hint": "So I'd revise my proposal: we trial it with ten percent of the budget for three months.",
+       "keywords": [
+        "revise my proposal",
+        "ten percent of the budget",
+        "so my proposal",
+        "to sum up",
+        "trial it"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-data-argue",
+     "emoji": "📉",
+     "title": "Lập luận bằng số liệu",
+     "scene": "Tranh luận với Emily: tự động hóa có làm mất việc làm ở Việt Nam không?",
+     "sceneForTutor": "Emily cho rằng robot sẽ khiến hàng triệu công nhân mất việc. Học viên phải lập luận bằng số liệu, phân biệt ngắn hạn – dài hạn, và nhận ra hạn chế của số liệu.",
+     "missions": [
+      {
+       "vi": "Nêu luận điểm",
+       "hint": "In my view, automation will eliminate some jobs in the short term but create more in the long run.",
+       "keywords": [
+        "in the short term",
+        "in the long run",
+        "short term",
+        "long term",
+        "in my view"
+       ]
+      },
+      {
+       "vi": "Dẫn số liệu có nguồn",
+       "hint": "A World Economic Forum report projects that by 2030 more jobs will be created than displaced.",
+       "keywords": [
+        "world economic forum",
+        "report",
+        "according to",
+        "projects that",
+        "study"
+       ]
+      },
+      {
+       "vi": "Giải thích số liệu",
+       "hint": "What this tells us is that the issue isn't the number of jobs, but whether skills match them.",
+       "keywords": [
+        "what this tells us",
+        "skills",
+        "mismatch",
+        "the issue is",
+        "isn't the number",
+        "isnt the number"
+       ]
+      },
+      {
+       "vi": "Thừa nhận giới hạn của số liệu",
+       "hint": "Admittedly, these projections come with a fair degree of uncertainty.",
+       "keywords": [
+        "admittedly",
+        "uncertainty",
+        "projections",
+        "to be fair",
+        "not certain"
+       ]
+      },
+      {
+       "vi": "Rút ra đề xuất chính sách",
+       "hint": "So the key is to invest heavily in vocational training and reskilling.",
+       "keywords": [
+        "vocational training",
+        "reskilling",
+        "upskilling",
+        "the key is",
+        "retraining"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-logic-gap",
+     "emoji": "🔍",
+     "title": "Chỉ ra lỗ hổng logic",
+     "scene": "Một bài thuyết trình kết luận \"doanh số tăng nhờ đổi logo\". Bạn chỉ ra lỗ hổng logic.",
+     "sceneForTutor": "Bạn đóng vai Lynn, người thuyết trình, tin rằng đổi logo làm doanh số tăng 25%. Thực tế cùng lúc có Tết Nguyên đán (Lunar New Year) và chương trình khuyến mãi. Bảo vệ ý mình lúc đầu.",
+     "missions": [
+      {
+       "vi": "Đặt câu hỏi gợi mở",
+       "hint": "Could I just ask whether any other factors were at play during the same period?",
+       "keywords": [
+        "other factors",
+        "at play",
+        "same period",
+        "could i just ask",
+        "anything else"
+       ]
+      },
+      {
+       "vi": "Chỉ ra nhầm lẫn tương quan – nhân quả",
+       "hint": "Two things happening at the same time doesn't mean one caused the other: correlation isn't causation.",
+       "keywords": [
+        "correlation",
+        "causation",
+        "caused the other",
+        "cause and effect",
+        "coincide"
+       ]
+      },
+      {
+       "vi": "Đưa yếu tố gây nhiễu",
+       "hint": "That period happened to coincide with Lunar New Year and a major promotion.",
+       "keywords": [
+        "lunar new year",
+        "chinese new year",
+        "promotion",
+        "coincide",
+        "confounding"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách kiểm chứng",
+       "hint": "We could compare sales in regions where the logo wasn't changed as a control group.",
+       "keywords": [
+        "control group",
+        "compare",
+        "regions where",
+        "wasn't changed",
+        "wasnt changed"
+       ]
+      },
+      {
+       "vi": "Phê bình mang tính xây dựng",
+       "hint": "Your analysis is genuinely interesting; the conclusion just needs more evidence to back it up.",
+       "keywords": [
+        "more evidence",
+        "back it up",
+        "genuinely interesting",
+        "needs more",
+        "constructive"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-consensus",
+     "emoji": "🤲",
+     "title": "Đi tới đồng thuận",
+     "scene": "Phòng kinh doanh và phòng kỹ thuật bất đồng về ngày ra mắt sản phẩm. Bạn dẫn dắt tới đồng thuận.",
+     "sceneForTutor": "Emily đóng vai trưởng phòng kinh doanh (muốn ra mắt trước Tết Nguyên đán) và trưởng phòng kỹ thuật (cần thêm 6 tuần kiểm thử). Hai bên dần nhượng bộ nếu học viên tìm được điểm chung.",
+     "missions": [
+      {
+       "vi": "Làm rõ lợi ích cốt lõi của mỗi bên",
+       "hint": "Sales cares most about the Lunar New Year window, whereas engineering cares most about quality.",
+       "keywords": [
+        "cares most about",
+        "whereas",
+        "their priority",
+        "core interest",
+        "window"
+       ]
+      },
+      {
+       "vi": "Tìm điểm chung",
+       "hint": "Surely none of us wants the product to run into problems after launch.",
+       "keywords": [
+        "none of us wants",
+        "we all want",
+        "common ground",
+        "both of you want",
+        "we all agree"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án dung hòa",
+       "hint": "How about a limited pre-sale before the holiday, with full shipping pushed back until after it?",
+       "keywords": [
+        "pre-sale",
+        "presale",
+        "pushed back",
+        "compromise",
+        "middle ground",
+        "meet halfway"
+       ]
+      },
+      {
+       "vi": "Kiểm tra sự đồng ý của từng bên",
+       "hint": "Can both departments live with this arrangement?",
+       "keywords": [
+        "live with",
+        "both departments",
+        "acceptable",
+        "on board",
+        "does that work"
+       ]
+      },
+      {
+       "vi": "Chốt và phân công",
+       "hint": "Then it's settled: each department submits a detailed plan by next Monday.",
+       "keywords": [
+        "it's settled",
+        "its settled",
+        "next monday",
+        "detailed plan",
+        "agreed then"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-review-debate",
+     "emoji": "🎙️",
+     "title": "Ôn: Tranh biện có trọng tài",
+     "scene": "Tranh biện có trọng tài: \"Doanh nghiệp vừa và nhỏ có nên đầu tư vào AI ngay bây giờ?\" Bạn ở phe ủng hộ.",
+     "sceneForTutor": "Emily đóng vai trọng tài và phe phản đối. Phe phản đối đưa luận điểm chi phí cao và thiếu nhân lực. Bất ngờ nhỏ: trọng tài đột ngột yêu cầu học viên đổi sang bảo vệ phe phản đối trong 1 phút.",
+     "missions": [
+      {
+       "vi": "Nêu luận điểm mở đầu",
+       "hint": "We contend that now is precisely the right moment for SMEs to invest in AI.",
+       "keywords": [
+        "we contend",
+        "we believe",
+        "right moment",
+        "now is the time",
+        "invest in ai"
+       ]
+      },
+      {
+       "vi": "Phản bác luận điểm chi phí",
+       "hint": "The opposition says it's too costly, yet many AI tools are now pay-as-you-go, so the barrier to entry is low.",
+       "keywords": [
+        "pay-as-you-go",
+        "barrier to entry",
+        "subscription",
+        "the opposition says",
+        "too costly"
+       ]
+      },
+      {
+       "vi": "Dẫn chứng thực tế",
+       "hint": "Take our own company: after adopting an AI chatbot, our staffing costs fell by thirty percent.",
+       "keywords": [
+        "take our own company",
+        "for example",
+        "for instance",
+        "fell by",
+        "thirty percent"
+       ]
+      },
+      {
+       "vi": "Đổi phe và lập luận ngược lại",
+       "hint": "If I put myself in the opposition's shoes, the real stumbling block is a lack of data and talent.",
+       "keywords": [
+        "opposition's shoes",
+        "oppositions shoes",
+        "stumbling block",
+        "lack of data",
+        "other side"
+       ]
+      },
+      {
+       "vi": "Tổng kết",
+       "hint": "All things considered, the question isn't whether to use AI, but how to use it well.",
+       "keywords": [
+        "all things considered",
+        "in conclusion",
+        "to sum up",
+        "how to use it",
+        "the question is"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Hội nghị",
+   "lessons": [
+    {
+     "id": "en-c2-opening-speech",
+     "emoji": "🎊",
+     "title": "Phát biểu khai mạc",
+     "scene": "Phát biểu khai mạc Diễn đàn doanh nghiệp Việt Nam – Singapore tại Singapore.",
+     "sceneForTutor": "Emily đóng vai MC dẫn chương trình và nhắc thời gian (3 phút). Sau đó hỏi một câu về kỳ vọng với diễn đàn.",
+     "missions": [
+      {
+       "vi": "Chào hỏi theo thứ tự trang trọng",
+       "hint": "Your Excellencies, distinguished guests, ladies and gentlemen, a very good morning to you all.",
+       "keywords": [
+        "excellencies",
+        "excellency",
+        "distinguished guests",
+        "ladies and gentlemen"
+       ]
+      },
+      {
+       "vi": "Nêu bối cảnh của diễn đàn",
+       "hint": "This year marks an important milestone in deepening the Vietnam–Singapore Comprehensive Strategic Partnership.",
+       "keywords": [
+        "milestone",
+        "strategic partnership",
+        "this year marks",
+        "deepening",
+        "partnership"
+       ]
+      },
+      {
+       "vi": "Nêu chủ đề và mục tiêu",
+       "hint": "The theme of this year's forum is 'Digital Trade and Green Growth'.",
+       "keywords": [
+        "the theme",
+        "digital trade",
+        "green growth",
+        "theme of"
+       ]
+      },
+      {
+       "vi": "Bày tỏ kỳ vọng",
+       "hint": "I hope the next two days will spark frank exchanges and bear fruit in real partnerships.",
+       "keywords": [
+        "bear fruit",
+        "i hope",
+        "fruitful",
+        "frank exchanges",
+        "look forward"
+       ]
+      },
+      {
+       "vi": "Tuyên bố khai mạc",
+       "hint": "It is now my great pleasure to declare the forum officially open.",
+       "keywords": [
+        "declare",
+        "officially open",
+        "now open"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-moderate",
+     "emoji": "🎛️",
+     "title": "Điều phối phiên thảo luận",
+     "scene": "Bạn điều phối phiên thảo luận với ba diễn giả về chuỗi cung ứng.",
+     "sceneForTutor": "Emily đóng vai ba diễn giả: Mr Wong nói quá giờ, một người lạc đề, Professor Lee rất ít nói. Học viên phải phân bổ thời gian và giữ đúng chủ đề.",
+     "missions": [
+      {
+       "vi": "Giới thiệu diễn giả và quy tắc",
+       "hint": "Each of our panellists will have five minutes for their opening remarks.",
+       "keywords": [
+        "five minutes",
+        "panellists",
+        "panelists",
+        "opening remarks",
+        "each speaker"
+       ]
+      },
+      {
+       "vi": "Nhắc khéo người nói quá giờ",
+       "hint": "Mr Wong, we're running short on time; could you sum up in one sentence?",
+       "keywords": [
+        "running short on time",
+        "running out of time",
+        "one sentence",
+        "sum up",
+        "wrap up"
+       ]
+      },
+      {
+       "vi": "Kéo người lạc đề về chủ đề",
+       "hint": "That's a fascinating point, but let's steer back to the supply chain question.",
+       "keywords": [
+        "steer back",
+        "get back to",
+        "back to the supply chain",
+        "back on track",
+        "return to"
+       ]
+      },
+      {
+       "vi": "Mời người ít nói phát biểu",
+       "hint": "Professor Lee, I'd love to hear your take on this.",
+       "keywords": [
+        "your take",
+        "your view",
+        "what do you think",
+        "your thoughts",
+        "professor lee"
+       ]
+      },
+      {
+       "vi": "Nối ý giữa các diễn giả",
+       "hint": "Interestingly, the two views we've just heard offer a striking contrast.",
+       "keywords": [
+        "contrast",
+        "build on",
+        "two views",
+        "echoes"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-ask-speaker",
+     "emoji": "🙋",
+     "title": "Hỏi diễn giả",
+     "scene": "Bạn đặt câu hỏi cho diễn giả về ứng dụng AI trong logistics xuyên biên giới.",
+     "sceneForTutor": "Bạn đóng vai diễn giả Dr Rahman, chuyên gia logistics thông minh ở Singapore. Trả lời chung chung nếu câu hỏi không cụ thể; trả lời sâu nếu câu hỏi sắc.",
+     "missions": [
+      {
+       "vi": "Giới thiệu ngắn bản thân",
+       "hint": "Good afternoon, I run a trading company based in Vietnam.",
+       "keywords": [
+        "i run a",
+        "trading company",
+        "based in vietnam",
+        "my name is",
+        "i'm from",
+        "im from"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi rõ ràng, cụ thể",
+       "hint": "You mentioned AI can predict customs clearance times; how accurate are those predictions?",
+       "keywords": [
+        "how accurate",
+        "accuracy",
+        "customs clearance",
+        "you mentioned"
+       ]
+      },
+      {
+       "vi": "Hỏi tiếp khi câu trả lời chung chung",
+       "hint": "Could you walk us through a concrete case?",
+       "keywords": [
+        "concrete case",
+        "concrete example",
+        "specific example",
+        "walk us through",
+        "real case"
+       ]
+      },
+      {
+       "vi": "Hỏi về khả năng áp dụng cho doanh nghiệp nhỏ",
+       "hint": "Is this technology actually affordable for small and medium-sized firms?",
+       "keywords": [
+        "affordable",
+        "small and medium",
+        "smes",
+        "small businesses",
+        "small firms"
+       ]
+      },
+      {
+       "vi": "Cảm ơn diễn giả",
+       "hint": "Thank you, Dr Rahman, for such an insightful answer.",
+       "keywords": [
+        "insightful",
+        "thank you",
+        "thanks for",
+        "enlightening"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-wrap-up",
+     "emoji": "🧷",
+     "title": "Tổng kết hội nghị",
+     "scene": "Bạn tổng kết hội nghị sau hai ngày thảo luận.",
+     "sceneForTutor": "Emily đóng vai ban tổ chức, yêu cầu học viên tổng kết trong 3 phút: điểm chính, đồng thuận, việc tiếp theo.",
+     "missions": [
+      {
+       "vi": "Nêu kết quả tổng quan",
+       "hint": "Over the past two days, more than three hundred delegates took part in twelve sessions.",
+       "keywords": [
+        "delegates",
+        "over the past two days",
+        "three hundred",
+        "twelve sessions",
+        "took part"
+       ]
+      },
+      {
+       "vi": "Tóm tắt các điểm đồng thuận chính",
+       "hint": "There was broad consensus that digitalisation is key to cutting trade costs.",
+       "keywords": [
+        "broad consensus",
+        "consensus",
+        "widely agreed",
+        "digitalisation",
+        "digitalization"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề còn tranh luận",
+       "hint": "On cross-border data flows, however, opinions remain divided.",
+       "keywords": [
+        "remain divided",
+        "opinions differ",
+        "cross-border data",
+        "still debated",
+        "open question"
+       ]
+      },
+      {
+       "vi": "Nêu kế hoạch tiếp theo",
+       "hint": "We'll set up a working group to carry this work forward next year.",
+       "keywords": [
+        "working group",
+        "carry this work forward",
+        "next year",
+        "follow up",
+        "next steps"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và bế mạc",
+       "hint": "Thank you once again for taking part, and I wish you all a safe journey home.",
+       "keywords": [
+        "safe journey",
+        "thank you once again",
+        "safe trip",
+        "close the conference",
+        "safe travels"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-networking",
+     "emoji": "🥂",
+     "title": "Giao lưu bên lề",
+     "scene": "Giờ giải lao, bạn làm quen một CEO công ty robot và tìm cơ hội hợp tác.",
+     "sceneForTutor": "Bạn đóng vai Mr Fong, CEO công ty robot kho vận ở Singapore, bận, chỉ có 3 phút. Hứng thú nếu học viên giới thiệu ngắn gọn và nêu được giá trị cụ thể.",
+     "missions": [
+      {
+       "vi": "Mở lời tự nhiên",
+       "hint": "Mr Fong, I just caught your keynote and found it really thought-provoking.",
+       "keywords": [
+        "thought-provoking",
+        "your keynote",
+        "your talk",
+        "your speech",
+        "inspiring"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bản thân trong một câu",
+       "hint": "I distribute smart home and logistics equipment in Vietnam.",
+       "keywords": [
+        "i distribute",
+        "distributor",
+        "smart home",
+        "logistics equipment",
+        "i run"
+       ]
+      },
+      {
+       "vi": "Nêu giá trị hợp tác cụ thể",
+       "hint": "E-commerce warehouses in Vietnam are booming, so demand for warehouse robots is huge.",
+       "keywords": [
+        "booming",
+        "demand",
+        "warehouse robots",
+        "e-commerce",
+        "growing fast"
+       ]
+      },
+      {
+       "vi": "Đề nghị bước tiếp theo",
+       "hint": "Would you be open to setting up a call next month to discuss it in more depth?",
+       "keywords": [
+        "set up a call",
+        "setting up a call",
+        "next month",
+        "in more depth",
+        "follow-up",
+        "meet again"
+       ]
+      },
+      {
+       "vi": "Trao đổi liên lạc",
+       "hint": "Shall we connect on LinkedIn? I'll send over our company profile.",
+       "keywords": [
+        "linkedin",
+        "business card",
+        "company profile",
+        "connect",
+        "contact details"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-review-conference",
+     "emoji": "🏟️",
+     "title": "Ôn: Một ngày hội nghị",
+     "scene": "Một ngày hội nghị: khai mạc, điều phối, hỏi diễn giả, giao lưu.",
+     "sceneForTutor": "Emily đóng vai MC, diễn giả và khách mời. Bất ngờ nhỏ: diễn giả chính đến muộn 20 phút, học viên phải ứng biến lấp thời gian.",
+     "missions": [
+      {
+       "vi": "Khai mạc trang trọng",
+       "hint": "Distinguished guests, a warm welcome to this year's forum.",
+       "keywords": [
+        "distinguished guests",
+        "warm welcome",
+        "welcome to",
+        "ladies and gentlemen"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi diễn giả đến muộn",
+       "hint": "As our keynote speaker has been held up on the way, we'll kick off with an interactive session.",
+       "keywords": [
+        "held up",
+        "delayed",
+        "interactive session",
+        "in the meantime",
+        "running late"
+       ]
+      },
+      {
+       "vi": "Điều phối thảo luận",
+       "hint": "May I ask our panellists to keep an eye on the time?",
+       "keywords": [
+        "keep an eye on the time",
+        "keep to time",
+        "time limit",
+        "panellists",
+        "panelists"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi sắc",
+       "hint": "In your view, what is the single biggest risk?",
+       "keywords": [
+        "biggest risk",
+        "main risk",
+        "greatest risk",
+        "in your view"
+       ]
+      },
+      {
+       "vi": "Tổng kết ngắn",
+       "hint": "Today's discussion has shown just how much room there is for collaboration.",
+       "keywords": [
+        "room for collaboration",
+        "room there is for",
+        "to sum up",
+        "today has shown",
+        "today's discussion",
+        "todays discussion"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Nghiên cứu",
+   "lessons": [
+    {
+     "id": "en-c2-results",
+     "emoji": "🔬",
+     "title": "Trình bày kết quả nghiên cứu",
+     "scene": "Bạn trình bày kết quả nghiên cứu thạc sĩ tại hội thảo khoa học ở Singapore.",
+     "sceneForTutor": "Emily đóng vai chủ tọa và khán giả học thuật, yêu cầu trình bày rõ phát hiện chính, mức ý nghĩa thống kê, và đóng góp.",
+     "missions": [
+      {
+       "vi": "Nhắc lại câu hỏi nghiên cứu",
+       "hint": "This study sets out to answer whether AI tools can reduce the cost of cross-border trade.",
+       "keywords": [
+        "sets out to",
+        "research question",
+        "this study",
+        "aims to answer"
+       ]
+      },
+      {
+       "vi": "Nêu phát hiện chính",
+       "hint": "We found that firms using AI translation cut their communication costs by twenty-three percent on average.",
+       "keywords": [
+        "we found",
+        "on average",
+        "key finding",
+        "main finding",
+        "twenty-three percent"
+       ]
+      },
+      {
+       "vi": "Nêu độ tin cậy thống kê",
+       "hint": "This result is statistically significant at the five percent level.",
+       "keywords": [
+        "statistically significant",
+        "significant",
+        "five percent level",
+        "p-value",
+        "confidence"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp của nghiên cứu",
+       "hint": "Our contribution lies in being the first to use data from Southeast Asian SMEs.",
+       "keywords": [
+        "contribution",
+        "the first to",
+        "southeast asian",
+        "novel",
+        "adds to"
+       ]
+      },
+      {
+       "vi": "Nêu hạn chế và hướng tiếp theo",
+       "hint": "One limitation is that the sample only covers three industries.",
+       "keywords": [
+        "limitation",
+        "the sample",
+        "three industries",
+        "future research",
+        "further research"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-complex-chart",
+     "emoji": "📊",
+     "title": "Giải thích biểu đồ phức tạp",
+     "scene": "Giải thích một biểu đồ hai trục về chi phí logistics và tỷ lệ dùng AI theo năm.",
+     "sceneForTutor": "Emily đóng vai khán giả không chuyên, hỏi lại khi học viên dùng quá nhiều thuật ngữ, yêu cầu giải thích đơn giản.",
+     "missions": [
+      {
+       "vi": "Giới thiệu cấu trúc biểu đồ",
+       "hint": "This chart has two vertical axes: logistics costs on the left and the AI adoption rate on the right.",
+       "keywords": [
+        "two vertical axes",
+        "axis",
+        "axes",
+        "on the left",
+        "on the right"
+       ]
+      },
+      {
+       "vi": "Mô tả xu hướng chính",
+       "hint": "As you can see, the two lines move in clearly opposite directions.",
+       "keywords": [
+        "opposite directions",
+        "as you can see",
+        "trend",
+        "inverse",
+        "move in"
+       ]
+      },
+      {
+       "vi": "Chỉ ra điểm đáng chú ý",
+       "hint": "What stands out is the turning point in 2022.",
+       "keywords": [
+        "turning point",
+        "stands out",
+        "worth noting",
+        "notably",
+        "striking"
+       ]
+      },
+      {
+       "vi": "Giải thích đơn giản cho người không chuyên",
+       "hint": "Put simply, the more firms use AI, the lower their logistics costs.",
+       "keywords": [
+        "put simply",
+        "in simple terms",
+        "simply put",
+        "the more",
+        "in other words"
+       ]
+      },
+      {
+       "vi": "Cảnh báo cách đọc sai",
+       "hint": "That said, this doesn't prove AI is the only cause.",
+       "keywords": [
+        "doesn't prove",
+        "doesnt prove",
+        "only cause",
+        "not the only",
+        "be careful",
+        "that said"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-rebuttal",
+     "emoji": "🥊",
+     "title": "Trả lời phản biện",
+     "scene": "Giáo sư phản biện chất vấn phương pháp của bạn tại hội thảo.",
+     "sceneForTutor": "Bạn đóng vai Professor Wee, phản biện gay gắt: mẫu tự chọn gây sai lệch, biến nội sinh, kết luận vượt dữ liệu. Ghi nhận nếu học viên trả lời có lý, thừa nhận đúng chỗ.",
+     "missions": [
+      {
+       "vi": "Cảm ơn và xác nhận câu hỏi",
+       "hint": "Thank you, Professor Wee. If I understand correctly, your main concern is selection bias?",
+       "keywords": [
+        "selection bias",
+        "if i understand correctly",
+        "main concern",
+        "thank you for"
+       ]
+      },
+      {
+       "vi": "Giải thích biện pháp đã dùng",
+       "hint": "To address this, we used propensity score matching.",
+       "keywords": [
+        "to address this",
+        "propensity score",
+        "matching",
+        "to deal with this",
+        "we controlled for"
+       ]
+      },
+      {
+       "vi": "Thừa nhận hạn chế một cách thẳng thắn",
+       "hint": "You're quite right that endogeneity can't be entirely ruled out.",
+       "keywords": [
+        "quite right",
+        "endogeneity",
+        "ruled out",
+        "fair criticism",
+        "i concede"
+       ]
+      },
+      {
+       "vi": "Nêu cách khắc phục trong nghiên cứu tiếp theo",
+       "hint": "In the next stage, we plan to run further tests using instrumental variables.",
+       "keywords": [
+        "instrumental variable",
+        "next stage",
+        "we plan to",
+        "further tests",
+        "future work"
+       ]
+      },
+      {
+       "vi": "Giữ vững kết luận chính trong phạm vi hợp lý",
+       "hint": "Nevertheless, within the scope of our data, the main conclusion still holds.",
+       "keywords": [
+        "still holds",
+        "within the scope",
+        "nevertheless",
+        "remains valid"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-intl-collab",
+     "emoji": "🌐",
+     "title": "Hợp tác nghiên cứu quốc tế",
+     "scene": "Đề xuất hợp tác nghiên cứu giữa trường đại học Việt Nam và phòng thí nghiệm AI ở Singapore.",
+     "sceneForTutor": "Bạn đóng vai Dr Chew, giám đốc phòng thí nghiệm AI ngôn ngữ ở Singapore, quan tâm dữ liệu tiếng Việt, quyền sở hữu trí tuệ, chia công bố khoa học.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu hợp tác",
+       "hint": "We'd like to jointly build a Vietnamese speech database.",
+       "keywords": [
+        "jointly",
+        "speech database",
+        "vietnamese speech",
+        "together",
+        "our goal"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp của mỗi bên",
+       "hint": "Our side would handle data collection, while your lab takes care of model training.",
+       "keywords": [
+        "data collection",
+        "model training",
+        "our side",
+        "your lab",
+        "while your"
+       ]
+      },
+      {
+       "vi": "Thảo luận quyền sở hữu trí tuệ",
+       "hint": "The intellectual property arising from the research should be jointly owned.",
+       "keywords": [
+        "intellectual property",
+        "jointly owned",
+        "ownership",
+        "ip rights"
+       ]
+      },
+      {
+       "vi": "Thảo luận cách công bố kết quả",
+       "hint": "Authorship order should reflect each person's actual contribution.",
+       "keywords": [
+        "authorship",
+        "author order",
+        "contribution",
+        "co-author",
+        "publications"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu đạo đức dữ liệu",
+       "hint": "Every recording must come with the participant's written informed consent.",
+       "keywords": [
+        "informed consent",
+        "written consent",
+        "consent",
+        "ethics",
+        "ethical"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-grant",
+     "emoji": "💶",
+     "title": "Xin tài trợ nghiên cứu",
+     "scene": "Trình bày xin tài trợ cho dự án robot hỗ trợ người già tại hội đồng quỹ.",
+     "sceneForTutor": "Emily đóng vai hội đồng xét duyệt, hỏi: tính cấp thiết, tính khả thi, ngân sách có hợp lý không, sản phẩm đầu ra, tác động xã hội.",
+     "missions": [
+      {
+       "vi": "Nêu tính cấp thiết",
+       "hint": "By 2035, twenty percent of Vietnam's population will be over sixty.",
+       "keywords": [
+        "by 2035",
+        "over sixty",
+        "ageing population",
+        "aging population",
+        "urgent"
+       ]
+      },
+      {
+       "vi": "Nêu mục tiêu dự án",
+       "hint": "This project aims to develop a low-cost companion robot for the elderly.",
+       "keywords": [
+        "aims to",
+        "companion robot",
+        "low-cost",
+        "the goal of",
+        "our objective"
+       ]
+      },
+      {
+       "vi": "Chứng minh tính khả thi",
+       "hint": "Our team has already completed testing on a working prototype.",
+       "keywords": [
+        "prototype",
+        "already completed",
+        "feasible",
+        "proof of concept",
+        "tested"
+       ]
+      },
+      {
+       "vi": "Giải thích ngân sách",
+       "hint": "Sixty percent of the budget will go towards hardware development.",
+       "keywords": [
+        "of the budget",
+        "budget",
+        "hardware development",
+        "will go towards",
+        "allocated"
+       ]
+      },
+      {
+       "vi": "Nêu tác động xã hội",
+       "hint": "If successful, the project would ease the burden of care on families.",
+       "keywords": [
+        "ease the burden",
+        "burden of care",
+        "social impact",
+        "families",
+        "caregivers"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-review-proposal-defense",
+     "emoji": "🏅",
+     "title": "Ôn: Bảo vệ đề cương",
+     "scene": "Bảo vệ đề cương nghiên cứu tiến sĩ về AI trong thương mại biên giới Việt Nam – Campuchia trước hội đồng ba giáo sư.",
+     "sceneForTutor": "Emily đóng vai ba giáo sư: một người hỏi lý thuyết, một người hỏi phương pháp, một người hỏi tính ứng dụng. Bất ngờ nhỏ: một giáo sư cho rằng đề tài \"đã có người làm rồi\".",
+     "missions": [
+      {
+       "vi": "Giới thiệu đề tài và câu hỏi nghiên cứu",
+       "hint": "My research focuses on how AI is reshaping border trade between Vietnam and Cambodia.",
+       "keywords": [
+        "my research focuses",
+        "focuses on",
+        "research question",
+        "border trade",
+        "reshaping"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi bị cho là đề tài đã có người làm",
+       "hint": "Existing studies mostly look at large firms, whereas I focus on small traders at border markets.",
+       "keywords": [
+        "existing studies",
+        "existing research",
+        "whereas",
+        "small traders",
+        "gap in the literature"
+       ]
+      },
+      {
+       "vi": "Bảo vệ phương pháp",
+       "hint": "I'll combine quantitative and qualitative methods.",
+       "keywords": [
+        "quantitative",
+        "qualitative",
+        "mixed methods",
+        "mixed-methods"
+       ]
+      },
+      {
+       "vi": "Nêu tính ứng dụng",
+       "hint": "The findings could inform the digitalisation of border checkpoints.",
+       "keywords": [
+        "could inform",
+        "practical",
+        "border checkpoints",
+        "policy",
+        "application"
+       ]
+      },
+      {
+       "vi": "Tiếp thu góp ý của hội đồng",
+       "hint": "I've taken careful note of all your comments and will revise accordingly.",
+       "keywords": [
+        "revise",
+        "taken careful note",
+        "taken note",
+        "your comments",
+        "feedback"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Chiến lược công nghệ: AI, robot",
+   "lessons": [
+    {
+     "id": "en-c2-ai-license",
+     "emoji": "🧠",
+     "title": "Đàm phán license mô hình AI",
+     "scene": "Bạn đàm phán bản quyền sử dụng mô hình AI giọng nói của một công ty Singapore cho sản phẩm ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai Mr Koh, phó chủ tịch công ty AI giọng nói VoxLabs ở Singapore. Đề xuất: phí bản quyền cố định 400,000 dollars/năm, hoặc tính theo lượt gọi API 0.004 dollars/lượt; dữ liệu người dùng được dùng để cải tiến mô hình. Chấp nhận mô hình kết hợp và không dùng dữ liệu nếu học viên lập luận tốt.",
+     "missions": [
+      {
+       "vi": "So sánh hai mô hình tính phí",
+       "hint": "What are the pros and cons of a flat licence fee versus pay-per-call pricing?",
+       "keywords": [
+        "pros and cons",
+        "flat fee",
+        "flat licence",
+        "flat license",
+        "pay-per-call",
+        "per call"
+       ]
+      },
+      {
+       "vi": "Đề xuất mô hình kết hợp",
+       "hint": "We'd propose a hybrid model: a guaranteed minimum plus revenue sharing.",
+       "keywords": [
+        "hybrid",
+        "guaranteed minimum",
+        "revenue sharing",
+        "revenue share",
+        "minimum plus"
+       ]
+      },
+      {
+       "vi": "Phản đối việc dùng dữ liệu người dùng",
+       "hint": "User data must not be used to train your models; that's a red line for us.",
+       "keywords": [
+        "red line",
+        "user data",
+        "must not be used",
+        "deal-breaker",
+        "dealbreaker"
+       ]
+      },
+      {
+       "vi": "Yêu cầu triển khai tại chỗ",
+       "hint": "The model has to be deployable on local servers in Vietnam.",
+       "keywords": [
+        "on-premise",
+        "on premise",
+        "local servers",
+        "deployable",
+        "deployed locally"
+       ]
+      },
+      {
+       "vi": "Thương lượng điều khoản chất lượng dịch vụ",
+       "hint": "If uptime falls below 99.5 percent, we'd expect a pro-rata refund.",
+       "keywords": [
+        "uptime",
+        "pro-rata",
+        "service level",
+        "refund"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-robot-line",
+     "emoji": "🦾",
+     "title": "Mua dây chuyền robot tự động hóa",
+     "scene": "Bạn đàm phán mua dây chuyền robot lắp ráp cho nhà máy ổ cắm thông minh ở Bắc Ninh.",
+     "sceneForTutor": "Bạn đóng vai Mr Mok, giám đốc bán hàng một công ty robot công nghiệp ở Singapore. Giá dây chuyền 1.1 triệu dollars, lắp đặt 3 tháng. Có thể cho trả góp và đào tạo miễn phí nếu học viên cam kết mua dây chuyền thứ hai.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu và mục tiêu tự động hóa",
+       "hint": "We aim to halve the manual labour on the assembly line while raising our yield rate.",
+       "keywords": [
+        "halve",
+        "yield rate",
+        "manual labour",
+        "manual labor",
+        "assembly line"
+       ]
+      },
+      {
+       "vi": "Hỏi về thời gian hoàn vốn",
+       "hint": "At our production volume, what kind of payback period are we looking at?",
+       "keywords": [
+        "payback period",
+        "pay for itself",
+        "return on investment",
+        "break even"
+       ]
+      },
+      {
+       "vi": "Thương lượng điều kiện thanh toán",
+       "hint": "Paying 1.1 million upfront would put a real strain on us; could we spread it over three years?",
+       "keywords": [
+        "upfront",
+        "spread it over",
+        "instalments",
+        "installments",
+        "three years"
+       ]
+      },
+      {
+       "vi": "Yêu cầu đào tạo và chuyển giao kỹ thuật",
+       "hint": "We'd need your engineers on site for three months to train our staff.",
+       "keywords": [
+        "on site",
+        "on-site",
+        "train our staff",
+        "training",
+        "technology transfer"
+       ]
+      },
+      {
+       "vi": "Nêu cam kết đổi lại ưu đãi",
+       "hint": "If the first line runs smoothly, we'll commit to ordering a second one next year.",
+       "keywords": [
+        "second one",
+        "second line",
+        "commit to",
+        "runs smoothly",
+        "next year"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-joint-venture",
+     "emoji": "🏭",
+     "title": "Liên doanh lắp ráp thiết bị IoT",
+     "scene": "Đàm phán thành lập liên doanh lắp ráp thiết bị IoT tại Việt Nam với một tập đoàn điện tử Singapore.",
+     "sceneForTutor": "Bạn đóng vai Mr Foo, chủ tịch tập đoàn điện tử Singapore muốn chiếm 70% vốn và kiểm soát hội đồng quản trị. Chấp nhận 51/49 nếu học viên nêu được đóng góp phía Việt Nam (đất, giấy phép, kênh phân phối, ưu đãi thuế).",
+     "missions": [
+      {
+       "vi": "Nêu đóng góp của phía Việt Nam",
+       "hint": "We bring the land, the business licence and a nationwide distribution network to the table.",
+       "keywords": [
+        "we bring",
+        "to the table",
+        "nationwide",
+        "distribution network",
+        "business licence",
+        "business license"
+       ]
+      },
+      {
+       "vi": "Phản đối tỷ lệ vốn 70/30",
+       "hint": "A seventy-thirty split is very hard for us to accept.",
+       "keywords": [
+        "seventy-thirty",
+        "70/30",
+        "hard for us to accept",
+        "unacceptable",
+        "cannot accept"
+       ]
+      },
+      {
+       "vi": "Đề xuất tỷ lệ vốn và cơ chế quản trị",
+       "hint": "We'd propose a fifty-one/forty-nine split with equal seats on the board.",
+       "keywords": [
+        "fifty-one",
+        "51/49",
+        "equal seats",
+        "the board",
+        "board seats"
+       ]
+      },
+      {
+       "vi": "Thảo luận chuyển giao công nghệ",
+       "hint": "Core technology should be transferred within three years of the joint venture being set up.",
+       "keywords": [
+        "technology transfer",
+        "transferred",
+        "core technology",
+        "within three years"
+       ]
+      },
+      {
+       "vi": "Thảo luận cơ chế rút lui",
+       "hint": "We also need a buy-back clause in case either party decides to exit.",
+       "keywords": [
+        "buy-back",
+        "buyback",
+        "exit",
+        "either party",
+        "exit clause"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-data-law",
+     "emoji": "📜",
+     "title": "Pháp lý dữ liệu và an ninh mạng",
+     "scene": "Họp với đối tác Singapore về tuân thủ luật bảo vệ dữ liệu cá nhân Việt Nam cho sản phẩm camera AI.",
+     "sceneForTutor": "Bạn đóng vai Ms Ng, giám đốc pháp chế đối tác, quen với luật PDPA của Singapore, chưa rõ luật Việt Nam, muốn đặt toàn bộ server ở Singapore để tiết kiệm. Học viên phải giải thích yêu cầu và đưa giải pháp.",
+     "missions": [
+      {
+       "vi": "Giải thích yêu cầu của luật Việt Nam",
+       "hint": "Vietnam's personal data protection law requires an impact assessment before any cross-border transfer.",
+       "keywords": [
+        "impact assessment",
+        "cross-border transfer",
+        "data protection",
+        "personal data",
+        "requires"
+       ]
+      },
+      {
+       "vi": "So sánh với luật Singapore",
+       "hint": "In that respect, it's broadly similar to Singapore's PDPA.",
+       "keywords": [
+        "pdpa",
+        "broadly similar",
+        "similar to",
+        "in that respect",
+        "compared with"
+       ]
+      },
+      {
+       "vi": "Phản đối đặt toàn bộ server ở Singapore",
+       "hint": "Storing all the data in Singapore would expose us to serious compliance risks in Vietnam.",
+       "keywords": [
+        "compliance risk",
+        "expose us",
+        "storing all the data",
+        "serious risk",
+        "not compliant"
+       ]
+      },
+      {
+       "vi": "Đề xuất kiến trúc tuân thủ",
+       "hint": "Video footage stays in Vietnam, and only anonymised statistics are sent back to headquarters.",
+       "keywords": [
+        "anonymised",
+        "anonymized",
+        "stays in vietnam",
+        "stored locally",
+        "headquarters"
+       ]
+      },
+      {
+       "vi": "Đề xuất quy trình xử lý sự cố",
+       "hint": "In the event of a data breach, the regulator must be notified within seventy-two hours.",
+       "keywords": [
+        "data breach",
+        "within seventy-two hours",
+        "72 hours",
+        "notified",
+        "regulator"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-tech-roadmap",
+     "emoji": "🛰️",
+     "title": "Lộ trình công nghệ 5 năm và rủi ro AI",
+     "scene": "Trình bày lộ trình công nghệ 5 năm (AI, IoT, robot) trước hội đồng quản trị và phản biện rủi ro.",
+     "sceneForTutor": "Emily đóng vai thành viên hội đồng quản trị hoài nghi, hỏi: AI có phải bong bóng không, rủi ro bị thay thế bởi ông lớn, rủi ro đạo đức và pháp lý, có nên tự phát triển hay mua.",
+     "missions": [
+      {
+       "vi": "Nêu tầm nhìn tổng thể",
+       "hint": "Over the next five years, we'll pivot from selling hardware to delivering smart services.",
+       "keywords": [
+        "pivot",
+        "next five years",
+        "smart services",
+        "transform",
+        "our vision"
+       ]
+      },
+      {
+       "vi": "Chia giai đoạn rõ ràng",
+       "hint": "Phase one centres on smart homes; phase two moves into service robots.",
+       "keywords": [
+        "phase one",
+        "phase two",
+        "first phase",
+        "second phase",
+        "stage one"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi \"bong bóng AI\"",
+       "hint": "There's certainly a bubble, but applications that solve real problems will outlast it.",
+       "keywords": [
+        "bubble",
+        "outlast",
+        "real problems",
+        "hype",
+        "survive"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi tự phát triển hay mua",
+       "hint": "We'll buy in general-purpose models and build the localisation layer ourselves.",
+       "keywords": [
+        "buy in",
+        "build the",
+        "ourselves",
+        "general-purpose",
+        "in-house"
+       ]
+      },
+      {
+       "vi": "Nêu cách kiểm soát rủi ro đạo đức",
+       "hint": "We'll set up an AI ethics committee to vet every new feature before launch.",
+       "keywords": [
+        "ethics committee",
+        "ethics",
+        "vet every",
+        "review every",
+        "before launch"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en-c2-review-ai-alliance",
+     "emoji": "🤖",
+     "title": "Ôn: Đàm phán hợp tác chiến lược AI + robot",
+     "scene": "Đàm phán gói hợp tác chiến lược: license AI, dây chuyền robot và liên doanh với một tập đoàn công nghệ Singapore.",
+     "sceneForTutor": "Bạn đóng vai Mr Koh đại diện tập đoàn, muốn ràng buộc độc quyền 5 năm cả ba mảng. Bất ngờ nhỏ: giữa chừng tập đoàn báo một đối thủ Hàn Quốc cũng đang đàm phán với họ.",
+     "missions": [
+      {
+       "vi": "Tóm tắt khung hợp tác ba mảng",
+       "hint": "This partnership covers three strands: AI licensing, the robot line and a joint-venture plant.",
+       "keywords": [
+        "three strands",
+        "three parts",
+        "three areas",
+        "ai licensing",
+        "joint-venture",
+        "joint venture"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu độc quyền 5 năm",
+       "hint": "Blanket exclusivity for five years is too risky; we'd rather negotiate each area separately.",
+       "keywords": [
+        "blanket exclusivity",
+        "exclusivity",
+        "too risky",
+        "separately",
+        "area by area"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi đối phương nhắc đối thủ",
+       "hint": "We respect your choice, but our edge lies in local channels and speed.",
+       "keywords": [
+        "we respect",
+        "our edge",
+        "our advantage",
+        "local channels",
+        "speed"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế đánh giá định kỳ",
+       "hint": "Let's hold an annual review, with room to adjust if targets aren't met.",
+       "keywords": [
+        "annual review",
+        "review every year",
+        "periodic review",
+        "targets",
+        "adjust"
+       ]
+      },
+      {
+       "vi": "Chốt nguyên tắc và bước tiếp theo",
+       "hint": "Let's sign a strategic framework agreement first and leave the details to working groups.",
+       "keywords": [
+        "framework agreement",
+        "working groups",
+        "working group",
+        "sign a",
+        "next step"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "en-c2-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 8 · C2 · IELTS 8.0",
+  "scene": "Tranh biện hai phía về một chủ đề chính sách công nghệ, có trọng tài. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 8 · C2 · IELTS 8.0: chủ đề \"Có nên bắt buộc dán nhãn mọi nội dung do AI tạo ra không?\". Emily là trọng tài kiêm phe đối lập. Vòng 1 học viên ủng hộ, vòng 2 đổi sang phản đối, vòng 3 tổng kết đề xuất chính sách cân bằng. Chất vấn gắt, ngắt lời khi học viên nói chung chung. Mỗi lượt học viên cần 5–7 câu, có số liệu hoặc ví dụ.",
+  "missions": [
+   {
+    "vi": "Nêu lập trường và định nghĩa vấn đề",
+    "hint": "We maintain that all AI-generated content should be clearly labelled.",
+    "keywords": [
+     "labelled",
+     "labeled",
+     "labelling",
+     "labeling",
+     "we maintain"
+    ]
+   },
+   {
+    "vi": "Đưa luận cứ có ví dụ hoặc số liệu",
+    "hint": "Deepfake videos, for instance, have already fuelled a wave of scams.",
+    "keywords": [
+     "deepfake",
+     "for instance",
+     "for example",
+     "scams",
+     "fraud"
+    ]
+   },
+   {
+    "vi": "Phản bác luận điểm của đối phương",
+    "hint": "The other side claims labelling adds cost, yet that cost pales beside the damage done by disinformation.",
+    "keywords": [
+     "pales",
+     "the other side claims",
+     "disinformation",
+     "misinformation",
+     "outweigh"
+    ]
+   },
+   {
+    "vi": "Đổi phe, lập luận phía ngược lại",
+    "hint": "Arguing the opposite case, mandatory labelling would be hard to enforce and could stifle innovation.",
+    "keywords": [
+     "hard to enforce",
+     "stifle innovation",
+     "opposite case",
+     "mandatory",
+     "on the other hand"
+    ]
+   },
+   {
+    "vi": "Chỉ ra lỗ hổng logic của đối phương",
+    "hint": "My opponent's argument conflates what is technically possible with what is inevitable.",
+    "keywords": [
+     "conflates",
+     "confuses",
+     "inevitable",
+     "logical flaw",
+     "slippery slope"
+    ]
+   },
+   {
+    "vi": "Đề xuất chính sách cân bằng và tổng kết",
+    "hint": "In sum, I'd propose mandatory labels for high-risk areas and voluntary labelling elsewhere.",
+    "keywords": [
+     "high-risk",
+     "voluntary",
+     "in sum",
+     "in conclusion",
+     "balanced"
+    ]
+   }
+  ]
+ }
+}
