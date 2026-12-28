@@ -1271,5 +1271,60 @@
     }
    ]
   }
- ]
+ ],
+ "exam": {
+  "id": "zh-hsk2-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 2",
+  "scene": "Một ngày du lịch có sự cố: Tiểu Mỹ lần lượt đóng nhiều vai, bạn tự xử lý. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 2: một ngày du lịch có sự cố. Tiểu Mỹ lần lượt đóng vai người bán hàng, dược sĩ, người đi đường, nhân viên sân bay, rồi bạn bè rủ đi chơi.",
+  "missions": [
+   {
+    "vi": "Mặc cả khi mua quà",
+    "hint": "便宜一点儿吧。",
+    "keywords": [
+     "便宜"
+    ]
+   },
+   {
+    "vi": "Nói bạn không khỏe và mua thuốc",
+    "hint": "我不舒服，我要买药。",
+    "keywords": [
+     "不舒服",
+     "药"
+    ]
+   },
+   {
+    "vi": "Hỏi đường tới danh lam",
+    "hint": "去象鼻山怎么走？",
+    "keywords": [
+     "怎么走",
+     "怎么去"
+    ]
+   },
+   {
+    "vi": "Kể hôm qua bạn đã đi đâu",
+    "hint": "昨天我去了阳朔。",
+    "keywords": [
+     "去了",
+     "过"
+    ]
+   },
+   {
+    "vi": "Báo mất hành lý",
+    "hint": "我的箱子没有了。",
+    "keywords": [
+     "箱子",
+     "行李"
+    ]
+   },
+   {
+    "vi": "Từ chối lời mời lịch sự",
+    "hint": "不好意思，今天我不能去。",
+    "keywords": [
+     "不好意思"
+    ]
+   }
+  ]
+ }
 }

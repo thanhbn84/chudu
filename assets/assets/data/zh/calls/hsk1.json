@@ -1038,5 +1038,55 @@
     }
    ]
   }
- ]
+ ],
+ "exam": {
+  "id": "zh-hsk1-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 1",
+  "scene": "Tiểu Mỹ làm giám khảo, hỏi trộn chào hỏi, gia đình, ăn uống, giờ giấc và đường đi. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 1. Tiểu Mỹ hỏi trộn các chủ đề đã học: giới thiệu bản thân, gia đình, món ăn thích, thứ ngày giờ, đi đâu bằng gì.",
+  "missions": [
+   {
+    "vi": "Giới thiệu tên và quốc tịch",
+    "hint": "我叫…，我是越南人。",
+    "keywords": [
+     "越南",
+     "我叫"
+    ]
+   },
+   {
+    "vi": "Nói nhà bạn có mấy người",
+    "hint": "我家有三口人。",
+    "keywords": [
+     "口人",
+     "爸爸",
+     "妈妈"
+    ]
+   },
+   {
+    "vi": "Nói món bạn thích ăn",
+    "hint": "我喜欢吃米粉。",
+    "keywords": [
+     "喜欢吃",
+     "好吃"
+    ]
+   },
+   {
+    "vi": "Nói hôm nay thứ mấy",
+    "hint": "今天星期五。",
+    "keywords": [
+     "星期",
+     "几号"
+    ]
+   },
+   {
+    "vi": "Nói bạn đi đâu bằng gì",
+    "hint": "我坐出租车去火车站。",
+    "keywords": [
+     "出租车",
+     "坐"
+    ]
+   }
+  ]
+ }
 }

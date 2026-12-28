@@ -1,0 +1,83 @@
+{
+ "id": "zh-placement",
+ "level": "HSK 1–4",
+ "emoji": "🧭",
+ "title": "Bài xếp lớp",
+ "scene": "Tiểu Mỹ hỏi vài câu từ dễ tới khó để biết bạn nên bắt đầu từ cấp nào. Không dùng gợi ý nếu muốn kết quả đúng.",
+ "sceneForTutor": "Tiểu Mỹ trò chuyện làm quen để xếp lớp: bắt đầu bằng câu rất dễ, rồi hỏi khó dần theo thứ tự nhiệm vụ. Lượt đầu nói thật đơn giản; khi học viên trả lời tốt thì nâng dần độ khó của câu hỏi.",
+ "minutes": 5,
+ "turn": "1 câu ngắn lúc đầu, dài dần tới 2–3 câu ở các nhiệm vụ cuối",
+ "missions": [
+  {
+   "vi": "HSK 1: Giới thiệu tên và quốc tịch",
+   "hint": "我叫…，我是越南人。",
+   "keywords": [
+    "越南",
+    "我叫"
+   ],
+   "level": 1
+  },
+  {
+   "vi": "HSK 1: Nói nhà bạn có mấy người",
+   "hint": "我家有三口人。",
+   "keywords": [
+    "口人",
+    "家有"
+   ],
+   "level": 1
+  },
+  {
+   "vi": "HSK 2: Kể hôm qua bạn đã làm gì",
+   "hint": "昨天我去了商店。",
+   "keywords": [
+    "去了",
+    "吃了",
+    "买了",
+    "看了"
+   ],
+   "level": 2
+  },
+  {
+   "vi": "HSK 2: Nói cuối tuần bạn thường làm gì",
+   "hint": "周末我常常跑步。",
+   "keywords": [
+    "常常",
+    "经常"
+   ],
+   "level": 2
+  },
+  {
+   "vi": "HSK 3: So sánh món Việt và món Trung",
+   "hint": "越南菜比中国菜甜一点儿。",
+   "keywords": [
+    "比"
+   ],
+   "level": 3
+  },
+  {
+   "vi": "HSK 3: Nói bạn học tiếng Trung bao lâu rồi",
+   "hint": "我已经学了半年汉语了。",
+   "keywords": [
+    "已经"
+   ],
+   "level": 3
+  },
+  {
+   "vi": "HSK 4: Nêu ý kiến và lý do",
+   "hint": "我觉得用手机学习很方便，因为随时都可以学。",
+   "keywords": [
+    "因为",
+    "所以"
+   ],
+   "level": 4
+  },
+  {
+   "vi": "HSK 4: Nói nếu có cơ hội bạn muốn làm gì",
+   "hint": "如果有机会，我想去中国工作。",
+   "keywords": [
+    "如果"
+   ],
+   "level": 4
+  }
+ ]
+}
