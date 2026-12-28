@@ -1,0 +1,2973 @@
+{
+ "level": "Cấp 1 · N5",
+ "title": "Lần đầu tới Tokyo",
+ "chapters": [
+  {
+   "title": "1. Xin chào",
+   "lessons": [
+    {
+     "id": "ja-n5-hello",
+     "emoji": "👋",
+     "title": "Làm quen với Sakura",
+     "scene": "Bạn vừa tới Tokyo, gặp Sakura ở ký túc xá. Chào hỏi và giới thiệu bản thân.",
+     "sceneForTutor": "Hai người lần đầu gặp nhau ở ký túc xá trường đại học tại Tokyo.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Chào Sakura",
+       "hint": "こんにちは。はじめまして。",
+       "keywords": [
+        "こんにちは",
+        "はじめまして",
+        "おはよう",
+        "こんばんは",
+        "さくらさん"
+       ]
+      },
+      {
+       "vi": "Nói tên của bạn",
+       "hint": "わたしの名前は…です。",
+       "keywords": [
+        "名前",
+        "なまえ",
+        "といいます",
+        "ともうします",
+        "と申します",
+        "わたしは"
+       ]
+      },
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "ベトナム人です。",
+       "keywords": [
+        "ベトナム"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "さようなら。",
+       "keywords": [
+        "さようなら",
+        "さよなら",
+        "またね",
+        "じゃあね",
+        "また明日",
+        "またあした",
+        "バイバイ",
+        "ではまた"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-country",
+     "emoji": "🌏",
+     "title": "Bạn là người nước nào",
+     "scene": "Sakura hỏi bạn từ đâu tới. Nói quốc tịch, thành phố bạn sống và hỏi lại cô ấy.",
+     "sceneForTutor": "Sakura tò mò hỏi học viên là người nước nào, sống ở đâu, có biết nói tiếng Nhật không. Sakura là người Tokyo.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "ベトナムから来ました。",
+       "keywords": [
+        "ベトナム"
+       ]
+      },
+      {
+       "vi": "Hỏi Sakura là người ở đâu",
+       "hint": "さくらさんはどこから来ましたか。",
+       "keywords": [
+        "どこから",
+        "どちらから",
+        "どこの人",
+        "どこにすんで",
+        "どこに住んで",
+        "しゅっしん",
+        "出身"
+       ]
+      },
+      {
+       "vi": "Nói bạn sống ở Thành phố Hồ Chí Minh",
+       "hint": "ホーチミンにすんでいます。",
+       "keywords": [
+        "ホーチミン",
+        "ハノイ",
+        "サイゴン",
+        "すんでいます",
+        "住んでいます"
+       ]
+      },
+      {
+       "vi": "Nói bạn biết nói một chút tiếng Nhật",
+       "hint": "日本語が少し話せます。",
+       "keywords": [
+        "少し",
+        "すこし",
+        "ちょっと",
+        "日本語",
+        "にほんご"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-family",
+     "emoji": "👨‍👩‍👧",
+     "title": "Gia đình tôi",
+     "scene": "Sakura xem ảnh gia đình bạn trên điện thoại. Giới thiệu nhà bạn có những ai.",
+     "sceneForTutor": "Sakura đang xem ảnh gia đình của học viên trên điện thoại và hỏi về các thành viên.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói nhà bạn có mấy người",
+       "hint": "わたしのかぞくは三人です。",
+       "keywords": [
+        "かぞく",
+        "家族",
+        "三人",
+        "さんにん",
+        "3人"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bố mẹ",
+       "hint": "これは父と母です。",
+       "keywords": [
+        "父と母",
+        "ちちとはは",
+        "ちち",
+        "はは",
+        "お父さん",
+        "おとうさん",
+        "お母さん",
+        "おかあさん",
+        "りょうしん",
+        "両親"
+       ]
+      },
+      {
+       "vi": "Nói bạn có một cô con gái",
+       "hint": "むすめが一人います。",
+       "keywords": [
+        "むすめ",
+        "むすこ",
+        "息子",
+        "きょうだい",
+        "兄弟",
+        "おにいさん",
+        "おねえさん",
+        "おとうと",
+        "いもうと",
+        "弟が",
+        "妹が"
+       ]
+      },
+      {
+       "vi": "Hỏi nhà Sakura có mấy người",
+       "hint": "さくらさんのかぞくは何人ですか。",
+       "keywords": [
+        "何人",
+        "なんにん",
+        "ごかぞく",
+        "ご家族"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-numbers",
+     "emoji": "🔢",
+     "title": "Đếm số và số điện thoại",
+     "scene": "Sakura muốn lưu số điện thoại của bạn. Đếm số, đọc số điện thoại và nói tuổi.",
+     "sceneForTutor": "Sakura muốn trao đổi số điện thoại với học viên, trước tiên đố học viên đếm từ 1 đến 5 (いち、に、さん…), sau đó hỏi tuổi.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Đếm từ 1 đến 5",
+       "hint": "いち、に、さん、し、ご。",
+       "keywords": [
+        "いちにさん",
+        "さんしご",
+        "さんよんご",
+        "123",
+        "345",
+        "一二三"
+       ]
+      },
+      {
+       "vi": "Đọc số điện thoại của bạn",
+       "hint": "わたしの電話ばんごうは…です。",
+       "keywords": [
+        "電話",
+        "でんわ",
+        "ばんごう",
+        "番号"
+       ]
+      },
+      {
+       "vi": "Hỏi số điện thoại của Sakura",
+       "hint": "さくらさんの電話ばんごうは何ばんですか。",
+       "keywords": [
+        "何ばん",
+        "なんばん",
+        "何番",
+        "さくらさんの",
+        "おしえて",
+        "教えて"
+       ]
+      },
+      {
+       "vi": "Nói tuổi của bạn",
+       "hint": "四十二さいです。",
+       "keywords": [
+        "さいです",
+        "歳です",
+        "才です",
+        "十さい",
+        "十歳"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-polite",
+     "emoji": "🙏",
+     "title": "Cảm ơn, xin lỗi, không sao",
+     "scene": "Sakura giúp bạn xách đồ, rồi cô ấy lỡ làm đổ nước lên bàn. Cảm ơn, xin lỗi và đáp lại cho lịch sự.",
+     "sceneForTutor": "Sakura giúp học viên xách đồ lên phòng. Sau đó chính học viên lỡ đụng vào cốc nước, rồi Sakura cũng lỡ làm rơi sách của học viên. Tạo tình huống để học viên cảm ơn, đáp lại lời cảm ơn, xin lỗi và nói không sao.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Cảm ơn Sakura",
+       "hint": "ありがとうございます。",
+       "keywords": [
+        "ありがとう",
+        "どうも"
+       ]
+      },
+      {
+       "vi": "Đáp lại khi được cảm ơn",
+       "hint": "どういたしまして。",
+       "keywords": [
+        "どういたしまして",
+        "いえいえ",
+        "いいえ"
+       ]
+      },
+      {
+       "vi": "Xin lỗi",
+       "hint": "すみません。",
+       "keywords": [
+        "すみません",
+        "すいません",
+        "ごめん",
+        "もうしわけ",
+        "申し訳"
+       ]
+      },
+      {
+       "vi": "Nói không sao",
+       "hint": "だいじょうぶです。",
+       "keywords": [
+        "だいじょうぶ",
+        "大丈夫",
+        "気にしないで",
+        "きにしないで",
+        "いいですよ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-roommate",
+     "emoji": "🏠",
+     "title": "Ôn: Gặp bạn cùng phòng mới",
+     "scene": "Bạn cùng phòng mới tên Yuki dọn tới. Làm quen, kể về gia đình và trao số điện thoại.",
+     "sceneForTutor": "Bạn đóng vai Yuki (ゆき), bạn cùng phòng mới vừa dọn tới ký túc xá ở Tokyo (không phải Sakura). Bất ngờ nhỏ: giữa chừng Yuki ngồi nhầm lên giường của học viên rồi xin lỗi (あ、ごめんなさい！).",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Chào và nói tên",
+       "hint": "はじめまして、…です。",
+       "keywords": [
+        "はじめまして",
+        "こんにちは",
+        "名前",
+        "なまえ",
+        "ゆきさん"
+       ]
+      },
+      {
+       "vi": "Nói bạn là người Việt Nam",
+       "hint": "ベトナムから来ました。",
+       "keywords": [
+        "ベトナム"
+       ]
+      },
+      {
+       "vi": "Nói nhà bạn có mấy người",
+       "hint": "わたしのかぞくは三人です。",
+       "keywords": [
+        "かぞく",
+        "家族",
+        "三人",
+        "3人",
+        "ちち",
+        "はは",
+        "父と母"
+       ]
+      },
+      {
+       "vi": "Cho số điện thoại",
+       "hint": "電話ばんごうは…です。",
+       "keywords": [
+        "電話",
+        "でんわ",
+        "ばんごう",
+        "番号"
+       ]
+      },
+      {
+       "vi": "Đáp lại khi Yuki xin lỗi",
+       "hint": "だいじょうぶですよ。",
+       "keywords": [
+        "だいじょうぶ",
+        "大丈夫",
+        "気にしないで",
+        "きにしないで",
+        "いいですよ"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Ăn uống",
+   "lessons": [
+    {
+     "id": "ja-n5-noodles",
+     "emoji": "🍜",
+     "title": "Gọi ramen ở quán",
+     "scene": "Sakura dẫn bạn đi ăn ramen ở một quán nhỏ gần ga Shinjuku. Gọi món, hỏi giá và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai chủ quán ramen nhỏ gần ga Shinjuku: ラーメン 800円 một bát, ぎょうざ 300円. Nước trà (お茶) miễn phí.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói bạn muốn ăn ramen",
+       "hint": "ラーメンをください。",
+       "keywords": [
+        "ラーメン",
+        "らーめん"
+       ]
+      },
+      {
+       "vi": "Gọi 1 phần",
+       "hint": "一つおねがいします。",
+       "keywords": [
+        "一つ",
+        "ひとつ",
+        "一ぱい",
+        "いっぱい",
+        "1つ"
+       ]
+      },
+      {
+       "vi": "Hỏi bao nhiêu tiền",
+       "hint": "いくらですか。",
+       "keywords": [
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "ごちそうさまでした。ありがとうございます。",
+       "keywords": [
+        "ありがとう",
+        "どうも",
+        "ごちそうさま"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-drinks",
+     "emoji": "🧋",
+     "title": "Uống gì: trà, nước, cà phê",
+     "scene": "Sakura dẫn bạn vào quán cà phê. Gọi đồ uống cho hai người.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quán cà phê ở Shibuya, có お茶, コーヒー, 水, ぎゅうにゅう. Hỏi học viên uống gì, mấy cốc, uống nóng (ホット) hay đá (アイス).",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói bạn muốn uống trà",
+       "hint": "おちゃをください。",
+       "keywords": [
+        "お茶",
+        "おちゃ",
+        "こうちゃ",
+        "紅茶"
+       ]
+      },
+      {
+       "vi": "Hỏi có cà phê không",
+       "hint": "コーヒーはありますか。",
+       "keywords": [
+        "コーヒー"
+       ]
+      },
+      {
+       "vi": "Gọi hai cốc",
+       "hint": "二つください。",
+       "keywords": [
+        "二つ",
+        "ふたつ",
+        "2つ",
+        "二はい",
+        "2杯"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích uống nóng",
+       "hint": "ホットがいいです。",
+       "keywords": [
+        "ホット",
+        "あたたかい",
+        "温かい",
+        "あつい",
+        "熱い"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-price",
+     "emoji": "💰",
+     "title": "Bao nhiêu tiền",
+     "scene": "Bạn vào konbini mua nước và bánh mì. Hỏi giá và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai nhân viên konbini (コンビニ) ở Tokyo: 水 100円 một chai, パン 150円 một cái.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi giá chai nước",
+       "hint": "これはいくらですか。",
+       "keywords": [
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Mua hai chai nước",
+       "hint": "水を二本ください。",
+       "keywords": [
+        "二本",
+        "にほん",
+        "2本",
+        "水を",
+        "みずを"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng cộng bao nhiêu",
+       "hint": "ぜんぶでいくらですか。",
+       "keywords": [
+        "ぜんぶで",
+        "全部で",
+        "ごうけい",
+        "合計"
+       ]
+      },
+      {
+       "vi": "Đưa tiền",
+       "hint": "千円でおねがいします。",
+       "keywords": [
+        "千円",
+        "せんえん",
+        "1000円",
+        "円で",
+        "えんで"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-tasty",
+     "emoji": "😋",
+     "title": "Ngon không, thích không",
+     "scene": "Sakura nấu cơm mời bạn. Khen món ăn và nói bạn thích ăn gì.",
+     "sceneForTutor": "Sakura tự nấu cơm ở ký túc xá, có さかな, たまご, ごはん, みそしる, và hỏi học viên thấy ngon không, thích món nào, ăn thêm không.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Khen món ăn ngon",
+       "hint": "とてもおいしいです！",
+       "keywords": [
+        "おいしい",
+        "美味しい",
+        "うまい"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích món này",
+       "hint": "これ、すきです。",
+       "keywords": [
+        "すき",
+        "好き"
+       ]
+      },
+      {
+       "vi": "Nói món bạn không thích",
+       "hint": "にくはあまりすきじゃないです。",
+       "keywords": [
+        "すきじゃない",
+        "好きじゃない",
+        "すきではない",
+        "好きではない",
+        "きらい",
+        "嫌い",
+        "たべられない",
+        "食べられない"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn ăn thêm",
+       "hint": "もう少し食べたいです。",
+       "keywords": [
+        "もう少し",
+        "もうすこし",
+        "おかわり",
+        "もっと"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-bill",
+     "emoji": "🧾",
+     "title": "Gọi thêm và tính tiền",
+     "scene": "Ăn ở quán cơm suất (teishoku) với Sakura. Gọi phục vụ, gọi thêm cơm rồi tính tiền.",
+     "sceneForTutor": "Bạn đóng vai phục vụ quán cơm suất (定食屋). Học viên gọi bạn, gọi thêm một bát cơm (ごはんのおかわり), rồi tính tiền; tổng 2500円, trả bằng điện thoại (スマホ / PayPay) hoặc tiền mặt.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Gọi phục vụ",
+       "hint": "すみません！",
+       "keywords": [
+        "すみません",
+        "すいません"
+       ]
+      },
+      {
+       "vi": "Gọi thêm một bát cơm",
+       "hint": "ごはんをもう一つください。",
+       "keywords": [
+        "もう一つ",
+        "もうひとつ",
+        "おかわり",
+        "もう一ぱい",
+        "もういっぱい"
+       ]
+      },
+      {
+       "vi": "Xin tính tiền",
+       "hint": "おかいけいおねがいします。",
+       "keywords": [
+        "かいけい",
+        "会計",
+        "おあいそ",
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Nói trả bằng điện thoại",
+       "hint": "スマホではらいます。",
+       "keywords": [
+        "スマホ",
+        "ペイペイ",
+        "カード",
+        "電話で",
+        "でんわで",
+        "けいたい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-soldout",
+     "emoji": "🍽️",
+     "title": "Ôn: Quán hết món bạn gọi",
+     "scene": "Ở quán ramen, món bạn muốn đã hết. Chọn món khác, gọi đồ uống và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai chủ quán ramen. Bất ngờ nhỏ: món học viên gọi đầu tiên đã hết (すみません、売り切れです), gợi ý チャーハン hoặc ぎょうざ thay thế.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Gọi ramen",
+       "hint": "ラーメンをください。",
+       "keywords": [
+        "ラーメン",
+        "らーめん"
+       ]
+      },
+      {
+       "vi": "Chọn món khác khi hết",
+       "hint": "じゃあ、チャーハンにします。",
+       "keywords": [
+        "チャーハン",
+        "ぎょうざ",
+        "にします"
+       ]
+      },
+      {
+       "vi": "Gọi đồ uống",
+       "hint": "それから、おちゃもください。",
+       "keywords": [
+        "お茶",
+        "おちゃ",
+        "みず",
+        "ジュース",
+        "のみもの",
+        "飲み物",
+        "コーラ"
+       ]
+      },
+      {
+       "vi": "Hỏi bao nhiêu tiền",
+       "hint": "いくらですか。",
+       "keywords": [
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "ごちそうさまでした。",
+       "keywords": [
+        "ごちそうさま",
+        "ありがとう",
+        "さようなら"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Thời gian",
+   "lessons": [
+    {
+     "id": "ja-n5-time",
+     "emoji": "⏰",
+     "title": "Bây giờ mấy giờ",
+     "scene": "Sakura gọi hỏi giờ giấc sinh hoạt của bạn. Hỏi và nói giờ.",
+     "sceneForTutor": "Sakura gọi điện, hỏi giờ hiện tại và hỏi học viên mấy giờ đi làm, mấy giờ đi ngủ.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi bây giờ mấy giờ",
+       "hint": "今、何時ですか。",
+       "keywords": [
+        "何時",
+        "なんじ"
+       ]
+      },
+      {
+       "vi": "Nói giờ bây giờ",
+       "hint": "八時です。",
+       "keywords": [
+        "時です",
+        "じです",
+        "時半",
+        "じはん",
+        "分です",
+        "ふんです",
+        "ぷんです"
+       ]
+      },
+      {
+       "vi": "Hỏi Sakura mấy giờ đi học",
+       "hint": "さくらさんは何時に学校へ行きますか。",
+       "keywords": [
+        "学校",
+        "がっこう",
+        "大学",
+        "だいがく",
+        "じゅぎょう",
+        "授業"
+       ]
+      },
+      {
+       "vi": "Nói bạn ngủ lúc mấy giờ",
+       "hint": "十一時にねます。",
+       "keywords": [
+        "ねます",
+        "寝ます",
+        "ねる",
+        "寝る"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-date",
+     "emoji": "📆",
+     "title": "Hôm nay thứ mấy, ngày mấy",
+     "scene": "Bạn quên mất hôm nay là ngày nào. Hỏi Sakura thứ, ngày và nói sinh nhật bạn.",
+     "sceneForTutor": "Học viên quên hôm nay thứ mấy ngày mấy. Sakura trả lời rồi hỏi sinh nhật của học viên.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi hôm nay thứ mấy",
+       "hint": "今日は何よう日ですか。",
+       "keywords": [
+        "何よう日",
+        "なんようび",
+        "何曜日",
+        "なんよう日"
+       ]
+      },
+      {
+       "vi": "Hỏi hôm nay ngày mấy",
+       "hint": "今日は何日ですか。",
+       "keywords": [
+        "何日",
+        "なんにち"
+       ]
+      },
+      {
+       "vi": "Nói sinh nhật của bạn",
+       "hint": "わたしのたんじょう日は五月十日です。",
+       "keywords": [
+        "たんじょう日",
+        "たんじょうび",
+        "誕生日"
+       ]
+      },
+      {
+       "vi": "Hỏi sinh nhật Sakura",
+       "hint": "さくらさんのたんじょう日はいつですか。",
+       "keywords": [
+        "いつですか",
+        "はいつ",
+        "さくらさんの"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-weekend",
+     "emoji": "📅",
+     "title": "Hẹn đi chơi cuối tuần",
+     "scene": "Sakura rủ bạn đi leo núi Takao. Nói ngày, giờ và đồng ý đi.",
+     "sceneForTutor": "Bạn rủ học viên cuối tuần đi leo núi Takao (高尾山) ở ngoại ô Tokyo, đi tàu khoảng 1 tiếng.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi đi lúc mấy giờ",
+       "hint": "何時に行きますか。",
+       "keywords": [
+        "何時",
+        "なんじ",
+        "いつ行",
+        "いついき"
+       ]
+      },
+      {
+       "vi": "Nói một ngày trong tuần",
+       "hint": "土よう日はどうですか。",
+       "keywords": [
+        "月よう",
+        "火よう",
+        "水よう",
+        "木よう",
+        "金よう",
+        "土よう",
+        "日よう",
+        "月曜",
+        "火曜",
+        "水曜",
+        "木曜",
+        "金曜",
+        "土曜",
+        "日曜",
+        "げつよう",
+        "すいよう",
+        "もくよう",
+        "きんよう",
+        "どよう",
+        "にちよう",
+        "あした",
+        "明日",
+        "しゅうまつ",
+        "週末"
+       ]
+      },
+      {
+       "vi": "Đồng ý đi",
+       "hint": "いいですね。行きましょう！",
+       "keywords": [
+        "行きましょう",
+        "いきましょう",
+        "いいですね",
+        "いいね",
+        "ぜひ",
+        "オッケー",
+        "わかりました"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "じゃあ、またあした！",
+       "keywords": [
+        "さようなら",
+        "さよなら",
+        "またね",
+        "じゃあね",
+        "また明日",
+        "またあした",
+        "バイバイ",
+        "ではまた"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-days",
+     "emoji": "🗓️",
+     "title": "Hôm qua, hôm nay, ngày mai",
+     "scene": "Sakura hỏi bạn hôm qua làm gì, hôm nay và ngày mai thế nào.",
+     "sceneForTutor": "Sakura hỏi chuyện hằng ngày: hôm qua học viên ở đâu, hôm nay có bận không, ngày mai đi đâu.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói hôm qua bạn ở nhà",
+       "hint": "きのうはうちにいました。",
+       "keywords": [
+        "きのう",
+        "昨日"
+       ]
+      },
+      {
+       "vi": "Nói hôm nay bạn rất bận",
+       "hint": "今日はとてもいそがしいです。",
+       "keywords": [
+        "いそがしい",
+        "忙しい"
+       ]
+      },
+      {
+       "vi": "Nói ngày mai bạn đi đâu",
+       "hint": "あしたはスーパーへ行きます。",
+       "keywords": [
+        "あした",
+        "明日",
+        "あす"
+       ]
+      },
+      {
+       "vi": "Hỏi Sakura ngày mai làm gì",
+       "hint": "さくらさんはあした何をしますか。",
+       "keywords": [
+        "何をします",
+        "なにをします",
+        "何します",
+        "なにします",
+        "何をする",
+        "なにする"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-weather",
+     "emoji": "🌦️",
+     "title": "Thời tiết: nóng, lạnh, mưa",
+     "scene": "Sakura hỏi thời tiết ở Việt Nam. Nói chuyện trời nóng, lạnh, mưa.",
+     "sceneForTutor": "Sakura nói Tokyo hôm nay hơi lạnh (ちょっとさむい) và hỏi thời tiết ở chỗ học viên.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi thời tiết hôm nay",
+       "hint": "今日の天気はどうですか。",
+       "keywords": [
+        "天気",
+        "てんき"
+       ]
+      },
+      {
+       "vi": "Nói ở chỗ bạn trời nóng",
+       "hint": "こちらはとてもあついです。",
+       "keywords": [
+        "あつい",
+        "暑い"
+       ]
+      },
+      {
+       "vi": "Nói ngày mai trời mưa",
+       "hint": "あしたは雨がふります。",
+       "keywords": [
+        "雨が",
+        "雨です",
+        "あめが",
+        "あめです",
+        "ふります",
+        "降ります"
+       ]
+      },
+      {
+       "vi": "Nói Sài Gòn không lạnh",
+       "hint": "サイゴンはさむくないです。",
+       "keywords": [
+        "さむくない",
+        "寒くない",
+        "さむい",
+        "寒い"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-rain",
+     "emoji": "☔",
+     "title": "Ôn: Đổi giờ hẹn vì trời mưa",
+     "scene": "Sakura gọi báo ngày mai trời mưa. Đổi sang ngày khác, chốt giờ hẹn.",
+     "sceneForTutor": "Sakura gọi vì kế hoạch đi núi Takao (高尾山) ngày mai: dự báo trời mưa. Bất ngờ nhỏ: khi học viên đề nghị giờ mới, Sakura nói giờ đó bận (その時間はちょっと…) và xin giờ khác.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi thời tiết ngày mai",
+       "hint": "あしたの天気はどうですか。",
+       "keywords": [
+        "天気",
+        "てんき",
+        "雨が",
+        "あめが"
+       ]
+      },
+      {
+       "vi": "Đề nghị đi ngày khác",
+       "hint": "日よう日に行きましょう。",
+       "keywords": [
+        "月よう",
+        "火よう",
+        "水よう",
+        "木よう",
+        "金よう",
+        "土よう",
+        "日よう",
+        "月曜",
+        "火曜",
+        "水曜",
+        "木曜",
+        "金曜",
+        "土曜",
+        "日曜",
+        "げつよう",
+        "すいよう",
+        "もくよう",
+        "きんよう",
+        "どよう",
+        "にちよう",
+        "ほかの日",
+        "べつの日",
+        "別の日",
+        "らいしゅう",
+        "来週"
+       ]
+      },
+      {
+       "vi": "Nói giờ hẹn mới",
+       "hint": "午後三時はどうですか。",
+       "keywords": [
+        "午後",
+        "ごご",
+        "午前",
+        "ごぜん",
+        "時に",
+        "時は",
+        "時半",
+        "じはん"
+       ]
+      },
+      {
+       "vi": "Đồng ý",
+       "hint": "わかりました。いいですよ。",
+       "keywords": [
+        "わかりました",
+        "分かりました",
+        "いいですよ",
+        "いいですね",
+        "オッケー"
+       ]
+      },
+      {
+       "vi": "Chào tạm biệt",
+       "hint": "じゃあ、また日よう日に。",
+       "keywords": [
+        "さようなら",
+        "さよなら",
+        "またね",
+        "じゃあね",
+        "また明日",
+        "またあした",
+        "バイバイ",
+        "ではまた",
+        "また日よう",
+        "また日曜"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Đi lại",
+   "lessons": [
+    {
+     "id": "ja-n5-where",
+     "emoji": "🧭",
+     "title": "Đi đâu",
+     "scene": "Gặp Sakura ngoài đường. Hỏi cô ấy đi đâu và rủ đi cùng.",
+     "sceneForTutor": "Sakura tình cờ gặp học viên ngoài đường, đang đi tới siêu thị (スーパー). Hỏi qua lại đi đâu, đi bằng gì.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi Sakura đi đâu",
+       "hint": "どこへ行きますか。",
+       "keywords": [
+        "どこへ",
+        "どこに行",
+        "どこにいく",
+        "どこ行",
+        "どこいく",
+        "どちらへ"
+       ]
+      },
+      {
+       "vi": "Nói bạn đi đâu",
+       "hint": "スーパーへ行きます。",
+       "keywords": [
+        "スーパー",
+        "コンビニ",
+        "デパート",
+        "駅へ",
+        "えきへ",
+        "店へ",
+        "みせへ"
+       ]
+      },
+      {
+       "vi": "Rủ đi cùng",
+       "hint": "いっしょに行きましょう。",
+       "keywords": [
+        "いっしょ",
+        "一緒"
+       ]
+      },
+      {
+       "vi": "Hỏi đi bằng gì",
+       "hint": "何で行きますか。",
+       "keywords": [
+        "何で",
+        "なんで",
+        "バス",
+        "電車",
+        "でんしゃ",
+        "ちかてつ",
+        "地下鉄",
+        "あるいて",
+        "歩いて"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-directions",
+     "emoji": "➡️",
+     "title": "Ở đâu: trái, phải, phía trước",
+     "scene": "Bạn tìm ga tàu ở Ueno. Hỏi đường người đi đường (Sakura đóng vai).",
+     "sceneForTutor": "Bạn đóng vai người đi đường gần công viên Ueno. Ga JR Ueno (駅) ở phía trước, rẽ phải (右), không xa, đi bộ 十分.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Hỏi ga tàu ở đâu",
+       "hint": "すみません、駅はどこですか。",
+       "keywords": [
+        "どこ"
+       ]
+      },
+      {
+       "vi": "Hỏi bên trái hay bên phải",
+       "hint": "右ですか、左ですか。",
+       "keywords": [
+        "右です",
+        "左です",
+        "右に",
+        "左に",
+        "右へ",
+        "左へ",
+        "みぎ",
+        "ひだり"
+       ]
+      },
+      {
+       "vi": "Hỏi có xa không",
+       "hint": "とおいですか。",
+       "keywords": [
+        "とおい",
+        "遠い",
+        "ちかい",
+        "近い"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "ありがとうございます。",
+       "keywords": [
+        "ありがとう",
+        "どうも"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-taxi",
+     "emoji": "🚕",
+     "title": "Đi taxi, đi xe buýt",
+     "scene": "Bạn lên taxi (Sakura đóng vai tài xế). Nói nơi đến, hỏi bao lâu và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai tài xế taxi ở Tokyo. Từ đây tới tháp Tokyo (東京タワー) mất 二十分, giá 2500円.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói nơi bạn muốn đến",
+       "hint": "とうきょうタワーまでおねがいします。",
+       "keywords": [
+        "東京タワー",
+        "とうきょうタワー",
+        "タワー",
+        "まで"
+       ]
+      },
+      {
+       "vi": "Hỏi đi mất bao lâu",
+       "hint": "どのぐらいかかりますか。",
+       "keywords": [
+        "どのぐらい",
+        "どのくらい",
+        "何分",
+        "なんぷん",
+        "なんふん",
+        "かかります"
+       ]
+      },
+      {
+       "vi": "Nói dừng ở đây",
+       "hint": "ここでとめてください。",
+       "keywords": [
+        "ここで",
+        "とめて",
+        "止めて",
+        "ここまで"
+       ]
+      },
+      {
+       "vi": "Trả tiền và cảm ơn",
+       "hint": "はい、どうぞ。ありがとうございました。",
+       "keywords": [
+        "ありがとう",
+        "どうも",
+        "どうぞ",
+        "カードで"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-ticket",
+     "emoji": "🚆",
+     "title": "Mua vé, hỏi giờ tàu",
+     "scene": "Mua vé tàu đi Kamakura ở ga Tokyo. Hỏi giờ tàu và giá vé.",
+     "sceneForTutor": "Bạn đóng vai nhân viên bán vé ở ga Tokyo (東京駅). Tàu đi Kamakura (鎌倉) có lúc 九時 và 十一時, vé 950円 một người.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói muốn mua vé đi Kamakura",
+       "hint": "かまくらまでのきっぷをください。",
+       "keywords": [
+        "きっぷ",
+        "切符",
+        "かまくら",
+        "鎌倉"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ có chuyến",
+       "hint": "何時の電車がありますか。",
+       "keywords": [
+        "何時",
+        "なんじ",
+        "電車は",
+        "でんしゃは"
+       ]
+      },
+      {
+       "vi": "Hỏi giá vé",
+       "hint": "一まいいくらですか。",
+       "keywords": [
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Mua hai vé",
+       "hint": "二まいください。",
+       "keywords": [
+        "二まい",
+        "にまい",
+        "二枚",
+        "2枚",
+        "2まい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-hotel",
+     "emoji": "🏨",
+     "title": "Ở khách sạn: phòng, chìa khóa",
+     "scene": "Bạn nhận phòng khách sạn ở Asakusa. Nói muốn phòng, ở mấy đêm, hỏi số phòng và giờ ăn sáng.",
+     "sceneForTutor": "Bạn đóng vai lễ tân khách sạn ở Asakusa (浅草). Phòng 308 (三〇八), ăn sáng từ 七時 đến 九時.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói bạn muốn một phòng",
+       "hint": "へやをおねがいします。",
+       "keywords": [
+        "へや",
+        "部屋",
+        "チェックイン"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở hai đêm",
+       "hint": "二はくです。",
+       "keywords": [
+        "二はく",
+        "にはく",
+        "二泊",
+        "2泊",
+        "ふつか",
+        "二日"
+       ]
+      },
+      {
+       "vi": "Hỏi phòng số mấy",
+       "hint": "へやは何ばんですか。",
+       "keywords": [
+        "何ばん",
+        "なんばん",
+        "何番",
+        "何号",
+        "なんごう"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ ăn sáng",
+       "hint": "あさごはんは何時からですか。",
+       "keywords": [
+        "あさごはん",
+        "朝ごはん",
+        "朝食",
+        "ちょうしょく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-lost",
+     "emoji": "🗺️",
+     "title": "Ôn: Lạc đường gọi Sakura",
+     "scene": "Bạn bị lạc ở Shibuya và gọi Sakura. Tả chỗ bạn đứng và hỏi cách về.",
+     "sceneForTutor": "Học viên bị lạc đường ở Shibuya và gọi điện cho Sakura. Sakura hỏi học viên đang ở đâu, gần đó có gì, rồi khuyên đi taxi về khách sạn. Bất ngờ nhỏ: điện thoại học viên sắp hết pin (じゅうでんがない), cần nói nhanh.",
+     "pace": 1,
+     "missions": [
+      {
+       "vi": "Nói bạn không biết đây là đâu",
+       "hint": "ここがどこか分かりません。",
+       "keywords": [
+        "わかりません",
+        "分かりません",
+        "わからない",
+        "分からない",
+        "まいご",
+        "迷子",
+        "みちにまよ",
+        "道にまよ",
+        "道に迷"
+       ]
+      },
+      {
+       "vi": "Tả chỗ bạn đứng",
+       "hint": "大きい店の前にいます。",
+       "keywords": [
+        "前に",
+        "まえに",
+        "ちかく",
+        "近く",
+        "となり",
+        "そば"
+       ]
+      },
+      {
+       "vi": "Hỏi đi về thế nào",
+       "hint": "どうやってかえりますか。",
+       "keywords": [
+        "どうやって",
+        "かえり",
+        "帰り",
+        "もどり",
+        "戻り"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ đi taxi",
+       "hint": "タクシーでかえります。",
+       "keywords": [
+        "タクシー"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "ありがとう。じゃあね。",
+       "keywords": [
+        "ありがとう",
+        "さようなら",
+        "さよなら",
+        "またね",
+        "じゃあね",
+        "また明日",
+        "またあした",
+        "バイバイ",
+        "ではまた"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Mua sắm",
+   "lessons": [
+    {
+     "id": "ja-n5-clothes",
+     "emoji": "👕",
+     "title": "Mua quần áo: màu, cỡ",
+     "pace": 2,
+     "scene": "Bạn vào cửa hàng quần áo trên phố Takeshita, Harajuku. Hỏi màu, cỡ và xin thử.",
+     "sceneForTutor": "Bạn đóng vai nhân viên cửa hàng quần áo trên phố 竹下通り, 原宿. Áo có màu 赤 (あか), 白 (しろ), 黒 (くろ); cỡ Lサイズ còn, cỡ Sサイズ hết màu đỏ.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua áo",
+       "hint": "シャツを 買いたいです。",
+       "keywords": [
+        "シャツ",
+        "買いたい",
+        "かいたい",
+        "ふく",
+        "服を",
+        "服が"
+       ]
+      },
+      {
+       "vi": "Hỏi có màu trắng không",
+       "hint": "白いのは ありますか。",
+       "keywords": [
+        "白い",
+        "しろい",
+        "赤い",
+        "あかい",
+        "黒い",
+        "くろい",
+        "いろ",
+        "色は",
+        "色が"
+       ]
+      },
+      {
+       "vi": "Hỏi cỡ lớn hơn",
+       "hint": "もうすこし 大きいのは ありますか。",
+       "keywords": [
+        "大きい",
+        "おおきい",
+        "小さい",
+        "ちいさい",
+        "サイズ"
+       ]
+      },
+      {
+       "vi": "Hỏi có thử được không",
+       "hint": "きて みても いいですか。",
+       "keywords": [
+        "きてみ",
+        "着てみ",
+        "しちゃく",
+        "試着"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-bargain",
+     "emoji": "🏷️",
+     "title": "Mặc cả ở chợ (安くして)",
+     "pace": 2,
+     "scene": "Ở chợ Ameyoko (Ueno), bạn muốn mua một cái quạt giấy (扇子). Hỏi giá và mặc cả.",
+     "sceneForTutor": "Bạn đóng vai người bán hàng ở chợ アメ横, 上野. Quạt giấy 扇子 giá 2000円, có thể bớt tới 1500円 nếu học viên mặc cả hai lần (ở Nhật ít khi mặc cả, nhưng ở アメ横 người bán vui vẻ bớt chút ít).",
+     "missions": [
+      {
+       "vi": "Hỏi giá",
+       "hint": "これは いくらですか。",
+       "keywords": [
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Nói đắt quá",
+       "hint": "ちょっと 高いですね。",
+       "keywords": [
+        "高い",
+        "たかい"
+       ]
+      },
+      {
+       "vi": "Xin bớt",
+       "hint": "すこし 安く して ください。",
+       "keywords": [
+        "安く",
+        "やすく"
+       ]
+      },
+      {
+       "vi": "Chốt mua",
+       "hint": "じゃあ、これを ください。",
+       "keywords": [
+        "これをください",
+        "これにします",
+        "買います",
+        "かいます"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-fruit",
+     "emoji": "🍉",
+     "title": "Mua trái cây theo quả, theo túi",
+     "pace": 2,
+     "scene": "Bạn mua táo và quýt ở tiệm rau quả (八百屋) gần nhà. Ở Nhật trái cây thường bán theo quả hoặc theo túi.",
+     "sceneForTutor": "Bạn đóng vai bà bán hàng ở tiệm rau quả 八百屋 khu 谷中銀座: りんご 150円 một quả, みかん 300円 một túi, đều rất ngọt.",
+     "missions": [
+      {
+       "vi": "Hỏi táo bao nhiêu một quả",
+       "hint": "りんごは 一つ いくらですか。",
+       "keywords": [
+        "いくら",
+        "一つ",
+        "ひとつ"
+       ]
+      },
+      {
+       "vi": "Mua hai quả",
+       "hint": "りんごを 二つ ください。",
+       "keywords": [
+        "二つ",
+        "ふたつ",
+        "三つ",
+        "みっつ"
+       ]
+      },
+      {
+       "vi": "Hỏi có ngọt không",
+       "hint": "あまいですか。",
+       "keywords": [
+        "あまい",
+        "甘い"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng cộng bao nhiêu",
+       "hint": "ぜんぶで いくらですか。",
+       "keywords": [
+        "ぜんぶで",
+        "全部で"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-pay",
+     "emoji": "📱",
+     "title": "Trả bằng PayPay, Suica hay tiền mặt",
+     "pace": 2,
+     "scene": "Tính tiền ở cửa hàng tiện lợi (konbini). Hỏi trả bằng thẻ hoặc PayPay, nói bạn không có tiền mặt.",
+     "sceneForTutor": "Bạn đóng vai thu ngân ở コンビニ. Tổng 1280円. Học viên chưa quen trả bằng điện thoại (PayPay) hay chạm thẻ Suica, bạn hướng dẫn quét mã QR hoặc chạm thẻ.",
+     "missions": [
+      {
+       "vi": "Hỏi trả bằng thẻ / điện thoại được không",
+       "hint": "カードで いいですか。",
+       "keywords": [
+        "カード",
+        "ペイペイ",
+        "スイカ",
+        "でんわで"
+       ]
+      },
+      {
+       "vi": "Nói bạn không có tiền mặt",
+       "hint": "げんきんが ありません。",
+       "keywords": [
+        "げんきん",
+        "現金"
+       ]
+      },
+      {
+       "vi": "Nhờ chỉ cách quét mã",
+       "hint": "どう すれば いいですか。",
+       "keywords": [
+        "どうすれば",
+        "どうやって"
+       ]
+      },
+      {
+       "vi": "Xin hóa đơn",
+       "hint": "レシートを ください。",
+       "keywords": [
+        "レシート",
+        "りょうしゅうしょ",
+        "領収書"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-return",
+     "emoji": "🔄",
+     "title": "Đổi hàng bị lỗi",
+     "pace": 2,
+     "scene": "Áo bạn mua hôm qua ở Shibuya bị rách. Quay lại cửa hàng xin đổi.",
+     "sceneForTutor": "Bạn đóng vai nhân viên cửa hàng quần áo ở 渋谷. Học viên mang áo mua hôm qua quay lại vì bị hỏng; đồng ý đổi cái mới nếu có レシート.",
+     "missions": [
+      {
+       "vi": "Nói bạn mua áo này hôm qua",
+       "hint": "きのう この シャツを 買いました。",
+       "keywords": [
+        "きのう",
+        "昨日",
+        "買いました",
+        "かいました"
+       ]
+      },
+      {
+       "vi": "Nói áo bị hỏng",
+       "hint": "ここに あなが あります。",
+       "keywords": [
+        "あな",
+        "穴が",
+        "やぶれ",
+        "破れ",
+        "きず"
+       ]
+      },
+      {
+       "vi": "Xin đổi cái khác",
+       "hint": "新しいのと かえて ください。",
+       "keywords": [
+        "かえて",
+        "替えて",
+        "交換",
+        "こうかん"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "ありがとうございます。",
+       "keywords": [
+        "ありがとう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-gifts",
+     "emoji": "🎁",
+     "title": "Ôn: Mua quà cho gia đình",
+     "pace": 2,
+     "scene": "Mua quà (お土産) cho vợ và con gái ở phố Nakamise, Asakusa trước khi về nước. Chọn màu, mặc cả và trả tiền.",
+     "sceneForTutor": "Bạn đóng vai người bán khăn 手ぬぐい và trà ở phố 仲見世通り, 浅草. Bất ngờ nhỏ: màu học viên chọn đầu tiên đã hết, phải chọn màu khác.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua quà cho con gái",
+       "hint": "むすめに おみやげを 買いたいです。",
+       "keywords": [
+        "おみやげ",
+        "お土産",
+        "プレゼント"
+       ]
+      },
+      {
+       "vi": "Hỏi màu khác khi màu đó hết",
+       "hint": "ほかの いろは ありますか。",
+       "keywords": [
+        "ほかのいろ",
+        "他の色",
+        "いろ",
+        "色は"
+       ]
+      },
+      {
+       "vi": "Mặc cả",
+       "hint": "すこし 安く なりますか。",
+       "keywords": [
+        "安く",
+        "やすく"
+       ]
+      },
+      {
+       "vi": "Trả bằng thẻ hoặc tiền mặt",
+       "hint": "カードで はらいます。",
+       "keywords": [
+        "カード",
+        "げんきん",
+        "現金",
+        "ペイペイ"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và chào",
+       "hint": "ありがとうございました。さようなら。",
+       "keywords": [
+        "ありがとう",
+        "さようなら"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Sở thích",
+   "lessons": [
+    {
+     "id": "ja-n5-hobby",
+     "emoji": "🎨",
+     "title": "Bạn thích làm gì lúc rảnh",
+     "pace": 2,
+     "scene": "Sakura hỏi bạn lúc rảnh hay làm gì. Kể sở thích và hỏi lại cô ấy.",
+     "sceneForTutor": "Sakura hỏi học viên lúc rảnh làm gì. Sakura thích カラオケ và leo núi (山のぼり).",
+     "missions": [
+      {
+       "vi": "Hỏi Sakura lúc rảnh làm gì",
+       "hint": "ひまな 時、何を しますか。",
+       "keywords": [
+        "ひまな",
+        "暇な",
+        "しゅみ",
+        "趣味"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích đọc sách",
+       "hint": "私は 本を 読むのが 好きです。",
+       "keywords": [
+        "好き",
+        "すき"
+       ]
+      },
+      {
+       "vi": "Nói cuối tuần bạn thường làm gì",
+       "hint": "しゅうまつは よく 山に 行きます。",
+       "keywords": [
+        "しゅうまつ",
+        "週末",
+        "土曜日",
+        "どようび",
+        "日曜日",
+        "にちようび"
+       ]
+      },
+      {
+       "vi": "Hỏi Sakura có thích không",
+       "hint": "さくらさんも 好きですか。",
+       "keywords": [
+        "さんも",
+        "あなたも",
+        "好きですか",
+        "すきですか"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-sports",
+     "emoji": "🏃",
+     "title": "Thể thao: chạy bộ, bơi",
+     "pace": 2,
+     "scene": "Nói chuyện thể thao với Sakura và rủ cô ấy cùng tập.",
+     "sceneForTutor": "Sakura hỏi học viên có chơi thể thao không. Sakura biết bơi, thích バドミントン.",
+     "missions": [
+      {
+       "vi": "Nói bạn chạy bộ mỗi sáng",
+       "hint": "毎朝 ジョギングを します。",
+       "keywords": [
+        "ジョギング",
+        "走り",
+        "はしり",
+        "ランニング"
+       ]
+      },
+      {
+       "vi": "Hỏi Sakura có biết bơi không",
+       "hint": "およげますか。",
+       "keywords": [
+        "およげ",
+        "泳げ",
+        "すいえい",
+        "水泳"
+       ]
+      },
+      {
+       "vi": "Nói môn bóng bạn thích",
+       "hint": "サッカーが 好きです。",
+       "keywords": [
+        "サッカー",
+        "バスケ",
+        "テニス",
+        "バドミントン",
+        "やきゅう",
+        "野球"
+       ]
+      },
+      {
+       "vi": "Rủ cùng tập",
+       "hint": "いっしょに しませんか。",
+       "keywords": [
+        "いっしょに",
+        "一緒に",
+        "しませんか",
+        "しましょう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-movie",
+     "emoji": "🎬",
+     "title": "Xem phim, nghe nhạc",
+     "pace": 2,
+     "scene": "Rủ Sakura đi xem phim tối nay ở Shinjuku và hẹn chỗ gặp.",
+     "sceneForTutor": "Sakura được học viên rủ đi xem phim ở 新宿. Phim bắt đầu lúc 七時半 (7:30 tối). Sakura thích nghe J-POP.",
+     "missions": [
+      {
+       "vi": "Rủ đi xem phim",
+       "hint": "こんばん えいがを 見に 行きませんか。",
+       "keywords": [
+        "えいが",
+        "映画"
+       ]
+      },
+      {
+       "vi": "Hỏi phim mấy giờ bắt đầu",
+       "hint": "何時に はじまりますか。",
+       "keywords": [
+        "何時",
+        "なんじ",
+        "はじまり",
+        "始まり"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích nghe nhạc gì",
+       "hint": "日本の おんがくを 聞くのが 好きです。",
+       "keywords": [
+        "おんがく",
+        "音楽",
+        "うた",
+        "歌が",
+        "歌を"
+       ]
+      },
+      {
+       "vi": "Hẹn chỗ gặp",
+       "hint": "しんじゅく駅の 前で 会いましょう。",
+       "keywords": [
+        "会いましょう",
+        "あいましょう",
+        "まちあわせ",
+        "待ち合わせ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-hotpot",
+     "emoji": "🍲",
+     "title": "Rủ bạn đi ăn lẩu (なべ)",
+     "pace": 2,
+     "scene": "Rủ Sakura đi ăn lẩu (なべ) tối nay. Hỏi ăn cay được không, gọi món và mời.",
+     "sceneForTutor": "Sakura được học viên rủ đi ăn lẩu (キムチなべ hoặc しゃぶしゃぶ). Sakura ăn cay được một chút.",
+     "missions": [
+      {
+       "vi": "Rủ đi ăn lẩu",
+       "hint": "こんばん なべを 食べに 行きませんか。",
+       "keywords": [
+        "なべ",
+        "鍋を",
+        "鍋に",
+        "しゃぶしゃぶ"
+       ]
+      },
+      {
+       "vi": "Hỏi ăn cay được không",
+       "hint": "からい ものは だいじょうぶですか。",
+       "keywords": [
+        "からい",
+        "辛い"
+       ]
+      },
+      {
+       "vi": "Nói gọi món gì",
+       "hint": "ぎゅうにくと やさいを たのみましょう。",
+       "keywords": [
+        "ぎゅうにく",
+        "牛肉",
+        "やさい",
+        "野菜",
+        "たのみ",
+        "頼み"
+       ]
+      },
+      {
+       "vi": "Nói hôm nay bạn mời",
+       "hint": "きょうは 私が はらいます。",
+       "keywords": [
+        "私がはらい",
+        "わたしがはらい",
+        "おごり",
+        "ごちそう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-decline",
+     "emoji": "🙅",
+     "title": "Từ chối lịch sự (すみません、ちょっと…)",
+     "pace": 2,
+     "scene": "Sakura rủ bạn đi hát karaoke tối nay nhưng bạn bận. Từ chối cho khéo.",
+     "sceneForTutor": "Sakura rủ học viên tối nay đi hát カラオケ. Học viên phải từ chối lịch sự (kiểu Nhật: すみません、ちょっと…) và hẹn lần sau.",
+     "missions": [
+      {
+       "vi": "Cảm ơn lời mời",
+       "hint": "さそって くれて ありがとう。",
+       "keywords": [
+        "ありがとう"
+       ]
+      },
+      {
+       "vi": "Từ chối",
+       "hint": "すみません、きょうは ちょっと…",
+       "keywords": [
+        "ちょっと",
+        "すみません",
+        "ごめん",
+        "いけません"
+       ]
+      },
+      {
+       "vi": "Nói lý do",
+       "hint": "しごとが あります。",
+       "keywords": [
+        "しごと",
+        "仕事",
+        "いそがしい",
+        "忙しい",
+        "ようじ",
+        "用事"
+       ]
+      },
+      {
+       "vi": "Hẹn lần sau",
+       "hint": "また こんど さそって ください。",
+       "keywords": [
+        "こんど",
+        "今度"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-weekend",
+     "emoji": "🌤️",
+     "title": "Ôn: Cuối tuần làm gì",
+     "pace": 2,
+     "scene": "Lên kế hoạch cuối tuần với Sakura: kể sở thích, rủ đi chơi, chọn ngày.",
+     "sceneForTutor": "Sakura bàn kế hoạch cuối tuần. Bất ngờ nhỏ: Sakura rủ đi chơi thứ Bảy (土曜日) nhưng học viên có việc, phải từ chối lịch sự rồi chọn Chủ nhật (日曜日).",
+     "missions": [
+      {
+       "vi": "Hỏi cuối tuần Sakura làm gì",
+       "hint": "しゅうまつは 何を しますか。",
+       "keywords": [
+        "しゅうまつ",
+        "週末",
+        "何をしますか"
+       ]
+      },
+      {
+       "vi": "Kể sở thích của bạn",
+       "hint": "私は ジョギングが 好きです。",
+       "keywords": [
+        "好き",
+        "すき"
+       ]
+      },
+      {
+       "vi": "Rủ đi xem phim",
+       "hint": "いっしょに えいがを 見に 行きませんか。",
+       "keywords": [
+        "えいが",
+        "映画",
+        "いっしょに",
+        "一緒に"
+       ]
+      },
+      {
+       "vi": "Từ chối lịch sự ngày thứ Bảy",
+       "hint": "すみません、土曜日は ちょっと…",
+       "keywords": [
+        "すみません",
+        "ちょっと",
+        "ごめん"
+       ]
+      },
+      {
+       "vi": "Chốt Chủ nhật",
+       "hint": "じゃあ、日曜日に 会いましょう。",
+       "keywords": [
+        "日曜日",
+        "にちようび"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "7. Sức khỏe",
+   "lessons": [
+    {
+     "id": "ja-n5-sick",
+     "emoji": "🤒",
+     "title": "Tôi không khỏe, đau đầu",
+     "pace": 2,
+     "scene": "Sáng nay bạn thấy mệt. Sakura gọi rủ đi chơi, bạn kể mình bị ốm.",
+     "sceneForTutor": "Sakura gọi rủ học viên đi chơi, nhưng học viên thấy mệt. Sakura hỏi han triệu chứng.",
+     "missions": [
+      {
+       "vi": "Nói bạn không khỏe",
+       "hint": "ぐあいが わるいです。",
+       "keywords": [
+        "ぐあい",
+        "具合",
+        "気分",
+        "きぶん",
+        "わるい",
+        "悪い"
+       ]
+      },
+      {
+       "vi": "Nói bạn đau đầu",
+       "hint": "あたまが いたいです。",
+       "keywords": [
+        "あたま",
+        "頭が",
+        "いたい",
+        "痛い"
+       ]
+      },
+      {
+       "vi": "Nói bạn bị sốt",
+       "hint": "ねつが あります。",
+       "keywords": [
+        "ねつ",
+        "熱が"
+       ]
+      },
+      {
+       "vi": "Nói hôm nay bạn không đi",
+       "hint": "きょうは 行けません。",
+       "keywords": [
+        "行けません",
+        "いけません",
+        "やすみます",
+        "休みます"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-pharmacy",
+     "emoji": "💊",
+     "title": "Mua thuốc ở drugstore (ドラッグストア)",
+     "pace": 2,
+     "scene": "Bạn vào drugstore ở Ueno mua thuốc cảm. Hỏi cách uống và giá.",
+     "sceneForTutor": "Bạn đóng vai dược sĩ ở ドラッグストア gần ga 上野. Thuốc cảm かぜぐすり uống 一日三回 (ngày 3 lần), mỗi lần 2 viên, giá 980円.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn mua thuốc cảm",
+       "hint": "かぜぐすりが ほしいです。",
+       "keywords": [
+        "かぜぐすり",
+        "風邪薬",
+        "くすり",
+        "薬を",
+        "薬が"
+       ]
+      },
+      {
+       "vi": "Hỏi thuốc uống thế nào",
+       "hint": "どうやって 飲みますか。",
+       "keywords": [
+        "どうやって",
+        "飲み方",
+        "のみかた",
+        "飲みます",
+        "のみます"
+       ]
+      },
+      {
+       "vi": "Hỏi một ngày uống mấy lần",
+       "hint": "一日 なんかい 飲みますか。",
+       "keywords": [
+        "何回",
+        "なんかい",
+        "一日",
+        "いちにち"
+       ]
+      },
+      {
+       "vi": "Hỏi giá",
+       "hint": "いくらですか。",
+       "keywords": [
+        "いくら"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-doctor",
+     "emoji": "🩺",
+     "title": "Đi khám: kể triệu chứng đơn giản",
+     "pace": 2,
+     "scene": "Bạn đau bụng, đi khám ở phòng khám (クリニック). Kể triệu chứng cho bác sĩ.",
+     "sceneForTutor": "Bạn đóng vai bác sĩ ở クリニック tại Tokyo, hỏi học viên đau ở đâu, từ khi nào, đã uống thuốc chưa. Kết luận không nghiêm trọng, dặn ăn nhẹ (おかゆ).",
+     "missions": [
+      {
+       "vi": "Nói bạn đau bụng",
+       "hint": "おなかが いたいです。",
+       "keywords": [
+        "おなか",
+        "いたい",
+        "痛い"
+       ]
+      },
+      {
+       "vi": "Nói bị từ hôm qua",
+       "hint": "きのうからです。",
+       "keywords": [
+        "きのうから",
+        "昨日から"
+       ]
+      },
+      {
+       "vi": "Nói bạn chưa uống thuốc",
+       "hint": "まだ くすりを 飲んでいません。",
+       "keywords": [
+        "くすり",
+        "薬を",
+        "薬が",
+        "飲んでいません",
+        "のんでいません"
+       ]
+      },
+      {
+       "vi": "Hỏi có nghiêm trọng không",
+       "hint": "だいじょうぶですか。",
+       "keywords": [
+        "だいじょうぶ",
+        "大丈夫",
+        "ひどい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-visit",
+     "emoji": "💐",
+     "title": "Hỏi thăm bạn bị ốm",
+     "pace": 2,
+     "scene": "Sakura bị cảm. Gọi hỏi thăm và dặn cô ấy giữ sức khỏe.",
+     "sceneForTutor": "Sakura bị cảm hai ngày nay, đang nằm ở căn hộ của mình. Học viên gọi hỏi thăm.",
+     "missions": [
+      {
+       "vi": "Hỏi thăm sức khỏe",
+       "hint": "ぐあいは どうですか。",
+       "keywords": [
+        "ぐあい",
+        "具合",
+        "だいじょうぶ",
+        "大丈夫"
+       ]
+      },
+      {
+       "vi": "Hỏi đã đi khám chưa",
+       "hint": "びょういんに 行きましたか。",
+       "keywords": [
+        "びょういん",
+        "病院",
+        "クリニック",
+        "医者",
+        "いしゃ"
+       ]
+      },
+      {
+       "vi": "Khuyên nghỉ ngơi",
+       "hint": "ゆっくり 休んで ください。",
+       "keywords": [
+        "休んで",
+        "やすんで",
+        "ねて",
+        "寝て"
+       ]
+      },
+      {
+       "vi": "Khuyên uống nhiều nước",
+       "hint": "水を たくさん 飲んで ください。",
+       "keywords": [
+        "水を",
+        "みず",
+        "飲んで",
+        "のんで"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-routine",
+     "emoji": "🛌",
+     "title": "Ăn uống, ngủ nghỉ hằng ngày",
+     "pace": 2,
+     "scene": "Sakura hỏi một ngày của bạn: dậy lúc mấy giờ, ăn gì, ngủ bao lâu.",
+     "sceneForTutor": "Sakura hỏi thói quen hằng ngày của học viên: giờ dậy, bữa sáng, ngủ mấy tiếng.",
+     "missions": [
+      {
+       "vi": "Nói giờ bạn dậy",
+       "hint": "毎日 六時に おきます。",
+       "keywords": [
+        "おきます",
+        "起きます",
+        "おきる",
+        "起きる"
+       ]
+      },
+      {
+       "vi": "Nói bữa sáng bạn ăn gì",
+       "hint": "あさごはんは パンを 食べます。",
+       "keywords": [
+        "あさごはん",
+        "朝ご飯",
+        "朝ごはん",
+        "朝食"
+       ]
+      },
+      {
+       "vi": "Nói bạn ngủ mấy tiếng",
+       "hint": "毎日 七時間 ねます。",
+       "keywords": [
+        "時間",
+        "じかん",
+        "ねます",
+        "寝ます"
+       ]
+      },
+      {
+       "vi": "Hỏi lại Sakura",
+       "hint": "さくらさんは どうですか。",
+       "keywords": [
+        "どうですか",
+        "あなたは",
+        "さんは"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-cold",
+     "emoji": "🤧",
+     "title": "Ôn: Bị cảm khi đi du lịch",
+     "pace": 2,
+     "scene": "Đang du lịch Kamakura thì bạn bị cảm. Gọi Sakura hỏi drugstore và mua thuốc.",
+     "sceneForTutor": "Sakura nhận điện thoại học viên bị cảm khi đi chơi 鎌倉, chỉ đường tới ドラッグストア rồi đóng vai dược sĩ. Bất ngờ nhỏ: loại thuốc học viên hỏi đã hết, dược sĩ đưa loại khác.",
+     "missions": [
+      {
+       "vi": "Nói bạn bị ốm, bị sốt",
+       "hint": "ぐあいが わるいです。ねつが あります。",
+       "keywords": [
+        "ねつ",
+        "熱が",
+        "ぐあい",
+        "具合"
+       ]
+      },
+      {
+       "vi": "Hỏi drugstore ở đâu",
+       "hint": "ドラッグストアは どこですか。",
+       "keywords": [
+        "ドラッグストア",
+        "くすりや",
+        "薬局",
+        "やっきょく"
+       ]
+      },
+      {
+       "vi": "Mua thuốc cảm",
+       "hint": "かぜぐすりを ください。",
+       "keywords": [
+        "かぜぐすり",
+        "風邪薬",
+        "くすり",
+        "薬を",
+        "薬が"
+       ]
+      },
+      {
+       "vi": "Hỏi uống mấy lần",
+       "hint": "一日 なんかい 飲みますか。",
+       "keywords": [
+        "何回",
+        "なんかい",
+        "どうやって"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "ありがとうございます。",
+       "keywords": [
+        "ありがとう"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "8. Du lịch",
+   "lessons": [
+    {
+     "id": "ja-n5-sight",
+     "emoji": "🗺️",
+     "title": "Hỏi đường tới danh lam",
+     "pace": 2,
+     "scene": "Bạn muốn tới tháp Tokyo (東京タワー). Hỏi người đi đường cách đi.",
+     "sceneForTutor": "Bạn đóng vai người dân Tokyo gần ga 浜松町. Từ đây đi bộ tới 東京タワー mất 15分, đi thẳng rồi rẽ trái ở ngã tư có đèn (しんごう).",
+     "missions": [
+      {
+       "vi": "Hỏi đường tới tháp Tokyo",
+       "hint": "すみません、東京タワーは どう 行きますか。",
+       "keywords": [
+        "東京タワー",
+        "とうきょうタワー",
+        "どう行き",
+        "どういき",
+        "どうやって"
+       ]
+      },
+      {
+       "vi": "Hỏi đi bộ được không",
+       "hint": "あるいて 行けますか。",
+       "keywords": [
+        "あるいて",
+        "歩いて"
+       ]
+      },
+      {
+       "vi": "Hỏi đi mất bao lâu",
+       "hint": "どのくらい かかりますか。",
+       "keywords": [
+        "どのくらい",
+        "どれくらい",
+        "かかります"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "どうも ありがとうございます。",
+       "keywords": [
+        "ありがとう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-entry",
+     "emoji": "🎫",
+     "title": "Mua vé tham quan, hỏi giá vé",
+     "pace": 2,
+     "scene": "Mua vé vào sở thú Ueno cho hai người lớn và một trẻ em.",
+     "sceneForTutor": "Bạn đóng vai nhân viên bán vé 上野動物園: 大人 600円, học sinh cấp 2 (中学生) 200円, trẻ dưới 12 tuổi miễn phí; đóng cửa lúc 五時 (5 giờ chiều).",
+     "missions": [
+      {
+       "vi": "Mua hai vé người lớn",
+       "hint": "大人 二まい ください。",
+       "keywords": [
+        "大人",
+        "おとな",
+        "二まい",
+        "二枚",
+        "チケット",
+        "きっぷ"
+       ]
+      },
+      {
+       "vi": "Hỏi trẻ em có rẻ hơn không",
+       "hint": "子どもは 安いですか。",
+       "keywords": [
+        "子ども",
+        "こども",
+        "子供",
+        "安い",
+        "やすい"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ đóng cửa",
+       "hint": "何時に しまりますか。",
+       "keywords": [
+        "しまり",
+        "閉まり",
+        "へいえん",
+        "閉園"
+       ]
+      },
+      {
+       "vi": "Hỏi có bản đồ không",
+       "hint": "ちずは ありますか。",
+       "keywords": [
+        "ちず",
+        "地図",
+        "マップ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-photo",
+     "emoji": "📸",
+     "title": "Chụp ảnh giùm, khen cảnh đẹp",
+     "pace": 2,
+     "scene": "Nhờ Sakura chụp ảnh khi đi thuyền trên sông Sumida (Asakusa). Khen cảnh và nhờ chụp thêm.",
+     "sceneForTutor": "Sakura cùng học viên đi thuyền trên sông 隅田川 ở 浅草, nhìn tháp スカイツリー. Học viên nhờ chụp ảnh.",
+     "missions": [
+      {
+       "vi": "Nhờ chụp ảnh",
+       "hint": "しゃしんを とって くれませんか。",
+       "keywords": [
+        "しゃしん",
+        "写真",
+        "とって",
+        "撮って"
+       ]
+      },
+      {
+       "vi": "Khen cảnh đẹp",
+       "hint": "ここは きれいですね。",
+       "keywords": [
+        "きれい",
+        "綺麗",
+        "すてき",
+        "すごい"
+       ]
+      },
+      {
+       "vi": "Nhờ chụp thêm một tấm",
+       "hint": "もう 一まい おねがいします。",
+       "keywords": [
+        "もう一まい",
+        "もう一枚",
+        "もういちまい",
+        "もうすこし"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "ありがとう。",
+       "keywords": [
+        "ありがとう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-booking",
+     "emoji": "☎️",
+     "title": "Đặt phòng khách sạn qua điện thoại",
+     "pace": 2,
+     "scene": "Gọi điện đặt phòng nhà nghỉ kiểu Nhật (旅館) có suối nước nóng ở Hakone cho chuyến đi tuần sau.",
+     "sceneForTutor": "Bạn đóng vai lễ tân 旅館 có 温泉 ở 箱根, nghe điện thoại. Phòng hai người 15000円 một đêm (一泊, có bữa tối), còn phòng từ thứ Sáu (金曜日).",
+     "missions": [
+      {
+       "vi": "Nói muốn đặt phòng",
+       "hint": "へやを よやく したいです。",
+       "keywords": [
+        "よやく",
+        "予約",
+        "へや",
+        "部屋"
+       ]
+      },
+      {
+       "vi": "Nói ngày bạn đến",
+       "hint": "来週の 金曜日に 行きます。",
+       "keywords": [
+        "金曜日",
+        "きんようび",
+        "来週",
+        "らいしゅう",
+        "土曜日",
+        "どようび"
+       ]
+      },
+      {
+       "vi": "Hỏi giá một đêm",
+       "hint": "一ぱく いくらですか。",
+       "keywords": [
+        "一ぱく",
+        "一泊",
+        "いっぱく",
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Để lại tên và số điện thoại",
+       "hint": "名前は …です。でんわばんごうは …です。",
+       "keywords": [
+        "名前",
+        "なまえ",
+        "でんわばんごう",
+        "電話番号"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-trip-story",
+     "emoji": "🧳",
+     "title": "Kể chuyến đi hôm qua (〜ました, 〜たことがあります)",
+     "pace": 2,
+     "scene": "Sakura hỏi hôm qua bạn đi Kamakura thế nào. Kể lại bằng thể quá khứ 〜ました và 〜たことがあります.",
+     "sceneForTutor": "Sakura hỏi học viên về chuyến đi 鎌倉 hôm qua. Khuyến khích học viên dùng thể quá khứ (行きました, 乗りました, 食べました) và 〜たことがあります (đã từng).",
+     "missions": [
+      {
+       "vi": "Nói hôm qua bạn đi Kamakura",
+       "hint": "きのう かまくらへ 行きました。",
+       "keywords": [
+        "行きました",
+        "いきました",
+        "かまくら",
+        "鎌倉"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã đi tàu Enoden",
+       "hint": "えのでんに のりました。",
+       "keywords": [
+        "のりました",
+        "乗りました",
+        "えのでん",
+        "江ノ電"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã từng ăn cơm cá shirasu",
+       "hint": "しらすどんを 食べた ことが あります。",
+       "keywords": [
+        "たことがあります",
+        "食べた",
+        "たべた",
+        "しらす"
+       ]
+      },
+      {
+       "vi": "Nói chuyến đi rất vui",
+       "hint": "とても たのしかったです。",
+       "keywords": [
+        "たのしかった",
+        "楽しかった",
+        "おもしろかった",
+        "面白かった"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-elephant",
+     "emoji": "🗻",
+     "title": "Ôn: Một ngày leo núi Takao",
+     "pace": 2,
+     "scene": "Một ngày đi núi Takao: hỏi đường, mua vé cáp treo, nhờ chụp ảnh rồi kể lại.",
+     "sceneForTutor": "Sakura lần lượt đóng vai người đi đường, nhân viên bán vé ケーブルカー ở 高尾山 (một chiều 490円), rồi là chính mình nghe học viên kể lại. Bất ngờ nhỏ: điện thoại học viên hết pin, phải nhờ người khác chụp ảnh giùm.",
+     "missions": [
+      {
+       "vi": "Hỏi đường tới núi Takao",
+       "hint": "たかおさんは どう 行きますか。",
+       "keywords": [
+        "たかおさん",
+        "高尾山",
+        "どう行き",
+        "どういき",
+        "どうやって"
+       ]
+      },
+      {
+       "vi": "Mua vé",
+       "hint": "きっぷを 二まい ください。",
+       "keywords": [
+        "きっぷ",
+        "切符",
+        "チケット",
+        "二まい",
+        "二枚"
+       ]
+      },
+      {
+       "vi": "Nhờ chụp ảnh giùm",
+       "hint": "しゃしんを とって くれませんか。",
+       "keywords": [
+        "しゃしん",
+        "写真",
+        "とって",
+        "撮って"
+       ]
+      },
+      {
+       "vi": "Khen cảnh đẹp",
+       "hint": "すごく きれいですね。",
+       "keywords": [
+        "きれい",
+        "綺麗",
+        "すてき",
+        "すごい"
+       ]
+      },
+      {
+       "vi": "Kể lại cho Sakura",
+       "hint": "きょう たかおさんに 行きました。",
+       "keywords": [
+        "行きました",
+        "いきました",
+        "のぼりました",
+        "登りました"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "9. Sân bay & khẩn cấp",
+   "lessons": [
+    {
+     "id": "ja-n5-immigration",
+     "emoji": "🛂",
+     "title": "Nhập cảnh: trả lời ở cửa khẩu",
+     "pace": 2,
+     "scene": "Bạn tới sân bay Narita. Trả lời câu hỏi của nhân viên nhập cảnh.",
+     "sceneForTutor": "Bạn đóng vai nhân viên nhập cảnh ở sân bay 成田, hỏi ngắn gọn, nói chậm: tới làm gì, ở bao lâu, ở đâu, đi với ai.",
+     "missions": [
+      {
+       "vi": "Nói bạn tới du lịch",
+       "hint": "かんこうです。",
+       "keywords": [
+        "かんこう",
+        "観光",
+        "りょこう",
+        "旅行"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở bao lâu",
+       "hint": "一週間です。",
+       "keywords": [
+        "一週間",
+        "いっしゅうかん",
+        "しゅうかん",
+        "日間",
+        "にちかん"
+       ]
+      },
+      {
+       "vi": "Nói bạn ở khách sạn nào",
+       "hint": "しんじゅくの ホテルに とまります。",
+       "keywords": [
+        "ホテル",
+        "とまり",
+        "泊まり"
+       ]
+      },
+      {
+       "vi": "Nói bạn đi cùng gia đình",
+       "hint": "かぞくと いっしょです。",
+       "keywords": [
+        "かぞく",
+        "家族",
+        "ひとり",
+        "一人",
+        "いっしょ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-customs",
+     "emoji": "🧳",
+     "title": "Hải quan: khai báo đồ mang theo",
+     "pace": 2,
+     "scene": "Nhân viên hải quan hỏi trong vali có gì. Trả lời và hỏi đã đi được chưa.",
+     "sceneForTutor": "Bạn đóng vai nhân viên hải quan ở sân bay 成田, hỏi trong vali có gì, có mang thịt hay trái cây tươi không (Nhật cấm mang vào). Kiểm tra xong cho đi.",
+     "missions": [
+      {
+       "vi": "Nói đồ là để bạn tự dùng",
+       "hint": "ぜんぶ じぶんで つかう ものです。",
+       "keywords": [
+        "じぶん",
+        "自分",
+        "しんこく",
+        "申告"
+       ]
+      },
+      {
+       "vi": "Nói trong vali có quần áo và cà phê",
+       "hint": "スーツケースに ふくと コーヒーが あります。",
+       "keywords": [
+        "ふく",
+        "服と",
+        "服を",
+        "コーヒー",
+        "スーツケース"
+       ]
+      },
+      {
+       "vi": "Nói đây là quà cho bạn bè",
+       "hint": "これは 友だちへの おみやげです。",
+       "keywords": [
+        "おみやげ",
+        "お土産",
+        "プレゼント"
+       ]
+      },
+      {
+       "vi": "Hỏi bạn đi được chưa",
+       "hint": "もう 行っても いいですか。",
+       "keywords": [
+        "行っても",
+        "いっても"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-baggage",
+     "emoji": "🛄",
+     "title": "Thất lạc hành lý",
+     "pace": 2,
+     "scene": "Vali của bạn không ra ở băng chuyền sân bay Haneda. Báo với quầy hành lý thất lạc.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quầy hành lý thất lạc ở sân bay 羽田: hỏi vali thế nào, chuyến bay nào, ở đâu, số điện thoại, hứa gửi tới khách sạn.",
+     "missions": [
+      {
+       "vi": "Nói vali của bạn bị mất",
+       "hint": "スーツケースが 出て きません。",
+       "keywords": [
+        "スーツケース",
+        "にもつ",
+        "荷物"
+       ]
+      },
+      {
+       "vi": "Tả vali",
+       "hint": "くろくて 大きいです。",
+       "keywords": [
+        "くろい",
+        "くろくて",
+        "黒い",
+        "黒くて",
+        "大きい",
+        "おおきい",
+        "あおい",
+        "青い"
+       ]
+      },
+      {
+       "vi": "Nói chuyến bay của bạn",
+       "hint": "ホーチミンからの ひこうきです。",
+       "keywords": [
+        "ひこうき",
+        "飛行機",
+        "フライト",
+        "からの"
+       ]
+      },
+      {
+       "vi": "Để lại khách sạn và số điện thoại",
+       "hint": "ホテルは …です。でんわばんごうは …です。",
+       "keywords": [
+        "ホテル",
+        "でんわばんごう",
+        "電話番号"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-emergency",
+     "emoji": "🚑",
+     "title": "Gọi 119 cấp cứu, báo dị ứng món ăn",
+     "pace": 2,
+     "scene": "Ăn tôm xong bạn bị khó chịu nặng. Gọi 119 cấp cứu (số cấp cứu ở Nhật).",
+     "sceneForTutor": "Bạn đóng vai tổng đài cấp cứu 119 ở Tokyo: hỏi chuyện gì, ở đâu, tên và số điện thoại, dặn chờ xe きゅうきゅうしゃ tới. Nói chậm và bình tĩnh.",
+     "missions": [
+      {
+       "vi": "Nói bạn cần giúp gấp",
+       "hint": "たすけて ください。きゅうきゅうしゃを おねがいします。",
+       "keywords": [
+        "たすけて",
+        "助けて",
+        "きゅうきゅうしゃ",
+        "救急車"
+       ]
+      },
+      {
+       "vi": "Nói bạn khó chịu sau khi ăn tôm",
+       "hint": "えびを 食べて、ぐあいが わるいです。",
+       "keywords": [
+        "えび",
+        "アレルギー",
+        "ぐあい",
+        "具合"
+       ]
+      },
+      {
+       "vi": "Nói chỗ bạn đang ở",
+       "hint": "しんじゅくの ホテルに います。",
+       "keywords": [
+        "ホテル",
+        "じゅうしょ",
+        "住所"
+       ]
+      },
+      {
+       "vi": "Nói tên của bạn",
+       "hint": "名前は …です。",
+       "keywords": [
+        "名前",
+        "なまえ",
+        "でんわばんごう",
+        "電話番号"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-lost-person",
+     "emoji": "🧒",
+     "title": "Lạc người đi cùng, nhờ giúp đỡ",
+     "pace": 2,
+     "scene": "Đang ở công viên Ueno đông người thì bạn không thấy con gái đâu. Nhờ nhân viên công viên giúp.",
+     "sceneForTutor": "Bạn đóng vai nhân viên công viên 上野公園, hỏi người bị lạc (まいご) bao nhiêu tuổi, mặc gì, thấy lần cuối ở đâu, rồi hứa gọi loa tìm.",
+     "missions": [
+      {
+       "vi": "Nói bạn không tìm thấy con gái",
+       "hint": "むすめが いなく なりました。",
+       "keywords": [
+        "むすめ",
+        "娘が",
+        "いなく",
+        "まいご",
+        "迷子"
+       ]
+      },
+      {
+       "vi": "Tả con gái",
+       "hint": "十三さいです。赤い ふくを きています。",
+       "keywords": [
+        "さいです",
+        "歳です",
+        "きています",
+        "着ています"
+       ]
+      },
+      {
+       "vi": "Nói lần cuối thấy ở đâu",
+       "hint": "さっき 入り口に いました。",
+       "keywords": [
+        "さっき",
+        "入り口",
+        "いりぐち"
+       ]
+      },
+      {
+       "vi": "Nhờ giúp",
+       "hint": "たすけて ください。",
+       "keywords": [
+        "たすけて",
+        "助けて",
+        "てつだって",
+        "手伝って",
+        "おねがい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n5-review-flight",
+     "emoji": "✈️",
+     "title": "Ôn: Chuyến bay tới Osaka",
+     "pace": 2,
+     "scene": "Bay từ Việt Nam tới sân bay Kansai (Osaka): nhập cảnh, chuyến bay nối tiếp trễ, hành lý thất lạc.",
+     "sceneForTutor": "Sakura lần lượt đóng vai nhân viên nhập cảnh rồi nhân viên sân bay ở 関西空港 (Osaka). Bất ngờ nhỏ: chuyến bay nối tiếp về 羽田 bị hoãn hai tiếng và vali không ra.",
+     "missions": [
+      {
+       "vi": "Nói bạn tới du lịch",
+       "hint": "かんこうです。",
+       "keywords": [
+        "かんこう",
+        "観光",
+        "りょこう",
+        "旅行"
+       ]
+      },
+      {
+       "vi": "Hỏi mấy giờ máy bay cất cánh",
+       "hint": "ひこうきは 何時に 出ますか。",
+       "keywords": [
+        "何時",
+        "なんじ",
+        "しゅっぱつ",
+        "出発"
+       ]
+      },
+      {
+       "vi": "Nói vali bị mất",
+       "hint": "スーツケースが 出て きません。",
+       "keywords": [
+        "スーツケース",
+        "にもつ",
+        "荷物"
+       ]
+      },
+      {
+       "vi": "Nhờ giúp",
+       "hint": "たすけて ください。",
+       "keywords": [
+        "たすけて",
+        "助けて",
+        "てつだって",
+        "手伝って",
+        "おねがい"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "ありがとうございました。",
+       "keywords": [
+        "ありがとう"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "ja-n5-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 1 · N5",
+  "pace": 2,
+  "scene": "Sakura hỏi trộn mọi chủ đề đã học rồi đưa bạn qua một ngày ở Tokyo có sự cố. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 1 · N5. Đầu tiên Sakura hỏi trộn chủ đề cơ bản: giới thiệu bản thân, gia đình, đi đâu bằng gì lúc mấy giờ. Sau đó là một ngày ở Tokyo có sự cố: Sakura lần lượt đóng vai người bán hàng ở アメ横, dược sĩ ở ドラッグストア, rồi nhân viên sân bay 羽田.",
+  "missions": [
+   {
+    "vi": "Giới thiệu tên và quốc tịch",
+    "hint": "私は …です。ベトナム人です。",
+    "keywords": [
+     "ベトナム",
+     "私は",
+     "わたしは"
+    ]
+   },
+   {
+    "vi": "Nói nhà bạn có mấy người",
+    "hint": "かぞくは 四人です。",
+    "keywords": [
+     "かぞく",
+     "家族",
+     "人です",
+     "にんです"
+    ]
+   },
+   {
+    "vi": "Nói mấy giờ bạn đi đâu bằng gì",
+    "hint": "三時に 電車で 東京タワーへ 行きます。",
+    "keywords": [
+     "電車",
+     "でんしゃ",
+     "バス",
+     "タクシー",
+     "行きます",
+     "いきます"
+    ]
+   },
+   {
+    "vi": "Mặc cả khi mua quà",
+    "hint": "すこし 安く して ください。",
+    "keywords": [
+     "安く",
+     "やすく"
+    ]
+   },
+   {
+    "vi": "Nói bạn không khỏe và mua thuốc",
+    "hint": "ぐあいが わるいです。くすりを ください。",
+    "keywords": [
+     "くすり",
+     "薬を",
+     "薬が",
+     "ぐあい",
+     "具合"
+    ]
+   },
+   {
+    "vi": "Báo mất hành lý",
+    "hint": "スーツケースが 出て きません。",
+    "keywords": [
+     "スーツケース",
+     "にもつ",
+     "荷物"
+    ]
+   }
+  ]
+ }
+}
