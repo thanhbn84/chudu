@@ -1,0 +1,1722 @@
+{
+ "level": "HSK 5",
+ "title": "Xã hội, đi làm, nhập hàng",
+ "chapters": [
+  {
+   "title": "1. Xin việc",
+   "lessons": [
+    {
+     "id": "zh-hsk5-cv",
+     "emoji": "📄",
+     "title": "Giới thiệu CV bằng lời",
+     "scene": "Bạn ứng tuyển vị trí trợ lý xuất nhập khẩu ở một công ty thương mại tại Quảng Châu. Nhân sự gọi hỏi qua CV.",
+     "sceneForTutor": "Bạn đóng vai chị 黄女士, nhân sự công ty thương mại 华南贸易, gọi điện sàng lọc hồ sơ. Hỏi học vấn, kinh nghiệm, trình độ tiếng Trung, kỹ năng. Mỗi lượt 2–4 câu.",
+     "missions": [
+      {
+       "vi": "Tóm tắt học vấn",
+       "hint": "我大学学的是国际贸易，后来又来中国进修了汉语。",
+       "keywords": [
+        "学的是",
+        "专业",
+        "毕业"
+       ]
+      },
+      {
+       "vi": "Tóm tắt kinh nghiệm làm việc",
+       "hint": "我在越南做过三年进出口工作，主要负责联系供应商。",
+       "keywords": [
+        "负责",
+        "做过",
+        "经验"
+       ]
+      },
+      {
+       "vi": "Nói trình độ ngoại ngữ",
+       "hint": "我的汉语已经达到HSK五级，英语也能进行日常交流。",
+       "keywords": [
+        "水平",
+        "达到",
+        "级"
+       ]
+      },
+      {
+       "vi": "Nêu kỹ năng nổi bật",
+       "hint": "我比较擅长沟通，也熟悉报关流程。",
+       "keywords": [
+        "擅长",
+        "熟悉"
+       ]
+      },
+      {
+       "vi": "Hỏi bước tiếp theo",
+       "hint": "请问接下来的面试是怎么安排的？",
+       "keywords": [
+        "接下来",
+        "面试",
+        "安排"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-intro-self",
+     "emoji": "🎤",
+     "title": "Phỏng vấn: giới thiệu bản thân",
+     "scene": "Vòng phỏng vấn trực tiếp. Trưởng phòng yêu cầu bạn giới thiệu bản thân trong 1 phút.",
+     "sceneForTutor": "Bạn đóng vai 陈经理, trưởng phòng xuất nhập khẩu, nghiêm túc nhưng lịch sự. Yêu cầu tự giới thiệu, hỏi vì sao chọn công ty, hiểu gì về công ty.",
+     "missions": [
+      {
+       "vi": "Tự giới thiệu có cấu trúc",
+       "hint": "我叫…，来自越南，有三年外贸经验。",
+       "keywords": [
+        "来自",
+        "经验",
+        "我叫"
+       ]
+      },
+      {
+       "vi": "Nói vì sao chọn công ty này",
+       "hint": "我选择贵公司，是因为贵公司在东南亚市场很有影响力。",
+       "keywords": [
+        "贵公司",
+        "因为",
+        "选择"
+       ]
+      },
+      {
+       "vi": "Nói hiểu biết về công ty",
+       "hint": "我了解到贵公司主要出口家用电器。",
+       "keywords": [
+        "了解到",
+        "了解",
+        "主要"
+       ]
+      },
+      {
+       "vi": "Nói bạn có thể đóng góp gì",
+       "hint": "我能帮公司开拓越南市场。",
+       "keywords": [
+        "开拓",
+        "帮公司",
+        "贡献"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-strengths",
+     "emoji": "💪",
+     "title": "Phỏng vấn: điểm mạnh, điểm yếu",
+     "scene": "Trưởng phòng hỏi điểm mạnh, điểm yếu và một lần bạn gặp khó khăn trong công việc.",
+     "sceneForTutor": "Bạn đóng vai 陈经理, hỏi sâu: điểm mạnh kèm ví dụ, điểm yếu và cách khắc phục, một lần xử lý khó khăn (theo trình tự 情况–做法–结果).",
+     "missions": [
+      {
+       "vi": "Nêu điểm mạnh kèm ví dụ",
+       "hint": "我的优点是做事很细心，比如核对单据从来没出过错。",
+       "keywords": [
+        "优点",
+        "比如",
+        "细心"
+       ]
+      },
+      {
+       "vi": "Nêu điểm yếu thật lòng",
+       "hint": "我的缺点是有时候太追求完美。",
+       "keywords": [
+        "缺点",
+        "不足"
+       ]
+      },
+      {
+       "vi": "Nói cách khắc phục",
+       "hint": "现在我会先定好时间，再决定细节做到什么程度。",
+       "keywords": [
+        "现在",
+        "改进",
+        "克服"
+       ]
+      },
+      {
+       "vi": "Kể một lần vượt khó",
+       "hint": "有一次货物在海关被扣，我连夜准备材料，最后按时清关了。",
+       "keywords": [
+        "有一次",
+        "最后",
+        "结果"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-salary",
+     "emoji": "💵",
+     "title": "Hỏi lương, chế độ",
+     "scene": "Bạn được nhận. Nhân sự gọi trao đổi lương và chế độ.",
+     "sceneForTutor": "Bạn đóng vai 黄女士. Lương thử việc 八千, chính thức 一万, thử việc 三个月, có 五险一金, nghỉ phép năm 十天, công ty hỗ trợ ký túc xá. Có thể nâng lương chính thức lên 一万一 nếu học viên thương lượng có lý do.",
+     "missions": [
+      {
+       "vi": "Hỏi mức lương",
+       "hint": "请问这个职位的工资是多少？",
+       "keywords": [
+        "工资",
+        "薪水",
+        "待遇"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian thử việc",
+       "hint": "试用期是多长时间？",
+       "keywords": [
+        "试用期"
+       ]
+      },
+      {
+       "vi": "Hỏi chế độ bảo hiểm và nghỉ phép",
+       "hint": "公司有五险一金吗？年假有几天？",
+       "keywords": [
+        "五险一金",
+        "年假",
+        "保险"
+       ]
+      },
+      {
+       "vi": "Thương lượng lương có lý do",
+       "hint": "考虑到我的经验，工资能不能再提高一些？",
+       "keywords": [
+        "考虑到",
+        "提高",
+        "再高"
+       ]
+      },
+      {
+       "vi": "Hỏi về chỗ ở",
+       "hint": "公司提供住宿吗？",
+       "keywords": [
+        "住宿",
+        "宿舍"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-offer",
+     "emoji": "📨",
+     "title": "Nhận hoặc từ chối offer",
+     "scene": "Bạn nhận được hai offer. Gọi lại công ty A để nhận việc và công ty B để từ chối khéo.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai nhân sự công ty A (华南贸易) rồi công ty B (một xưởng ở Đông Quan). Công ty B tiếc và hỏi lý do từ chối.",
+     "missions": [
+      {
+       "vi": "Nhận offer và cảm ơn",
+       "hint": "非常感谢贵公司给我这个机会，我愿意接受。",
+       "keywords": [
+        "接受",
+        "感谢",
+        "机会"
+       ]
+      },
+      {
+       "vi": "Xác nhận ngày bắt đầu đi làm",
+       "hint": "我下个月一号可以正式上班。",
+       "keywords": [
+        "上班",
+        "入职"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo công ty B",
+       "hint": "很抱歉，经过考虑，我决定不接受这个职位。",
+       "keywords": [
+        "抱歉",
+        "决定",
+        "不接受"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do từ chối",
+       "hint": "主要是因为另一家公司的工作内容更适合我。",
+       "keywords": [
+        "因为",
+        "更适合"
+       ]
+      },
+      {
+       "vi": "Giữ quan hệ tốt",
+       "hint": "希望以后还有机会合作。",
+       "keywords": [
+        "以后",
+        "合作",
+        "机会"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-review-full-interview",
+     "emoji": "🧑‍💼",
+     "title": "Ôn: Phỏng vấn trọn vẹn",
+     "scene": "Một buổi phỏng vấn trọn vẹn từ giới thiệu tới thương lượng lương.",
+     "sceneForTutor": "Bạn đóng vai 陈经理. Bất ngờ nhỏ: giữa buổi, trưởng phòng hỏi bằng câu tình huống \"Nếu khách Việt Nam đòi giảm giá 20% thì bạn làm sao?\"",
+     "missions": [
+      {
+       "vi": "Tự giới thiệu",
+       "hint": "我叫…，有三年外贸经验。",
+       "keywords": [
+        "经验",
+        "我叫"
+       ]
+      },
+      {
+       "vi": "Nêu điểm mạnh kèm ví dụ",
+       "hint": "我的优点是沟通能力强，比如…",
+       "keywords": [
+        "优点",
+        "比如"
+       ]
+      },
+      {
+       "vi": "Xử lý câu hỏi tình huống",
+       "hint": "我会先了解客户的原因，再看看能不能用别的条件代替降价。",
+       "keywords": [
+        "先",
+        "再",
+        "了解"
+       ]
+      },
+      {
+       "vi": "Hỏi về lương và chế độ",
+       "hint": "请问工资和福利是怎样的？",
+       "keywords": [
+        "工资",
+        "福利"
+       ]
+      },
+      {
+       "vi": "Kết thúc lịch sự",
+       "hint": "谢谢您今天的时间，期待您的消息。",
+       "keywords": [
+        "期待",
+        "谢谢"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Công sở",
+   "lessons": [
+    {
+     "id": "zh-hsk5-first-day",
+     "emoji": "👋",
+     "title": "Ngày đầu đi làm, chào đồng nghiệp",
+     "scene": "Ngày đầu ở công ty. Giới thiệu mình với cả phòng và làm quen chị Hà ngồi cạnh.",
+     "sceneForTutor": "Bạn đóng vai 何姐, đồng nghiệp lâu năm ở phòng xuất nhập khẩu, thân thiện, chỉ cho học viên giờ ăn trưa, máy in, nhóm WeChat công việc, thói quen của sếp.",
+     "missions": [
+      {
+       "vi": "Tự giới thiệu với đồng nghiệp",
+       "hint": "大家好，我是新来的…，以后请多多关照！",
+       "keywords": [
+        "多多关照",
+        "新来的"
+       ]
+      },
+      {
+       "vi": "Hỏi về giờ giấc và thói quen của phòng",
+       "hint": "我们一般几点吃午饭？",
+       "keywords": [
+        "几点",
+        "一般"
+       ]
+      },
+      {
+       "vi": "Hỏi về nhóm công việc",
+       "hint": "工作群能拉我进去吗？",
+       "keywords": [
+        "工作群",
+        "群",
+        "拉我"
+       ]
+      },
+      {
+       "vi": "Hỏi kinh nghiệm làm việc với sếp",
+       "hint": "陈经理平时比较注重什么？",
+       "keywords": [
+        "注重",
+        "平时",
+        "经理"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-task",
+     "emoji": "📝",
+     "title": "Nhận việc từ sếp, hỏi lại cho rõ",
+     "scene": "Sếp giao việc chuẩn bị báo giá cho khách Việt Nam. Hỏi lại cho rõ yêu cầu.",
+     "sceneForTutor": "Bạn đóng vai 陈经理, giao việc nhanh, hơi vắn tắt: làm 报价单 cho khách ở Hải Phòng, 500 bộ vòi sen, gửi trước 周五. Không nói rõ giá FOB hay CIF và có tính phí vận chuyển không — học viên phải hỏi.",
+     "missions": [
+      {
+       "vi": "Nhắc lại việc được giao",
+       "hint": "好的，您是说给海防的客户做一份报价单，对吗？",
+       "keywords": [
+        "您是说",
+        "对吗",
+        "报价单"
+       ]
+      },
+      {
+       "vi": "Hỏi điều chưa rõ",
+       "hint": "报价是按FOB还是CIF算？",
+       "keywords": [
+        "还是",
+        "按"
+       ]
+      },
+      {
+       "vi": "Hỏi hạn chót",
+       "hint": "最晚什么时候交给您？",
+       "keywords": [
+        "什么时候",
+        "最晚"
+       ]
+      },
+      {
+       "vi": "Xác nhận và nói kế hoạch",
+       "hint": "我今天先整理价格，明天上午给您初稿。",
+       "keywords": [
+        "先",
+        "初稿",
+        "明天"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-phone-message",
+     "emoji": "☎️",
+     "title": "Gọi điện công việc, để lại lời nhắn",
+     "scene": "Bạn gọi cho nhà cung cấp nhưng người phụ trách vắng. Để lại lời nhắn.",
+     "sceneForTutor": "Bạn đóng vai lễ tân xưởng 美佳卫浴. Anh 张经理 đi họp; hỏi học viên là ai, từ công ty nào, có việc gì, số điện thoại; nhắc lại lời nhắn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bạn và công ty",
+       "hint": "您好，我是华南贸易的…。",
+       "keywords": [
+        "我是",
+        "贸易"
+       ]
+      },
+      {
+       "vi": "Xin gặp người phụ trách",
+       "hint": "请问张经理在吗？",
+       "keywords": [
+        "在吗",
+        "张经理"
+       ]
+      },
+      {
+       "vi": "Để lại lời nhắn rõ ràng",
+       "hint": "麻烦您转告他，样品已经收到了，但是颜色有点儿问题。",
+       "keywords": [
+        "转告",
+        "告诉他"
+       ]
+      },
+      {
+       "vi": "Để lại số điện thoại",
+       "hint": "请他回来以后给我回个电话，我的号码是…",
+       "keywords": [
+        "回电话",
+        "回个电话",
+        "号码"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-help",
+     "emoji": "🤲",
+     "title": "Xin giúp đỡ, đề nghị hỗ trợ",
+     "scene": "Bạn chưa quen phần mềm khai hải quan. Nhờ chị Hà chỉ, rồi đề nghị giúp chị việc khác.",
+     "sceneForTutor": "Bạn đóng vai 何姐, đang bận làm báo cáo cuối tháng nhưng vẫn giúp. Cần người dịch email tiếng Việt cho khách.",
+     "missions": [
+      {
+       "vi": "Nhờ giúp lịch sự",
+       "hint": "何姐，不好意思打扰一下，能教我用这个系统吗？",
+       "keywords": [
+        "打扰",
+        "教我",
+        "能不能"
+       ]
+      },
+      {
+       "vi": "Nói cụ thể chỗ chưa hiểu",
+       "hint": "我不知道报关单应该在哪儿填。",
+       "keywords": [
+        "不知道",
+        "在哪儿"
+       ]
+      },
+      {
+       "vi": "Cảm ơn",
+       "hint": "太感谢了，您解释得特别清楚。",
+       "keywords": [
+        "感谢",
+        "清楚"
+       ]
+      },
+      {
+       "vi": "Đề nghị giúp lại",
+       "hint": "您要是忙不过来，越南客户的邮件我可以帮您翻译。",
+       "keywords": [
+        "帮您",
+        "我可以",
+        "翻译"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-progress",
+     "emoji": "📊",
+     "title": "Báo cáo tiến độ ngắn",
+     "scene": "Họp đầu tuần, sếp hỏi bạn tiến độ đơn hàng vòi sen cho khách Hải Phòng.",
+     "sceneForTutor": "Bạn đóng vai 陈经理 trong cuộc họp ngắn. Hỏi tiến độ, vấn đề phát sinh, cần hỗ trợ gì. Không thích nghe dài dòng.",
+     "missions": [
+      {
+       "vi": "Nói việc đã xong",
+       "hint": "报价单已经发给客户了，客户也确认了价格。",
+       "keywords": [
+        "已经",
+        "确认"
+       ]
+      },
+      {
+       "vi": "Nói việc đang làm",
+       "hint": "目前正在跟工厂确认交货时间。",
+       "keywords": [
+        "目前",
+        "正在"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề phát sinh",
+       "hint": "有一个问题：工厂说包装材料要晚一个星期到。",
+       "keywords": [
+        "问题",
+        "晚"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách xử lý",
+       "hint": "我建议先跟客户说明情况，分两批发货。",
+       "keywords": [
+        "建议",
+        "分两批"
+       ]
+      },
+      {
+       "vi": "Nói bạn cần hỗ trợ gì",
+       "hint": "这件事可能需要您跟工厂老板沟通一下。",
+       "keywords": [
+        "需要您",
+        "沟通"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-review-first-week",
+     "emoji": "🗓️",
+     "title": "Ôn: Tuần đầu ở công ty",
+     "scene": "Cuối tuần đầu tiên, sếp gọi bạn vào hỏi chuyện.",
+     "sceneForTutor": "Bạn đóng vai 陈经理, hỏi học viên tuần đầu thế nào, đã làm được gì, gặp khó khăn gì. Bất ngờ nhỏ: sếp giao thêm việc gấp phải xong trong hôm nay.",
+     "missions": [
+      {
+       "vi": "Kể cảm nhận tuần đầu",
+       "hint": "这个星期虽然很忙，但是学到了很多。",
+       "keywords": [
+        "虽然",
+        "但是",
+        "学到"
+       ]
+      },
+      {
+       "vi": "Báo cáo việc đã làm",
+       "hint": "我已经完成了两份报价单。",
+       "keywords": [
+        "已经",
+        "完成"
+       ]
+      },
+      {
+       "vi": "Nói một khó khăn",
+       "hint": "系统我还不太熟悉。",
+       "keywords": [
+        "不太熟悉",
+        "困难"
+       ]
+      },
+      {
+       "vi": "Nhận việc gấp và hỏi rõ",
+       "hint": "好的，今天下班以前给您，对吗？",
+       "keywords": [
+        "对吗",
+        "今天"
+       ]
+      },
+      {
+       "vi": "Cảm ơn sự hướng dẫn",
+       "hint": "谢谢您这个星期的指导。",
+       "keywords": [
+        "指导",
+        "谢谢"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Khách hàng",
+   "lessons": [
+    {
+     "id": "zh-hsk5-welcome-client",
+     "emoji": "🤝",
+     "title": "Tiếp khách, giới thiệu công ty",
+     "scene": "Khách hàng từ Đà Nẵng tới thăm công ty. Bạn đón và giới thiệu công ty.",
+     "sceneForTutor": "Bạn đóng vai ông 阮先生, chủ một chuỗi cửa hàng điện nước ở Đà Nẵng, biết tiếng Trung, lần đầu tới công ty. Hỏi công ty thành lập bao lâu, quy mô, thị trường.",
+     "missions": [
+      {
+       "vi": "Chào đón khách",
+       "hint": "阮先生，欢迎您来我们公司！一路辛苦了。",
+       "keywords": [
+        "欢迎",
+        "辛苦"
+       ]
+      },
+      {
+       "vi": "Giới thiệu lịch sử công ty",
+       "hint": "我们公司成立于二〇一〇年，已经有十几年了。",
+       "keywords": [
+        "成立",
+        "年"
+       ]
+      },
+      {
+       "vi": "Giới thiệu quy mô và thị trường",
+       "hint": "现在有两百多名员工，产品主要出口东南亚。",
+       "keywords": [
+        "员工",
+        "出口",
+        "东南亚"
+       ]
+      },
+      {
+       "vi": "Giới thiệu lịch trình hôm nay",
+       "hint": "今天上午先参观工厂，下午再谈合作。",
+       "keywords": [
+        "先",
+        "再",
+        "参观"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-product",
+     "emoji": "🚿",
+     "title": "Giới thiệu sản phẩm",
+     "scene": "Giới thiệu dòng vòi sen tiết kiệm nước mới cho khách.",
+     "sceneForTutor": "Bạn đóng vai 阮先生, hỏi chất liệu, tiết kiệm nước thế nào, khác hàng rẻ ở chợ ra sao, giá bao nhiêu. Khách hơi nghi ngờ chất lượng.",
+     "missions": [
+      {
+       "vi": "Giới thiệu đặc điểm chính",
+       "hint": "这款花洒最大的特点是节水，能省百分之三十的水。",
+       "keywords": [
+        "特点",
+        "节水",
+        "省"
+       ]
+      },
+      {
+       "vi": "Nói về chất liệu và chất lượng",
+       "hint": "它是用全铜做的，质量很稳定。",
+       "keywords": [
+        "全铜",
+        "质量",
+        "材料"
+       ]
+      },
+      {
+       "vi": "So sánh với hàng rẻ",
+       "hint": "跟市场上便宜的相比，它更耐用。",
+       "keywords": [
+        "相比",
+        "更",
+        "比"
+       ]
+      },
+      {
+       "vi": "Trấn an khi khách nghi ngờ",
+       "hint": "您可以放心，我们提供两年保修。",
+       "keywords": [
+        "放心",
+        "保修"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-questions",
+     "emoji": "❓",
+     "title": "Trả lời thắc mắc của khách",
+     "scene": "Khách hỏi nhiều câu khó về giao hàng, chứng nhận, hậu mãi.",
+     "sceneForTutor": "Bạn đóng vai 阮先生, hỏi dồn: giao hàng mất bao lâu, có chứng nhận gì, hàng lỗi xử lý ra sao, có hỗ trợ quảng cáo không. Học viên chưa biết thì phải hứa kiểm tra lại.",
+     "missions": [
+      {
+       "vi": "Trả lời về thời gian giao hàng",
+       "hint": "下单以后大概二十天能发货。",
+       "keywords": [
+        "发货",
+        "下单以后"
+       ]
+      },
+      {
+       "vi": "Trả lời về chứng nhận",
+       "hint": "我们的产品都有CE认证。",
+       "keywords": [
+        "认证"
+       ]
+      },
+      {
+       "vi": "Trả lời về hàng lỗi",
+       "hint": "如果有质量问题，我们负责免费更换。",
+       "keywords": [
+        "负责",
+        "更换",
+        "免费"
+       ]
+      },
+      {
+       "vi": "Khi chưa biết, hứa kiểm tra lại",
+       "hint": "这个问题我需要确认一下，明天给您答复。",
+       "keywords": [
+        "确认",
+        "答复",
+        "回复"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-complaint",
+     "emoji": "📢",
+     "title": "Xử lý phàn nàn",
+     "scene": "Khách Đà Nẵng gọi phàn nàn: lô hàng trước có 30 bộ bị rỉ nước.",
+     "sceneForTutor": "Bạn đóng vai 阮先生, đang giận vì 三十套 vòi bị rỉ, khách của ông ấy phàn nàn. Muốn được đổi hàng và bồi thường phí vận chuyển. Dịu lại nếu học viên nhận trách nhiệm và đưa phương án cụ thể.",
+     "missions": [
+      {
+       "vi": "Lắng nghe và xin lỗi",
+       "hint": "阮先生，非常抱歉给您带来了麻烦。",
+       "keywords": [
+        "抱歉",
+        "麻烦"
+       ]
+      },
+      {
+       "vi": "Hỏi thông tin cụ thể",
+       "hint": "能麻烦您拍几张照片发给我吗？",
+       "keywords": [
+        "照片",
+        "拍"
+       ]
+      },
+      {
+       "vi": "Nhận trách nhiệm",
+       "hint": "这是我们的问题，我们一定负责。",
+       "keywords": [
+        "负责",
+        "我们的问题"
+       ]
+      },
+      {
+       "vi": "Đưa phương án cụ thể",
+       "hint": "我们下周免费补发三十套，运费也由我们承担。",
+       "keywords": [
+        "补发",
+        "承担",
+        "免费"
+       ]
+      },
+      {
+       "vi": "Hứa cải thiện",
+       "hint": "以后发货前我们会再检查一遍。",
+       "keywords": [
+        "以后",
+        "检查"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-appointment",
+     "emoji": "📆",
+     "title": "Hẹn lịch gặp",
+     "scene": "Bạn gọi hẹn lịch gặp khách để giới thiệu mẫu mới khi bạn sang Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai trợ lý của 阮先生. Tuần sau ông ấy bận thứ Hai đến thứ Tư; chỉ rảnh chiều thứ Năm hoặc sáng thứ Sáu.",
+     "missions": [
+      {
+       "vi": "Nói mục đích cuộc hẹn",
+       "hint": "我下周去岘港，想跟阮先生见个面，介绍一下新产品。",
+       "keywords": [
+        "见个面",
+        "介绍"
+       ]
+      },
+      {
+       "vi": "Hỏi lịch rảnh",
+       "hint": "请问他什么时候方便？",
+       "keywords": [
+        "方便",
+        "有空"
+       ]
+      },
+      {
+       "vi": "Đề xuất thời gian",
+       "hint": "星期四下午三点怎么样？",
+       "keywords": [
+        "怎么样",
+        "星期四"
+       ]
+      },
+      {
+       "vi": "Xác nhận lại thời gian và địa điểm",
+       "hint": "那我们就定在星期四下午三点，在贵公司见。",
+       "keywords": [
+        "定在",
+        "确认"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-review-client-visit",
+     "emoji": "🏢",
+     "title": "Ôn: Khách tới thăm công ty",
+     "scene": "Khách hàng tới thăm công ty: đón tiếp, giới thiệu sản phẩm, trả lời thắc mắc.",
+     "sceneForTutor": "Bạn đóng vai 阮先生. Bất ngờ nhỏ: khi tham quan xưởng, khách thấy một sản phẩm lỗi trên dây chuyền và hỏi thẳng về kiểm soát chất lượng.",
+     "missions": [
+      {
+       "vi": "Chào đón khách",
+       "hint": "欢迎您来我们公司参观！",
+       "keywords": [
+        "欢迎"
+       ]
+      },
+      {
+       "vi": "Giới thiệu sản phẩm chính",
+       "hint": "这是我们最受欢迎的产品。",
+       "keywords": [
+        "产品",
+        "受欢迎"
+       ]
+      },
+      {
+       "vi": "Giải thích về sản phẩm lỗi",
+       "hint": "这是质检时挑出来的不合格品，不会出厂。",
+       "keywords": [
+        "质检",
+        "不合格",
+        "不会"
+       ]
+      },
+      {
+       "vi": "Giới thiệu quy trình kiểm soát chất lượng",
+       "hint": "每一件产品出厂前都要经过三次检查。",
+       "keywords": [
+        "检查",
+        "出厂前"
+       ]
+      },
+      {
+       "vi": "Hẹn bước tiếp theo",
+       "hint": "我们下周把报价单发给您。",
+       "keywords": [
+        "下周",
+        "报价"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Tin tức",
+   "lessons": [
+    {
+     "id": "zh-hsk5-news",
+     "emoji": "📰",
+     "title": "Kể một tin tức mới đọc",
+     "scene": "Giờ nghỉ, chị Hà hỏi bạn sáng nay đọc tin gì.",
+     "sceneForTutor": "Bạn đóng vai 何姐, hay đọc tin. Hỏi học viên kể một tin tức (tự chọn), hỏi nguồn, nhận xét, ảnh hưởng tới mọi người.",
+     "missions": [
+      {
+       "vi": "Nói bạn đọc tin ở đâu",
+       "hint": "我今天早上在新闻网站上看到一条消息。",
+       "keywords": [
+        "看到",
+        "新闻",
+        "消息"
+       ]
+      },
+      {
+       "vi": "Tóm tắt nội dung tin",
+       "hint": "据报道，…",
+       "keywords": [
+        "据报道",
+        "据说",
+        "说的是"
+       ]
+      },
+      {
+       "vi": "Nêu nhận xét của bạn",
+       "hint": "我觉得这件事说明了…",
+       "keywords": [
+        "说明",
+        "我觉得"
+       ]
+      },
+      {
+       "vi": "Nói ảnh hưởng tới đời sống",
+       "hint": "这对普通人的生活有很大影响。",
+       "keywords": [
+        "影响"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-prices",
+     "emoji": "📈",
+     "title": "Kinh tế: giá cả tăng giảm",
+     "scene": "Bàn với đồng nghiệp: giá nguyên liệu tăng, ảnh hưởng thế nào tới công ty và đời sống.",
+     "sceneForTutor": "Bạn đóng vai 何姐. Giá đồng tăng 15% trong ba tháng, xưởng muốn tăng giá; tiền thuê nhà ở Quảng Châu cũng tăng. Hỏi ở Việt Nam thì sao.",
+     "missions": [
+      {
+       "vi": "Nói giá nguyên liệu tăng",
+       "hint": "最近铜价涨了百分之十五。",
+       "keywords": [
+        "涨",
+        "上涨"
+       ]
+      },
+      {
+       "vi": "Nói ảnh hưởng tới công ty",
+       "hint": "这样一来，我们的成本也提高了。",
+       "keywords": [
+        "成本",
+        "这样一来"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "越南的物价也在上涨，不过没有这么快。",
+       "keywords": [
+        "不过",
+        "物价"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách ứng phó",
+       "hint": "我觉得可以提前多订一些货。",
+       "keywords": [
+        "提前",
+        "可以"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-tech",
+     "emoji": "🤖",
+     "title": "Công nghệ: AI, điện thoại",
+     "scene": "Chị Hà hỏi bạn có dùng AI để học tiếng Trung không.",
+     "sceneForTutor": "Bạn đóng vai 何姐, hơi lo AI sẽ thay thế công việc văn phòng. Hỏi học viên dùng AI thế nào, ưu nhược điểm, có lo không.",
+     "missions": [
+      {
+       "vi": "Kể bạn dùng AI thế nào",
+       "hint": "我每天用AI练习口语，还用它帮我改邮件。",
+       "keywords": [
+        "用AI",
+        "练习",
+        "帮我"
+       ]
+      },
+      {
+       "vi": "Nêu ưu điểm",
+       "hint": "最大的好处是随时都可以练习。",
+       "keywords": [
+        "好处",
+        "随时"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần cẩn thận",
+       "hint": "不过它有时候也会出错，所以要自己检查。",
+       "keywords": [
+        "出错",
+        "不过"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về việc AI thay thế con người",
+       "hint": "我认为AI不会完全代替人，但是会改变我们的工作方式。",
+       "keywords": [
+        "代替",
+        "取代",
+        "改变"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-education",
+     "emoji": "🎓",
+     "title": "Giáo dục và áp lực học hành",
+     "scene": "Con gái bạn 13 tuổi sắp thi chuyển cấp. Chia sẻ với chị Hà về áp lực học hành.",
+     "sceneForTutor": "Bạn đóng vai 何姐, có con trai học lớp 9 ở Quảng Châu, học thêm đến 10 giờ tối. So sánh áp lực học ở Trung Quốc và Việt Nam.",
+     "missions": [
+      {
+       "vi": "Kể chuyện con gái bạn",
+       "hint": "我女儿今年十三岁，明年要考高中了。",
+       "keywords": [
+        "女儿",
+        "考"
+       ]
+      },
+      {
+       "vi": "Nói về áp lực của con",
+       "hint": "她每天学到很晚，压力特别大。",
+       "keywords": [
+        "压力"
+       ]
+      },
+      {
+       "vi": "So sánh hai nước",
+       "hint": "中国孩子的竞争好像比越南还激烈。",
+       "keywords": [
+        "比",
+        "竞争",
+        "激烈"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm nuôi dạy con",
+       "hint": "我觉得成绩重要，但是孩子的健康更重要。",
+       "keywords": [
+        "更重要",
+        "健康"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-youth",
+     "emoji": "🧋",
+     "title": "Văn hóa giới trẻ",
+     "scene": "Đồng nghiệp trẻ Tiểu Trương kể về trào lưu 躺平 và 内卷. Bạn hỏi và nêu ý kiến.",
+     "sceneForTutor": "Bạn đóng vai 小张, 24 tuổi, giải thích 内卷 (cạnh tranh quá mức) và 躺平 (buông xuôi). Hỏi giới trẻ Việt Nam có giống vậy không.",
+     "missions": [
+      {
+       "vi": "Hỏi nghĩa của từ mới",
+       "hint": "“躺平”是什么意思？",
+       "keywords": [
+        "什么意思"
+       ]
+      },
+      {
+       "vi": "Nói bạn hiểu chưa bằng cách nhắc lại",
+       "hint": "你的意思是，年轻人不想再拼命工作了？",
+       "keywords": [
+        "意思是",
+        "你是说"
+       ]
+      },
+      {
+       "vi": "So sánh với giới trẻ Việt Nam",
+       "hint": "越南的年轻人也有类似的情况。",
+       "keywords": [
+        "类似",
+        "也有"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến của bạn",
+       "hint": "我理解他们，不过完全躺平也不是办法。",
+       "keywords": [
+        "理解",
+        "不过"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-review-lunch-news",
+     "emoji": "🍱",
+     "title": "Ôn: Bàn tin tức giờ ăn trưa",
+     "scene": "Giờ ăn trưa, cả phòng bàn đủ chuyện: tin tức, giá cả, AI, con cái.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 何姐 và 小张 cùng bàn. Bất ngờ nhỏ: Tiểu Trương hỏi học viên về một tin tức của Việt Nam gần đây.",
+     "missions": [
+      {
+       "vi": "Kể một tin bạn đọc",
+       "hint": "我今天看到一条新闻，说…",
+       "keywords": [
+        "新闻",
+        "看到"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về giá cả",
+       "hint": "最近什么都在涨价。",
+       "keywords": [
+        "涨价",
+        "涨"
+       ]
+      },
+      {
+       "vi": "Nói về AI",
+       "hint": "我觉得AI让工作效率提高了很多。",
+       "keywords": [
+        "AI",
+        "效率"
+       ]
+      },
+      {
+       "vi": "Kể một tin về Việt Nam",
+       "hint": "最近越南的经济发展得很快。",
+       "keywords": [
+        "越南"
+       ]
+      },
+      {
+       "vi": "Đồng ý hoặc phản đối lịch sự",
+       "hint": "我同意你的看法，不过…",
+       "keywords": [
+        "同意",
+        "看法",
+        "不过"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Văn hóa",
+   "lessons": [
+    {
+     "id": "zh-hsk5-table-manners",
+     "emoji": "🍽️",
+     "title": "Phép lịch sự trên bàn tiệc",
+     "scene": "Lần đầu dự tiệc với đối tác. Hỏi chị Hà về phép lịch sự trên bàn tiệc Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 何姐, giải thích: chỗ ngồi chủ khách, không cắm đũa vào bát, khách mời gọi món, chạm cốc thấp hơn người lớn tuổi.",
+     "missions": [
+      {
+       "vi": "Hỏi về chỗ ngồi",
+       "hint": "吃饭的时候座位有什么讲究吗？",
+       "keywords": [
+        "讲究",
+        "座位"
+       ]
+      },
+      {
+       "vi": "Hỏi điều nên tránh",
+       "hint": "有什么是绝对不能做的？",
+       "keywords": [
+        "不能做",
+        "忌讳"
+       ]
+      },
+      {
+       "vi": "Hỏi cách chạm cốc",
+       "hint": "敬酒的时候杯子要比对方低吗？",
+       "keywords": [
+        "低",
+        "敬酒"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "在越南，晚辈也要先请长辈动筷子。",
+       "keywords": [
+        "在越南",
+        "长辈"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-gifts",
+     "emoji": "🎁",
+     "title": "Tặng quà, kiêng kỵ",
+     "scene": "Bạn muốn tặng quà cho sếp và đối tác dịp lễ. Hỏi chị Hà nên tặng gì, tránh gì.",
+     "sceneForTutor": "Bạn đóng vai 何姐, giải thích không tặng đồng hồ (送钟 đồng âm 送终), dù (伞 đồng âm 散), lê (梨 - 离). Gợi ý tặng trà, cà phê Việt Nam.",
+     "missions": [
+      {
+       "vi": "Hỏi nên tặng gì",
+       "hint": "送领导什么礼物比较合适？",
+       "keywords": [
+        "合适",
+        "送什么"
+       ]
+      },
+      {
+       "vi": "Hỏi những thứ kiêng kỵ",
+       "hint": "有什么东西是不能送的？",
+       "keywords": [
+        "不能送",
+        "忌讳"
+       ]
+      },
+      {
+       "vi": "Hỏi lý do kiêng kỵ",
+       "hint": "为什么不能送钟呢？",
+       "keywords": [
+        "为什么"
+       ]
+      },
+      {
+       "vi": "Đề xuất món quà Việt Nam",
+       "hint": "我想送越南咖啡，您觉得怎么样？",
+       "keywords": [
+        "越南咖啡",
+        "怎么样"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-culture-diff",
+     "emoji": "🌏",
+     "title": "Khác biệt văn hóa Việt và Trung",
+     "scene": "Tiểu Mỹ phỏng vấn bạn cho bài tập của cô ấy về khác biệt văn hóa.",
+     "sceneForTutor": "Tiểu Mỹ làm bài tập về 文化差异. Hỏi học viên điều gì ở Trung Quốc lúc đầu thấy lạ, điều gì giống, đã thích nghi thế nào.",
+     "missions": [
+      {
+       "vi": "Kể điều lúc đầu thấy lạ",
+       "hint": "刚来的时候，我觉得中国人说话声音很大。",
+       "keywords": [
+        "刚来的时候",
+        "觉得"
+       ]
+      },
+      {
+       "vi": "Kể điều giống nhau",
+       "hint": "两国都很重视家庭和过年。",
+       "keywords": [
+        "都很重视",
+        "一样",
+        "相同"
+       ]
+      },
+      {
+       "vi": "Kể cách bạn thích nghi",
+       "hint": "后来我慢慢习惯了。",
+       "keywords": [
+        "习惯",
+        "适应"
+       ]
+      },
+      {
+       "vi": "Rút ra nhận xét chung",
+       "hint": "我觉得了解文化差异能减少很多误会。",
+       "keywords": [
+        "误会",
+        "差异"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-toast",
+     "emoji": "🥂",
+     "title": "Mời rượu, từ chối khéo",
+     "scene": "Tiệc với đối tác, ông chủ xưởng liên tục mời rượu. Bạn phải lịch sự nhưng không say.",
+     "sceneForTutor": "Bạn đóng vai 张老板, chủ xưởng hào sảng, mời rượu 白酒 liên tục, nói \"不喝就是不给面子\". Chấp nhận khi học viên từ chối khéo, có lý do, và mời bằng trà.",
+     "missions": [
+      {
+       "vi": "Mời rượu chủ nhà một câu",
+       "hint": "张老板，我敬您一杯，祝我们合作愉快！",
+       "keywords": [
+        "敬您",
+        "合作愉快"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo",
+       "hint": "我酒量不好，今天就以茶代酒吧。",
+       "keywords": [
+        "以茶代酒",
+        "酒量"
+       ]
+      },
+      {
+       "vi": "Đưa lý do hợp lý",
+       "hint": "明天一早还要去工厂验货。",
+       "keywords": [
+        "明天",
+        "验货"
+       ]
+      },
+      {
+       "vi": "Giữ thể diện cho chủ nhà",
+       "hint": "您的心意我领了，非常感谢！",
+       "keywords": [
+        "心意",
+        "感谢"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-legend",
+     "emoji": "📜",
+     "title": "Kể truyền thuyết, điển tích ngắn",
+     "scene": "Tiểu Mỹ kể truyền thuyết núi Tượng Tỵ và hỏi bạn một truyền thuyết Việt Nam.",
+     "sceneForTutor": "Tiểu Mỹ kể ngắn truyền thuyết 象鼻山. Rồi hỏi học viên kể một truyền thuyết Việt Nam (ví dụ Sơn Tinh Thủy Tinh, Thánh Gióng, sự tích hồ Gươm) và ý nghĩa.",
+     "missions": [
+      {
+       "vi": "Mở đầu câu chuyện",
+       "hint": "很久很久以前，有一个…",
+       "keywords": [
+        "很久以前",
+        "从前"
+       ]
+      },
+      {
+       "vi": "Kể diễn biến chính",
+       "hint": "后来，…",
+       "keywords": [
+        "后来",
+        "于是"
+       ]
+      },
+      {
+       "vi": "Kể kết thúc",
+       "hint": "最后，…",
+       "keywords": [
+        "最后",
+        "结果"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa câu chuyện",
+       "hint": "这个故事告诉我们…",
+       "keywords": [
+        "告诉我们",
+        "说明"
+       ]
+      },
+      {
+       "vi": "So sánh với truyền thuyết của Tiểu Mỹ",
+       "hint": "这两个故事都跟山水有关。",
+       "keywords": [
+        "都",
+        "有关",
+        "一样"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-review-year-end",
+     "emoji": "🏮",
+     "title": "Ôn: Tiệc tất niên công ty",
+     "scene": "Tiệc tất niên: chúc rượu sếp, từ chối khéo, tặng quà, kể chuyện văn hóa.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai 陈经理, 张老板, 何姐. Bất ngờ nhỏ: sếp mời học viên phát biểu ngắn trước cả công ty.",
+     "missions": [
+      {
+       "vi": "Chúc rượu sếp",
+       "hint": "陈经理，感谢您一年的照顾，我敬您一杯！",
+       "keywords": [
+        "敬您",
+        "感谢"
+       ]
+      },
+      {
+       "vi": "Từ chối khéo khi bị ép uống",
+       "hint": "我真的不能再喝了，以茶代酒吧。",
+       "keywords": [
+        "以茶代酒",
+        "不能再喝"
+       ]
+      },
+      {
+       "vi": "Tặng quà phù hợp",
+       "hint": "这是越南的咖啡，一点儿心意。",
+       "keywords": [
+        "心意",
+        "礼物"
+       ]
+      },
+      {
+       "vi": "Phát biểu ngắn",
+       "hint": "今年我学到了很多，明年我会更加努力。",
+       "keywords": [
+        "学到",
+        "更加努力",
+        "明年"
+       ]
+      },
+      {
+       "vi": "Chúc năm mới cả công ty",
+       "hint": "祝大家新年快乐，工作顺利！",
+       "keywords": [
+        "新年快乐",
+        "工作顺利"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Nhập hàng 2",
+   "lessons": [
+    {
+     "id": "zh-hsk5-inspection",
+     "emoji": "🔍",
+     "title": "Kiểm hàng ở xưởng",
+     "scene": "Bạn tới xưởng kiểm lô vòi sen trước khi xuất. Phát hiện vài vấn đề.",
+     "sceneForTutor": "Bạn đóng vai 张经理 của xưởng 美佳卫浴. Lô 2000 bộ; học viên phát hiện vài bộ trầy xước và lớp mạ không đều. Ban đầu nói \"小问题\", sau đồng ý xử lý.",
+     "missions": [
+      {
+       "vi": "Hỏi tỷ lệ kiểm tra",
+       "hint": "我们按什么比例抽检？",
+       "keywords": [
+        "抽检",
+        "比例"
+       ]
+      },
+      {
+       "vi": "Chỉ ra lỗi phát hiện",
+       "hint": "这几套表面有划痕，电镀也不均匀。",
+       "keywords": [
+        "划痕",
+        "不均匀",
+        "问题"
+       ]
+      },
+      {
+       "vi": "Phản đối khi bị nói là lỗi nhỏ",
+       "hint": "对客户来说，这不是小问题。",
+       "keywords": [
+        "不是小问题",
+        "对客户来说"
+       ]
+      },
+      {
+       "vi": "Yêu cầu cách xử lý",
+       "hint": "有问题的必须换掉，其他的再全检一遍。",
+       "keywords": [
+        "换掉",
+        "全检",
+        "必须"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-packing",
+     "emoji": "🏷️",
+     "title": "Đóng gói, in nhãn, chứng từ",
+     "scene": "Trao đổi với xưởng về đóng gói, in nhãn tiếng Việt và chứng từ xuất khẩu.",
+     "sceneForTutor": "Bạn đóng vai 张经理. Đóng gói chuẩn 10 bộ một thùng; in nhãn tiếng Việt cần học viên gửi file; chứng từ gồm 装箱单, 发票, 原产地证 (C/O form E).",
+     "missions": [
+      {
+       "vi": "Yêu cầu cách đóng gói",
+       "hint": "每箱装十套，外箱要加厚。",
+       "keywords": [
+        "每箱",
+        "加厚",
+        "包装"
+       ]
+      },
+      {
+       "vi": "Yêu cầu in nhãn tiếng Việt",
+       "hint": "标签要印越南语，文件我今天发给你。",
+       "keywords": [
+        "越南语",
+        "标签"
+       ]
+      },
+      {
+       "vi": "Hỏi về chứng từ",
+       "hint": "出口需要准备哪些单据？",
+       "keywords": [
+        "单据",
+        "文件"
+       ]
+      },
+      {
+       "vi": "Nhắc về giấy chứng nhận xuất xứ",
+       "hint": "请一定要办原产地证，这样关税能减免。",
+       "keywords": [
+        "原产地证",
+        "关税"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-shipping",
+     "emoji": "🚢",
+     "title": "Vận chuyển về Việt Nam: đường bộ, đường biển",
+     "scene": "Bàn với công ty logistics chọn đường bộ qua Bằng Tường hay đường biển về Hải Phòng.",
+     "sceneForTutor": "Bạn đóng vai 林先生 của công ty logistics. Đường bộ 凭祥 mất 三到五天, đắt hơn; đường biển 海运 tới Hải Phòng mất 七到十天, rẻ hơn, phải đủ container hoặc đi ghép (拼箱).",
+     "missions": [
+      {
+       "vi": "Hỏi các phương án vận chuyển",
+       "hint": "发到越南有哪几种运输方式？",
+       "keywords": [
+        "运输方式",
+        "哪几种"
+       ]
+      },
+      {
+       "vi": "So sánh thời gian và chi phí",
+       "hint": "陆运比海运快，但是贵多少？",
+       "keywords": [
+        "比",
+        "贵"
+       ]
+      },
+      {
+       "vi": "Hỏi về đi ghép container",
+       "hint": "货不多的话，可以拼箱吗？",
+       "keywords": [
+        "拼箱"
+       ]
+      },
+      {
+       "vi": "Đưa ra lựa chọn và lý do",
+       "hint": "这批货不急，我们选海运吧，能省不少钱。",
+       "keywords": [
+        "选",
+        "省钱",
+        "不急"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-invoice-tax",
+     "emoji": "🧾",
+     "title": "Xuất hóa đơn (发票), thuế",
+     "scene": "Bạn trao đổi với kế toán xưởng về hóa đơn và hoàn thuế xuất khẩu.",
+     "sceneForTutor": "Bạn đóng vai chị kế toán 王会计 của xưởng. Giải thích 增值税发票, giá chưa thuế và có thuế, hoàn thuế xuất khẩu (出口退税). Học viên cần hóa đơn ghi đúng tên công ty.",
+     "missions": [
+      {
+       "vi": "Yêu cầu xuất hóa đơn",
+       "hint": "麻烦你们开一下发票。",
+       "keywords": [
+        "开发票",
+        "发票"
+       ]
+      },
+      {
+       "vi": "Hỏi giá đã bao gồm thuế chưa",
+       "hint": "这个价格含税吗？",
+       "keywords": [
+        "含税",
+        "税"
+       ]
+      },
+      {
+       "vi": "Hỏi về hoàn thuế xuất khẩu",
+       "hint": "出口退税是怎么操作的？",
+       "keywords": [
+        "退税"
+       ]
+      },
+      {
+       "vi": "Nhắc ghi đúng thông tin công ty",
+       "hint": "发票抬头请写我们公司的全称。",
+       "keywords": [
+        "抬头",
+        "全称",
+        "公司"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-claim",
+     "emoji": "⚠️",
+     "title": "Khiếu nại hàng lỗi, đòi đổi trả",
+     "scene": "Lô hàng về tới Việt Nam có 5% bị lỗi. Gọi xưởng khiếu nại.",
+     "sceneForTutor": "Bạn đóng vai 张经理, lúc đầu đổ lỗi do vận chuyển, đòi bằng chứng. Đồng ý bồi thường khi học viên đưa ảnh, video mở thùng và biên bản kiểm hàng.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề rõ ràng",
+       "hint": "这批货有百分之五的不良品。",
+       "keywords": [
+        "不良品",
+        "问题"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "我们有开箱视频和照片，都发给你了。",
+       "keywords": [
+        "视频",
+        "照片"
+       ]
+      },
+      {
+       "vi": "Phản bác lý do do vận chuyển",
+       "hint": "外箱完好，所以不是运输的问题。",
+       "keywords": [
+        "不是运输",
+        "外箱完好",
+        "所以"
+       ]
+      },
+      {
+       "vi": "Đưa ra yêu cầu bồi thường",
+       "hint": "请你们补发不良品，或者从下批货款里扣。",
+       "keywords": [
+        "补发",
+        "扣"
+       ]
+      },
+      {
+       "vi": "Giữ quan hệ hợp tác",
+       "hint": "我们希望长期合作，所以希望你们重视。",
+       "keywords": [
+        "长期合作",
+        "重视"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk5-review-late-shipment",
+     "emoji": "⏳",
+     "title": "Ôn: Lô hàng về trễ và thiếu",
+     "scene": "Lô hàng về trễ một tuần và thiếu 2 thùng. Bạn xử lý với xưởng và báo khách.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai 张经理 (xưởng), 林先生 (logistics) rồi 阮先生 (khách Việt Nam đang sốt ruột). Bất ngờ nhỏ: xưởng nói đã giao đủ, logistics nói nhận thiếu.",
+     "missions": [
+      {
+       "vi": "Báo xưởng hàng thiếu",
+       "hint": "我们收到的货少了两箱。",
+       "keywords": [
+        "少了",
+        "两箱"
+       ]
+      },
+      {
+       "vi": "Hỏi logistics kiểm tra",
+       "hint": "麻烦你查一下装箱记录。",
+       "keywords": [
+        "查一下",
+        "记录"
+       ]
+      },
+      {
+       "vi": "Phân định trách nhiệm",
+       "hint": "我们需要先弄清楚是哪个环节出了问题。",
+       "keywords": [
+        "弄清楚",
+        "环节"
+       ]
+      },
+      {
+       "vi": "Báo khách và xin lỗi",
+       "hint": "阮先生，很抱歉货晚到了，我们正在处理。",
+       "keywords": [
+        "抱歉",
+        "正在处理"
+       ]
+      },
+      {
+       "vi": "Đưa phương án cho khách",
+       "hint": "缺的两箱我们空运补给您。",
+       "keywords": [
+        "补",
+        "空运"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "zh-hsk5-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 5",
+  "scene": "Phỏng vấn xin việc thật cho vị trí xuất nhập khẩu, kèm câu hỏi tình huống. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 5: Tiểu Mỹ đóng vai trưởng phòng nhân sự phỏng vấn học viên cho vị trí 外贸专员. Hỏi giới thiệu bản thân, điểm mạnh, xử lý tình huống khách phàn nàn và đàm phán, quan điểm về một vấn đề xã hội. Mỗi câu trả lời cần 3–4 câu, mạch lạc, có ví dụ.",
+  "missions": [
+   {
+    "vi": "Giới thiệu bản thân có cấu trúc",
+    "hint": "我叫…，有三年外贸经验，熟悉中越两国市场。",
+    "keywords": [
+     "经验",
+     "熟悉"
+    ]
+   },
+   {
+    "vi": "Nêu điểm mạnh kèm ví dụ cụ thể",
+    "hint": "我的优势是沟通能力强，比如有一次…",
+    "keywords": [
+     "优势",
+     "优点",
+     "比如"
+    ]
+   },
+   {
+    "vi": "Xử lý tình huống khách phàn nàn",
+    "hint": "我会先道歉，再了解原因，最后给出解决方案。",
+    "keywords": [
+     "先",
+     "再",
+     "最后"
+    ]
+   },
+   {
+    "vi": "Xử lý tình huống khách đòi giảm giá",
+    "hint": "与其直接降价，不如提供更好的付款条件。",
+    "keywords": [
+     "与其",
+     "不如",
+     "条件"
+    ]
+   },
+   {
+    "vi": "Nêu quan điểm về một vấn đề xã hội",
+    "hint": "我认为AI会改变工作方式，但是不会完全代替人。",
+    "keywords": [
+     "认为",
+     "但是"
+    ]
+   },
+   {
+    "vi": "Đặt câu hỏi ngược cho nhà tuyển dụng",
+    "hint": "请问这个职位未来的发展空间怎么样？",
+    "keywords": [
+     "发展",
+     "请问"
+    ]
+   }
+  ]
+ }
+}
