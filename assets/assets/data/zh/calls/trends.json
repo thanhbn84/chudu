@@ -1,0 +1,2301 @@
+{
+ "level": "Xu hướng",
+ "title": "🔥 Trung Quốc đang hot",
+ "chapters": [
+  {
+   "title": "🛒 Thương mại điện tử xuyên biên giới (HSK 4–6)",
+   "lessons": [
+    {
+     "id": "zh-trend-tiktok-shop",
+     "level": "HSK 4",
+     "emoji": "🛒",
+     "title": "Mở gian hàng TikTok Shop",
+     "scene": "Bạn muốn bán cà phê Việt Nam trên TikTok Shop cho khách Trung Quốc. Hỏi Tiểu Mỹ cách bắt đầu.",
+     "sceneForTutor": "Tiểu Mỹ từng làm thêm cho một gian hàng trên 抖音小店 / TikTok Shop. Giải thích cần giấy phép gì, quay video thế nào, phí sàn. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn bán gì trên mạng",
+       "hint": "我想在网上卖越南咖啡。",
+       "keywords": [
+        "网上",
+        "卖"
+       ]
+      },
+      {
+       "vi": "Hỏi cần chuẩn bị gì",
+       "hint": "开店需要准备什么？",
+       "keywords": [
+        "需要准备",
+        "开店"
+       ]
+      },
+      {
+       "vi": "Hỏi cách làm video thu hút",
+       "hint": "什么样的视频比较吸引人？",
+       "keywords": [
+        "视频",
+        "吸引"
+       ]
+      },
+      {
+       "vi": "Hỏi về phí của sàn",
+       "hint": "平台要收多少佣金？",
+       "keywords": [
+        "佣金",
+        "收多少"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-temu-supplier",
+     "level": "HSK 5",
+     "emoji": "📦",
+     "title": "Làm nhà cung cấp cho Temu",
+     "scene": "Một sàn TMĐT giá rẻ mời xưởng của bạn làm nhà cung cấp theo \"mô hình toàn ủy thác\" (全托管). Bạn gọi hỏi điều kiện.",
+     "sceneForTutor": "Bạn đóng vai 招商经理 của một sàn TMĐT xuyên biên giới kiểu Temu. Mô hình 全托管: nhà cung cấp chỉ giao hàng vào kho, sàn tự định giá bán và lo vận chuyển; giá nhập bị ép rất thấp, có phạt nếu hàng lỗi.",
+     "missions": [
+      {
+       "vi": "Hỏi mô hình toàn ủy thác là gì",
+       "hint": "“全托管”具体是什么意思？",
+       "keywords": [
+        "全托管",
+        "什么意思"
+       ]
+      },
+      {
+       "vi": "Hỏi ai quyết định giá bán",
+       "hint": "商品的售价由谁来决定？",
+       "keywords": [
+        "售价",
+        "谁来决定"
+       ]
+      },
+      {
+       "vi": "Nêu lo ngại về giá nhập quá thấp",
+       "hint": "如果价格压得太低，我们就没有利润了。",
+       "keywords": [
+        "利润",
+        "太低"
+       ]
+      },
+      {
+       "vi": "Hỏi về quy định phạt",
+       "hint": "质量有问题的话，怎么罚款？",
+       "keywords": [
+        "罚款",
+        "质量"
+       ]
+      },
+      {
+       "vi": "Nói bạn cần cân nhắc",
+       "hint": "我需要回去算一下成本再决定。",
+       "keywords": [
+        "成本",
+        "再决定"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-live-selling",
+     "level": "HSK 4",
+     "emoji": "🎥",
+     "title": "Livestream bán hàng lần đầu",
+     "scene": "Lần đầu bạn livestream bán khô gà lá chanh Việt Nam cho khán giả Trung Quốc.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai khán giả trong phòng live, bình luận liên tục: hỏi vị gì, cay không, ship mấy ngày, có giảm giá không. Học viên phải trả lời nhanh, vui vẻ.",
+     "missions": [
+      {
+       "vi": "Chào khán giả",
+       "hint": "欢迎来到我的直播间！",
+       "keywords": [
+        "欢迎",
+        "直播间"
+       ]
+      },
+      {
+       "vi": "Giới thiệu sản phẩm",
+       "hint": "这是越南的柠檬叶鸡肉干，又香又辣。",
+       "keywords": [
+        "这是",
+        "又"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi ship bao lâu",
+       "hint": "从越南发货，大概五到七天能到。",
+       "keywords": [
+        "发货",
+        "几天",
+        "天能到"
+       ]
+      },
+      {
+       "vi": "Tạo ưu đãi để chốt đơn",
+       "hint": "今天下单买二送一！",
+       "keywords": [
+        "下单",
+        "送一"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-cross-logistics",
+     "level": "HSK 6",
+     "emoji": "🚚",
+     "title": "Logistics TMĐT xuyên biên giới",
+     "scene": "Đơn hàng tăng gấp ba, kho ở Quảng Châu quá tải. Bàn với công ty logistics về kho hải ngoại và trả hàng.",
+     "sceneForTutor": "Bạn đóng vai 罗经理 công ty logistics xuyên biên giới. Đề xuất dùng 海外仓 ở Việt Nam, giao 2 ngày thay vì 7 ngày nhưng phải trữ hàng trước, phí lưu kho tính theo m³. Hỏi tỷ lệ hoàn hàng.",
+     "missions": [
+      {
+       "vi": "Mô tả vấn đề hiện tại",
+       "hint": "最近订单翻了三倍，广州的仓库已经忙不过来了。",
+       "keywords": [
+        "翻了三倍",
+        "忙不过来"
+       ]
+      },
+      {
+       "vi": "Hỏi về kho hải ngoại",
+       "hint": "用海外仓的话，配送时间能缩短多少？",
+       "keywords": [
+        "海外仓",
+        "缩短"
+       ]
+      },
+      {
+       "vi": "Hỏi chi phí lưu kho",
+       "hint": "仓储费是怎么计算的？",
+       "keywords": [
+        "仓储费",
+        "怎么计算"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề hàng hoàn",
+       "hint": "退货率大概百分之八，退回来的货怎么处理？",
+       "keywords": [
+        "退货",
+        "处理"
+       ]
+      },
+      {
+       "vi": "Đề xuất thử nghiệm",
+       "hint": "我们先放三个热销品试一个月。",
+       "keywords": [
+        "试一个月",
+        "热销"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-kol-deal",
+     "level": "HSK 5",
+     "emoji": "🤳",
+     "title": "Thuê người nổi tiếng bán hàng",
+     "scene": "Bạn thương lượng với một streamer Trung Quốc 300 vạn fan để bán sản phẩm của bạn.",
+     "sceneForTutor": "Bạn đóng vai trợ lý của streamer 小杨, đòi 坑位费 2 vạn + 20% hoa hồng, yêu cầu giá thấp nhất toàn mạng. Chấp nhận bỏ phí cố định nếu hoa hồng lên 30%.",
+     "missions": [
+      {
+       "vi": "Giới thiệu sản phẩm và lý do chọn streamer",
+       "hint": "我们觉得小杨的粉丝很适合我们的产品。",
+       "keywords": [
+        "粉丝",
+        "适合"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện hợp tác",
+       "hint": "合作的费用是怎么算的？",
+       "keywords": [
+        "费用",
+        "怎么算"
+       ]
+      },
+      {
+       "vi": "Thương lượng bỏ phí cố định",
+       "hint": "坑位费能不能免掉，我们多给一些佣金？",
+       "keywords": [
+        "坑位费",
+        "佣金"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu giá thấp nhất",
+       "hint": "全网最低价我们可以给，但只限直播当天。",
+       "keywords": [
+        "最低价",
+        "只限"
+       ]
+      },
+      {
+       "vi": "Chốt lịch live",
+       "hint": "那我们就定在下周五晚上八点。",
+       "keywords": [
+        "定在",
+        "晚上"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-ecom",
+     "level": "HSK 6",
+     "emoji": "🔁",
+     "title": "Ôn: Một ngày làm TMĐT xuyên biên giới",
+     "scene": "Một ngày bận rộn: chuẩn bị live, chốt KOL, xử lý kho quá tải.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai khán giả live, trợ lý KOL, và quản lý kho. Bất ngờ nhỏ: giữa buổi live, hàng hot hết sạch, học viên phải xử lý với khán giả.",
+     "missions": [
+      {
+       "vi": "Mở live hấp dẫn",
+       "hint": "家人们，今天的福利超级多！",
+       "keywords": [
+        "家人们",
+        "福利"
+       ]
+      },
+      {
+       "vi": "Xử lý khi hàng hết giữa live",
+       "hint": "不好意思，这款已经卖完了，我给大家登记预售。",
+       "keywords": [
+        "卖完",
+        "预售"
+       ]
+      },
+      {
+       "vi": "Thương lượng với KOL",
+       "hint": "佣金我们可以再加五个点。",
+       "keywords": [
+        "佣金"
+       ]
+      },
+      {
+       "vi": "Giải quyết kho quá tải",
+       "hint": "先把热销品调到海外仓。",
+       "keywords": [
+        "海外仓",
+        "热销"
+       ]
+      },
+      {
+       "vi": "Tổng kết ngày làm việc",
+       "hint": "今天的销售额比上周高了一倍。",
+       "keywords": [
+        "销售额",
+        "比"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🔋 Xe điện ra nước ngoài (HSK 6–8)",
+   "lessons": [
+    {
+     "id": "zh-trend-ev-test-drive",
+     "level": "HSK 6",
+     "emoji": "🚗",
+     "title": "Lái thử xe điện Trung Quốc",
+     "scene": "Bạn tới showroom một hãng xe điện Trung Quốc ở Hà Nội, hỏi nhân viên người Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 小郭, nhân viên showroom xe điện Trung Quốc. Giới thiệu quãng đường đi 500 km, sạc nhanh 30 phút từ 30% lên 80%, màn hình lớn, trợ lý giọng nói. Khách hỏi gì cũng trả lời nhiệt tình.",
+     "missions": [
+      {
+       "vi": "Hỏi quãng đường đi được",
+       "hint": "充满电能跑多少公里？",
+       "keywords": [
+        "多少公里",
+        "充满电"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian sạc",
+       "hint": "快充需要多长时间？",
+       "keywords": [
+        "快充",
+        "多长时间"
+       ]
+      },
+      {
+       "vi": "Hỏi về bảo hành pin",
+       "hint": "电池保修几年？",
+       "keywords": [
+        "电池",
+        "保修"
+       ]
+      },
+      {
+       "vi": "So sánh với xe xăng",
+       "hint": "跟油车比，一个月能省多少钱？",
+       "keywords": [
+        "油车",
+        "省"
+       ]
+      },
+      {
+       "vi": "Đặt lịch lái thử",
+       "hint": "我想预约周末试驾。",
+       "keywords": [
+        "试驾",
+        "预约"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-ev-dealer",
+     "level": "HSK 7",
+     "emoji": "🏬",
+     "title": "Đàm phán làm đại lý xe điện",
+     "scene": "Bạn đàm phán làm đại lý cấp 1 cho một hãng xe điện Trung Quốc ở miền Nam.",
+     "sceneForTutor": "Bạn đóng vai 邓总, phó tổng hãng xe, yêu cầu showroom chuẩn 4S, tồn kho tối thiểu 30 xe, chỉ tiêu 600 xe/năm. Chấp nhận giảm tồn kho nếu học viên cam kết mở thêm điểm dịch vụ hậu mãi.",
+     "missions": [
+      {
+       "vi": "Giới thiệu năng lực của bạn",
+       "hint": "我们在越南南方有十年的汽车销售经验。",
+       "keywords": [
+        "经验",
+        "销售"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu tồn kho",
+       "hint": "三十台的库存对我们的资金压力太大了。",
+       "keywords": [
+        "库存",
+        "压力"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất thay thế",
+       "hint": "我们可以先压十五台，同时多开两个售后服务点。",
+       "keywords": [
+        "售后",
+        "服务点"
+       ]
+      },
+      {
+       "vi": "Thương lượng chỉ tiêu năm",
+       "hint": "第一年六百台不太现实，四百台比较稳妥。",
+       "keywords": [
+        "不太现实",
+        "稳妥"
+       ]
+      },
+      {
+       "vi": "Hỏi chính sách hỗ trợ",
+       "hint": "品牌方在广告和培训上能给多少支持？",
+       "keywords": [
+        "支持",
+        "培训"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-ev-charging",
+     "level": "HSK 7",
+     "emoji": "⚡",
+     "title": "Hợp tác xây trạm sạc",
+     "scene": "Bàn với đối tác Trung Quốc về mạng lưới trạm sạc dọc quốc lộ 1A.",
+     "sceneForTutor": "Bạn đóng vai 冯经理 công ty thiết bị sạc. Đề xuất mô hình: đối tác cung cấp thiết bị trả chậm, bên Việt Nam lo mặt bằng và vận hành, chia doanh thu 30/70.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu thị trường",
+       "hint": "越南高速路上的充电桩还很少。",
+       "keywords": [
+        "充电桩",
+        "很少"
+       ]
+      },
+      {
+       "vi": "Hỏi về mô hình hợp tác",
+       "hint": "设备和运营分别由谁来负责？",
+       "keywords": [
+        "分别",
+        "负责"
+       ]
+      },
+      {
+       "vi": "Thương lượng tỷ lệ chia doanh thu",
+       "hint": "收入分成三七开，我们觉得可以再谈。",
+       "keywords": [
+        "分成",
+        "再谈"
+       ]
+      },
+      {
+       "vi": "Hỏi tiêu chuẩn kỹ thuật",
+       "hint": "你们的充电桩能兼容不同品牌的车吗？",
+       "keywords": [
+        "兼容",
+        "品牌"
+       ]
+      },
+      {
+       "vi": "Đề xuất thí điểm",
+       "hint": "先在胡志明市到芽庄这一段建十个站。",
+       "keywords": [
+        "先",
+        "试点",
+        "建"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-ev-aftersales",
+     "level": "HSK 6",
+     "emoji": "🔧",
+     "title": "Hậu mãi và linh kiện xe điện",
+     "scene": "Khách hàng phàn nàn chờ linh kiện xe điện quá lâu. Bạn gọi hãng ở Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 售后经理 của hãng, giải thích linh kiện gửi từ Trung Quốc mất 2–3 tuần. Đồng ý lập kho linh kiện tại Việt Nam nếu học viên đưa số liệu yêu cầu bảo hành.",
+     "missions": [
+      {
+       "vi": "Nêu phàn nàn của khách hàng",
+       "hint": "客户等一个零件等了三个星期，非常不满意。",
+       "keywords": [
+        "零件",
+        "不满意"
+       ]
+      },
+      {
+       "vi": "Đưa số liệu",
+       "hint": "这个月有二十多台车在等配件。",
+       "keywords": [
+        "配件",
+        "这个月"
+       ]
+      },
+      {
+       "vi": "Đề xuất kho linh kiện tại chỗ",
+       "hint": "建议在越南建一个配件仓库。",
+       "keywords": [
+        "配件仓库",
+        "建议"
+       ]
+      },
+      {
+       "vi": "Đề nghị đào tạo kỹ thuật viên",
+       "hint": "也请你们派工程师来培训我们的技师。",
+       "keywords": [
+        "培训",
+        "工程师"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-ev-debate",
+     "level": "HSK 8",
+     "emoji": "⚖️",
+     "title": "Tranh luận: xe điện có thật sự xanh?",
+     "scene": "Tiểu Mỹ phản biện: xe điện có thực sự thân thiện môi trường khi điện vẫn từ than đá?",
+     "sceneForTutor": "Tiểu Mỹ cố ý giữ quan điểm hoài nghi: điện từ than, pin khó tái chế, khai thác lithium gây ô nhiễm. Học viên phải lập luận có số liệu, thừa nhận điểm đúng, đưa giải pháp.",
+     "missions": [
+      {
+       "vi": "Nêu quan điểm",
+       "hint": "总体上，电动车的碳排放还是比燃油车低。",
+       "keywords": [
+        "碳排放",
+        "比"
+       ]
+      },
+      {
+       "vi": "Thừa nhận điểm hợp lý của đối phương",
+       "hint": "你说得没错，电池回收确实是个大问题。",
+       "keywords": [
+        "确实",
+        "回收"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ về vòng đời sản phẩm",
+       "hint": "从全生命周期来看，电动车的优势会越来越明显。",
+       "keywords": [
+        "全生命周期",
+        "优势"
+       ]
+      },
+      {
+       "vi": "Đưa giải pháp",
+       "hint": "关键是发展清洁能源和电池回收产业。",
+       "keywords": [
+        "关键",
+        "清洁能源"
+       ]
+      },
+      {
+       "vi": "Kết luận cân bằng",
+       "hint": "所以电动车不是终点，而是能源转型的一部分。",
+       "keywords": [
+        "不是",
+        "而是"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-ev",
+     "level": "HSK 8",
+     "emoji": "🔁",
+     "title": "Ôn: Ra mắt hãng xe điện ở Việt Nam",
+     "scene": "Lễ ra mắt hãng xe điện tại TP.HCM: phát biểu, đàm phán bên lề, trả lời báo chí.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC, đại diện hãng xe và phóng viên. Bất ngờ nhỏ: phóng viên hỏi thẳng \"Xe Trung Quốc có bền không?\".",
+     "missions": [
+      {
+       "vi": "Phát biểu khai mạc",
+       "hint": "今天，我们非常荣幸地把智能电动车带到越南。",
+       "keywords": [
+        "荣幸",
+        "电动车"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về độ bền",
+       "hint": "我们用数据说话：电池八年质保，故障率低于行业平均。",
+       "keywords": [
+        "数据",
+        "质保"
+       ]
+      },
+      {
+       "vi": "Giới thiệu mạng lưới hậu mãi",
+       "hint": "年底以前我们会开设二十个售后网点。",
+       "keywords": [
+        "售后",
+        "年底"
+       ]
+      },
+      {
+       "vi": "Đàm phán bên lề về chỉ tiêu",
+       "hint": "明年的目标我们可以再上调百分之二十。",
+       "keywords": [
+        "目标",
+        "上调"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng thông điệp",
+       "hint": "让绿色出行成为越南家庭的日常。",
+       "keywords": [
+        "绿色出行"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🚁 Kinh tế tầm thấp: drone, taxi bay (HSK 6–8)",
+   "lessons": [
+    {
+     "id": "zh-trend-drone-food",
+     "level": "HSK 7",
+     "emoji": "🍱",
+     "title": "Drone giao đồ ăn ở Thâm Quyến",
+     "scene": "Bạn trải nghiệm đặt đồ ăn được giao bằng drone ở công viên Thâm Quyến và hỏi nhân viên vận hành.",
+     "sceneForTutor": "Bạn đóng vai 小许, nhân viên điểm nhận hàng drone ở 深圳. Giải thích: đơn tới trong 15 phút, drone bay theo tuyến cố định, lấy hàng ở tủ nhận, phí ship như thường.",
+     "missions": [
+      {
+       "vi": "Hỏi drone giao trong bao lâu",
+       "hint": "无人机送餐一般多长时间能到？",
+       "keywords": [
+        "无人机",
+        "多长时间"
+       ]
+      },
+      {
+       "vi": "Hỏi cách nhận hàng",
+       "hint": "我在哪儿取餐？",
+       "keywords": [
+        "取餐",
+        "在哪儿"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn khi trời mưa gió",
+       "hint": "刮风下雨的时候也能飞吗？",
+       "keywords": [
+        "刮风",
+        "下雨"
+       ]
+      },
+      {
+       "vi": "Nói cảm nhận",
+       "hint": "太神奇了，真像科幻电影一样！",
+       "keywords": [
+        "神奇",
+        "科幻"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-evtol",
+     "level": "HSK 8",
+     "emoji": "🛸",
+     "title": "Taxi bay (eVTOL) và tương lai đô thị",
+     "scene": "Bạn dự hội thảo về taxi bay. Thảo luận với kỹ sư về chi phí, an toàn và quy hoạch.",
+     "sceneForTutor": "Bạn đóng vai 秦工, kỹ sư công ty máy bay điện cất hạ cánh thẳng đứng (eVTOL). Dự kiến chuyến 20 km mất 10 phút, giá ban đầu cao, cần sân bay trên nóc nhà, lo ngại tiếng ồn.",
+     "missions": [
+      {
+       "vi": "Hỏi về chi phí cho người dùng",
+       "hint": "一趟飞行的价格大概是多少？",
+       "keywords": [
+        "价格",
+        "一趟"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn",
+       "hint": "如果在空中出故障，有什么安全措施？",
+       "keywords": [
+        "安全",
+        "故障"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề quy hoạch đô thị",
+       "hint": "城市里需要建很多起降点，这是个难题。",
+       "keywords": [
+        "起降点",
+        "难题"
+       ]
+      },
+      {
+       "vi": "Nêu lo ngại tiếng ồn",
+       "hint": "居民可能会担心噪音问题。",
+       "keywords": [
+        "噪音",
+        "担心"
+       ]
+      },
+      {
+       "vi": "Nêu nhận định về thời điểm phổ biến",
+       "hint": "我觉得十年内它还只是少数人的交通工具。",
+       "keywords": [
+        "十年",
+        "少数人"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-ag-drone",
+     "level": "HSK 6",
+     "emoji": "🌾",
+     "title": "Drone phun thuốc nông nghiệp",
+     "scene": "Bạn tìm mua drone phun thuốc cho hợp tác xã lúa ở miền Tây.",
+     "sceneForTutor": "Bạn đóng vai 黄经理, bán drone nông nghiệp. Một drone phun 10 ha/giờ, giá 9 vạn tệ, có đào tạo phi công, bảo hành 1 năm. Hỏi diện tích ruộng.",
+     "missions": [
+      {
+       "vi": "Nói nhu cầu của hợp tác xã",
+       "hint": "我们合作社有五百公顷稻田，需要植保无人机。",
+       "keywords": [
+        "无人机",
+        "稻田"
+       ]
+      },
+      {
+       "vi": "Hỏi năng suất làm việc",
+       "hint": "一小时能喷多少公顷？",
+       "keywords": [
+        "多少公顷",
+        "一小时"
+       ]
+      },
+      {
+       "vi": "Hỏi về đào tạo người lái",
+       "hint": "你们提供飞手培训吗？",
+       "keywords": [
+        "培训",
+        "飞手"
+       ]
+      },
+      {
+       "vi": "Hỏi mua nhiều có giảm giá không",
+       "hint": "买五台的话，价格能优惠多少？",
+       "keywords": [
+        "优惠",
+        "买五台"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-drone-rules",
+     "level": "HSK 7",
+     "emoji": "📋",
+     "title": "Quy định bay và xin phép",
+     "scene": "Bàn với đối tác Trung Quốc về giấy phép bay drone thương mại ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 许经理 (công ty drone 深圳), quen quy trình ở Trung Quốc, muốn triển khai nhanh ở Việt Nam. Học viên phải giải thích quy định chặt hơn, đề xuất lộ trình xin phép.",
+     "missions": [
+      {
+       "vi": "Giải thích quy định ở Việt Nam",
+       "hint": "在越南，商业无人机飞行需要国防部批准。",
+       "keywords": [
+        "批准",
+        "需要"
+       ]
+      },
+      {
+       "vi": "So sánh với Trung Quốc",
+       "hint": "这跟中国的低空开放政策不太一样。",
+       "keywords": [
+        "不太一样",
+        "低空"
+       ]
+      },
+      {
+       "vi": "Đề xuất lộ trình xin phép",
+       "hint": "我们可以先申请在工业园区内的试飞许可。",
+       "keywords": [
+        "申请",
+        "许可"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nếu làm sai quy định",
+       "hint": "如果违规飞行，公司可能会被罚款甚至停业。",
+       "keywords": [
+        "违规",
+        "罚款"
+       ]
+      },
+      {
+       "vi": "Đề xuất hợp tác với cơ quan",
+       "hint": "最好跟地方政府合作，做一个示范项目。",
+       "keywords": [
+        "示范项目",
+        "合作"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-low-altitude-invest",
+     "level": "HSK 8",
+     "emoji": "💹",
+     "title": "Gọi vốn startup kinh tế tầm thấp",
+     "scene": "Bạn pitch startup giao hàng bằng drone cho đảo xa ở Việt Nam trước quỹ đầu tư Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 周总 của quỹ đầu tư, đã đầu tư 3 công ty 低空经济. Hỏi: thị trường đủ lớn không, rào cản pháp lý, đơn vị kinh tế mỗi chuyến, vì sao đội bạn làm được.",
+     "missions": [
+      {
+       "vi": "Nêu bài toán thị trường",
+       "hint": "越南有很多海岛，送货要靠船，又慢又贵。",
+       "keywords": [
+        "海岛",
+        "又慢又贵"
+       ]
+      },
+      {
+       "vi": "Nêu giải pháp",
+       "hint": "用无人机送药品和急需物资，只要二十分钟。",
+       "keywords": [
+        "无人机",
+        "二十分钟"
+       ]
+      },
+      {
+       "vi": "Trình bày kinh tế đơn vị",
+       "hint": "每单成本是船运的三分之一。",
+       "keywords": [
+        "成本",
+        "三分之一"
+       ]
+      },
+      {
+       "vi": "Trả lời về rào cản pháp lý",
+       "hint": "我们已经拿到了一个省的试点许可。",
+       "keywords": [
+        "试点许可",
+        "已经"
+       ]
+      },
+      {
+       "vi": "Nêu số vốn cần",
+       "hint": "这轮希望融资两百万美元。",
+       "keywords": [
+        "融资"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-low-altitude",
+     "level": "HSK 8",
+     "emoji": "🔁",
+     "title": "Ôn: Triển lãm kinh tế tầm thấp",
+     "scene": "Một ngày ở triển lãm kinh tế tầm thấp Thâm Quyến: drone giao hàng, taxi bay, drone nông nghiệp.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai nhân viên gian hàng, kỹ sư và nhà đầu tư. Bất ngờ nhỏ: một nhà đầu tư hỏi \"Ứng dụng nào sẽ thành công đầu tiên ở Việt Nam?\".",
+     "missions": [
+      {
+       "vi": "Hỏi về sản phẩm ở gian hàng",
+       "hint": "这款无人机最远能飞多少公里？",
+       "keywords": [
+        "多少公里",
+        "最远"
+       ]
+      },
+      {
+       "vi": "Thảo luận về an toàn",
+       "hint": "安全是低空经济的生命线。",
+       "keywords": [
+        "安全",
+        "生命线"
+       ]
+      },
+      {
+       "vi": "Trả lời ứng dụng nào thành công trước",
+       "hint": "我认为农业无人机会最先在越南普及。",
+       "keywords": [
+        "农业",
+        "最先"
+       ]
+      },
+      {
+       "vi": "Đề xuất hợp tác",
+       "hint": "我们可以做贵公司在越南的独家代理。",
+       "keywords": [
+        "独家代理"
+       ]
+      },
+      {
+       "vi": "Tổng kết nhận định",
+       "hint": "低空经济不是科幻，它已经开始改变生活了。",
+       "keywords": [
+        "不是",
+        "已经"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧓 Kinh tế bạc (HSK 6–8)",
+   "lessons": [
+    {
+     "id": "zh-trend-senior-university",
+     "level": "HSK 6",
+     "emoji": "🎓",
+     "title": "Đại học cho người cao tuổi",
+     "scene": "Tiểu Mỹ kể bà ngoại cô ấy giành được suất học ở \"đại học người cao tuổi\". Bàn về trào lưu này.",
+     "sceneForTutor": "Tiểu Mỹ kể ở Trung Quốc 老年大学 cháy chỗ, các cụ học thanh nhạc, quay video, dùng điện thoại thông minh. Hỏi ông bà học viên ở Việt Nam sống thế nào khi về hưu.",
+     "missions": [
+      {
+       "vi": "Hỏi các cụ học những môn gì",
+       "hint": "老年大学都有哪些课？",
+       "keywords": [
+        "老年大学",
+        "哪些课"
+       ]
+      },
+      {
+       "vi": "Nói vì sao trào lưu này hot",
+       "hint": "现在的老人更想活出自己的精彩。",
+       "keywords": [
+        "精彩",
+        "老人"
+       ]
+      },
+      {
+       "vi": "Kể về người cao tuổi ở Việt Nam",
+       "hint": "我爸妈退休以后每天早上去公园锻炼。",
+       "keywords": [
+        "退休",
+        "锻炼"
+       ]
+      },
+      {
+       "vi": "Nêu ý tưởng ở Việt Nam",
+       "hint": "越南也可以开这种课，比如教老人用手机。",
+       "keywords": [
+        "也可以",
+        "教老人"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-senior-travel",
+     "level": "HSK 6",
+     "emoji": "🧳",
+     "title": "Tour du lịch cho người cao tuổi",
+     "scene": "Bạn làm công ty du lịch, thiết kế tour Việt Nam cho nhóm khách cao tuổi Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 方阿姨, trưởng nhóm 20 người về hưu ở Quảng Châu, quan tâm: lịch trình không quá mệt, có bác sĩ đi cùng, ăn uống thanh đạm, giá hợp lý.",
+     "missions": [
+      {
+       "vi": "Giới thiệu lịch trình nhẹ nhàng",
+       "hint": "行程一天只安排两个景点，中午可以休息。",
+       "keywords": [
+        "休息",
+        "行程"
+       ]
+      },
+      {
+       "vi": "Trả lời về chăm sóc sức khỏe",
+       "hint": "我们全程配一名随团医生。",
+       "keywords": [
+        "医生",
+        "全程"
+       ]
+      },
+      {
+       "vi": "Nói về ăn uống phù hợp",
+       "hint": "饭菜都比较清淡，不会太辣。",
+       "keywords": [
+        "清淡"
+       ]
+      },
+      {
+       "vi": "Báo giá và ưu đãi",
+       "hint": "五天四晚，每人三千五，二十人以上打九折。",
+       "keywords": [
+        "每人",
+        "打九折"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về đi lại",
+       "hint": "全程都有无障碍大巴。",
+       "keywords": [
+        "无障碍",
+        "大巴"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-smart-elderly",
+     "level": "HSK 7",
+     "emoji": "⌚",
+     "title": "Thiết bị thông minh cho người già",
+     "scene": "Bạn bàn nhập đồng hồ thông minh báo té ngã cho người cao tuổi sống một mình.",
+     "sceneForTutor": "Bạn đóng vai 杜经理, xưởng thiết bị chăm sóc người già, giới thiệu đồng hồ phát hiện té ngã, đo nhịp tim, gọi SOS, giá sỉ 260 tệ. Hỏi kênh bán ở Việt Nam.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu của người cao tuổi sống một mình",
+       "hint": "越南城市里独居老人越来越多。",
+       "keywords": [
+        "独居老人",
+        "越来越"
+       ]
+      },
+      {
+       "vi": "Hỏi tính năng cảnh báo té ngã",
+       "hint": "摔倒报警的准确率有多高？",
+       "keywords": [
+        "摔倒",
+        "准确率"
+       ]
+      },
+      {
+       "vi": "Hỏi về tiếng Việt và mạng điện thoại",
+       "hint": "手表支持越南语和越南的手机卡吗？",
+       "keywords": [
+        "越南语",
+        "手机卡"
+       ]
+      },
+      {
+       "vi": "Đề xuất kênh bán",
+       "hint": "我们打算通过药店和医院来卖。",
+       "keywords": [
+        "药店",
+        "医院"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá sỉ",
+       "hint": "第一批订一千块，单价能到二百三吗？",
+       "keywords": [
+        "单价",
+        "第一批"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-care-app",
+     "level": "HSK 7",
+     "emoji": "📲",
+     "title": "Ứng dụng thuê người chăm sóc",
+     "scene": "Một startup Trung Quốc có app cho con cái ở xa đặt người chăm sóc bố mẹ. Họ muốn vào Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 林总, nhà sáng lập app 陪诊 / chăm sóc người già. Hỏi học viên: người Việt có chấp nhận thuê người ngoài chăm bố mẹ không, giá bao nhiêu là hợp lý.",
+     "missions": [
+      {
+       "vi": "Nhận định về văn hóa Việt Nam",
+       "hint": "在越南，照顾父母一般被认为是子女的责任。",
+       "keywords": [
+        "照顾父母",
+        "责任"
+       ]
+      },
+      {
+       "vi": "Chỉ ra nhu cầu thật",
+       "hint": "但很多年轻人在外地工作，确实需要帮手。",
+       "keywords": [
+        "但",
+        "需要"
+       ]
+      },
+      {
+       "vi": "Gợi ý định vị dịch vụ",
+       "hint": "最好把服务定位成“帮忙”，而不是“代替子女”。",
+       "keywords": [
+        "而不是",
+        "定位"
+       ]
+      },
+      {
+       "vi": "Gợi ý mức giá",
+       "hint": "一小时五万越南盾左右比较容易接受。",
+       "keywords": [
+        "左右",
+        "接受"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu về niềm tin",
+       "hint": "护工的身份认证和培训一定要严格。",
+       "keywords": [
+        "认证",
+        "严格"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-silver-debate",
+     "level": "HSK 8",
+     "emoji": "🗣️",
+     "title": "Tranh luận: Có nên tăng tuổi nghỉ hưu?",
+     "scene": "Tiểu Mỹ kể Trung Quốc đang tăng dần tuổi nghỉ hưu. Bạn tranh luận về chính sách này.",
+     "sceneForTutor": "Tiểu Mỹ đưa quan điểm ủng hộ (quỹ hưu trí thiếu hụt, người già khỏe hơn). Sau đó đổi sang phản đối (người trẻ khó tìm việc, lao động chân tay vất vả). Học viên phải lập luận cả hai phía.",
+     "missions": [
+      {
+       "vi": "Nêu bối cảnh",
+       "hint": "人口老龄化让养老金的压力越来越大。",
+       "keywords": [
+        "养老金",
+        "压力"
+       ]
+      },
+      {
+       "vi": "Lập luận ủng hộ",
+       "hint": "延迟退休可以缓解养老金缺口。",
+       "keywords": [
+        "缓解",
+        "延迟退休"
+       ]
+      },
+      {
+       "vi": "Lập luận phản đối",
+       "hint": "但对体力劳动者来说，多干几年太辛苦了。",
+       "keywords": [
+        "体力劳动者",
+        "辛苦"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp linh hoạt",
+       "hint": "比较好的办法是弹性退休，让个人有选择。",
+       "keywords": [
+        "弹性",
+        "选择"
+       ]
+      },
+      {
+       "vi": "Liên hệ Việt Nam",
+       "hint": "越南也在逐步提高退休年龄，可以借鉴中国的经验。",
+       "keywords": [
+        "借鉴",
+        "逐步"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-silver",
+     "level": "HSK 8",
+     "emoji": "🔁",
+     "title": "Ôn: Khởi nghiệp kinh tế bạc",
+     "scene": "Bạn pitch ý tưởng khởi nghiệp phục vụ người cao tuổi Việt Nam trước hội đồng giám khảo Trung – Việt.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai ba giám khảo. Bất ngờ nhỏ: một giám khảo hỏi \"Người già có chịu trả tiền không, hay con cái trả?\".",
+     "missions": [
+      {
+       "vi": "Nêu cơ hội thị trường",
+       "hint": "越南正在快速老龄化，但老年服务还很少。",
+       "keywords": [
+        "老龄化",
+        "服务"
+       ]
+      },
+      {
+       "vi": "Giới thiệu mô hình",
+       "hint": "我们提供老年课堂加旅游的会员服务。",
+       "keywords": [
+        "会员",
+        "服务"
+       ]
+      },
+      {
+       "vi": "Trả lời ai là người trả tiền",
+       "hint": "买单的往往是子女，所以我们的营销对象是年轻人。",
+       "keywords": [
+        "买单",
+        "子女"
+       ]
+      },
+      {
+       "vi": "Nêu số liệu thử nghiệm",
+       "hint": "试运营三个月，已经有八百个会员。",
+       "keywords": [
+        "试运营",
+        "会员"
+       ]
+      },
+      {
+       "vi": "Kết thúc ấn tượng",
+       "hint": "让每一位老人都能快乐地变老。",
+       "keywords": [
+        "快乐"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🏮 Du lịch văn hoá, thành phố nổi nhờ mạng (HSK 3–6)",
+   "lessons": [
+    {
+     "id": "zh-trend-zibo-bbq",
+     "level": "HSK 3",
+     "emoji": "🍢",
+     "title": "Đồ nướng Truy Bác nổi tiếng nhờ mạng",
+     "scene": "Tiểu Mỹ rủ bạn đi Truy Bác (淄博) ăn đồ nướng đang hot trên mạng. Hỏi han và lên kế hoạch.",
+     "sceneForTutor": "Tiểu Mỹ hào hứng kể 淄博烧烤 nổi tiếng nhờ video trên mạng: cuốn bánh với hành, giá rẻ, người dân thân thiện. Rủ học viên đi cuối tuần. Nói 1–2 câu mỗi lượt, từ HSK 3.",
+     "missions": [
+      {
+       "vi": "Hỏi đồ nướng ở đó có gì đặc biệt",
+       "hint": "淄博烧烤有什么特别的？",
+       "keywords": [
+        "特别",
+        "烧烤"
+       ]
+      },
+      {
+       "vi": "Hỏi đi từ đây mất bao lâu",
+       "hint": "从这儿去淄博要多长时间？",
+       "keywords": [
+        "多长时间",
+        "多久"
+       ]
+      },
+      {
+       "vi": "Đồng ý đi và hẹn ngày",
+       "hint": "好啊，我们周六去吧！",
+       "keywords": [
+        "周六",
+        "去吧"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn thử món gì",
+       "hint": "我想尝尝小饼卷大葱。",
+       "keywords": [
+        "尝尝",
+        "想"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-harbin-ice",
+     "level": "HSK 4",
+     "emoji": "❄️",
+     "title": "\"Nhĩ Tân\" và Lễ hội băng Cáp Nhĩ Tân",
+     "scene": "Tiểu Mỹ kể vì sao Cáp Nhĩ Tân được gọi yêu là \"尔滨\" và trở nên cực hot. Bạn muốn đi ngắm băng tuyết.",
+     "sceneForTutor": "Tiểu Mỹ kể Cáp Nhĩ Tân mùa đông 2024 hot vì người dân và chính quyền chiều khách miền Nam (南方小土豆), lễ hội băng, nhiệt độ -25°C. Khuyên học viên chuẩn bị quần áo.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao gọi là \"尔滨\"",
+       "hint": "为什么大家叫它“尔滨”？",
+       "keywords": [
+        "为什么",
+        "尔滨"
+       ]
+      },
+      {
+       "vi": "Hỏi trời lạnh tới mức nào",
+       "hint": "那儿冬天有多冷？",
+       "keywords": [
+        "多冷",
+        "冬天"
+       ]
+      },
+      {
+       "vi": "Hỏi cần mang quần áo gì",
+       "hint": "我需要带什么衣服？",
+       "keywords": [
+        "带什么",
+        "衣服"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn xem gì nhất",
+       "hint": "我最想看冰雪大世界。",
+       "keywords": [
+        "最想看",
+        "冰雪"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-village-super-league",
+     "level": "HSK 4",
+     "emoji": "⚽",
+     "title": "Giải bóng đá làng \"Thôn Siêu\"",
+     "scene": "Tiểu Mỹ kể về giải bóng đá làng ở Quý Châu (村超) thu hút hàng triệu người xem. Bàn vì sao nó hot.",
+     "sceneForTutor": "Tiểu Mỹ kể 贵州村超: cầu thủ là nông dân, giải thưởng là con bò, gà, đặc sản; cả làng hát múa giữa hiệp. Hỏi Việt Nam có giải tương tự không.",
+     "missions": [
+      {
+       "vi": "Hỏi ai đá trong giải này",
+       "hint": "踢球的都是什么人？",
+       "keywords": [
+        "什么人",
+        "踢球"
+       ]
+      },
+      {
+       "vi": "Nói vì sao bạn thấy thú vị",
+       "hint": "我觉得这种比赛很有意思，因为大家都很开心。",
+       "keywords": [
+        "有意思",
+        "因为"
+       ]
+      },
+      {
+       "vi": "Kể về bóng đá ở Việt Nam",
+       "hint": "越南人也非常喜欢足球。",
+       "keywords": [
+        "足球",
+        "越南人"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm tương tự ở quê bạn",
+       "hint": "我们老家也可以办一个这样的比赛。",
+       "keywords": [
+        "也可以",
+        "办"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-citywalk",
+     "level": "HSK 5",
+     "emoji": "🚶",
+     "title": "Citywalk và du lịch kiểu mới của giới trẻ",
+     "scene": "Tiểu Mỹ rủ bạn đi \"citywalk\" khám phá Quế Lâm theo kiểu giới trẻ, không theo tour.",
+     "sceneForTutor": "Tiểu Mỹ kể giới trẻ Trung Quốc thích citywalk, 特种兵旅游 (du lịch tốc hành), 反向旅游 (đi nơi vắng). Hỏi học viên thích kiểu du lịch nào, Việt Nam có thể đón khách trẻ Trung Quốc thế nào.",
+     "missions": [
+      {
+       "vi": "Hỏi citywalk là gì",
+       "hint": "“citywalk”到底是什么意思？",
+       "keywords": [
+        "什么意思",
+        "citywalk"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích kiểu du lịch nào",
+       "hint": "我更喜欢慢慢逛，不喜欢赶景点。",
+       "keywords": [
+        "更喜欢",
+        "慢慢"
+       ]
+      },
+      {
+       "vi": "Hỏi về \"du lịch tốc hành\"",
+       "hint": "听说有人两天去五个城市，这不累吗？",
+       "keywords": [
+        "累",
+        "听说"
+       ]
+      },
+      {
+       "vi": "Gợi ý điểm đến Việt Nam cho giới trẻ",
+       "hint": "来河内可以试试在老街喝咖啡、看火车。",
+       "keywords": [
+        "可以试试",
+        "河内"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-viral-marketing",
+     "level": "HSK 6",
+     "emoji": "📈",
+     "title": "Làm thành phố nổi tiếng nhờ mạng",
+     "scene": "Một sở du lịch Việt Nam nhờ bạn tư vấn cách thu hút khách trẻ Trung Quốc qua mạng xã hội.",
+     "sceneForTutor": "Bạn đóng vai 叶主任, chuyên gia marketing du lịch Trung Quốc, giải thích công thức của các thành phố nổi tiếng nhờ mạng: chân thành, phản hồi nhanh, giá minh bạch, khoảnh khắc dễ chụp. Hỏi học viên điểm đến Việt Nam có gì đặc biệt.",
+     "missions": [
+      {
+       "vi": "Hỏi bí quyết thành công",
+       "hint": "这些网红城市成功的关键是什么？",
+       "keywords": [
+        "关键",
+        "网红城市"
+       ]
+      },
+      {
+       "vi": "Nêu điểm đặc biệt của điểm đến Việt Nam",
+       "hint": "会安古镇的灯笼夜景特别适合拍照。",
+       "keywords": [
+        "适合拍照",
+        "特别"
+       ]
+      },
+      {
+       "vi": "Đề xuất kênh quảng bá",
+       "hint": "我们打算在小红书和抖音上做推广。",
+       "keywords": [
+        "小红书",
+        "推广"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro cần tránh",
+       "hint": "最怕的是宰客，一次负面新闻就会毁掉口碑。",
+       "keywords": [
+        "宰客",
+        "口碑"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách giữ chân khách",
+       "hint": "要让游客愿意再来，还要推荐给朋友。",
+       "keywords": [
+        "再来",
+        "推荐"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-culture-travel",
+     "level": "HSK 6",
+     "emoji": "🔁",
+     "title": "Ôn: Chuyến du lịch theo trend",
+     "scene": "Cùng Tiểu Mỹ lên kế hoạch một chuyến đi theo trend: ăn đồ nướng, citywalk, xem bóng đá làng.",
+     "sceneForTutor": "Tiểu Mỹ bàn kế hoạch 5 ngày. Bất ngờ nhỏ: vé tàu đi Quý Châu hết, phải đổi kế hoạch.",
+     "missions": [
+      {
+       "vi": "Đề xuất lịch trình",
+       "hint": "第一天去淄博吃烧烤，然后去贵州看村超。",
+       "keywords": [
+        "第一天",
+        "然后"
+       ]
+      },
+      {
+       "vi": "Xử lý khi hết vé tàu",
+       "hint": "火车票卖完了，我们可以坐飞机或者换个顺序。",
+       "keywords": [
+        "卖完了",
+        "或者"
+       ]
+      },
+      {
+       "vi": "Đề xuất trải nghiệm citywalk",
+       "hint": "最后一天我们在城里citywalk吧。",
+       "keywords": [
+        "citywalk"
+       ]
+      },
+      {
+       "vi": "Bàn ngân sách",
+       "hint": "每个人预算三千块，够不够？",
+       "keywords": [
+        "预算",
+        "够不够"
+       ]
+      },
+      {
+       "vi": "Chốt kế hoạch",
+       "hint": "那就这么定了，我来订酒店。",
+       "keywords": [
+        "这么定",
+        "订酒店"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧸 Tiêu dùng cảm xúc, quốc triều (HSK 3–7)",
+   "lessons": [
+    {
+     "id": "zh-trend-blind-box",
+     "level": "HSK 3",
+     "emoji": "🎁",
+     "title": "Hộp mù và thú bông đang hot",
+     "scene": "Tiểu Mỹ khoe vừa mua được một con thú bông hot trong hộp mù. Bạn hỏi chuyện.",
+     "sceneForTutor": "Tiểu Mỹ là fan hộp mù (盲盒) và thú bông nhân vật đang hot, vừa mở được bản hiếm. Giải thích vì sao giới trẻ mê: vui, bất ngờ, để sưu tầm. Nói 1–2 câu mỗi lượt, từ HSK 3.",
+     "missions": [
+      {
+       "vi": "Hỏi hộp mù là gì",
+       "hint": "盲盒是什么？",
+       "keywords": [
+        "盲盒",
+        "什么"
+       ]
+      },
+      {
+       "vi": "Hỏi giá bao nhiêu",
+       "hint": "一个多少钱？",
+       "keywords": [
+        "多少钱"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao bạn ấy thích",
+       "hint": "你为什么这么喜欢？",
+       "keywords": [
+        "为什么",
+        "喜欢"
+       ]
+      },
+      {
+       "vi": "Nói ý kiến của bạn",
+       "hint": "我觉得有点儿贵，但是很可爱。",
+       "keywords": [
+        "但是",
+        "可爱"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-guochao-brand",
+     "level": "HSK 4",
+     "emoji": "🐉",
+     "title": "Quốc triều: hàng nội địa Trung Quốc lên ngôi",
+     "scene": "Tiểu Mỹ kể giới trẻ giờ thích mua thương hiệu nội địa có yếu tố văn hóa Trung Hoa (国潮).",
+     "sceneForTutor": "Tiểu Mỹ kể về 国潮: giày thể thao nội địa, mỹ phẩm phong cách cổ trang, trà sữa bao bì kiểu thư pháp. Lý do: chất lượng tốt hơn, tự hào văn hóa. Hỏi người Việt có chuộng hàng Việt không.",
+     "missions": [
+      {
+       "vi": "Hỏi quốc triều là gì",
+       "hint": "“国潮”是什么意思？",
+       "keywords": [
+        "什么意思",
+        "国潮"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao giới trẻ thích hàng nội địa",
+       "hint": "为什么年轻人越来越喜欢国货？",
+       "keywords": [
+        "为什么",
+        "国货"
+       ]
+      },
+      {
+       "vi": "Kể về hàng Việt Nam",
+       "hint": "在越南，也有很多人支持越南品牌。",
+       "keywords": [
+        "支持",
+        "越南品牌"
+       ]
+      },
+      {
+       "vi": "Nói bạn từng mua thương hiệu nào",
+       "hint": "我买过中国的运动鞋，质量不错。",
+       "keywords": [
+        "买过",
+        "质量"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-emotional-spending",
+     "level": "HSK 5",
+     "emoji": "💗",
+     "title": "Tiêu dùng cảm xúc: mua niềm vui",
+     "scene": "Tiểu Mỹ nói đùa cô ấy chi 300 tệ mỗi tháng cho \"niềm vui\". Bàn về tiêu dùng cảm xúc (情绪消费).",
+     "sceneForTutor": "Tiểu Mỹ kể giới trẻ chi tiền cho thứ làm mình vui: thú bông, cà phê đắt, concert, \"nuôi thú cưng ảo\". Hỏi học viên có chi tiêu cảm xúc không và có lãng phí không.",
+     "missions": [
+      {
+       "vi": "Hỏi tiêu dùng cảm xúc là gì",
+       "hint": "什么叫“情绪消费”？",
+       "keywords": [
+        "情绪消费",
+        "什么叫"
+       ]
+      },
+      {
+       "vi": "Kể khoản bạn chi để vui",
+       "hint": "我会花钱去看演唱会，让自己放松一下。",
+       "keywords": [
+        "放松",
+        "演唱会"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về lãng phí",
+       "hint": "只要不超出预算，我觉得也没什么不好。",
+       "keywords": [
+        "只要",
+        "预算"
+       ]
+      },
+      {
+       "vi": "Đưa lời khuyên chi tiêu hợp lý",
+       "hint": "最好每个月留一部分钱专门用来让自己开心。",
+       "keywords": [
+        "最好",
+        "开心"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-ip-licensing",
+     "level": "HSK 6",
+     "emoji": "🧸",
+     "title": "Nhập thú bông bản quyền về Việt Nam",
+     "scene": "Bạn muốn làm nhà phân phối thú bông và hộp mù bản quyền ở Việt Nam. Gọi cho công ty sở hữu nhân vật.",
+     "sceneForTutor": "Bạn đóng vai 沈经理 công ty sở hữu IP nhân vật đang hot. Yêu cầu: chống hàng giả, giá bán lẻ thống nhất, cửa hàng đạt chuẩn trưng bày, đơn tối thiểu 50 vạn tệ.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân và mong muốn",
+       "hint": "我们想成为贵公司在越南的授权经销商。",
+       "keywords": [
+        "授权",
+        "经销商"
+       ]
+      },
+      {
+       "vi": "Nói về tình trạng hàng giả",
+       "hint": "越南市场上有不少假货，正品很受欢迎。",
+       "keywords": [
+        "假货",
+        "正品"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện để được ủy quyền",
+       "hint": "成为授权经销商需要满足哪些条件？",
+       "keywords": [
+        "条件",
+        "满足"
+       ]
+      },
+      {
+       "vi": "Thương lượng đơn tối thiểu",
+       "hint": "五十万的起订量对新代理来说有点高。",
+       "keywords": [
+        "起订量",
+        "有点高"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-fan-economy",
+     "level": "HSK 7",
+     "emoji": "🎤",
+     "title": "Kinh tế người hâm mộ và concert",
+     "scene": "Bàn với đối tác về tổ chức fan meeting cho một ca sĩ Trung Quốc ở Hà Nội.",
+     "sceneForTutor": "Bạn đóng vai 程总, công ty quản lý nghệ sĩ, muốn tổ chức fan meeting ở Việt Nam. Hỏi: quy mô fan, địa điểm, giá vé, bán đồ lưu niệm, rủi ro.",
+     "missions": [
+      {
+       "vi": "Đánh giá lượng fan ở Việt Nam",
+       "hint": "他在越南的粉丝主要是大学生。",
+       "keywords": [
+        "粉丝",
+        "大学生"
+       ]
+      },
+      {
+       "vi": "Đề xuất địa điểm và quy mô",
+       "hint": "建议先在河内办一场两千人的见面会。",
+       "keywords": [
+        "见面会",
+        "两千人"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ cấu giá vé",
+       "hint": "票价分三档，学生票要便宜一些。",
+       "keywords": [
+        "三档",
+        "票价"
+       ]
+      },
+      {
+       "vi": "Nói về doanh thu đồ lưu niệm",
+       "hint": "周边产品的收入可能比门票还高。",
+       "keywords": [
+        "周边",
+        "收入"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro cần kiểm soát",
+       "hint": "最大的风险是黄牛票，要实名购票。",
+       "keywords": [
+        "黄牛",
+        "实名"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-emotion",
+     "level": "HSK 5",
+     "emoji": "🔁",
+     "title": "Ôn: Mở cửa hàng đồ \"chữa lành\"",
+     "scene": "Bạn và Tiểu Mỹ bàn mở cửa hàng nhỏ bán hộp mù, thú bông, đồ quốc triều ở TP.HCM.",
+     "sceneForTutor": "Tiểu Mỹ góp ý ý tưởng kinh doanh. Bất ngờ nhỏ: Tiểu Mỹ hỏi \"Nếu trend hết hot thì sao?\".",
+     "missions": [
+      {
+       "vi": "Nêu ý tưởng cửa hàng",
+       "hint": "我想开一家卖盲盒和国潮产品的小店。",
+       "keywords": [
+        "开一家",
+        "盲盒"
+       ]
+      },
+      {
+       "vi": "Nói khách hàng mục tiêu",
+       "hint": "主要的客人是年轻人和学生。",
+       "keywords": [
+        "年轻人",
+        "客人"
+       ]
+      },
+      {
+       "vi": "Nói cách quảng bá",
+       "hint": "我们会在社交网络上发很多可爱的照片。",
+       "keywords": [
+        "社交网络",
+        "照片"
+       ]
+      },
+      {
+       "vi": "Trả lời khi trend hết hot",
+       "hint": "如果不流行了，我们就换新的产品。",
+       "keywords": [
+        "如果",
+        "换"
+       ]
+      },
+      {
+       "vi": "Mời Tiểu Mỹ góp vốn",
+       "hint": "你要不要一起投资？",
+       "keywords": [
+        "一起",
+        "投资"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧋 Trà sữa, cà phê Trung Quốc ra nước ngoài (HSK 3–7)",
+   "lessons": [
+    {
+     "id": "zh-trend-milk-tea-order",
+     "level": "HSK 3",
+     "emoji": "🧋",
+     "title": "Gọi trà sữa kiểu Trung Quốc",
+     "scene": "Một chuỗi trà sữa Trung Quốc mới mở ở Hà Nội. Bạn gọi đồ uống bằng tiếng Trung.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quán trà sữa Trung Quốc, hỏi: cỡ ly, độ ngọt (全糖, 半糖, 少糖), đá, thêm topping. Món hot: trà trái cây và 柠檬茶. Nói 1 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Gọi một ly trà",
+       "hint": "我要一杯柠檬茶。",
+       "keywords": [
+        "我要",
+        "一杯"
+       ]
+      },
+      {
+       "vi": "Nói độ ngọt",
+       "hint": "半糖，少冰。",
+       "keywords": [
+        "半糖",
+        "少糖",
+        "少冰"
+       ]
+      },
+      {
+       "vi": "Hỏi món nào ngon nhất",
+       "hint": "你们这儿什么最好喝？",
+       "keywords": [
+        "最好喝",
+        "什么"
+       ]
+      },
+      {
+       "vi": "Hỏi có giảm giá không",
+       "hint": "今天有优惠吗？",
+       "keywords": [
+        "优惠"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-coffee-war",
+     "level": "HSK 5",
+     "emoji": "☕",
+     "title": "Cuộc chiến cà phê 9,9 tệ",
+     "scene": "Tiểu Mỹ kể về cuộc chiến giá cà phê ở Trung Quốc: chuỗi nội địa bán 9,9 tệ một ly. Bàn về chiến lược giá.",
+     "sceneForTutor": "Tiểu Mỹ kể chuỗi cà phê nội địa mở hàng nghìn cửa hàng, bán qua app, giá 9,9 tệ, cạnh tranh với thương hiệu Mỹ. Hỏi học viên cà phê Việt có cơ hội ở Trung Quốc không.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao bán rẻ được",
+       "hint": "九块九一杯，他们怎么赚钱？",
+       "keywords": [
+        "怎么赚钱",
+        "九块九"
+       ]
+      },
+      {
+       "vi": "Nêu điểm mạnh của cà phê Việt",
+       "hint": "越南咖啡味道浓，而且有自己的特色。",
+       "keywords": [
+        "浓",
+        "特色"
+       ]
+      },
+      {
+       "vi": "Nêu khó khăn khi cạnh tranh giá",
+       "hint": "跟他们打价格战，我们肯定打不过。",
+       "keywords": [
+        "价格战",
+        "打不过"
+       ]
+      },
+      {
+       "vi": "Đề xuất chiến lược khác",
+       "hint": "我们应该走高端路线，讲越南咖啡的故事。",
+       "keywords": [
+        "高端",
+        "故事"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-franchise",
+     "level": "HSK 6",
+     "emoji": "🏪",
+     "title": "Nhượng quyền chuỗi trà sữa",
+     "scene": "Bạn gọi hỏi điều kiện nhận nhượng quyền một chuỗi trà sữa Trung Quốc ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 加盟经理 của chuỗi trà sữa Trung Quốc. Phí nhượng quyền 8 vạn tệ, phải mua nguyên liệu từ công ty, cửa hàng ≥ 30 m², hoàn vốn dự kiến 18 tháng.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn nhận nhượng quyền",
+       "hint": "我想在河内加盟你们的品牌。",
+       "keywords": [
+        "加盟",
+        "品牌"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng chi phí",
+       "hint": "加盟费和装修一共要多少钱？",
+       "keywords": [
+        "一共",
+        "加盟费"
+       ]
+      },
+      {
+       "vi": "Hỏi về nguồn nguyên liệu",
+       "hint": "原料必须从总部买吗？",
+       "keywords": [
+        "原料",
+        "总部"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian hoàn vốn",
+       "hint": "一般多长时间能回本？",
+       "keywords": [
+        "回本",
+        "多长时间"
+       ]
+      },
+      {
+       "vi": "Hỏi hỗ trợ từ công ty",
+       "hint": "总部会派人来培训吗？",
+       "keywords": [
+        "培训",
+        "总部"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-store-location",
+     "level": "HSK 6",
+     "emoji": "📍",
+     "title": "Chọn mặt bằng cho cửa hàng",
+     "scene": "Bàn với giám đốc phát triển của chuỗi đồ uống Trung Quốc về chọn địa điểm cửa hàng đầu tiên ở TP.HCM.",
+     "sceneForTutor": "Bạn đóng vai 庞经理, giám đốc mở rộng thị trường. Muốn mặt bằng trung tâm Quận 1 giá cao; học viên đề xuất gần trường đại học, giá rẻ hơn, nhiều khách trẻ. Đòi số liệu lưu lượng người.",
+     "missions": [
+      {
+       "vi": "Đề xuất địa điểm",
+       "hint": "我建议把第一家店开在大学城附近。",
+       "keywords": [
+        "建议",
+        "大学城"
+       ]
+      },
+      {
+       "vi": "Đưa lý do bằng số liệu",
+       "hint": "那儿每天的人流量超过两万。",
+       "keywords": [
+        "人流量"
+       ]
+      },
+      {
+       "vi": "So sánh chi phí thuê",
+       "hint": "租金只有第一郡的一半。",
+       "keywords": [
+        "租金",
+        "一半"
+       ]
+      },
+      {
+       "vi": "Thừa nhận ưu điểm của khu trung tâm",
+       "hint": "当然，市中心对品牌形象更有利。",
+       "keywords": [
+        "当然",
+        "品牌形象"
+       ]
+      },
+      {
+       "vi": "Đề xuất thỏa hiệp",
+       "hint": "我们可以先开大学店，再开旗舰店。",
+       "keywords": [
+        "先",
+        "再"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-localize-menu",
+     "level": "HSK 7",
+     "emoji": "📝",
+     "title": "Bản địa hoá thực đơn",
+     "scene": "Chuỗi trà sữa Trung Quốc muốn có món riêng cho Việt Nam. Bạn họp với đội R&D.",
+     "sceneForTutor": "Bạn đóng vai 研发总监 chuỗi trà sữa, muốn giữ nguyên thực đơn Trung Quốc. Học viên đề xuất món kết hợp vị Việt (cà phê muối, trà mãng cầu, sầu riêng), lý do và cách thử nghiệm.",
+     "missions": [
+      {
+       "vi": "Nêu vì sao cần bản địa hoá",
+       "hint": "越南消费者的口味跟中国不完全一样。",
+       "keywords": [
+        "口味",
+        "不完全一样"
+       ]
+      },
+      {
+       "vi": "Đề xuất món mới",
+       "hint": "我建议推出一款越南盐咖啡奶茶。",
+       "keywords": [
+        "推出",
+        "盐咖啡"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng thị trường",
+       "hint": "盐咖啡在越南年轻人中特别火。",
+       "keywords": [
+        "特别火",
+        "年轻人"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách thử nghiệm",
+       "hint": "先在三家店限量卖一个月，看看反馈。",
+       "keywords": [
+        "限量",
+        "反馈"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa với thương hiệu",
+       "hint": "这样能让品牌显得更亲切。",
+       "keywords": [
+        "亲切",
+        "品牌"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-drinks",
+     "level": "HSK 6",
+     "emoji": "🔁",
+     "title": "Ôn: Khai trương quán trà sữa nhượng quyền",
+     "scene": "Ngày khai trương quán trà sữa nhượng quyền: phục vụ khách, xử lý sự cố, báo cáo tổng bộ.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai khách hàng, nhân viên và quản lý vùng. Bất ngờ nhỏ: máy đóng nắp ly bị hỏng giờ cao điểm, hàng dài chờ.",
+     "missions": [
+      {
+       "vi": "Chào đón khách khai trương",
+       "hint": "欢迎光临！今天开业，全场八折！",
+       "keywords": [
+        "欢迎光临",
+        "八折"
+       ]
+      },
+      {
+       "vi": "Xử lý sự cố máy móc",
+       "hint": "封口机坏了，请大家稍等五分钟。",
+       "keywords": [
+        "坏了",
+        "稍等"
+       ]
+      },
+      {
+       "vi": "Xin lỗi và bù đắp cho khách",
+       "hint": "让您久等了，送您一张优惠券。",
+       "keywords": [
+        "久等",
+        "优惠券"
+       ]
+      },
+      {
+       "vi": "Báo cáo doanh thu ngày đầu",
+       "hint": "第一天卖了八百杯，比预计多一倍。",
+       "keywords": [
+        "卖了",
+        "预计"
+       ]
+      },
+      {
+       "vi": "Đề xuất điều chỉnh",
+       "hint": "明天要多安排两个店员。",
+       "keywords": [
+        "安排",
+        "店员"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🎬 Phim ngắn 短剧 (HSK 4–7)",
+   "lessons": [
+    {
+     "id": "zh-trend-short-drama-chat",
+     "level": "HSK 4",
+     "emoji": "📱",
+     "title": "Phim ngắn đang gây nghiện",
+     "scene": "Tiểu Mỹ thú nhận thức tới 2 giờ sáng xem phim ngắn (短剧) mỗi tập 1 phút. Bạn hỏi chuyện.",
+     "sceneForTutor": "Tiểu Mỹ kể 短剧: mỗi tập 1–2 phút, xem trên điện thoại màn hình dọc, cốt truyện \"đảo ngược\" liên tục (霸总, xuyên không, trả thù), phải trả tiền xem tập sau. Hỏi học viên có xem không.",
+     "missions": [
+      {
+       "vi": "Hỏi phim ngắn là gì",
+       "hint": "短剧是什么样的剧？",
+       "keywords": [
+        "短剧",
+        "什么样"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao lại nghiện",
+       "hint": "为什么这么容易上瘾？",
+       "keywords": [
+        "为什么",
+        "上瘾"
+       ]
+      },
+      {
+       "vi": "Hỏi xem có mất tiền không",
+       "hint": "看短剧要花钱吗？",
+       "keywords": [
+        "花钱"
+       ]
+      },
+      {
+       "vi": "Khuyên Tiểu Mỹ ngủ sớm",
+       "hint": "别看太晚了，对身体不好。",
+       "keywords": [
+        "别",
+        "对身体不好"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-drama-plot",
+     "level": "HSK 5",
+     "emoji": "🎬",
+     "title": "Kể tóm tắt một phim ngắn",
+     "scene": "Bạn vừa xem một phim ngắn kiểu \"tổng tài bá đạo\". Kể lại cho Tiểu Mỹ, kèm nhận xét.",
+     "sceneForTutor": "Tiểu Mỹ muốn nghe học viên kể tóm tắt phim, chú ý cách kể có mở đầu, cao trào, kết thúc. Hỏi học viên vì sao cốt truyện \"sến\" vẫn hút người xem.",
+     "missions": [
+      {
+       "vi": "Giới thiệu nhân vật chính",
+       "hint": "女主角是一个普通的打工女孩。",
+       "keywords": [
+        "女主角",
+        "普通"
+       ]
+      },
+      {
+       "vi": "Kể tình tiết đảo ngược",
+       "hint": "没想到，她其实是富豪失散多年的女儿。",
+       "keywords": [
+        "没想到",
+        "其实"
+       ]
+      },
+      {
+       "vi": "Kể cao trào và kết thúc",
+       "hint": "最后，她把欺负她的人都教训了一顿。",
+       "keywords": [
+        "最后"
+       ]
+      },
+      {
+       "vi": "Nhận xét vì sao vẫn hút người xem",
+       "hint": "剧情虽然很夸张，但是看着很解压。",
+       "keywords": [
+        "虽然",
+        "解压"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-drama-vietnam",
+     "level": "HSK 6",
+     "emoji": "🇻🇳",
+     "title": "Phim ngắn lồng tiếng Việt",
+     "scene": "Một công ty phim ngắn Trung Quốc muốn đưa phim sang Việt Nam. Bạn tư vấn cách bản địa hóa.",
+     "sceneForTutor": "Bạn đóng vai 韩经理 công ty phim ngắn, muốn chỉ dịch phụ đề cho nhanh. Học viên đề xuất lồng tiếng, đổi tên nhân vật, chọn thể loại hợp khán giả Việt, giá xem phù hợp.",
+     "missions": [
+      {
+       "vi": "Đánh giá tiềm năng thị trường",
+       "hint": "越南的年轻人也很喜欢用手机追剧。",
+       "keywords": [
+        "追剧",
+        "年轻人"
+       ]
+      },
+      {
+       "vi": "Đề xuất lồng tiếng thay vì phụ đề",
+       "hint": "只加字幕不够，最好配越南语。",
+       "keywords": [
+        "配越南语",
+        "字幕"
+       ]
+      },
+      {
+       "vi": "Gợi ý thể loại phù hợp",
+       "hint": "家庭和复仇题材在越南最受欢迎。",
+       "keywords": [
+        "题材",
+        "受欢迎"
+       ]
+      },
+      {
+       "vi": "Đề xuất mức giá xem",
+       "hint": "每集的价格要比中国低一些。",
+       "keywords": [
+        "价格",
+        "低一些"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm phim với diễn viên Việt",
+       "hint": "长期来看，可以跟越南演员合拍。",
+       "keywords": [
+        "合拍",
+        "长期来看"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-drama-production",
+     "level": "HSK 7",
+     "emoji": "🎥",
+     "title": "Hợp tác sản xuất phim ngắn",
+     "scene": "Bàn hợp tác sản xuất 80 tập phim ngắn quay tại Việt Nam với đối tác Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 制片人 冯导, muốn quay 80 tập trong 7 ngày (đúng nhịp ngành phim ngắn), ngân sách 60 vạn tệ, chia lợi nhuận 60/40. Hỏi chi phí diễn viên, địa điểm, giấy phép ở Việt Nam.",
+     "missions": [
+      {
+       "vi": "Hỏi về kế hoạch quay",
+       "hint": "八十集七天拍完，时间会不会太紧？",
+       "keywords": [
+        "太紧",
+        "拍完"
+       ]
+      },
+      {
+       "vi": "Trả lời về chi phí ở Việt Nam",
+       "hint": "越南的演员和场地费用比中国低百分之三十左右。",
+       "keywords": [
+        "费用",
+        "低"
+       ]
+      },
+      {
+       "vi": "Nhắc về giấy phép",
+       "hint": "在越南拍摄需要提前申请许可。",
+       "keywords": [
+        "许可",
+        "申请"
+       ]
+      },
+      {
+       "vi": "Thương lượng chia lợi nhuận",
+       "hint": "我们负责拍摄和发行，分成应该是五五开。",
+       "keywords": [
+        "五五开",
+        "分成"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm thử",
+       "hint": "先拍一部试试市场反应。",
+       "keywords": [
+        "试试",
+        "反应"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-drama-ai",
+     "level": "HSK 7",
+     "emoji": "🤖",
+     "title": "AI trong sản xuất phim ngắn",
+     "scene": "Đội phim muốn dùng AI viết kịch bản và lồng tiếng. Bạn thảo luận ưu nhược và giới hạn.",
+     "sceneForTutor": "Bạn đóng vai 编剧 小陆, lo AI sẽ thay thế biên kịch, nhưng cũng dùng AI để viết nháp. Thảo luận bản quyền giọng nói, chất lượng cảm xúc, tốc độ.",
+     "missions": [
+      {
+       "vi": "Nêu lợi ích của AI",
+       "hint": "用AI写初稿可以把时间缩短一半。",
+       "keywords": [
+        "初稿",
+        "缩短"
+       ]
+      },
+      {
+       "vi": "Nêu giới hạn của AI",
+       "hint": "但是AI写的台词常常缺少真实的感情。",
+       "keywords": [
+        "缺少",
+        "感情"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề bản quyền giọng nói",
+       "hint": "用AI配音必须得到演员的授权。",
+       "keywords": [
+        "授权",
+        "配音"
+       ]
+      },
+      {
+       "vi": "Trấn an biên kịch",
+       "hint": "AI只是工具，好故事还是要靠人。",
+       "keywords": [
+        "只是工具",
+        "靠人"
+       ]
+      },
+      {
+       "vi": "Đề xuất quy trình kết hợp",
+       "hint": "AI出初稿，编剧负责打磨和把关。",
+       "keywords": [
+        "把关",
+        "负责"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-trend-review-drama",
+     "level": "HSK 7",
+     "emoji": "🔁",
+     "title": "Ôn: Ra mắt phim ngắn Việt – Trung",
+     "scene": "Buổi ra mắt phim ngắn hợp tác Việt – Trung: phát biểu, phỏng vấn, đàm phán phát hành.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC, phóng viên và đại diện nền tảng phát hành. Bất ngờ nhỏ: phóng viên hỏi \"Phim ngắn có làm hỏng thị hiếu khán giả không?\".",
+     "missions": [
+      {
+       "vi": "Giới thiệu bộ phim",
+       "hint": "这是第一部中越合拍的短剧。",
+       "keywords": [
+        "合拍",
+        "第一部"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về thị hiếu",
+       "hint": "短剧满足的是碎片化时间的娱乐需求，跟电影并不冲突。",
+       "keywords": [
+        "碎片化",
+        "并不冲突"
+       ]
+      },
+      {
+       "vi": "Nêu số liệu kỳ vọng",
+       "hint": "我们希望第一个月播放量突破一亿。",
+       "keywords": [
+        "播放量",
+        "突破"
+       ]
+      },
+      {
+       "vi": "Đàm phán điều kiện phát hành",
+       "hint": "独家播放的话，平台要提高分成比例。",
+       "keywords": [
+        "独家",
+        "分成"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và kết thúc",
+       "hint": "感谢两国团队的努力，请大家多多支持！",
+       "keywords": [
+        "感谢",
+        "支持"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ]
+}
