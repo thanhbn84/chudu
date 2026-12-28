@@ -1,0 +1,6115 @@
+{
+ "level": "Cấp 5 · N1",
+ "title": "Chuyên gia: quản lý, đàm phán, thuyết trình — và lời chào Sakura",
+ "chapters": [
+  {
+   "title": "1. Quản lý",
+   "lessons": [
+    {
+     "id": "ja-n1-delegate",
+     "emoji": "🎯",
+     "title": "Giao việc và theo dõi",
+     "pace": 7,
+     "scene": "Bạn vừa lên trưởng nhóm ở 東和商事. Giao dự án mở đại lý ở 九州 (Fukuoka) cho 小林さん và thống nhất cách theo dõi.",
+     "sceneForTutor": "Bạn đóng vai 小林さん. Công ty 東和商事 (Tokyo), học viên vừa lên trưởng nhóm (チームリーダー) ở 新規事業部 bán thiết bị nhà thông minh. Cấp dưới: 小林さん (trẻ, giỏi nhưng hay ôm việc), 中村さん (bán hàng), 山本さん (tiền bối lâu năm); sếp là 木村部長. 小林さん giỏi nhưng hay ôm việc một mình và báo cáo muộn (thiếu 報連相). Hỏi lại về quyền tự quyết (裁量), ngân sách, và có phải báo cáo hằng ngày không. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Giao việc kèm mục tiêu đo được",
+       "hint": "このプロジェクトは小林さんに一任します。目標は三か月以内に九州で代理店を五社開拓することです。",
+       "keywords": [
+        "一任",
+        "いちにん",
+        "代理店",
+        "だいりてん",
+        "開拓",
+        "かいたく"
+       ]
+      },
+      {
+       "vi": "Nói rõ phạm vi quyền hạn",
+       "hint": "五十万円以内の経費であれば小林さんの裁量で決めて構いませんが、それを超える場合は事前に相談してください。",
+       "keywords": [
+        "裁量",
+        "さいりょう",
+        "五十万",
+        "ごじゅうまん",
+        "事前に",
+        "じぜんに"
+       ]
+      },
+      {
+       "vi": "Thống nhất cách báo cáo",
+       "hint": "毎日の報告は不要です。その代わり、毎週月曜の朝に進捗を簡潔に共有してもらえますか。",
+       "keywords": [
+        "進捗",
+        "しんちょく",
+        "月曜",
+        "げつよう",
+        "簡潔",
+        "かんけつ"
+       ]
+      },
+      {
+       "vi": "Nói trước các mốc kiểm tra",
+       "hint": "一か月目の終わりに、それまでの成果を一緒に振り返る場を設けましょう。",
+       "keywords": [
+        "振り返",
+        "ふりかえ",
+        "一か月目",
+        "いっかげつめ",
+        "成果",
+        "せいか"
+       ]
+      },
+      {
+       "vi": "Thể hiện sự tin tưởng và hỗ trợ",
+       "hint": "小林さんなら必ずやり遂げられると信じています。行き詰まったら、遠慮なくいつでも声をかけてください。",
+       "keywords": [
+        "信じて",
+        "しんじて",
+        "遠慮なく",
+        "えんりょなく",
+        "やり遂げ",
+        "やりとげ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-performance",
+     "emoji": "📈",
+     "title": "Nhận xét hiệu suất nhân viên (評価面談)",
+     "pace": 7,
+     "scene": "Buổi 評価面談 cuối năm với 中村さん: kết quả tốt nhưng hay trễ hạn.",
+     "sceneForTutor": "Bạn đóng vai 中村さん. Công ty 東和商事 (Tokyo), học viên vừa lên trưởng nhóm (チームリーダー) ở 新規事業部 bán thiết bị nhà thông minh. Cấp dưới: 小林さん (trẻ, giỏi nhưng hay ôm việc), 中村さん (bán hàng), 山本さん (tiền bối lâu năm); sếp là 木村部長. 中村さん tự thấy mình làm rất tốt, mong được tăng lương (昇給), hơi phản ứng khi bị nhắc chuyện trễ hạn. Dịu lại nếu nhận xét có ví dụ cụ thể và có kế hoạch phát triển. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Ghi nhận thành tích cụ thể",
+       "hint": "今年の売上は目標を二十パーセント上回りました。これはチームの中でも際立った成果です。",
+       "keywords": [
+        "上回",
+        "うわまわ",
+        "際立",
+        "きわだ",
+        "二十パーセント",
+        "にじゅっパーセント"
+       ]
+      },
+      {
+       "vi": "Nêu điểm cần cải thiện kèm ví dụ",
+       "hint": "ただ、三つのプロジェクトで報告書の提出が遅れ、結果としてチーム全体の進行に影響が出ました。",
+       "keywords": [
+        "提出",
+        "ていしゅつ",
+        "遅れ",
+        "おくれ",
+        "影響",
+        "えいきょう"
+       ]
+      },
+      {
+       "vi": "Lắng nghe phản hồi của nhân viên",
+       "hint": "この点について、中村さんご自身はどのようにお考えですか。",
+       "keywords": [
+        "ご自身",
+        "ごじしん",
+        "お考え",
+        "おかんがえ"
+       ]
+      },
+      {
+       "vi": "Thống nhất mục tiêu năm sau",
+       "hint": "来年は、期限の遵守率を重要な評価指標の一つとして設定したいと思います。",
+       "keywords": [
+        "遵守",
+        "じゅんしゅ",
+        "評価指標",
+        "ひょうかしひょう",
+        "指標"
+       ]
+      },
+      {
+       "vi": "Trả lời về tăng lương khéo léo",
+       "hint": "昇給については私から会社に働きかけますが、最終的には来年上半期の実績いかんによります。",
+       "keywords": [
+        "働きかけ",
+        "はたらきかけ",
+        "上半期",
+        "かみはんき",
+        "実績",
+        "じっせき",
+        "いかん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-conflict",
+     "emoji": "⚔️",
+     "title": "Giải quyết mâu thuẫn trong nhóm",
+     "pace": 7,
+     "scene": "山本さん và 中村さん mâu thuẫn về chia tiền thưởng (インセンティブ) của một khách hàng lớn. Bạn hòa giải.",
+     "sceneForTutor": "Bạn lần lượt đóng vai 山本さん (người tìm ra khách) và 中村さん (người chốt hợp đồng). Công ty 東和商事 (Tokyo), học viên vừa lên trưởng nhóm (チームリーダー) ở 新規事業部 bán thiết bị nhà thông minh. Cấp dưới: 小林さん (trẻ, giỏi nhưng hay ôm việc), 中村さん (bán hàng), 山本さん (tiền bối lâu năm); sếp là 木村部長. Ai cũng cho rằng mình đóng góp nhiều hơn. Phản ứng gay gắt nếu học viên thiên vị. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Mời từng người nói, giữ trung lập",
+       "hint": "まずはお二人それぞれのお考えを、個別に伺いたいと思います。",
+       "keywords": [
+        "個別に",
+        "こべつに",
+        "それぞれ",
+        "伺い",
+        "うかがい"
+       ]
+      },
+      {
+       "vi": "Tóm tắt khách quan lập trường hai bên",
+       "hint": "山本さんの貢献は顧客の開拓にあり、中村さんの貢献はそれを成約に結びつけたことにあります。",
+       "keywords": [
+        "貢献",
+        "こうけん",
+        "成約",
+        "せいやく",
+        "開拓",
+        "かいたく"
+       ]
+      },
+      {
+       "vi": "Hướng tới lợi ích chung",
+       "hint": "そもそも私たちの目標は同じで、チームとしてより多くの顧客を獲得することですよね。",
+       "keywords": [
+        "目標",
+        "もくひょう",
+        "獲得",
+        "かくとく",
+        "チームとして"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp công bằng",
+       "hint": "今回のインセンティブは六対四で分け、今後に備えて明確なルールを文書化しましょう。",
+       "keywords": [
+        "六対四",
+        "ろくたいよん",
+        "文書化",
+        "ぶんしょか",
+        "ルール"
+       ]
+      },
+      {
+       "vi": "Xác nhận cả hai đồng ý",
+       "hint": "お二人とも、この案で納得していただけますか。",
+       "keywords": [
+        "納得",
+        "なっとく",
+        "この案",
+        "このあん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-hiring",
+     "emoji": "🧑‍💻",
+     "title": "Phỏng vấn tuyển người",
+     "pace": 7,
+     "scene": "Bạn phỏng vấn ứng viên cho vị trí nhân viên kinh doanh biết tiếng Việt ở 東和商事.",
+     "sceneForTutor": "Bạn đóng vai ứng viên 西村さん, nói tiếng Việt khá, nhiều kinh nghiệm nhưng hay chuyển việc (3 công ty trong 4 năm — điều nhà tuyển dụng Nhật rất để ý). Trả lời trơn tru, né câu hỏi về chuyển việc nếu học viên không hỏi sâu. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Mở đầu và giới thiệu vị trí",
+       "hint": "このポジションは、主にベトナム市場における新規顧客の開拓を担っていただくものです。",
+       "keywords": [
+        "ポジション",
+        "新規顧客",
+        "しんきこきゃく",
+        "ベトナム市場",
+        "ベトナムしじょう"
+       ]
+      },
+      {
+       "vi": "Hỏi theo phương pháp hành vi",
+       "hint": "手ごわい顧客を説得できた具体的な事例を、一つ挙げていただけますか。",
+       "keywords": [
+        "事例",
+        "じれい",
+        "説得",
+        "せっとく",
+        "挙げて",
+        "あげて"
+       ]
+      },
+      {
+       "vi": "Hỏi thẳng về việc nhảy việc",
+       "hint": "拝見したところ、四年間で三社を経験されていますね。転職の理由をお聞かせいただけますか。",
+       "keywords": [
+        "転職",
+        "てんしょく",
+        "三社",
+        "さんしゃ",
+        "理由",
+        "りゆう"
+       ]
+      },
+      {
+       "vi": "Hỏi tiếp khi câu trả lời mơ hồ",
+       "hint": "もう少し具体的にお話しいただけますか。たとえば、その時どのような数字が出ましたか。",
+       "keywords": [
+        "具体的",
+        "ぐたいてき",
+        "もう少し",
+        "もうすこし"
+       ]
+      },
+      {
+       "vi": "Giải thích bước tiếp theo",
+       "hint": "選考結果につきましては、一週間以内にメールでご連絡いたします。",
+       "keywords": [
+        "選考",
+        "せんこう",
+        "一週間以内",
+        "いっしゅうかんいない",
+        "ご連絡",
+        "ごれんらく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-one-on-one",
+     "emoji": "☕",
+     "title": "Họp một-một (ワンオンワン)",
+     "pace": 7,
+     "scene": "Buổi 1on1 hằng tháng với 小林さん, gần đây cậu ấy có vẻ mất động lực.",
+     "sceneForTutor": "Bạn đóng vai 小林さん. Công ty 東和商事 (Tokyo), học viên vừa lên trưởng nhóm (チームリーダー) ở 新規事業部 bán thiết bị nhà thông minh. Cấp dưới: 小林さん (trẻ, giỏi nhưng hay ôm việc), 中村さん (bán hàng), 山本さん (tiền bối lâu năm); sếp là 木村部長. Gần đây 小林さん mất động lực vì thấy không có cơ hội thăng tiến (キャリア), đang nghĩ đến chuyện nghỉ việc nhưng chưa nói thẳng. Mở lòng nếu học viên hỏi khéo và biết lắng nghe. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Mở đầu thoải mái",
+       "hint": "今日は業務の話は抜きにして、最近の調子について気楽に話しましょう。",
+       "keywords": [
+        "抜きにして",
+        "ぬきにして",
+        "気楽",
+        "きらく",
+        "調子",
+        "ちょうし"
+       ]
+      },
+      {
+       "vi": "Hỏi mở để tìm vấn đề",
+       "hint": "最近、仕事の中で何かもやもやしていることや、引っかかっていることはありませんか。",
+       "keywords": [
+        "もやもや",
+        "引っかか",
+        "ひっかか"
+       ]
+      },
+      {
+       "vi": "Phản hồi thấu cảm",
+       "hint": "その気持ちはよくわかります。私が小林さんの立場でも、きっと同じように感じたと思います。",
+       "keywords": [
+        "気持ち",
+        "きもち",
+        "立場",
+        "たちば"
+       ]
+      },
+      {
+       "vi": "Đưa ra con đường phát triển cụ thể",
+       "hint": "九州のプロジェクトで成果を出せば、来年は小さなチームを任せたいと考えています。",
+       "keywords": [
+        "任せ",
+        "まかせ",
+        "チームを",
+        "来年",
+        "らいねん"
+       ]
+      },
+      {
+       "vi": "Hẹn theo dõi",
+       "hint": "では、また来月ゆっくり話しましょう。その間に何か変化があれば教えてください。",
+       "keywords": [
+        "来月",
+        "らいげつ",
+        "変化",
+        "へんか"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-team-lead",
+     "emoji": "👥",
+     "title": "Ôn: Một tuần làm trưởng nhóm",
+     "pace": 7,
+     "scene": "Một tuần làm trưởng nhóm: giao việc, xử lý mâu thuẫn, họp 1on1.",
+     "sceneForTutor": "Bạn lần lượt đóng vai 小林さん, 山本さん, 中村さん và 木村部長. Công ty 東和商事 (Tokyo), học viên vừa lên trưởng nhóm (チームリーダー) ở 新規事業部 bán thiết bị nhà thông minh. Cấp dưới: 小林さん (trẻ, giỏi nhưng hay ôm việc), 中村さん (bán hàng), 山本さん (tiền bối lâu năm); sếp là 木村部長. Bất ngờ nhỏ: cuối tuần 木村部長 yêu cầu cắt 20% ngân sách nhóm, học viên phải thông báo cho nhóm mà vẫn giữ được tinh thần. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Giao việc rõ ràng",
+       "hint": "今週の最優先事項は九州向け提案書の完成で、担当は小林さんです。",
+       "keywords": [
+        "最優先",
+        "さいゆうせん",
+        "提案書",
+        "ていあんしょ",
+        "担当",
+        "たんとう"
+       ]
+      },
+      {
+       "vi": "Hòa giải mâu thuẫn",
+       "hint": "まずは事実関係を整理してから、どう分けるかを話し合いましょう。",
+       "keywords": [
+        "事実関係",
+        "じじつかんけい",
+        "整理",
+        "せいり"
+       ]
+      },
+      {
+       "vi": "Phản hồi sếp về việc cắt ngân sách",
+       "hint": "予算削減の件は承知いたしました。ただ、研修費だけは何とか残していただけないでしょうか。",
+       "keywords": [
+        "研修",
+        "けんしゅう",
+        "削減",
+        "さくげん",
+        "承知",
+        "しょうち"
+       ]
+      },
+      {
+       "vi": "Thông báo tin xấu cho nhóm",
+       "hint": "皆さんに、あまり良くない知らせをお伝えしなければなりません。",
+       "keywords": [
+        "知らせ",
+        "しらせ",
+        "お伝え",
+        "おつたえ"
+       ]
+      },
+      {
+       "vi": "Giữ tinh thần nhóm",
+       "hint": "厳しい状況ですが、これは一時的なものです。方向性さえ間違っていなければ、必ず乗り越えられます。",
+       "keywords": [
+        "一時的",
+        "いちじてき",
+        "乗り越え",
+        "のりこえ",
+        "方向性",
+        "ほうこうせい"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Kinh doanh",
+   "lessons": [
+    {
+     "id": "ja-n1-market",
+     "emoji": "🗺️",
+     "title": "Phân tích thị trường",
+     "pace": 7,
+     "scene": "東和商事 tính gia nhập (市場参入) thị trường nhà thông minh Việt Nam. Bạn trình bày phân tích thị trường cho ban lãnh đạo.",
+     "sceneForTutor": "Bạn đóng vai 大西社長. Ban lãnh đạo 東和商事: 大西社長 (CEO), 石川取締役 (phụ trách tài chính, CFO), 森さん (社外取締役, thành viên độc lập hay phản biện). Hỏi quy mô thị trường, tốc độ tăng trưởng, đối thủ, phân khúc khách hàng, rào cản gia nhập (参入障壁). Chất vấn nếu số liệu không có nguồn (出典). Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu quy mô và tăng trưởng thị trường",
+       "hint": "ベトナムのスマートホーム市場は約五億ドル規模で、年率十五パーセントを超える成長を続けています。",
+       "keywords": [
+        "規模",
+        "きぼ",
+        "五億ドル",
+        "ごおくドル",
+        "成長",
+        "せいちょう"
+       ]
+      },
+      {
+       "vi": "Phân tích đối thủ",
+       "hint": "主な競合は、中国の大手メーカーと数社の現地ブランドです。",
+       "keywords": [
+        "競合",
+        "きょうごう",
+        "現地ブランド",
+        "げんちブランド"
+       ]
+      },
+      {
+       "vi": "Xác định khách hàng mục tiêu",
+       "hint": "ターゲットとしては、大都市に住む若い子育て世帯を想定しております。",
+       "keywords": [
+        "ターゲット",
+        "子育て世帯",
+        "こそだてせたい",
+        "想定",
+        "そうてい"
+       ]
+      },
+      {
+       "vi": "Nêu rào cản gia nhập",
+       "hint": "最大の参入障壁は、消費者がデータの安全性に不安を抱いている点です。",
+       "keywords": [
+        "参入障壁",
+        "さんにゅうしょうへき",
+        "安全性",
+        "あんぜんせい",
+        "不安",
+        "ふあん"
+       ]
+      },
+      {
+       "vi": "Nêu nguồn số liệu",
+       "hint": "これらのデータは、ベトナム商工省と第三者の調査会社の報告書に基づいております。",
+       "keywords": [
+        "商工省",
+        "しょうこうしょう",
+        "調査会社",
+        "ちょうさがいしゃ",
+        "基づ",
+        "もとづ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-biz-plan",
+     "emoji": "📑",
+     "title": "Kế hoạch kinh doanh",
+     "pace": 7,
+     "scene": "Trình bày kế hoạch kinh doanh 3 năm (中期経営計画) cho thương hiệu nhà thông minh mới của 東和商事.",
+     "sceneForTutor": "Bạn đóng vai 大西社長. Ban lãnh đạo 東和商事: 大西社長 (CEO), 石川取締役 (phụ trách tài chính, CFO), 森さん (社外取締役, thành viên độc lập hay phản biện). Quan tâm doanh thu, chi phí, điểm hòa vốn (損益分岐点) và rủi ro. Hỏi vì sao dám đặt mục tiêu cao như vậy. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu theo năm",
+       "hint": "売上目標は、初年度が八億円、三年目には三十億円を見込んでいます。",
+       "keywords": [
+        "初年度",
+        "しょねんど",
+        "三年目",
+        "さんねんめ",
+        "見込",
+        "みこ"
+       ]
+      },
+      {
+       "vi": "Nêu chiến lược chính",
+       "hint": "まずオンラインでブランドを確立し、その後、家電量販店へと販路を広げる戦略です。",
+       "keywords": [
+        "販路",
+        "はんろ",
+        "家電量販店",
+        "かでんりょうはんてん",
+        "確立",
+        "かくりつ"
+       ]
+      },
+      {
+       "vi": "Nói điểm hòa vốn",
+       "hint": "二年目の下半期には、損益分岐点に達する見通しです。",
+       "keywords": [
+        "損益分岐点",
+        "そんえきぶんきてん",
+        "見通し",
+        "みとおし"
+       ]
+      },
+      {
+       "vi": "Phân tích rủi ro chính",
+       "hint": "主なリスクとしては、為替の変動とサプライチェーンの寸断が挙げられます。",
+       "keywords": [
+        "為替",
+        "かわせ",
+        "寸断",
+        "すんだん",
+        "サプライチェーン"
+       ]
+      },
+      {
+       "vi": "Bảo vệ mục tiêu khi bị chất vấn",
+       "hint": "この目標は、最初の三か月間のテスト販売の実績に即して設定したものです。",
+       "keywords": [
+        "テスト販売",
+        "テストはんばい",
+        "即して",
+        "そくして",
+        "実績",
+        "じっせき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-quarterly",
+     "emoji": "💰",
+     "title": "Báo cáo tài chính quý",
+     "pace": 7,
+     "scene": "Báo cáo kết quả tài chính quý 3 (決算報告) trước ban lãnh đạo.",
+     "sceneForTutor": "Bạn đóng vai 石川取締役. Ban lãnh đạo 東和商事: 大西社長 (CEO), 石川取締役 (phụ trách tài chính, CFO), 森さん (社外取締役, thành viên độc lập hay phản biện). Hỏi kỹ về biên lợi nhuận gộp (粗利率) giảm, dòng tiền, khoản phải thu (売掛金) tăng. Doanh thu tăng 18% nhưng 粗利率 giảm từ 32% xuống 27%. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu kết quả tổng quan",
+       "hint": "第三四半期の売上高は、前年同期比で十八パーセントの増加となりました。",
+       "keywords": [
+        "四半期",
+        "しはんき",
+        "前年同期比",
+        "ぜんねんどうきひ"
+       ]
+      },
+      {
+       "vi": "Giải thích biên lợi nhuận giảm",
+       "hint": "粗利率は三十二パーセントから二十七パーセントに低下しましたが、主な要因は半導体コストの上昇です。",
+       "keywords": [
+        "粗利",
+        "あらり",
+        "半導体",
+        "はんどうたい",
+        "低下",
+        "ていか"
+       ]
+      },
+      {
+       "vi": "Nói về dòng tiền và công nợ",
+       "hint": "売掛金が増加しておりますので、現在、回収の強化に取り組んでおります。",
+       "keywords": [
+        "売掛金",
+        "うりかけきん",
+        "回収",
+        "かいしゅう"
+       ]
+      },
+      {
+       "vi": "Đề xuất cải thiện lợi nhuận",
+       "hint": "来期は製品構成を見直し、利益率の高い製品の比率を高めてまいります。",
+       "keywords": [
+        "製品構成",
+        "せいひんこうせい",
+        "比率",
+        "ひりつ",
+        "利益率",
+        "りえきりつ"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi chất vấn",
+       "hint": "その点につきまして、データを一点補足させていただきます。",
+       "keywords": [
+        "補足",
+        "ほそく",
+        "一点",
+        "いってん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-investor",
+     "emoji": "💼",
+     "title": "Gọi vốn, nói chuyện nhà đầu tư",
+     "pace": 7,
+     "scene": "Bạn đồng sáng lập một startup nhà thông minh ở Tokyo. Gặp quỹ đầu tư mạo hiểm ở 渋谷 để gọi vốn vòng Series A.",
+     "sceneForTutor": "Bạn đóng vai 藤田さん, đối tác (パートナー) của một quỹ đầu tư mạo hiểm (ベンチャーキャピタル), hỏi sắc: định giá dựa vào đâu, lợi thế cạnh tranh, đội ngũ, dùng tiền vào việc gì, khi nào thoái vốn (イグジット). Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Giới thiệu ngắn gọn công ty và số liệu chính",
+       "hint": "弊社はベトナム向けのスマートホームブランドで、月間アクティブユーザーは五万人、毎月十パーセントずつ伸びています。",
+       "keywords": [
+        "月間",
+        "げっかん",
+        "アクティブユーザー",
+        "伸びて",
+        "のびて"
+       ]
+      },
+      {
+       "vi": "Nêu số vốn cần và cách dùng",
+       "hint": "今回のラウンドでは三億円の調達を目指しており、主に研究開発とマーケティングに充てる予定です。",
+       "keywords": [
+        "調達",
+        "ちょうたつ",
+        "充てる",
+        "あてる",
+        "研究開発",
+        "けんきゅうかいはつ"
+       ]
+      },
+      {
+       "vi": "Giải thích định giá",
+       "hint": "バリュエーションは、同業他社の売上倍率を参考に算出いたしました。",
+       "keywords": [
+        "バリュエーション",
+        "同業他社",
+        "どうぎょうたしゃ",
+        "倍率",
+        "ばいりつ"
+       ]
+      },
+      {
+       "vi": "Trả lời về rào cản cạnh tranh",
+       "hint": "弊社ならではの強みは、ベトナム語に特化したエーアイ音声アシスタントと、現地のアフターサービス網です。",
+       "keywords": [
+        "ならでは",
+        "特化",
+        "とっか",
+        "アフターサービス"
+       ]
+      },
+      {
+       "vi": "Nói về đội ngũ",
+       "hint": "チームには日本とベトナムのエンジニアが在籍しており、平均で八年の経験があります。",
+       "keywords": [
+        "エンジニア",
+        "在籍",
+        "ざいせき",
+        "八年",
+        "はちねん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-alliance",
+     "emoji": "🤝",
+     "title": "Hợp tác chiến lược (業務提携)",
+     "pace": 7,
+     "scene": "Đàm phán hợp tác chiến lược với chuỗi điện máy ミドリ電機 (200 cửa hàng khắp Nhật) để phân phối sản phẩm.",
+     "sceneForTutor": "Bạn đóng vai 松本社長, CEO chuỗi điện máy ミドリ電機, muốn độc quyền phân phối (独占販売) 3 năm, chiết khấu (掛け率) 35%. Chấp nhận độc quyền 1 năm + chỉ tiêu doanh số nếu học viên thuyết phục. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu giá trị hợp tác hai bên",
+       "hint": "弊社の製品と御社の販売網を組み合わせれば、双方にとってメリットのある関係が築けると考えております。",
+       "keywords": [
+        "販売網",
+        "はんばいもう",
+        "双方",
+        "そうほう",
+        "メリット"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu độc quyền",
+       "hint": "三年間の独占契約は少々長すぎますので、まずは一年でお願いできないでしょうか。",
+       "keywords": [
+        "独占",
+        "どくせん",
+        "一年",
+        "いちねん"
+       ]
+      },
+      {
+       "vi": "Đề xuất chỉ tiêu ràng buộc",
+       "hint": "一年以内に販売目標を達成された場合は、自動的に二年間延長するという条件でいかがでしょうか。",
+       "keywords": [
+        "自動的",
+        "じどうてき",
+        "延長",
+        "えんちょう",
+        "販売目標",
+        "はんばいもくひょう"
+       ]
+      },
+      {
+       "vi": "Thương lượng chiết khấu",
+       "hint": "三十五パーセントは弊社としては負担しかねます。二十八パーセントではいかがでしょうか。",
+       "keywords": [
+        "二十八",
+        "にじゅうはち",
+        "負担しかね",
+        "ふたんしかね"
+       ]
+      },
+      {
+       "vi": "Đề xuất bước tiếp theo",
+       "hint": "まずは基本合意書を締結するところから始めませんか。",
+       "keywords": [
+        "基本合意書",
+        "きほんごういしょ",
+        "締結",
+        "ていけつ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-board",
+     "emoji": "🏛️",
+     "title": "Ôn: Họp ban giám đốc (取締役会)",
+     "pace": 7,
+     "scene": "Họp 取締役会 quyết định có mở nhà máy lắp ráp ở Việt Nam không.",
+     "sceneForTutor": "Bạn lần lượt đóng vai 大西社長, 石川取締役 và 森さん. Ban lãnh đạo 東和商事: 大西社長 (CEO), 石川取締役 (phụ trách tài chính, CFO), 森さん (社外取締役, thành viên độc lập hay phản biện). Bất ngờ nhỏ: 森さん phản đối mạnh vì rủi ro, học viên phải bảo vệ đề xuất bằng số liệu. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Trình bày đề xuất",
+       "hint": "ベトナムのバクニン省に組立工場を建設することを提案いたします。",
+       "keywords": [
+        "組立工場",
+        "くみたてこうじょう",
+        "バクニン",
+        "建設",
+        "けんせつ"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ chi phí",
+       "hint": "現地で組み立てることで、関税と物流コストを十二パーセント削減できます。",
+       "keywords": [
+        "関税",
+        "かんぜい",
+        "物流",
+        "ぶつりゅう",
+        "十二パーセント",
+        "じゅうにパーセント"
+       ]
+      },
+      {
+       "vi": "Trả lời phản biện về rủi ro",
+       "hint": "ご指摘のリスクは確かに存在します。それを踏まえて、三つの対応策を用意しております。",
+       "keywords": [
+        "ご指摘",
+        "ごしてき",
+        "対応策",
+        "たいおうさく",
+        "踏まえ",
+        "ふまえ"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách làm từng bước",
+       "hint": "まずは工場を賃借し、初年度は小規模生産から段階的に進めることも可能です。",
+       "keywords": [
+        "賃借",
+        "ちんしゃく",
+        "小規模",
+        "しょうきぼ",
+        "段階的",
+        "だんかいてき"
+       ]
+      },
+      {
+       "vi": "Đề nghị biểu quyết",
+       "hint": "それでは、本件について取締役の皆様のご決議をお願いいたします。",
+       "keywords": [
+        "決議",
+        "けつぎ",
+        "採決",
+        "さいけつ",
+        "取締役の皆様",
+        "とりしまりやくのみなさま"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Truyền thông",
+   "lessons": [
+    {
+     "id": "ja-n1-press",
+     "emoji": "📰",
+     "title": "Trả lời phỏng vấn báo chí",
+     "pace": 7,
+     "scene": "Phóng viên một tạp chí kinh tế Nhật (経済誌) phỏng vấn bạn về thị trường nhà thông minh Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 青木記者, hỏi về xu hướng, chiến lược công ty, quan hệ kinh tế Nhật – Việt, và một câu hỏi nhạy cảm: hàng sản xuất ở Việt Nam có đạt chất lượng \"Made in Japan\" không. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nhận định xu hướng thị trường",
+       "hint": "今後五年間で、ベトナムのスマートホーム市場は急成長期に入るとみております。",
+       "keywords": [
+        "急成長",
+        "きゅうせいちょう",
+        "五年間",
+        "ごねんかん"
+       ]
+      },
+      {
+       "vi": "Giới thiệu chiến lược công ty",
+       "hint": "弊社の戦略は、日本の技術を生かしつつ、ベトナムの人々のためのブランドを作ることです。",
+       "keywords": [
+        "戦略",
+        "せんりゃく",
+        "生かし",
+        "いかし",
+        "技術を",
+        "ぎじゅつを"
+       ]
+      },
+      {
+       "vi": "Trả lời khéo câu hỏi nhạy cảm",
+       "hint": "品質は生産地で決まるものではなく、品質管理の徹底いかんにかかっています。",
+       "keywords": [
+        "品質管理",
+        "ひんしつかんり",
+        "生産地",
+        "せいさんち",
+        "徹底",
+        "てってい"
+       ]
+      },
+      {
+       "vi": "Nói về quan hệ kinh tế hai nước",
+       "hint": "日越の経済協力は、両国の企業に数多くの機会をもたらしています。",
+       "keywords": [
+        "日越",
+        "にちえつ",
+        "経済協力",
+        "けいざいきょうりょく",
+        "機会",
+        "きかい"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng thông điệp chính",
+       "hint": "私たちの願いは、ベトナムのすべての家庭が手の届く価格でスマート製品を使えるようにすることです。",
+       "keywords": [
+        "手の届く",
+        "てのとどく",
+        "家庭",
+        "かてい",
+        "願い",
+        "ねがい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-crisis",
+     "emoji": "🔥",
+     "title": "Phát ngôn khi có khủng hoảng (炎上)",
+     "pace": 7,
+     "scene": "Video từ camera của công ty bạn bị lộ và lan trên mạng xã hội (SNS炎上). Bạn phát ngôn ở buổi họp báo xin lỗi (謝罪会見).",
+     "sceneForTutor": "Bạn đóng vai các phóng viên ở 記者会見 hỏi dồn dập: bao nhiêu người bị ảnh hưởng, dữ liệu ở đâu, công ty có che giấu không, có bồi thường không. Rất gay gắt, đúng kiểu họp báo xin lỗi ở Nhật. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Thừa nhận sự việc, thể hiện trách nhiệm",
+       "hint": "このたびの事態につきまして、深くお詫び申し上げるとともに、全責任を負う所存です。",
+       "keywords": [
+        "お詫び",
+        "おわび",
+        "責任",
+        "せきにん",
+        "所存",
+        "しょぞん"
+       ]
+      },
+      {
+       "vi": "Công bố sự thật đã xác minh",
+       "hint": "調査の結果、影響を受けたお客様は約三百名であることが判明いたしました。",
+       "keywords": [
+        "判明",
+        "はんめい",
+        "三百名",
+        "さんびゃくめい"
+       ]
+      },
+      {
+       "vi": "Nêu các biện pháp đã thực hiện",
+       "hint": "すでに脆弱性を修正し、対象となるすべてのお客様にご連絡いたしました。",
+       "keywords": [
+        "脆弱性",
+        "ぜいじゃくせい",
+        "修正",
+        "しゅうせい"
+       ]
+      },
+      {
+       "vi": "Từ chối suy đoán khi chưa rõ",
+       "hint": "詳しい原因は現在調査中であり、憶測でお答えすることは差し控えさせていただきます。",
+       "keywords": [
+        "憶測",
+        "おくそく",
+        "差し控え",
+        "さしひかえ",
+        "調査中",
+        "ちょうさちゅう"
+       ]
+      },
+      {
+       "vi": "Cam kết minh bạch",
+       "hint": "新たな事実が判明し次第、速やかに公表いたします。",
+       "keywords": [
+        "速やか",
+        "すみやか",
+        "公表",
+        "こうひょう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-livestream",
+     "emoji": "📱",
+     "title": "Livestream bán hàng (ライブコマース)",
+     "pace": 7,
+     "scene": "Bạn livestream bán ổ cắm thông minh cho khán giả Nhật trên một nền tảng ライブコマース.",
+     "sceneForTutor": "Bạn đóng vai người xem livestream, bình luận liên tục: hỏi giá, nghi ngờ chất lượng, đòi quà tặng, so sánh với hàng của hãng lớn. Học viên phải nói hấp dẫn, trả lời nhanh, tạo cảm giác khan hiếm.",
+     "missions": [
+      {
+       "vi": "Chào khán giả và tạo không khí",
+       "hint": "配信にお越しの皆さん、ようこそ！今日はとびきりお得な商品をご紹介します！",
+       "keywords": [
+        "ようこそ",
+        "お得",
+        "おとく",
+        "配信",
+        "はいしん"
+       ]
+      },
+      {
+       "vi": "Trình diễn tính năng",
+       "hint": "ご覧ください。スマホでワンタップするだけで、照明がぱっと消えます。",
+       "keywords": [
+        "ワンタップ",
+        "照明",
+        "しょうめい",
+        "スマホ"
+       ]
+      },
+      {
+       "vi": "Trả lời so sánh với đối thủ",
+       "hint": "大手メーカーの製品と比べて、うちは日本語とベトナム語の両方で音声操作ができるのが強みです。",
+       "keywords": [
+        "音声操作",
+        "おんせいそうさ",
+        "両方",
+        "りょうほう",
+        "強み",
+        "つよみ"
+       ]
+      },
+      {
+       "vi": "Tạo cảm giác khan hiếm",
+       "hint": "本日限定で五百台のみ！なくなり次第終了ですので、お早めに！",
+       "keywords": [
+        "限定",
+        "げんてい",
+        "五百台",
+        "ごひゃくだい",
+        "終了",
+        "しゅうりょう"
+       ]
+      },
+      {
+       "vi": "Kêu gọi đặt hàng",
+       "hint": "気になった方は、今すぐ画面下のカートボタンから注文してくださいね！",
+       "keywords": [
+        "カート",
+        "注文",
+        "ちゅうもん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-press-release",
+     "emoji": "🗞️",
+     "title": "Viết và đọc thông cáo (プレスリリース)",
+     "pace": 7,
+     "scene": "Đọc thông cáo báo chí ra mắt trung tâm R&D AI ở 大阪.",
+     "sceneForTutor": "Bạn đóng vai biên tập viên phòng 広報, nghe học viên đọc bản プレスリリース và góp ý: văn phong phải trang trọng, đủ 5W1H. Hỏi lại các thông tin còn thiếu. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu tiêu đề và sự kiện",
+       "hint": "当社は本日、大阪研究開発センターを正式に開設いたしました。",
+       "keywords": [
+        "開設",
+        "かいせつ",
+        "正式",
+        "せいしき",
+        "研究開発センター",
+        "けんきゅうかいはつセンター"
+       ]
+      },
+      {
+       "vi": "Nêu mục đích",
+       "hint": "同センターは、人工知能およびアイオーティー技術の研究開発に特化してまいります。",
+       "keywords": [
+        "人工知能",
+        "じんこうちのう",
+        "アイオーティー",
+        "特化",
+        "とっか"
+       ]
+      },
+      {
+       "vi": "Đưa trích dẫn của lãnh đạo",
+       "hint": "代表取締役社長は、「当社の歴史における重要な節目である」と述べております。",
+       "keywords": [
+        "節目",
+        "ふしめ",
+        "代表取締役",
+        "だいひょうとりしまりやく",
+        "述べ",
+        "のべ"
+       ]
+      },
+      {
+       "vi": "Nêu kế hoạch tương lai",
+       "hint": "今後三年間で二十億円を投じ、エンジニアを百名採用する計画です。",
+       "keywords": [
+        "投じ",
+        "とうじ",
+        "二十億",
+        "にじゅうおく",
+        "採用",
+        "さいよう"
+       ]
+      },
+      {
+       "vi": "Nêu thông tin liên hệ",
+       "hint": "報道関係者の皆様からのお問い合わせは、広報部までお願いいたします。",
+       "keywords": [
+        "広報部",
+        "こうほうぶ",
+        "お問い合わせ",
+        "おといあわせ",
+        "報道",
+        "ほうどう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-kol",
+     "emoji": "🌟",
+     "title": "Trao đổi với YouTuber công nghệ",
+     "pace": 7,
+     "scene": "Bạn đàm phán hợp tác với một YouTuber công nghệ (ガジェット系) ở Nhật để review camera AI.",
+     "sceneForTutor": "Bạn đóng vai ミナトさん, YouTuber công nghệ 200 vạn người đăng ký, chào giá 50万円 một video, muốn được nói thẳng cả ưu và nhược điểm (và ghi rõ là quảng cáo — ステマ規制). Không nhận nếu bị ép nói tốt hoàn toàn. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Giới thiệu sản phẩm và lý do chọn KOL",
+       "hint": "ミナトさんのレビューは客観的かつ専門的で、弊社一同ファンなんです。",
+       "keywords": [
+        "客観的",
+        "きゃっかんてき",
+        "専門的",
+        "せんもんてき",
+        "ファン"
+       ]
+      },
+      {
+       "vi": "Nêu mong muốn hợp tác",
+       "hint": "弊社のエーアイカメラのレビュー動画を、一本お願いできないでしょうか。",
+       "keywords": [
+        "エーアイカメラ",
+        "レビュー動画",
+        "レビューどうが"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá",
+       "hint": "五十万円ですと少々予算を超えてしまうので、成果報酬型を組み合わせることはできませんか。",
+       "keywords": [
+        "成果報酬",
+        "せいかほうしゅう",
+        "予算を超え",
+        "よさんをこえ"
+       ]
+      },
+      {
+       "vi": "Tôn trọng sự độc lập của KOL",
+       "hint": "長所も短所も率直にお話しいただいて構いません。ミナトさんのご意見を尊重いたします。",
+       "keywords": [
+        "率直",
+        "そっちょく",
+        "尊重",
+        "そんちょう",
+        "短所",
+        "たんしょ"
+       ]
+      },
+      {
+       "vi": "Chốt chi tiết hợp tác",
+       "hint": "動画は来月十日までに公開していただくということで、よろしいでしょうか。",
+       "keywords": [
+        "十日",
+        "とおか",
+        "公開",
+        "こうかい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-launch",
+     "emoji": "🎉",
+     "title": "Ôn: Ra mắt sản phẩm mới",
+     "pace": 7,
+     "scene": "Sự kiện ra mắt (発表会) trợ lý giọng nói AI hiểu tiếng Việt và tiếng Nhật: phát biểu, livestream, trả lời báo chí.",
+     "sceneForTutor": "Bạn lần lượt đóng vai MC (司会), khán giả livestream và phóng viên. Bất ngờ nhỏ: lúc demo trực tiếp, trợ lý AI nghe nhầm câu lệnh, học viên phải xử lý tình huống khéo léo. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Mở đầu sự kiện",
+       "hint": "本日は、皆様に新製品をご紹介できることを大変光栄に存じます。",
+       "keywords": [
+        "光栄",
+        "こうえい",
+        "新製品",
+        "しんせいひん"
+       ]
+      },
+      {
+       "vi": "Giới thiệu điểm nổi bật",
+       "hint": "これは、ベトナム語と日本語を同時に理解できる初めてのエーアイアシスタントです。",
+       "keywords": [
+        "同時に",
+        "どうじに",
+        "初めて",
+        "はじめて",
+        "アシスタント"
+       ]
+      },
+      {
+       "vi": "Xử lý sự cố demo một cách khéo léo",
+       "hint": "どうやら今日は少し緊張しているようですね。もう一度試してみましょう。",
+       "keywords": [
+        "緊張",
+        "きんちょう",
+        "もう一度",
+        "もういちど"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi báo chí",
+       "hint": "大変良いご質問をありがとうございます。私からお答えいたします。",
+       "keywords": [
+        "ご質問",
+        "ごしつもん",
+        "お答え",
+        "おこたえ"
+       ]
+      },
+      {
+       "vi": "Kết thúc và kêu gọi",
+       "hint": "ぜひ本日からダウンロードして、お試しください。",
+       "keywords": [
+        "ダウンロード",
+        "お試し",
+        "おためし"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Học thuật nhập môn",
+   "lessons": [
+    {
+     "id": "ja-n1-research-topic",
+     "emoji": "🔭",
+     "title": "Giới thiệu đề tài nghiên cứu",
+     "pace": 7,
+     "scene": "Bạn học thạc sĩ bán thời gian ở Tokyo. Giới thiệu đề tài với giáo sư hướng dẫn (指導教員).",
+     "sceneForTutor": "Bạn đóng vai 佐藤先生. Học viên là nghiên cứu sinh thạc sĩ bán thời gian (社会人大学院生) ở một trường đại học ở Tokyo; 指導教員 là 佐藤先生 (kinh tế số), bạn cùng ゼミ là 健太. Hỏi câu hỏi nghiên cứu (リサーチクエスチョン) là gì, vì sao quan trọng, đóng góp mới, phạm vi có quá rộng không. Văn phong học thuật, lịch sự.",
+     "missions": [
+      {
+       "vi": "Nêu đề tài",
+       "hint": "私の研究テーマは、「人工知能がベトナムの中小企業の越境貿易に与える影響」です。",
+       "keywords": [
+        "研究テーマ",
+        "けんきゅうテーマ",
+        "越境",
+        "えっきょう",
+        "中小企業",
+        "ちゅうしょうきぎょう"
+       ]
+      },
+      {
+       "vi": "Nêu câu hỏi nghiên cứu",
+       "hint": "中心となる問いは、エーアイツールによって中小企業の取引コストを削減できるか否かという点です。",
+       "keywords": [
+        "取引コスト",
+        "とりひきコスト",
+        "否か",
+        "いなか"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa nghiên cứu",
+       "hint": "この研究は、政策立案においても一定の示唆を与えうると考えております。",
+       "keywords": [
+        "政策立案",
+        "せいさくりつあん",
+        "示唆",
+        "しさ"
+       ]
+      },
+      {
+       "vi": "Thu hẹp phạm vi khi được góp ý",
+       "hint": "ご指摘の通りです。対象を電子機器業界に絞りたいと思います。",
+       "keywords": [
+        "絞り",
+        "しぼり",
+        "電子機器",
+        "でんしきき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-literature",
+     "emoji": "📚",
+     "title": "Tổng quan tài liệu (先行研究)",
+     "pace": 7,
+     "scene": "Trình bày tổng quan tài liệu trong buổi ゼミ của nhóm nghiên cứu.",
+     "sceneForTutor": "Bạn đóng vai 佐藤先生. Học viên là nghiên cứu sinh thạc sĩ bán thời gian (社会人大学院生) ở một trường đại học ở Tokyo; 指導教員 là 佐藤先生 (kinh tế số), bạn cùng ゼミ là 健太. Hỏi các trường phái chính, khoảng trống nghiên cứu, tài liệu mới nhất. Nhắc phải phân biệt mô tả và đánh giá.",
+     "missions": [
+      {
+       "vi": "Chia các hướng nghiên cứu chính",
+       "hint": "先行研究は、大きく二つの流れに分けることができます。",
+       "keywords": [
+        "先行研究",
+        "せんこうけんきゅう",
+        "二つの流れ",
+        "ふたつのながれ"
+       ]
+      },
+      {
+       "vi": "Tóm tắt một nghiên cứu tiêu biểu",
+       "hint": "山田教授の二〇二三年の研究では、エーアイ翻訳が輸出業務の効率を高めることが明らかにされています。",
+       "keywords": [
+        "山田",
+        "やまだ",
+        "輸出",
+        "ゆしゅつ",
+        "効率",
+        "こうりつ"
+       ]
+      },
+      {
+       "vi": "Đánh giá hạn chế của nghiên cứu trước",
+       "hint": "しかし、これらの研究の多くは大企業を対象としたものです。",
+       "keywords": [
+        "大企業",
+        "だいきぎょう",
+        "これらの研究",
+        "これらのけんきゅう"
+       ]
+      },
+      {
+       "vi": "Chỉ ra khoảng trống nghiên cứu",
+       "hint": "東南アジアの中小企業を対象とした研究は、まだほとんど見当たりません。",
+       "keywords": [
+        "東南アジア",
+        "とうなんアジア",
+        "見当たり",
+        "みあたり"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-method",
+     "emoji": "🧪",
+     "title": "Phương pháp nghiên cứu",
+     "pace": 7,
+     "scene": "Bảo vệ lựa chọn phương pháp nghiên cứu trước 指導教員.",
+     "sceneForTutor": "Bạn đóng vai 佐藤先生. Học viên là nghiên cứu sinh thạc sĩ bán thời gian (社会人大学院生) ở một trường đại học ở Tokyo; 指導教員 là 佐藤先生 (kinh tế số), bạn cùng ゼミ là 健太. Chất vấn: vì sao dùng khảo sát mà không phỏng vấn sâu, mẫu bao nhiêu, đảm bảo độ tin cậy thế nào, có sai lệch chọn mẫu không.",
+     "missions": [
+      {
+       "vi": "Nêu phương pháp chính",
+       "hint": "アンケート調査とインタビュー調査を組み合わせた、混合研究法を採用する予定です。",
+       "keywords": [
+        "アンケート",
+        "インタビュー",
+        "混合研究法",
+        "こんごうけんきゅうほう"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do chọn",
+       "hint": "アンケートで幅広い企業を網羅しつつ、インタビューで背景にある要因を掘り下げられるからです。",
+       "keywords": [
+        "網羅",
+        "もうら",
+        "掘り下げ",
+        "ほりさげ"
+       ]
+      },
+      {
+       "vi": "Nêu cỡ mẫu",
+       "hint": "有効回答を三百件集めることを目標としています。",
+       "keywords": [
+        "三百件",
+        "さんびゃっけん",
+        "有効回答",
+        "ゆうこうかいとう"
+       ]
+      },
+      {
+       "vi": "Nói cách giảm sai lệch",
+       "hint": "偏りを抑えるために、業種と企業規模による層化抽出を行います。",
+       "keywords": [
+        "層化",
+        "そうか",
+        "偏り",
+        "かたより",
+        "抽出",
+        "ちゅうしゅつ"
+       ]
+      },
+      {
+       "vi": "Thừa nhận hạn chế",
+       "hint": "もちろん、この方法にも一定の限界があることは承知しております。",
+       "keywords": [
+        "限界",
+        "げんかい",
+        "承知",
+        "しょうち"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-professor",
+     "emoji": "👨‍🏫",
+     "title": "Thảo luận với giáo sư",
+     "pace": 7,
+     "scene": "佐藤先生 cho rằng kết quả sơ bộ của bạn chưa đủ thuyết phục. Thảo luận.",
+     "sceneForTutor": "Bạn đóng vai 佐藤先生. Học viên là nghiên cứu sinh thạc sĩ bán thời gian (社会人大学院生) ở một trường đại học ở Tokyo; 指導教員 là 佐藤先生 (kinh tế số), bạn cùng ゼミ là 健太. Thẳng thắn, cho rằng tương quan không phải nhân quả. Đánh giá cao nếu học viên tiếp thu, hỏi lại cho rõ và đề xuất cách bổ sung.",
+     "missions": [
+      {
+       "vi": "Tiếp thu góp ý",
+       "hint": "この問題点をご指摘いただき、ありがとうございます。",
+       "keywords": [
+        "ご指摘",
+        "ごしてき",
+        "問題点",
+        "もんだいてん"
+       ]
+      },
+      {
+       "vi": "Hỏi lại để hiểu đúng",
+       "hint": "つまり、因果関係を立証する必要があるということでしょうか。",
+       "keywords": [
+        "立証",
+        "りっしょう",
+        "ということでしょうか"
+       ]
+      },
+      {
+       "vi": "Giải thích quan điểm của bạn",
+       "hint": "私としては、まず相関関係を明らかにしたうえで、さらに分析を深めるつもりでした。",
+       "keywords": [
+        "相関",
+        "そうかん",
+        "深める",
+        "ふかめる"
+       ]
+      },
+      {
+       "vi": "Đề xuất bổ sung",
+       "hint": "対照群を設けることで、この点を補強できるかと存じます。",
+       "keywords": [
+        "対照群",
+        "たいしょうぐん",
+        "補強",
+        "ほきょう"
+       ]
+      },
+      {
+       "vi": "Hẹn nộp bản sửa",
+       "hint": "来週の水曜日までに、修正稿をお送りいたします。",
+       "keywords": [
+        "修正稿",
+        "しゅうせいこう",
+        "水曜",
+        "すいよう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-peer-review",
+     "emoji": "✍️",
+     "title": "Góp ý bài của bạn",
+     "pace": 7,
+     "scene": "Góp ý bài nghiên cứu của 健太 (bạn cùng ゼミ) một cách xây dựng.",
+     "sceneForTutor": "Bạn đóng vai 健太, bạn cùng ゼミ, hơi nhạy cảm với phê bình. Bài có ý tưởng hay nhưng dữ liệu cũ, kết luận vượt quá những gì dữ liệu chứng minh được.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng điểm mạnh",
+       "hint": "健太さんのテーマはとても斬新で、構成もわかりやすいですね。",
+       "keywords": [
+        "斬新",
+        "ざんしん",
+        "構成",
+        "こうせい"
+       ]
+      },
+      {
+       "vi": "Góp ý về dữ liệu",
+       "hint": "ただ、データが五年前のものなので、更新する必要があるかもしれません。",
+       "keywords": [
+        "五年前",
+        "ごねんまえ",
+        "更新",
+        "こうしん"
+       ]
+      },
+      {
+       "vi": "Góp ý về kết luận",
+       "hint": "結論が、データで裏付けられる範囲を少し超えているように思います。",
+       "keywords": [
+        "裏付け",
+        "うらづけ",
+        "範囲",
+        "はんい"
+       ]
+      },
+      {
+       "vi": "Đưa gợi ý cụ thể",
+       "hint": "今年度版の統計年鑑を参照してみてはどうでしょう。",
+       "keywords": [
+        "統計年鑑",
+        "とうけいねんかん",
+        "参照",
+        "さんしょう"
+       ]
+      },
+      {
+       "vi": "Kết thúc động viên",
+       "hint": "全体としては、非常に将来性のある論文だと思います。",
+       "keywords": [
+        "将来性",
+        "しょうらいせい",
+        "全体として",
+        "ぜんたいとして"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-seminar",
+     "emoji": "🎓",
+     "title": "Ôn: Seminar nhóm nghiên cứu (ゼミ)",
+     "pace": 7,
+     "scene": "ゼミ trước kỳ báo cáo ở hội nghị khoa học (学会発表): trình bày tiến độ, nhận phản biện, góp ý bài người khác.",
+     "sceneForTutor": "Bạn lần lượt đóng vai 佐藤先生 và 健太. Học viên là nghiên cứu sinh thạc sĩ bán thời gian (社会人大学院生) ở một trường đại học ở Tokyo; 指導教員 là 佐藤先生 (kinh tế số), bạn cùng ゼミ là 健太. Bất ngờ nhỏ: 佐藤先生 hỏi bất ngờ về một lý thuyết học viên chưa đọc.",
+     "missions": [
+      {
+       "vi": "Trình bày tiến độ",
+       "hint": "現時点で、先行研究の整理とアンケートの設計を終えております。",
+       "keywords": [
+        "現時点",
+        "げんじてん",
+        "設計",
+        "せっけい"
+       ]
+      },
+      {
+       "vi": "Nêu khó khăn",
+       "hint": "最大の課題は、企業からの回収率が低いことです。",
+       "keywords": [
+        "回収率",
+        "かいしゅうりつ",
+        "課題",
+        "かだい"
+       ]
+      },
+      {
+       "vi": "Thành thật khi chưa đọc tài liệu",
+       "hint": "恥ずかしながら、その理論はまだ十分に読み込めておりません。ゼミの後で必ず確認いたします。",
+       "keywords": [
+        "恥ずかしながら",
+        "はずかしながら",
+        "読み込",
+        "よみこ"
+       ]
+      },
+      {
+       "vi": "Góp ý cho bạn",
+       "hint": "健太さんの発表について、一つ提案があります。",
+       "keywords": [
+        "提案",
+        "ていあん",
+        "発表について",
+        "はっぴょうについて"
+       ]
+      },
+      {
+       "vi": "Tổng kết buổi seminar",
+       "hint": "本日の議論は、学会発表に向けて大変示唆に富むものでした。",
+       "keywords": [
+        "示唆",
+        "しさ",
+        "学会",
+        "がっかい"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Phát triển sản phẩm AI/IoT",
+   "lessons": [
+    {
+     "id": "ja-n1-product-idea",
+     "emoji": "💡",
+     "title": "Trình bày ý tưởng sản phẩm AI/IoT",
+     "pace": 7,
+     "scene": "Bạn trình bày ý tưởng \"hộp điều khiển nhà thông minh có trợ lý AI nói tiếng Việt\" với hãng điện tử 光和電機 ở 名古屋.",
+     "sceneForTutor": "Bạn đóng vai 井上さん. Đối tác kỹ thuật: hãng điện tử 光和電機 ở 名古屋 — 井上さん (技術担当役員, CTO) và 岡田さん (trưởng nhóm phát triển, エンジニア). Học viên là đồng sáng lập một startup nhà thông minh cho thị trường Việt Nam. 光和電機 có đội AI và IoT. Hỏi: người dùng là ai, vấn đề thật là gì, khác gì sản phẩm có sẵn, dữ liệu huấn luyện tiếng Việt lấy ở đâu. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề của người dùng",
+       "hint": "ベトナムでは、スマホのアプリで家電を操作できない高齢者が少なくありません。",
+       "keywords": [
+        "高齢者",
+        "こうれいしゃ",
+        "少なくありません",
+        "すくなくありません"
+       ]
+      },
+      {
+       "vi": "Nêu giải pháp",
+       "hint": "私たちが考えているのは、ベトナム語を理解するエーアイ制御ボックスです。",
+       "keywords": [
+        "制御ボックス",
+        "せいぎょボックス",
+        "ベトナム語を理解",
+        "ベトナムごをりかい"
+       ]
+      },
+      {
+       "vi": "Nêu điểm khác biệt",
+       "hint": "既存の製品と異なり、オフラインでも方言を認識できる点が特長です。",
+       "keywords": [
+        "オフライン",
+        "方言",
+        "ほうげん",
+        "既存",
+        "きぞん"
+       ]
+      },
+      {
+       "vi": "Trả lời về dữ liệu huấn luyện",
+       "hint": "学習データは、ベトナムの大学と連携して収集する予定です。",
+       "keywords": [
+        "学習データ",
+        "がくしゅうデータ",
+        "収集",
+        "しゅうしゅう",
+        "連携",
+        "れんけい"
+       ]
+      },
+      {
+       "vi": "Đề nghị hợp tác",
+       "hint": "御社にはハードウェアとアルゴリズムを、弊社には市場開拓と現地化を担当させていただければと存じます。",
+       "keywords": [
+        "ハードウェア",
+        "現地化",
+        "げんちか",
+        "アルゴリズム"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-requirements",
+     "emoji": "📐",
+     "title": "Bàn yêu cầu và phạm vi MVP",
+     "pace": 7,
+     "scene": "Họp với trưởng nhóm phát triển của 光和電機 để chốt phạm vi phiên bản đầu tiên (MVP).",
+     "sceneForTutor": "Bạn đóng vai 岡田さん. Đối tác kỹ thuật: hãng điện tử 光和電機 ở 名古屋 — 井上さん (技術担当役員, CTO) và 岡田さん (trưởng nhóm phát triển, エンジニア). Học viên là đồng sáng lập một startup nhà thông minh cho thị trường Việt Nam. 岡田さん muốn làm đủ 20 tính năng, nói cần 9 tháng. Đồng ý cắt còn tính năng cốt lõi để ra mắt trong 4 tháng nếu học viên ưu tiên rõ ràng. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu của MVP",
+       "hint": "初版の目的は、ユーザーが本当にこの製品を必要としているかを、いち早く検証することです。",
+       "keywords": [
+        "検証",
+        "けんしょう",
+        "初版",
+        "しょはん",
+        "いち早く",
+        "いちはやく"
+       ]
+      },
+      {
+       "vi": "Ưu tiên tính năng cốt lõi",
+       "hint": "コア機能は三つだけです。音声操作、タイマーでの自動オンオフ、そして遠隔での確認です。",
+       "keywords": [
+        "コア機能",
+        "コアきのう",
+        "遠隔",
+        "えんかく",
+        "タイマー"
+       ]
+      },
+      {
+       "vi": "Đề nghị lùi tính năng phụ",
+       "hint": "それ以外の機能は、第二版に回しましょう。",
+       "keywords": [
+        "第二版",
+        "だいにはん",
+        "回し",
+        "まわし"
+       ]
+      },
+      {
+       "vi": "Thống nhất tiêu chí nghiệm thu",
+       "hint": "受け入れ基準は、ベトナム語の認識精度九十パーセント以上とします。",
+       "keywords": [
+        "受け入れ基準",
+        "うけいれきじゅん",
+        "認識精度",
+        "にんしきせいど",
+        "九十パーセント",
+        "きゅうじゅっパーセント"
+       ]
+      },
+      {
+       "vi": "Chốt thời hạn",
+       "hint": "この範囲であれば、四か月でリリースできますか。",
+       "keywords": [
+        "四か月",
+        "よんかげつ",
+        "リリース"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-outsourcing",
+     "emoji": "🧮",
+     "title": "Thuê ngoài: báo giá dự án phần mềm",
+     "pace": 7,
+     "scene": "Thương lượng báo giá (見積もり) phát triển app và nền tảng đám mây với 光和電機.",
+     "sceneForTutor": "Bạn đóng vai 井上さん. Đối tác kỹ thuật: hãng điện tử 光和電機 ở 名古屋 — 井上さん (技術担当役員, CTO) và 岡田さん (trưởng nhóm phát triển, エンジニア). Học viên là đồng sáng lập một startup nhà thông minh cho thị trường Việt Nam. Báo giá 12 người × 4 tháng × 120万円/người/tháng (人月) = 5760万円, thanh toán 30-40-30. Có thể giảm 10% nếu học viên ký hợp đồng bảo trì (保守契約) năm thứ hai, hoặc chuyển một phần việc cho đội Việt Nam. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Hỏi cơ cấu báo giá",
+       "hint": "この見積もりは、どのような内訳で算出されたのでしょうか。",
+       "keywords": [
+        "内訳",
+        "うちわけ",
+        "算出",
+        "さんしゅつ"
+       ]
+      },
+      {
+       "vi": "Đề nghị giảm nhân lực",
+       "hint": "テスト工程は弊社のベトナムチームで対応できますので、二名ほど減らせるのではないでしょうか。",
+       "keywords": [
+        "テスト工程",
+        "テストこうてい",
+        "二名",
+        "にめい",
+        "減らせ",
+        "へらせ"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá có điều kiện",
+       "hint": "二年目の保守契約を締結するのであれば、総額を一割引いていただけませんか。",
+       "keywords": [
+        "保守契約",
+        "ほしゅけいやく",
+        "一割",
+        "いちわり"
+       ]
+      },
+      {
+       "vi": "Đề nghị điều khoản thanh toán theo mốc",
+       "hint": "支払いはマイルストーンごととし、検収に合格した段階でお支払いする形にしたいのですが。",
+       "keywords": [
+        "マイルストーン",
+        "検収",
+        "けんしゅう"
+       ]
+      },
+      {
+       "vi": "Hỏi về quyền sở hữu mã nguồn",
+       "hint": "ソースコードの知的財産権は弊社に帰属するという理解でよろしいですね。",
+       "keywords": [
+        "知的財産",
+        "ちてきざいさん",
+        "帰属",
+        "きぞく",
+        "ソースコード"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-sprint",
+     "emoji": "🏃‍♂️",
+     "title": "Họp tiến độ, xử lý trễ hạn",
+     "pace": 7,
+     "scene": "Họp tiến độ hai tuần một lần: đội phát triển báo trễ 3 tuần vì nhận dạng giọng tiếng Việt chưa đạt.",
+     "sceneForTutor": "Bạn đóng vai 岡田さん. Đối tác kỹ thuật: hãng điện tử 光和電機 ở 名古屋 — 井上さん (技術担当役員, CTO) và 岡田さん (trưởng nhóm phát triển, エンジニア). Học viên là đồng sáng lập một startup nhà thông minh cho thị trường Việt Nam. Báo độ chính xác nhận dạng tiếng Việt mới 78% (mục tiêu 90%), đề xuất lùi ra mắt 3 tuần (延期を余儀なくされる). Mở lòng với giải pháp: bổ sung dữ liệu, giới hạn câu lệnh. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Hỏi rõ tình hình",
+       "hint": "現在の認識精度は何パーセントですか。目標との差は主にどこで生じているのでしょうか。",
+       "keywords": [
+        "何パーセント",
+        "なんパーセント",
+        "生じ",
+        "しょうじ"
+       ]
+      },
+      {
+       "vi": "Phân tích nguyên nhân cùng đội dev",
+       "hint": "もしかして、南部なまりの学習データが不足しているのではありませんか。",
+       "keywords": [
+        "南部",
+        "なんぶ",
+        "なまり",
+        "訛り",
+        "不足",
+        "ふそく"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "まずはよく使うコマンドを五十個に限定して、認識率を上げてはどうでしょうか。",
+       "keywords": [
+        "五十個",
+        "ごじゅっこ",
+        "限定",
+        "げんてい",
+        "コマンド"
+       ]
+      },
+      {
+       "vi": "Thương lượng lịch mới",
+       "hint": "リリースの延期は一週間にとどめ、残りは次のバージョンに回せませんか。",
+       "keywords": [
+        "一週間にとどめ",
+        "いっしゅうかんにとどめ",
+        "次のバージョン",
+        "つぎのバージョン"
+       ]
+      },
+      {
+       "vi": "Thống nhất cách cập nhật",
+       "hint": "今後は毎週金曜日に、テスト結果を共有していただけますか。",
+       "keywords": [
+        "金曜",
+        "きんよう",
+        "共有",
+        "きょうゆう",
+        "テスト結果",
+        "テストけっか"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-security",
+     "emoji": "🔒",
+     "title": "Bảo mật dữ liệu và an toàn AI",
+     "pace": 7,
+     "scene": "Bàn với đội kỹ thuật 光和電機 về bảo mật dữ liệu giọng nói và camera của người dùng.",
+     "sceneForTutor": "Bạn đóng vai 岡田さん. Đối tác kỹ thuật: hãng điện tử 光和電機 ở 名古屋 — 井上さん (技術担当役員, CTO) và 岡田さん (trưởng nhóm phát triển, エンジニア). Học viên là đồng sáng lập một startup nhà thông minh cho thị trường Việt Nam. 岡田さん muốn gửi toàn bộ giọng nói lên đám mây để huấn luyện AI. Học viên phải đặt yêu cầu: xử lý tại thiết bị, ẩn danh, người dùng đồng ý, mã hóa, tuân thủ luật Việt Nam (và 個人情報保護法 của Nhật). Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Nêu nguyên tắc bảo vệ dữ liệu",
+       "hint": "ユーザーの音声データは、本人の同意なしにアップロードしてはなりません。",
+       "keywords": [
+        "同意",
+        "どうい",
+        "本人",
+        "ほんにん"
+       ]
+      },
+      {
+       "vi": "Đề nghị xử lý tại thiết bị",
+       "hint": "デバイス側で処理できるものは、極力クラウドに上げないでください。",
+       "keywords": [
+        "デバイス",
+        "極力",
+        "きょくりょく"
+       ]
+      },
+      {
+       "vi": "Yêu cầu ẩn danh và mã hóa",
+       "hint": "アップロードするデータは匿名化したうえで、通信から保存まで一貫して暗号化してください。",
+       "keywords": [
+        "匿名化",
+        "とくめいか",
+        "暗号化",
+        "あんごうか"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu pháp lý",
+       "hint": "ベトナムの個人データ保護に関する法令は、国境を越えたデータ移転に厳しい要件を課しています。",
+       "keywords": [
+        "国境",
+        "こっきょう",
+        "法令",
+        "ほうれい",
+        "移転",
+        "いてん"
+       ]
+      },
+      {
+       "vi": "Phân công kiểm tra bảo mật",
+       "hint": "リリース前に、第三者機関によるセキュリティ診断を実施してください。",
+       "keywords": [
+        "第三者",
+        "だいさんしゃ",
+        "診断",
+        "しんだん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-demo",
+     "emoji": "🖥️",
+     "title": "Ôn: Demo sản phẩm cho nhà đầu tư",
+     "pace": 7,
+     "scene": "Demo hộp điều khiển AI cho quỹ đầu tư và khách hàng lớn, trả lời câu hỏi kỹ thuật và kinh doanh.",
+     "sceneForTutor": "Bạn lần lượt đóng vai 藤田さん (nhà đầu tư, ベンチャーキャピタル) và 松本社長 (chuỗi điện máy ミドリ電機). Bất ngờ nhỏ: nhà đầu tư hỏi \"Nếu các hãng lớn làm tính năng tiếng Việt thì sao?\" và khách hỏi chi phí vận hành máy chủ. Dùng tiếng Nhật trang trọng kiểu doanh nghiệp (敬語), câu dài, có lập luận như ngoài đời thật.",
+     "missions": [
+      {
+       "vi": "Mở đầu demo bằng vấn đề người dùng",
+       "hint": "まずは、実際のユーザーの利用場面をご覧いただきます。",
+       "keywords": [
+        "利用場面",
+        "りようばめん",
+        "ご覧",
+        "ごらん"
+       ]
+      },
+      {
+       "vi": "Trình diễn tính năng chính",
+       "hint": "ベトナム語で「電気を消して」と言うと、ご覧の通り、照明がすぐに消えます。",
+       "keywords": [
+        "電気を消して",
+        "でんきをけして",
+        "照明",
+        "しょうめい"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về đối thủ lớn",
+       "hint": "大手は開発スピードこそ速いものの、ベトナムのユーザーを熟知している点とサービスの近さでは、弊社に分があります。",
+       "keywords": [
+        "熟知",
+        "じゅくち",
+        "分があります",
+        "ぶがあります",
+        "近さ",
+        "ちかさ"
+       ]
+      },
+      {
+       "vi": "Trả lời về chi phí vận hành",
+       "hint": "ユーザー一人当たりの月間クラウド費用は、四十円にも満たない水準です。",
+       "keywords": [
+        "一人当たり",
+        "ひとりあたり",
+        "満たない",
+        "みたない",
+        "四十円",
+        "よんじゅうえん"
+       ]
+      },
+      {
+       "vi": "Đưa lộ trình phát triển",
+       "hint": "来年は、ロボットと防犯の機能を追加していく予定です。",
+       "keywords": [
+        "ロボット",
+        "防犯",
+        "ぼうはん"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Đàm phán cấp cao",
+   "lessons": [
+    {
+     "id": "ja-n1-strategy",
+     "emoji": "♟️",
+     "title": "Chuẩn bị chiến lược đàm phán",
+     "pace": 8,
+     "scene": "Trước khi đàm phán hợp đồng phân phối độc quyền (独占販売契約) tại Việt Nam với tập đoàn điện máy lớn 日之出電機 (大手家電メーカー, trụ sở 大阪), bạn bàn chiến lược với sếp.",
+     "sceneForTutor": "Sakura đóng vai 木村部長. Học viên là quản lý của 東和商事 (công ty thương mại ở Tokyo, sếp là 木村部長). Hỏi học viên: mục tiêu tối đa và giới hạn cuối (最低ライン), phương án thay thế nếu đàm phán đổ vỡ, điểm có thể nhượng bộ, cách đọc ý đồ đối phương. Phản biện nếu kế hoạch thiếu phương án dự phòng. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu tối đa và điểm giới hạn",
+       "hint": "理想としては利益率三十パーセントを目指しますが、二十パーセントを下回るようであれば、契約は見送るべきだと考えております。",
+       "keywords": [
+        "利益率",
+        "りえきりつ",
+        "下回る",
+        "したまわる",
+        "最低ライン",
+        "さいていライン"
+       ]
+      },
+      {
+       "vi": "Nêu phương án thay thế",
+       "hint": "仮に交渉が決裂したとしても、韓国のメーカー一社と並行して協議を進めておりますので、選択肢がなくなるわけではありません。",
+       "keywords": [
+        "決裂",
+        "けつれつ",
+        "並行",
+        "へいこう",
+        "選択肢",
+        "せんたくし",
+        "代替案",
+        "だいたいあん"
+       ]
+      },
+      {
+       "vi": "Liệt kê các điểm có thể nhượng bộ",
+       "hint": "支払い条件については譲歩の余地がありますが、価格に関しては、いかなる事情があろうとも譲れません。",
+       "keywords": [
+        "譲歩",
+        "じょうほ",
+        "譲れません",
+        "ゆずれません",
+        "支払い条件",
+        "しはらいじょうけん"
+       ]
+      },
+      {
+       "vi": "Phân tích nhu cầu của đối phương",
+       "hint": "先方が最も求めているのは、東南アジア市場への足がかりです。そこを踏まえれば、こちらにも交渉の余地は十分にあります。",
+       "keywords": [
+        "東南アジア",
+        "とうなんアジア",
+        "足がかり",
+        "あしがかり",
+        "足掛かり"
+       ]
+      },
+      {
+       "vi": "Phân công vai trò trong đoàn đàm phán",
+       "hint": "部長には全体の方向性を決めていただき、私が具体的な条件を詰め、契約の文言は法務部に確認してもらうという分担でいかがでしょうか。",
+       "keywords": [
+        "分担",
+        "ぶんたん",
+        "法務",
+        "ほうむ",
+        "方向性",
+        "ほうこうせい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-multi-party",
+     "emoji": "🔺",
+     "title": "Đàm phán đa bên",
+     "pace": 8,
+     "scene": "Đàm phán ba bên: bạn (bên nhập khẩu, 東和商事), nhà máy của 日之出電機 ở 滋賀 và công ty vận tải biển 大洋ロジスティクス. Một lô hàng bị hư hỏng.",
+     "sceneForTutor": "Sakura lần lượt đóng vai 石井部長 (nhà máy) và 森部長 (logistics). Hai bên đổ trách nhiệm hàng hư hỏng cho nhau. Học viên phải điều phối, tìm lợi ích chung và phân chia rủi ro. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu chung của ba bên",
+       "hint": "私ども三社に共通する目標は、商品を安全かつ期日どおりにお客様のもとへ届けることにほかなりません。",
+       "keywords": [
+        "共通",
+        "きょうつう",
+        "三社",
+        "さんしゃ",
+        "期日どおり",
+        "きじつどおり"
+       ]
+      },
+      {
+       "vi": "Ngăn hai bên đổ lỗi cho nhau",
+       "hint": "責任を押しつけ合っていても埒が明きません。まずは事実関係を、データに即して確認させてください。",
+       "keywords": [
+        "押しつけ",
+        "おしつけ",
+        "押し付け",
+        "データ",
+        "事実関係",
+        "じじつかんけい"
+       ]
+      },
+      {
+       "vi": "Đề xuất phân chia rủi ro rõ ràng",
+       "hint": "出荷前の不具合は工場様の責任、輸送中の破損は物流会社様の責任と、明確に線引きしてはいかがでしょうか。",
+       "keywords": [
+        "線引き",
+        "せんびき",
+        "出荷前",
+        "しゅっかまえ",
+        "輸送中",
+        "ゆそうちゅう"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế giải quyết tranh chấp",
+       "hint": "見解が分かれた場合には、第三者の検査機関に判定を委ねることを提案いたします。",
+       "keywords": [
+        "第三者",
+        "だいさんしゃ",
+        "検査機関",
+        "けんさきかん",
+        "委ね",
+        "ゆだね"
+       ]
+      },
+      {
+       "vi": "Xác nhận sự đồng thuận từng bên",
+       "hint": "石井部長、森部長、この案でご異存はございませんでしょうか。お一人ずつご意向を伺えればと存じます。",
+       "keywords": [
+        "ご異存",
+        "ごいぞん",
+        "ご意向",
+        "ごいこう",
+        "異論",
+        "いろん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-deadlock",
+     "emoji": "🧱",
+     "title": "Xử lý bế tắc",
+     "pace": 8,
+     "scene": "Đàm phán điều chỉnh giá (価格改定) với 日之出電機 bế tắc đã hai tiếng. Bạn tìm cách phá thế bế tắc.",
+     "sceneForTutor": "Sakura đóng vai 藤田専務 của 日之出電機, kiên quyết không giảm giá thêm, bắt đầu mất kiên nhẫn và dọa dừng đàm phán. Mềm lại nếu học viên đổi góc nhìn, đề xuất phương án sáng tạo hoặc xin nghỉ giải lao. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Thừa nhận bế tắc một cách bình tĩnh",
+       "hint": "どうやら価格の点については、現時点では折り合いがつかないようですね。",
+       "keywords": [
+        "折り合い",
+        "おりあい",
+        "平行線",
+        "へいこうせん"
+       ]
+      },
+      {
+       "vi": "Đề nghị tạm dừng",
+       "hint": "ここで一度十五分ほど休憩を挟み、お互いに頭を冷やして考え直すというのはいかがでしょうか。",
+       "keywords": [
+        "休憩",
+        "きゅうけい",
+        "十五分",
+        "じゅうごふん",
+        "頭を冷やし",
+        "あたまをひやし"
+       ]
+      },
+      {
+       "vi": "Chuyển sang lợi ích sâu hơn",
+       "hint": "突き詰めれば、御社が重視されているのは利益、弊社が懸念しているのはコストです。発想を変えれば、両立できる道もあるのではないでしょうか。",
+       "keywords": [
+        "突き詰め",
+        "つきつめ",
+        "発想",
+        "はっそう",
+        "両立",
+        "りょうりつ"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án sáng tạo",
+       "hint": "単価は据え置くとして、その代わりに発注契約を二年間に延長するという案はいかがでしょうか。",
+       "keywords": [
+        "据え置",
+        "すえお",
+        "二年間",
+        "にねんかん",
+        "延長",
+        "えんちょう"
+       ]
+      },
+      {
+       "vi": "Giữ cửa đàm phán mở",
+       "hint": "仮に本日合意に至らなかったとしても、今後とも引き続きご相談させていただければ幸いです。",
+       "keywords": [
+        "引き続き",
+        "ひきつづき",
+        "今後とも",
+        "こんごとも",
+        "合意に至",
+        "ごういにいた"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-legal",
+     "emoji": "⚖️",
+     "title": "Điều khoản pháp lý",
+     "pace": 8,
+     "scene": "Rà soát các điều khoản pháp lý của hợp đồng với luật sư phía 日之出電機.",
+     "sceneForTutor": "Sakura đóng vai 松本弁護士, luật sư phía Nhật, muốn: luật áp dụng (準拠法) là luật Nhật, trọng tài tại Tokyo, giới hạn bồi thường (損害賠償の上限) 10% giá trị hợp đồng. Chấp nhận trọng tài Singapore nếu học viên lập luận tốt. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Thảo luận luật áp dụng",
+       "hint": "準拠法につきましては、双方にとって公平を期すため、中立的な第三国の法律を採用することをご提案いたします。",
+       "keywords": [
+        "準拠法",
+        "じゅんきょほう",
+        "第三国",
+        "だいさんごく",
+        "中立",
+        "ちゅうりつ"
+       ]
+      },
+      {
+       "vi": "Đề xuất nơi giải quyết tranh chấp",
+       "hint": "紛争解決の場としては、シンガポール国際仲裁センターが妥当ではないかと考えております。",
+       "keywords": [
+        "シンガポール",
+        "仲裁",
+        "ちゅうさい"
+       ]
+      },
+      {
+       "vi": "Phản đối giới hạn bồi thường",
+       "hint": "賠償の上限が契約金額の十パーセントというのは低すぎ、弊社の利益を守るにはとても十分とは言えません。",
+       "keywords": [
+        "賠償",
+        "ばいしょう",
+        "上限",
+        "じょうげん",
+        "十分とは言え",
+        "じゅうぶんとはいえ"
+       ]
+      },
+      {
+       "vi": "Yêu cầu điều khoản bảo mật",
+       "hint": "また、契約書には期間五年の秘密保持条項を盛り込んでいただく必要がございます。",
+       "keywords": [
+        "秘密保持",
+        "ひみつほじ",
+        "守秘義務",
+        "しゅひぎむ",
+        "盛り込",
+        "もりこ"
+       ]
+      },
+      {
+       "vi": "Xác nhận từng điểm đã thống nhất",
+       "hint": "では念のため、これまでに合意に達した事項を一つずつ確認させていただきます。",
+       "keywords": [
+        "一つずつ",
+        "ひとつずつ",
+        "合意",
+        "ごうい",
+        "確認させ",
+        "かくにんさせ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-signing",
+     "emoji": "🖋️",
+     "title": "Ký kết và phát biểu",
+     "pace": 8,
+     "scene": "Phát biểu tại lễ ký kết (調印式) hợp đồng phân phối với 日之出電機 ở 大阪.",
+     "sceneForTutor": "Sakura đóng vai MC (司会) và đại diện đối tác (西村社長). Sau phát biểu có phóng viên hỏi 1 câu về kế hoạch hợp tác. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Chào khách quý trang trọng",
+       "hint": "日之出電機の西村社長をはじめ、ご来賓の皆様、本日はご多忙の中お集まりいただき、誠にありがとうございます。",
+       "keywords": [
+        "ご来賓",
+        "ごらいひん",
+        "をはじめ",
+        "ご多忙",
+        "ごたぼう"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa của hợp tác",
+       "hint": "本日の調印をもって、両社の協力関係は新たな段階へと踏み出すことになります。",
+       "keywords": [
+        "調印",
+        "ちょういん",
+        "新たな段階",
+        "あらたなだんかい"
+       ]
+      },
+      {
+       "vi": "Cảm ơn các bên",
+       "hint": "この数か月間、粘り強く交渉に当たってくださった両社の皆様に、心より感謝申し上げます。",
+       "keywords": [
+        "感謝申し上げ",
+        "かんしゃもうしあげ",
+        "粘り強く",
+        "ねばりづよく"
+       ]
+      },
+      {
+       "vi": "Nêu tầm nhìn chung",
+       "hint": "今回の提携が、日本とベトナム両国の消費者により良い製品をお届けする契機となるものと確信しております。",
+       "keywords": [
+        "確信",
+        "かくしん",
+        "契機",
+        "けいき",
+        "両国",
+        "りょうこく"
+       ]
+      },
+      {
+       "vi": "Trả lời phóng viên ngắn gọn",
+       "hint": "第一歩として、ベトナム国内に二十の体験型店舗を開設する予定でございます。",
+       "keywords": [
+        "体験型店舗",
+        "たいけんがたてんぽ",
+        "第一歩",
+        "だいいっぽ",
+        "開設",
+        "かいせつ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-export-contract",
+     "emoji": "📜",
+     "title": "Ôn: Đàm phán hợp đồng xuất khẩu",
+     "pace": 8,
+     "scene": "Đàm phán trọn vẹn hợp đồng xuất khẩu cà phê Việt Nam cho một chuỗi cà phê lớn của Nhật.",
+     "sceneForTutor": "Sakura đóng vai 大野部長, trưởng phòng thu mua (購買部長) của chuỗi cà phê 500 cửa hàng ở Nhật, muốn giá thấp, độc quyền, thanh toán chậm 90 ngày. Bất ngờ nhỏ: giữa chừng báo nhà cung cấp Brazil chào giá thấp hơn 12%. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Mở đầu, khẳng định giá trị sản phẩm",
+       "hint": "弊社のロブスタ種は、品質の高さと供給の安定性の両面において、他社に引けを取らない自信がございます。",
+       "keywords": [
+        "ロブスタ",
+        "安定",
+        "あんてい",
+        "引けを取らない",
+        "ひけをとらない"
+       ]
+      },
+      {
+       "vi": "Phản hồi thông tin đối thủ chào giá thấp",
+       "hint": "ブラジル産は確かに割安とはいえ、輸送期間が二十日ほど長く、総合的なコストで見れば必ずしも安いとは限りません。",
+       "keywords": [
+        "ブラジル",
+        "総合的",
+        "そうごうてき",
+        "輸送期間",
+        "ゆそうきかん"
+       ]
+      },
+      {
+       "vi": "Thương lượng thời hạn thanh toán",
+       "hint": "九十日のお支払いサイトは長すぎますので、弊社としては四十五日が限度でございます。",
+       "keywords": [
+        "四十五日",
+        "よんじゅうごにち",
+        "支払いサイト",
+        "しはらいサイト",
+        "限度",
+        "げんど"
+       ]
+      },
+      {
+       "vi": "Xử lý yêu cầu độc quyền",
+       "hint": "独占契約はお受けいたしますが、年間最低購入量を五百トンとしていただくことが前提となります。",
+       "keywords": [
+        "最低購入量",
+        "さいていこうにゅうりょう",
+        "五百トン",
+        "ごひゃくトン",
+        "前提",
+        "ぜんてい"
+       ]
+      },
+      {
+       "vi": "Chốt và xác nhận điều khoản",
+       "hint": "それでは、本日合意した条件を覚書にまとめ、明日中にお送りいたします。",
+       "keywords": [
+        "覚書",
+        "おぼえがき",
+        "合意した",
+        "ごういした"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "7. Phản biện",
+   "lessons": [
+    {
+     "id": "ja-n1-critique",
+     "emoji": "🧐",
+     "title": "Phản biện một đề xuất",
+     "pace": 8,
+     "scene": "Đồng nghiệp đề xuất giảm giá 20% để giành thị phần. Bạn phản biện trong cuộc họp ở 東和商事.",
+     "sceneForTutor": "Sakura đóng vai 小林さん, tự tin vào đề xuất giảm giá mạnh, có số liệu về thị phần đối thủ. Phản bác lại nếu học viên không có luận cứ cụ thể. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Ghi nhận mặt hợp lý của đề xuất",
+       "hint": "小林さんのおっしゃる出発点は正しいと思います。シェアの獲得が重要であることは言うまでもありません。",
+       "keywords": [
+        "出発点",
+        "しゅっぱつてん",
+        "言うまでもありません",
+        "いうまでもありません"
+       ]
+      },
+      {
+       "vi": "Chỉ ra rủi ro cốt lõi",
+       "hint": "ただ、二十パーセントも値下げすれば、粗利益率はマイナスに転じてしまいます。",
+       "keywords": [
+        "粗利",
+        "あらり",
+        "マイナス",
+        "値下げ",
+        "ねさげ"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ bằng dữ liệu",
+       "hint": "昨年のデータに即して言えば、値下げによる販売数量の押し上げ効果は十パーセントにも満たなかったのです。",
+       "keywords": [
+        "押し上げ",
+        "おしあげ",
+        "満たな",
+        "みたな",
+        "昨年のデータ",
+        "さくねんのデータ"
+       ]
+      },
+      {
+       "vi": "Nêu hậu quả dài hạn",
+       "hint": "しかも、一度値下げに踏み切れば、ブランドの位置づけを元に戻すのは極めて困難です。",
+       "keywords": [
+        "位置づけ",
+        "いちづけ",
+        "ブランド",
+        "踏み切",
+        "ふみき"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án thay thế",
+       "hint": "値下げに頼るよりも、むしろアフターサービスへの投資を強化すべきではないでしょうか。",
+       "keywords": [
+        "アフターサービス",
+        "むしろ",
+        "強化",
+        "きょうか"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-defend",
+     "emoji": "🛡️",
+     "title": "Bảo vệ quan điểm khi bị chất vấn",
+     "pace": 8,
+     "scene": "Bạn đề xuất chuyển 30% ngân sách quảng cáo sang thương mại điện tử. Ban giám đốc (役員会) chất vấn.",
+     "sceneForTutor": "Sakura đóng vai ba thành viên ban giám đốc chất vấn liên tiếp: \"根拠はあるのか\", \"失敗したら誰が責任を取るのか\", \"なぜ小規模に試さないのか\". Gây áp lực, ngắt lời. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Giữ bình tĩnh, nhắc lại luận điểm chính",
+       "hint": "改めて申し上げますと、私の主張の核心は、オンライン経路の投資対効果が店舗の二倍に上るという点にあります。",
+       "keywords": [
+        "投資対効果",
+        "とうしたいこうか",
+        "核心",
+        "かくしん",
+        "二倍",
+        "にばい"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "こちらが過去六か月間の比較データでございます。数字をご覧いただければ、差は歴然としているかと存じます。",
+       "keywords": [
+        "比較データ",
+        "ひかくデータ",
+        "六か月",
+        "ろっかげつ",
+        "歴然",
+        "れきぜん"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về trách nhiệm",
+       "hint": "結果につきましては私が責任を負う所存です。三か月ごとに評価指標を設けて検証いたします。",
+       "keywords": [
+        "責任を負",
+        "せきにんをお",
+        "所存",
+        "しょぞん",
+        "評価指標",
+        "ひょうかしひょう"
+       ]
+      },
+      {
+       "vi": "Tiếp thu một phần ý kiến",
+       "hint": "まずは小規模に試験導入すべきだというご指摘には、全面的に賛同いたします。",
+       "keywords": [
+        "試験導入",
+        "しけんどうにゅう",
+        "小規模",
+        "しょうきぼ",
+        "賛同",
+        "さんどう"
+       ]
+      },
+      {
+       "vi": "Tóm tắt lại để chốt",
+       "hint": "したがいまして、提案を修正し、まずは予算の十パーセントをもって三か月間の試験運用を行いたいと存じます。",
+       "keywords": [
+        "試験運用",
+        "しけんうんよう",
+        "修正",
+        "しゅうせい",
+        "十パーセント",
+        "じゅっパーセント"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-data-argue",
+     "emoji": "📉",
+     "title": "Lập luận bằng số liệu",
+     "pace": 8,
+     "scene": "Trên một chương trình thảo luận truyền hình (討論番組), bạn tranh luận với Sakura: robot và エーアイ có làm người lao động ở Nhật mất việc không?",
+     "sceneForTutor": "Sakura đóng vai bình luận viên cho rằng robot và エーアイ sẽ khiến hàng triệu người mất việc. Học viên phải lập luận bằng số liệu, phân biệt ngắn hạn – dài hạn, nhắc bối cảnh thiếu nhân lực (人手不足) của Nhật, và nhận ra hạn chế của số liệu. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu luận điểm",
+       "hint": "自動化によって短期的には一部の職が失われるとはいえ、長期的にはそれを上回る新たな職が生まれると考えます。",
+       "keywords": [
+        "短期的",
+        "たんきてき",
+        "長期的",
+        "ちょうきてき",
+        "上回る",
+        "うわまわる"
+       ]
+      },
+      {
+       "vi": "Dẫn số liệu có nguồn",
+       "hint": "世界経済フォーラムの報告書によれば、二〇三〇年までに新たに生まれる職は、消える職を上回ると予測されています。",
+       "keywords": [
+        "世界経済フォーラム",
+        "せかいけいざいフォーラム",
+        "報告書",
+        "ほうこくしょ"
+       ]
+      },
+      {
+       "vi": "Giải thích số liệu",
+       "hint": "つまり問題は職の総数ではなく、技能が求められる仕事に合っているかどうかにあるのです。まして人手不足の日本に至っては、自動化はむしろ不可欠です。",
+       "keywords": [
+        "技能",
+        "ぎのう",
+        "総数",
+        "そうすう",
+        "人手不足",
+        "ひとでぶそく"
+       ]
+      },
+      {
+       "vi": "Thừa nhận giới hạn của số liệu",
+       "hint": "もっとも、こうした予測には一定の不確実性が伴うことも認めざるを得ません。",
+       "keywords": [
+        "不確実性",
+        "ふかくじつせい",
+        "認めざるを得",
+        "みとめざるをえ"
+       ]
+      },
+      {
+       "vi": "Rút ra đề xuất chính sách",
+       "hint": "ですから、鍵となるのは職業訓練や学び直しの機会を拡充することだと考えます。",
+       "keywords": [
+        "職業訓練",
+        "しょくぎょうくんれん",
+        "学び直し",
+        "まなびなおし",
+        "リスキリング"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-logic-gap",
+     "emoji": "🔍",
+     "title": "Chỉ ra lỗ hổng logic",
+     "pace": 8,
+     "scene": "Một bài thuyết trình nội bộ kết luận \"doanh số tăng nhờ đổi logo\". Bạn chỉ ra lỗ hổng logic.",
+     "sceneForTutor": "Sakura đóng vai 中村さん, người thuyết trình, tin rằng đổi logo (ロゴ) làm doanh số tăng 25%. Thực tế cùng lúc có mùa mua sắm cuối năm (年末商戦) và chương trình khuyến mãi. Bảo vệ ý mình lúc đầu. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Đặt câu hỏi gợi mở",
+       "hint": "一点お伺いしたいのですが、同じ時期に、売上に影響を与えうる要因はほかになかったのでしょうか。",
+       "keywords": [
+        "要因",
+        "よういん",
+        "同じ時期",
+        "おなじじき"
+       ]
+      },
+      {
+       "vi": "Chỉ ra nhầm lẫn tương quan – nhân quả",
+       "hint": "二つの出来事が同時に起きたからといって、そこに因果関係があるとは限りません。",
+       "keywords": [
+        "因果関係",
+        "いんがかんけい",
+        "相関",
+        "そうかん",
+        "とは限りません",
+        "とはかぎりません"
+       ]
+      },
+      {
+       "vi": "Đưa yếu tố gây nhiễu",
+       "hint": "ちょうどその時期は年末商戦と重なっており、しかも販売促進キャンペーンも実施されていました。",
+       "keywords": [
+        "年末商戦",
+        "ねんまつしょうせん",
+        "キャンペーン",
+        "販促",
+        "はんそく"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách kiểm chứng",
+       "hint": "ロゴを変更していない地域の売上と比較すれば、効果をより正確に検証できるはずです。",
+       "keywords": [
+        "比較",
+        "ひかく",
+        "検証",
+        "けんしょう",
+        "変更していない",
+        "へんこうしていない"
+       ]
+      },
+      {
+       "vi": "Phê bình mang tính xây dựng",
+       "hint": "分析そのものは大変興味深いのですが、結論を導くには、さらなる裏付けが必要かと思います。",
+       "keywords": [
+        "裏付け",
+        "うらづけ",
+        "興味深い",
+        "きょうみぶかい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-consensus",
+     "emoji": "🤲",
+     "title": "Đi tới đồng thuận",
+     "pace": 8,
+     "scene": "Phòng kinh doanh (営業部) và phòng phát triển (開発部) bất đồng về ngày ra mắt sản phẩm. Bạn dẫn dắt tới đồng thuận.",
+     "sceneForTutor": "Sakura đóng vai trưởng phòng kinh doanh (muốn ra mắt trước 年末商戦) và trưởng phòng phát triển (cần thêm 6 tuần kiểm thử). Hai bên dần nhượng bộ nếu học viên tìm được điểm chung. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Làm rõ lợi ích cốt lõi của mỗi bên",
+       "hint": "営業部が最も重視しているのは年末商戦の時期、開発部が譲れないのは品質だと理解しております。",
+       "keywords": [
+        "営業部",
+        "えいぎょうぶ",
+        "開発部",
+        "かいはつぶ",
+        "重視",
+        "じゅうし"
+       ]
+      },
+      {
+       "vi": "Tìm điểm chung",
+       "hint": "とはいえ、発売後に不具合が出ることを望んでいる人は、この場に一人もいないはずです。",
+       "keywords": [
+        "不具合",
+        "ふぐあい",
+        "発売後",
+        "はつばいご",
+        "共通",
+        "きょうつう"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án dung hòa",
+       "hint": "年末前に一部地域で先行予約を受け付け、正式な出荷は年明けに延期するという折衷案はいかがでしょうか。",
+       "keywords": [
+        "折衷案",
+        "せっちゅうあん",
+        "先行予約",
+        "せんこうよやく",
+        "年明け",
+        "としあけ"
+       ]
+      },
+      {
+       "vi": "Kiểm tra sự đồng ý của từng bên",
+       "hint": "この案で、両部署とも納得していただけますでしょうか。",
+       "keywords": [
+        "納得",
+        "なっとく",
+        "両部署",
+        "りょうぶしょ"
+       ]
+      },
+      {
+       "vi": "Chốt và phân công",
+       "hint": "では、そのように決定いたします。来週月曜日までに、各部署から詳細な計画をご提出ください。",
+       "keywords": [
+        "ご提出",
+        "ごていしゅつ",
+        "詳細な計画",
+        "しょうさいなけいかく",
+        "月曜日",
+        "げつようび"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-debate",
+     "emoji": "🎙️",
+     "title": "Ôn: Tranh biện có trọng tài",
+     "pace": 8,
+     "scene": "Tranh biện trên truyền hình: \"Doanh nghiệp vừa và nhỏ ở Nhật có nên đầu tư vào 生成エーアイ ngay bây giờ?\" Bạn ở phe ủng hộ.",
+     "sceneForTutor": "Sakura đóng vai người dẫn chương trình (司会) kiêm phe phản đối. Phe phản đối đưa luận điểm chi phí cao và thiếu nhân lực. Bất ngờ nhỏ: người dẫn đột ngột yêu cầu học viên đổi sang bảo vệ phe phản đối trong 1 phút. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu luận điểm mở đầu",
+       "hint": "私どもは、中小企業こそ今まさに生成エーアイに投資すべき時期を迎えていると考えます。",
+       "keywords": [
+        "中小企業",
+        "ちゅうしょうきぎょう",
+        "生成エーアイ",
+        "せいせいエーアイ",
+        "今まさに",
+        "いままさに"
+       ]
+      },
+      {
+       "vi": "Phản bác luận điểm chi phí",
+       "hint": "反対側はコストの高さを挙げられましたが、今や多くのツールは月額制で、導入のハードルは格段に下がっています。",
+       "keywords": [
+        "月額",
+        "げつがく",
+        "ハードル",
+        "格段",
+        "かくだん"
+       ]
+      },
+      {
+       "vi": "Dẫn chứng thực tế",
+       "hint": "現に弊社では、問い合わせ対応にエーアイを導入した結果、人件費を三十パーセント削減することができました。",
+       "keywords": [
+        "人件費",
+        "じんけんひ",
+        "削減",
+        "さくげん",
+        "現に",
+        "げんに"
+       ]
+      },
+      {
+       "vi": "Đổi phe và lập luận ngược lại",
+       "hint": "反対側の立場に立つならば、最大の課題はデータと人材の不足であり、それいかんでは投資が無駄になりかねません。",
+       "keywords": [
+        "人材",
+        "じんざい",
+        "いかんでは",
+        "無駄",
+        "むだ",
+        "なりかねません"
+       ]
+      },
+      {
+       "vi": "Tổng kết",
+       "hint": "以上を総合すると、問われているのは使うか否かではなく、いかに使いこなすかだと言えるでしょう。",
+       "keywords": [
+        "使いこなす",
+        "つかいこなす",
+        "以上を総合",
+        "いじょうをそうごう",
+        "否か",
+        "いなか"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "8. Hội nghị",
+   "lessons": [
+    {
+     "id": "ja-n1-opening-speech",
+     "emoji": "🎊",
+     "title": "Phát biểu khai mạc",
+     "pace": 8,
+     "scene": "Phát biểu khai mạc Diễn đàn kinh tế Nhật – Việt (日越ビジネスフォーラム) tại Tokyo.",
+     "sceneForTutor": "Sakura đóng vai MC (司会) dẫn chương trình và nhắc thời gian (3 phút). Sau đó hỏi một câu về kỳ vọng với diễn đàn. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Chào hỏi theo thứ tự trang trọng",
+       "hint": "ご来賓の皆様、ご列席の皆様、おはようございます。本日はご多用の中ご臨席を賜り、厚く御礼申し上げます。",
+       "keywords": [
+        "ご列席",
+        "ごれっせき",
+        "ご臨席",
+        "ごりんせき",
+        "御礼申し上げ",
+        "おんれいもうしあげ"
+       ]
+      },
+      {
+       "vi": "Nêu bối cảnh của diễn đàn",
+       "hint": "日越両国の関係が包括的戦略的パートナーシップへと格上げされて以来、経済交流は一段と深まっております。",
+       "keywords": [
+        "戦略的パートナーシップ",
+        "せんりゃくてきパートナーシップ",
+        "格上げ",
+        "かくあげ",
+        "経済交流",
+        "けいざいこうりゅう"
+       ]
+      },
+      {
+       "vi": "Nêu chủ đề và mục tiêu",
+       "hint": "今回のフォーラムは、「デジタル貿易とグリーン成長」をテーマに掲げております。",
+       "keywords": [
+        "デジタル貿易",
+        "デジタルぼうえき",
+        "グリーン成長",
+        "グリーンせいちょう",
+        "テーマ"
+       ]
+      },
+      {
+       "vi": "Bày tỏ kỳ vọng",
+       "hint": "この二日間で皆様が活発に意見を交わされ、実りある協力へとつながることを心より願っております。",
+       "keywords": [
+        "実りある",
+        "みのりある",
+        "活発",
+        "かっぱつ",
+        "願って",
+        "ねがって"
+       ]
+      },
+      {
+       "vi": "Tuyên bố khai mạc",
+       "hint": "それでは、これをもちまして、本フォーラムの開会を宣言いたします。",
+       "keywords": [
+        "開会",
+        "かいかい",
+        "宣言",
+        "せんげん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-moderate",
+     "emoji": "🎛️",
+     "title": "Điều phối phiên thảo luận",
+     "pace": 8,
+     "scene": "Bạn điều phối một phiên パネルディスカッション với ba diễn giả về chuỗi cung ứng (サプライチェーン).",
+     "sceneForTutor": "Sakura đóng vai ba diễn giả: 大川社長 nói quá giờ, một chuyên gia lạc đề, 山口教授 rất ít nói. Học viên phải phân bổ thời gian và giữ đúng chủ đề. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Giới thiệu diễn giả và quy tắc",
+       "hint": "登壇者の皆様には、お一人五分ずつご発言いただきますので、ご協力をお願いいたします。",
+       "keywords": [
+        "登壇者",
+        "とうだんしゃ",
+        "五分ずつ",
+        "ごふんずつ"
+       ]
+      },
+      {
+       "vi": "Nhắc khéo người nói quá giờ",
+       "hint": "大川社長、恐れ入りますが、お時間が迫っておりますので、一言でおまとめいただけますでしょうか。",
+       "keywords": [
+        "一言",
+        "ひとこと",
+        "おまとめ",
+        "お時間",
+        "おじかん"
+       ]
+      },
+      {
+       "vi": "Kéo người lạc đề về chủ đề",
+       "hint": "大変興味深いお話ですが、ここで本題のサプライチェーンの問題に戻らせていただきます。",
+       "keywords": [
+        "本題",
+        "ほんだい",
+        "サプライチェーン",
+        "戻らせ",
+        "もどらせ"
+       ]
+      },
+      {
+       "vi": "Mời người ít nói phát biểu",
+       "hint": "山口教授、この点について先生はどのようにお考えでしょうか。ぜひご意見を伺いたく存じます。",
+       "keywords": [
+        "お考え",
+        "おかんがえ",
+        "ご意見",
+        "ごいけん",
+        "伺いたく",
+        "うかがいたく"
+       ]
+      },
+      {
+       "vi": "Nối ý giữa các diễn giả",
+       "hint": "今のお二人のご意見は、ちょうど対照的な視点を示していると言えそうですね。",
+       "keywords": [
+        "対照的",
+        "たいしょうてき",
+        "視点",
+        "してん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-ask-speaker",
+     "emoji": "🙋",
+     "title": "Hỏi diễn giả",
+     "pace": 8,
+     "scene": "Trong phần hỏi đáp (質疑応答), bạn đặt câu hỏi cho diễn giả về ứng dụng エーアイ trong logistics xuyên biên giới.",
+     "sceneForTutor": "Sakura đóng vai diễn giả 前田博士, chuyên gia logistics thông minh. Trả lời chung chung nếu câu hỏi không cụ thể; trả lời sâu nếu câu hỏi sắc. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Giới thiệu ngắn bản thân",
+       "hint": "貴重なご講演をありがとうございました。東和商事でベトナムとの貿易を担当しております者です。",
+       "keywords": [
+        "担当しており",
+        "たんとうしており",
+        "貴重なご講演",
+        "きちょうなごこうえん",
+        "東和商事",
+        "とうわしょうじ"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi rõ ràng, cụ thể",
+       "hint": "先ほど、エーアイで通関にかかる時間を予測できるとおっしゃいましたが、その精度はどの程度なのでしょうか。",
+       "keywords": [
+        "通関",
+        "つうかん",
+        "精度",
+        "せいど",
+        "どの程度",
+        "どのていど"
+       ]
+      },
+      {
+       "vi": "Hỏi tiếp khi câu trả lời chung chung",
+       "hint": "差し支えなければ、具体的な事例を一つ挙げていただけますでしょうか。",
+       "keywords": [
+        "具体的な事例",
+        "ぐたいてきなじれい",
+        "差し支えなければ",
+        "さしつかえなければ",
+        "事例",
+        "じれい"
+       ]
+      },
+      {
+       "vi": "Hỏi về khả năng áp dụng cho doanh nghiệp nhỏ",
+       "hint": "この技術は、資金に限りのある中小企業でも導入可能な費用水準なのでしょうか。",
+       "keywords": [
+        "中小企業",
+        "ちゅうしょうきぎょう",
+        "導入可能",
+        "どうにゅうかのう",
+        "費用",
+        "ひよう"
+       ]
+      },
+      {
+       "vi": "Cảm ơn diễn giả",
+       "hint": "前田博士、示唆に富むご回答をいただき、誠にありがとうございました。",
+       "keywords": [
+        "示唆に富む",
+        "しさにとむ",
+        "ご回答",
+        "ごかいとう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-wrap-up",
+     "emoji": "🧷",
+     "title": "Tổng kết hội nghị",
+     "pace": 8,
+     "scene": "Bạn tổng kết hội nghị sau hai ngày thảo luận.",
+     "sceneForTutor": "Sakura đóng vai ban tổ chức (主催者), yêu cầu học viên tổng kết trong 3 phút: điểm chính, đồng thuận, việc tiếp theo. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu kết quả tổng quan",
+       "hint": "この二日間で、三百名を超える代表の皆様にご参加いただき、十二のセッションが行われました。",
+       "keywords": [
+        "三百名",
+        "さんびゃくめい",
+        "セッション",
+        "代表",
+        "だいひょう"
+       ]
+      },
+      {
+       "vi": "Tóm tắt các điểm đồng thuận chính",
+       "hint": "多くの方が、デジタル化こそ貿易コスト削減の鍵であるという認識で一致されました。",
+       "keywords": [
+        "デジタル化",
+        "デジタルか",
+        "認識",
+        "にんしき",
+        "一致",
+        "いっち"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề còn tranh luận",
+       "hint": "一方で、データの越境移転については、依然として見解が分かれております。",
+       "keywords": [
+        "越境",
+        "えっきょう",
+        "見解",
+        "けんかい",
+        "依然として",
+        "いぜんとして"
+       ]
+      },
+      {
+       "vi": "Nêu kế hoạch tiếp theo",
+       "hint": "今後はワーキンググループを立ち上げ、来年に向けて引き続き議論を進めてまいります。",
+       "keywords": [
+        "ワーキンググループ",
+        "立ち上げ",
+        "たちあげ",
+        "作業部会",
+        "さぎょうぶかい"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và bế mạc",
+       "hint": "改めまして皆様のご参加に感謝申し上げるとともに、お帰りの道中のご無事をお祈りいたします。",
+       "keywords": [
+        "ご参加",
+        "ごさんか",
+        "ご無事",
+        "ごぶじ",
+        "閉会",
+        "へいかい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-networking",
+     "emoji": "🥂",
+     "title": "Giao lưu bên lề",
+     "pace": 8,
+     "scene": "Tại buổi tiệc giao lưu (懇親会), bạn làm quen một CEO công ty robot và tìm cơ hội hợp tác.",
+     "sceneForTutor": "Sakura đóng vai 早川社長, CEO một công ty khởi nghiệp robot kho vận (物流倉庫ロボット) ở 川崎, bận, chỉ có 3 phút. Hứng thú nếu học viên giới thiệu ngắn gọn và nêu được giá trị cụ thể. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Mở lời tự nhiên",
+       "hint": "早川社長、突然失礼いたします。先ほどのご講演、大変勉強になりました。",
+       "keywords": [
+        "ご講演",
+        "ごこうえん",
+        "勉強になりました",
+        "べんきょうになりました",
+        "突然失礼",
+        "とつぜんしつれい"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bản thân trong một câu",
+       "hint": "私はベトナムで、スマート家電と物流機器の販売代理を手がけております。",
+       "keywords": [
+        "販売代理",
+        "はんばいだいり",
+        "手がけて",
+        "てがけて",
+        "物流機器",
+        "ぶつりゅうきき"
+       ]
+      },
+      {
+       "vi": "Nêu giá trị hợp tác cụ thể",
+       "hint": "ベトナムではネット通販の倉庫が急増しており、倉庫ロボットへの需要は今後ますます高まるとみております。",
+       "keywords": [
+        "倉庫",
+        "そうこ",
+        "需要",
+        "じゅよう",
+        "急増",
+        "きゅうぞう"
+       ]
+      },
+      {
+       "vi": "Đề nghị bước tiếp theo",
+       "hint": "もしよろしければ、来月あらためてお時間を頂戴し、詳しくお話しさせていただけないでしょうか。",
+       "keywords": [
+        "頂戴",
+        "ちょうだい",
+        "来月",
+        "らいげつ",
+        "あらためて",
+        "改めて"
+       ]
+      },
+      {
+       "vi": "Trao đổi liên lạc",
+       "hint": "よろしければ名刺を交換させていただけますか。後ほど弊社の資料をメールでお送りいたします。",
+       "keywords": [
+        "名刺",
+        "めいし",
+        "資料",
+        "しりょう",
+        "後ほど",
+        "のちほど"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-conference",
+     "emoji": "🏟️",
+     "title": "Ôn: Một ngày hội nghị",
+     "pace": 8,
+     "scene": "Một ngày hội nghị: khai mạc, điều phối, hỏi diễn giả, giao lưu.",
+     "sceneForTutor": "Sakura đóng vai MC, diễn giả và khách mời. Bất ngờ nhỏ: diễn giả chính đến muộn 20 phút, học viên phải ứng biến lấp thời gian. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Khai mạc trang trọng",
+       "hint": "ご来場の皆様、本日は本フォーラムにお越しいただき、誠にありがとうございます。",
+       "keywords": [
+        "ご来場",
+        "ごらいじょう",
+        "お越し",
+        "おこし",
+        "フォーラム"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi diễn giả đến muộn",
+       "hint": "基調講演の先生が交通事情により到着が遅れておりますので、順番を入れ替え、先に質疑の時間を設けたいと存じます。",
+       "keywords": [
+        "遅れて",
+        "おくれて",
+        "入れ替え",
+        "いれかえ",
+        "順番",
+        "じゅんばん"
+       ]
+      },
+      {
+       "vi": "Điều phối thảo luận",
+       "hint": "登壇者の皆様には、お時間の管理にご協力いただけますよう、お願い申し上げます。",
+       "keywords": [
+        "ご協力",
+        "ごきょうりょく",
+        "時間の管理",
+        "じかんのかんり",
+        "時間厳守",
+        "じかんげんしゅ"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi sắc",
+       "hint": "率直にお伺いしますが、先生がお考えになる最大のリスクとは何でしょうか。",
+       "keywords": [
+        "最大のリスク",
+        "さいだいのリスク",
+        "率直に",
+        "そっちょくに"
+       ]
+      },
+      {
+       "vi": "Tổng kết ngắn",
+       "hint": "本日の議論を通じて、私たちの協力にはまだ大きな可能性が秘められていることが明らかになりました。",
+       "keywords": [
+        "可能性",
+        "かのうせい",
+        "秘められて",
+        "ひめられて",
+        "議論を通じ",
+        "ぎろんをつうじ"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "9. Nghiên cứu",
+   "lessons": [
+    {
+     "id": "ja-n1-results",
+     "emoji": "🔬",
+     "title": "Trình bày kết quả nghiên cứu",
+     "pace": 8,
+     "scene": "Bạn trình bày kết quả nghiên cứu thạc sĩ tại một hội thảo khoa học (学会) ở 京都.",
+     "sceneForTutor": "Sakura đóng vai chủ tọa (座長) và khán giả học thuật, yêu cầu trình bày rõ phát hiện chính, mức ý nghĩa thống kê, và đóng góp. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nhắc lại câu hỏi nghiên cứu",
+       "hint": "本研究が明らかにしようとするのは、エーアイの活用によって国際貿易のコストを削減できるか否かという問いです。",
+       "keywords": [
+        "本研究",
+        "ほんけんきゅう",
+        "問い",
+        "とい",
+        "削減",
+        "さくげん"
+       ]
+      },
+      {
+       "vi": "Nêu phát hiện chính",
+       "hint": "分析の結果、エーアイ翻訳を導入した企業では、意思疎通にかかるコストが平均で二十三パーセント低下したことが分かりました。",
+       "keywords": [
+        "二十三パーセント",
+        "にじゅうさんパーセント",
+        "意思疎通",
+        "いしそつう",
+        "分析の結果",
+        "ぶんせきのけっか"
+       ]
+      },
+      {
+       "vi": "Nêu độ tin cậy thống kê",
+       "hint": "この結果は、五パーセント水準で統計的に有意です。",
+       "keywords": [
+        "有意",
+        "ゆうい",
+        "統計的",
+        "とうけいてき",
+        "五パーセント水準",
+        "ごパーセントすいじゅん"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp của nghiên cứu",
+       "hint": "本研究の貢献は、東南アジアの中小企業のデータを初めて用いた点にあります。",
+       "keywords": [
+        "貢献",
+        "こうけん",
+        "初めて用いた",
+        "はじめてもちいた"
+       ]
+      },
+      {
+       "vi": "Nêu hạn chế và hướng tiếp theo",
+       "hint": "ただし、標本が三つの業種に限られている点は今後の課題であり、対象を広げて検証を重ねる必要があります。",
+       "keywords": [
+        "標本",
+        "ひょうほん",
+        "サンプル",
+        "今後の課題",
+        "こんごのかだい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-complex-chart",
+     "emoji": "📊",
+     "title": "Giải thích biểu đồ phức tạp",
+     "pace": 8,
+     "scene": "Giải thích một biểu đồ hai trục về chi phí logistics và tỷ lệ dùng エーアイ theo năm.",
+     "sceneForTutor": "Sakura đóng vai khán giả không chuyên, hỏi lại khi học viên dùng quá nhiều thuật ngữ, yêu cầu giải thích đơn giản. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Giới thiệu cấu trúc biểu đồ",
+       "hint": "こちらのグラフには縦軸が二つあり、左側が物流コスト、右側がエーアイの利用率を表しております。",
+       "keywords": [
+        "縦軸",
+        "たてじく",
+        "利用率",
+        "りようりつ",
+        "物流コスト",
+        "ぶつりゅうコスト"
+       ]
+      },
+      {
+       "vi": "Mô tả xu hướng chính",
+       "hint": "ご覧のとおり、二本の線ははっきりと逆方向に動いております。",
+       "keywords": [
+        "逆方向",
+        "ぎゃくほうこう",
+        "二本の線",
+        "にほんのせん",
+        "反比例",
+        "はんぴれい"
+       ]
+      },
+      {
+       "vi": "Chỉ ra điểm đáng chú ý",
+       "hint": "特に注目していただきたいのは、二〇二二年に転換点が見られることです。",
+       "keywords": [
+        "転換点",
+        "てんかんてん",
+        "注目",
+        "ちゅうもく"
+       ]
+      },
+      {
+       "vi": "Giải thích đơn giản cho người không chuyên",
+       "hint": "平たく言えば、エーアイを使う企業が増えるほど、物流コストは下がっているということです。",
+       "keywords": [
+        "平たく言えば",
+        "ひらたくいえば",
+        "簡単に言えば",
+        "かんたんにいえば",
+        "増えるほど",
+        "ふえるほど"
+       ]
+      },
+      {
+       "vi": "Cảnh báo cách đọc sai",
+       "hint": "もっとも、これをもってエーアイが唯一の原因だと断定することはできません。",
+       "keywords": [
+        "唯一の原因",
+        "ゆいいつのげんいん",
+        "断定",
+        "だんてい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-rebuttal",
+     "emoji": "🥊",
+     "title": "Trả lời phản biện",
+     "pace": 8,
+     "scene": "Giáo sư phản biện chất vấn phương pháp của bạn tại hội thảo.",
+     "sceneForTutor": "Sakura đóng vai 石田教授, phản biện gay gắt: sai lệch chọn mẫu (サンプル選択バイアス), tính nội sinh (内生性), kết luận vượt dữ liệu. Ghi nhận nếu học viên trả lời có lý, thừa nhận đúng chỗ. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Cảm ơn và xác nhận câu hỏi",
+       "hint": "石田先生、ご質問ありがとうございます。先生のご懸念は、標本選択の偏りという点でよろしいでしょうか。",
+       "keywords": [
+        "ご懸念",
+        "ごけねん",
+        "偏り",
+        "かたより",
+        "バイアス"
+       ]
+      },
+      {
+       "vi": "Giải thích biện pháp đã dùng",
+       "hint": "その問題に対処するため、本研究では傾向スコアマッチングの手法を用いました。",
+       "keywords": [
+        "傾向スコア",
+        "けいこうスコア",
+        "マッチング",
+        "対処",
+        "たいしょ"
+       ]
+      },
+      {
+       "vi": "Thừa nhận hạn chế một cách thẳng thắn",
+       "hint": "ご指摘のとおり、内生性の問題を完全に排除できたとは言い切れません。",
+       "keywords": [
+        "内生性",
+        "ないせいせい",
+        "排除",
+        "はいじょ",
+        "言い切れません",
+        "いいきれません"
+       ]
+      },
+      {
+       "vi": "Nêu cách khắc phục trong nghiên cứu tiếp theo",
+       "hint": "次の段階では、操作変数を用いてさらに検証を進める予定です。",
+       "keywords": [
+        "操作変数",
+        "そうさへんすう",
+        "次の段階",
+        "つぎのだんかい"
+       ]
+      },
+      {
+       "vi": "Giữ vững kết luận chính trong phạm vi hợp lý",
+       "hint": "とはいえ、現在のデータの範囲内においては、主な結論は依然として成り立つものと考えております。",
+       "keywords": [
+        "成り立つ",
+        "なりたつ",
+        "範囲内",
+        "はんいない",
+        "主な結論",
+        "おもなけつろん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-intl-collab",
+     "emoji": "🌐",
+     "title": "Hợp tác nghiên cứu quốc tế",
+     "pace": 8,
+     "scene": "Đề xuất nghiên cứu chung (共同研究) giữa một trường đại học Việt Nam và phòng thí nghiệm エーアイ của một đại học ở 京都.",
+     "sceneForTutor": "Sakura đóng vai 河野所長, giám đốc phòng thí nghiệm エーアイ ngôn ngữ, quan tâm dữ liệu tiếng Việt, quyền sở hữu trí tuệ (知的財産権), cách chia tác giả bài báo. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu hợp tác",
+       "hint": "私どもは、貴研究所と共同でベトナム語の音声データベースを構築したいと考えております。",
+       "keywords": [
+        "音声データベース",
+        "おんせいデータベース",
+        "構築",
+        "こうちく",
+        "共同",
+        "きょうどう"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp của mỗi bên",
+       "hint": "ベトナム側がデータの収集を担い、日本側にはモデルの学習をご担当いただければと存じます。",
+       "keywords": [
+        "収集",
+        "しゅうしゅう",
+        "担い",
+        "にない",
+        "モデルの学習",
+        "モデルのがくしゅう"
+       ]
+      },
+      {
+       "vi": "Thảo luận quyền sở hữu trí tuệ",
+       "hint": "研究成果の知的財産権は、双方の共有とすることを提案いたします。",
+       "keywords": [
+        "知的財産",
+        "ちてきざいさん",
+        "共有",
+        "きょうゆう"
+       ]
+      },
+      {
+       "vi": "Thảo luận cách công bố kết quả",
+       "hint": "論文の著者の順番は、実際の貢献度に即して決めるのが妥当かと存じます。",
+       "keywords": [
+        "著者",
+        "ちょしゃ",
+        "貢献度",
+        "こうけんど",
+        "順番",
+        "じゅんばん"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu đạo đức dữ liệu",
+       "hint": "なお、すべての録音について、参加者から書面による同意を得ることを必須といたします。",
+       "keywords": [
+        "書面",
+        "しょめん",
+        "同意",
+        "どうい",
+        "録音",
+        "ろくおん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-grant",
+     "emoji": "💶",
+     "title": "Xin tài trợ nghiên cứu",
+     "pace": 8,
+     "scene": "Trình bày xin kinh phí nghiên cứu (研究費) cho dự án robot chăm sóc người cao tuổi (介護ロボット) trước hội đồng xét duyệt của một quỹ ở Nhật.",
+     "sceneForTutor": "Sakura đóng vai hội đồng xét duyệt (審査委員会), hỏi: tính cấp thiết, tính khả thi, ngân sách có hợp lý không, sản phẩm đầu ra, tác động xã hội. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu tính cấp thiết",
+       "hint": "日本では、二〇四〇年度には介護職員が約五十七万人不足すると見込まれており、対策は待ったなしの状況です。",
+       "keywords": [
+        "介護職員",
+        "かいごしょくいん",
+        "不足",
+        "ふそく",
+        "待ったなし",
+        "まったなし"
+       ]
+      },
+      {
+       "vi": "Nêu mục tiêu dự án",
+       "hint": "本プロジェクトは、低コストで導入できる見守り・介護支援ロボットの開発を目的としております。",
+       "keywords": [
+        "見守り",
+        "みまもり",
+        "介護支援",
+        "かいごしえん",
+        "低コスト",
+        "ていコスト"
+       ]
+      },
+      {
+       "vi": "Chứng minh tính khả thi",
+       "hint": "私どものチームは、すでに試作機の実証試験を終えております。",
+       "keywords": [
+        "試作機",
+        "しさくき",
+        "実証試験",
+        "じっしょうしけん"
+       ]
+      },
+      {
+       "vi": "Giải thích ngân sách",
+       "hint": "予算の六割は、ハードウェアの研究開発に充てる計画です。",
+       "keywords": [
+        "六割",
+        "ろくわり",
+        "充てる",
+        "あてる",
+        "ハードウェア"
+       ]
+      },
+      {
+       "vi": "Nêu tác động xã hội",
+       "hint": "本研究が実を結べば、ご家族や介護現場の負担を大幅に軽減できるものと確信しております。",
+       "keywords": [
+        "負担",
+        "ふたん",
+        "軽減",
+        "けいげん",
+        "介護現場",
+        "かいごげんば"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-proposal-defense",
+     "emoji": "🏅",
+     "title": "Ôn: Bảo vệ đề cương",
+     "pace": 8,
+     "scene": "Bảo vệ đề cương nghiên cứu tiến sĩ (博士論文の研究計画) về エーアイ trong thương mại Nhật – Việt trước hội đồng ba giáo sư.",
+     "sceneForTutor": "Sakura đóng vai ba giáo sư (佐藤先生 và hai đồng nghiệp): một người hỏi lý thuyết, một người hỏi phương pháp, một người hỏi tính ứng dụng. Bất ngờ nhỏ: một giáo sư cho rằng đề tài \"もう誰かがやっている\". Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Giới thiệu đề tài và câu hỏi nghiên cứu",
+       "hint": "私の研究は、エーアイが日越間の貿易をいかに変えつつあるかに焦点を当てております。",
+       "keywords": [
+        "焦点",
+        "しょうてん",
+        "日越",
+        "にちえつ"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi bị cho là đề tài đã có người làm",
+       "hint": "先行研究は主に大企業を対象としておりますが、私が着目しているのは地方の中小企業です。",
+       "keywords": [
+        "先行研究",
+        "せんこうけんきゅう",
+        "着目",
+        "ちゃくもく",
+        "地方",
+        "ちほう"
+       ]
+      },
+      {
+       "vi": "Bảo vệ phương pháp",
+       "hint": "方法としては、定量分析と定性分析の両方を組み合わせる予定です。",
+       "keywords": [
+        "定量",
+        "ていりょう",
+        "定性",
+        "ていせい",
+        "組み合わせ",
+        "くみあわせ"
+       ]
+      },
+      {
+       "vi": "Nêu tính ứng dụng",
+       "hint": "研究成果は、地方の港湾や税関のデジタル化を進めるうえで、参考になるものと考えております。",
+       "keywords": [
+        "港湾",
+        "こうわん",
+        "税関",
+        "ぜいかん",
+        "デジタル化",
+        "デジタルか"
+       ]
+      },
+      {
+       "vi": "Tiếp thu góp ý của hội đồng",
+       "hint": "先生方からいただいたご意見はすべて書き留めましたので、真摯に受け止めて修正いたします。",
+       "keywords": [
+        "真摯",
+        "しんし",
+        "書き留め",
+        "かきとめ",
+        "修正",
+        "しゅうせい"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "10. Chiến lược công nghệ: AI, robot",
+   "lessons": [
+    {
+     "id": "ja-n1-ai-license",
+     "emoji": "🧠",
+     "title": "Đàm phán license mô hình AI",
+     "pace": 8,
+     "scene": "Bạn đàm phán quyền sử dụng mô hình エーアイ giọng nói (音声エーアイ) của một công ty Nhật cho sản phẩm ở Việt Nam.",
+     "sceneForTutor": "Sakura đóng vai 高橋副社長 của công ty 音声エーアイ ở Tokyo. Đề xuất: phí cố định 4 億円/năm, hoặc tính theo lượt gọi (0,4 円/lượt); dữ liệu người dùng được dùng để cải tiến mô hình. Chấp nhận mô hình kết hợp và không dùng dữ liệu nếu học viên lập luận tốt. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "So sánh hai mô hình tính phí",
+       "hint": "固定のライセンス料と利用量に応じた従量課金とでは、それぞれどのような利点と欠点があるとお考えでしょうか。",
+       "keywords": [
+        "従量課金",
+        "じゅうりょうかきん",
+        "ライセンス料",
+        "ライセンスりょう",
+        "利点",
+        "りてん"
+       ]
+      },
+      {
+       "vi": "Đề xuất mô hình kết hợp",
+       "hint": "弊社としては、最低保証額に売上連動の分配を上乗せする方式をご提案したいと存じます。",
+       "keywords": [
+        "最低保証",
+        "さいていほしょう",
+        "上乗せ",
+        "うわのせ",
+        "売上連動",
+        "うりあげれんどう"
+       ]
+      },
+      {
+       "vi": "Phản đối việc dùng dữ liệu người dùng",
+       "hint": "利用者のデータを御社のモデルの学習に使うことは、いかなる条件であれ認められません。これは弊社の譲れない一線です。",
+       "keywords": [
+        "利用者のデータ",
+        "りようしゃのデータ",
+        "一線",
+        "いっせん",
+        "認められません",
+        "みとめられません"
+       ]
+      },
+      {
+       "vi": "Yêu cầu triển khai tại chỗ",
+       "hint": "モデルは、ベトナム国内のサーバーに設置して運用できることが条件となります。",
+       "keywords": [
+        "サーバー",
+        "国内",
+        "こくない",
+        "設置",
+        "せっち"
+       ]
+      },
+      {
+       "vi": "Thương lượng điều khoản chất lượng dịch vụ",
+       "hint": "稼働率が九十九・五パーセントを下回った場合には、その程度に応じて料金を返金していただきたいと考えております。",
+       "keywords": [
+        "稼働率",
+        "かどうりつ",
+        "返金",
+        "へんきん",
+        "下回",
+        "したまわ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-robot-line",
+     "emoji": "🦾",
+     "title": "Mua dây chuyền robot tự động hóa",
+     "pace": 8,
+     "scene": "Để đối phó thiếu nhân lực (人手不足対策), bạn đàm phán mua dây chuyền robot lắp ráp cho nhà máy ổ cắm thông minh của tập đoàn ở 群馬.",
+     "sceneForTutor": "Sakura đóng vai 岡田部長, giám đốc bán hàng của nhà sản xuất robot công nghiệp (産業用ロボット) ở 名古屋. Giá dây chuyền 16 億円, lắp đặt 3 tháng. Có thể cho trả góp và đào tạo miễn phí nếu học viên cam kết mua dây chuyền thứ hai. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu và mục tiêu tự động hóa",
+       "hint": "深刻な人手不足を受け、組立ラインの人員を半減させると同時に、良品率を高めたいと考えております。",
+       "keywords": [
+        "半減",
+        "はんげん",
+        "良品率",
+        "りょうひんりつ",
+        "人手不足",
+        "ひとでぶそく"
+       ]
+      },
+      {
+       "vi": "Hỏi về thời gian hoàn vốn",
+       "hint": "弊社の生産量を前提とした場合、投資の回収にはどの程度の期間を要するでしょうか。",
+       "keywords": [
+        "回収",
+        "かいしゅう",
+        "投資",
+        "とうし",
+        "期間",
+        "きかん"
+       ]
+      },
+      {
+       "vi": "Thương lượng điều kiện thanh toán",
+       "hint": "十六億円を一括でお支払いするのは負担が大きいため、三年間の分割払いをご検討いただけないでしょうか。",
+       "keywords": [
+        "分割払い",
+        "ぶんかつばらい",
+        "一括",
+        "いっかつ",
+        "三年間",
+        "さんねんかん"
+       ]
+      },
+      {
+       "vi": "Yêu cầu đào tạo và chuyển giao kỹ thuật",
+       "hint": "御社の技術者の方に三か月間工場に常駐していただき、弊社社員の教育をお願いしたく存じます。",
+       "keywords": [
+        "常駐",
+        "じょうちゅう",
+        "技術者",
+        "ぎじゅつしゃ",
+        "教育",
+        "きょういく"
+       ]
+      },
+      {
+       "vi": "Nêu cam kết đổi lại ưu đãi",
+       "hint": "一本目のラインが順調に稼働すれば、来年にはもう一本発注させていただく所存です。",
+       "keywords": [
+        "一本目",
+        "いっぽんめ",
+        "もう一本",
+        "もういっぽん",
+        "発注",
+        "はっちゅう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-joint-venture",
+     "emoji": "🏭",
+     "title": "Liên doanh lắp ráp thiết bị IoT",
+     "pace": 8,
+     "scene": "Đàm phán thành lập công ty liên doanh (合弁会社) lắp ráp thiết bị IoT tại Việt Nam với tập đoàn điện máy lớn 日之出電機 (大手家電メーカー, trụ sở 大阪).",
+     "sceneForTutor": "Sakura đóng vai 西村会長 của 日之出電機, muốn nắm 70% vốn và kiểm soát hội đồng quản trị (取締役会). Chấp nhận 51/49 nếu học viên nêu được đóng góp phía Việt Nam (đất, giấy phép, kênh phân phối, ưu đãi thuế). Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu đóng góp của phía Việt Nam",
+       "hint": "ベトナム側からは、工場用地と事業許可、そして全国規模の販売網を提供することができます。",
+       "keywords": [
+        "販売網",
+        "はんばいもう",
+        "工場用地",
+        "こうじょうようち",
+        "事業許可",
+        "じぎょうきょか"
+       ]
+      },
+      {
+       "vi": "Phản đối tỷ lệ vốn 70/30",
+       "hint": "七対三という出資比率は、弊社としては到底受け入れがたいものでございます。",
+       "keywords": [
+        "出資比率",
+        "しゅっしひりつ",
+        "受け入れがたい",
+        "うけいれがたい",
+        "七対三",
+        "ななたいさん"
+       ]
+      },
+      {
+       "vi": "Đề xuất tỷ lệ vốn và cơ chế quản trị",
+       "hint": "五十一対四十九の比率とし、取締役の数は双方同数とすることをご提案いたします。",
+       "keywords": [
+        "五十一対四十九",
+        "ごじゅういちたいよんじゅうきゅう",
+        "同数",
+        "どうすう",
+        "取締役",
+        "とりしまりやく"
+       ]
+      },
+      {
+       "vi": "Thảo luận chuyển giao công nghệ",
+       "hint": "合弁会社の設立後三年以内に、中核技術の移転を完了していただくことが前提となります。",
+       "keywords": [
+        "技術の移転",
+        "ぎじゅつのいてん",
+        "技術移転",
+        "ぎじゅついてん",
+        "中核",
+        "ちゅうかく"
+       ]
+      },
+      {
+       "vi": "Thảo luận cơ chế rút lui",
+       "hint": "また、いずれかが撤退を余儀なくされた場合に備え、株式の買い取り条項も定めておく必要があります。",
+       "keywords": [
+        "撤退",
+        "てったい",
+        "買い取り",
+        "かいとり",
+        "買取",
+        "株式",
+        "かぶしき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-data-law",
+     "emoji": "📜",
+     "title": "Pháp lý dữ liệu và an ninh mạng",
+     "pace": 8,
+     "scene": "Họp với đối tác Nhật về tuân thủ luật bảo vệ dữ liệu cá nhân Việt Nam cho sản phẩm camera エーアイ.",
+     "sceneForTutor": "Sakura đóng vai 黒田部長, trưởng phòng pháp chế (法務部長) của đối tác, quen với 個人情報保護法 của Nhật, chưa rõ luật Việt Nam, muốn đặt toàn bộ server ở Nhật để tiết kiệm. Học viên phải giải thích yêu cầu và đưa giải pháp. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Giải thích yêu cầu của luật Việt Nam",
+       "hint": "ベトナムの個人データ保護の法令では、国外へ移転する前に影響評価を行うことが義務づけられています。",
+       "keywords": [
+        "影響評価",
+        "えいきょうひょうか",
+        "義務づけ",
+        "ぎむづけ",
+        "国外",
+        "こくがい"
+       ]
+      },
+      {
+       "vi": "So sánh với luật Nhật",
+       "hint": "この点は、日本の個人情報保護法の考え方と相通じるところがあります。",
+       "keywords": [
+        "個人情報保護法",
+        "こじんじょうほうほごほう",
+        "相通じる",
+        "あいつうじる",
+        "共通",
+        "きょうつう"
+       ]
+      },
+      {
+       "vi": "Phản đối đặt toàn bộ server ở Nhật",
+       "hint": "すべてのデータを日本に保管するとなると、ベトナムでは重大なコンプライアンス上のリスクを抱えることになります。",
+       "keywords": [
+        "コンプライアンス",
+        "保管",
+        "ほかん",
+        "法令違反",
+        "ほうれいいはん"
+       ]
+      },
+      {
+       "vi": "Đề xuất kiến trúc tuân thủ",
+       "hint": "映像データはベトナム国内にとどめ、匿名化した統計データのみを本社に送るという構成はいかがでしょうか。",
+       "keywords": [
+        "匿名化",
+        "とくめいか",
+        "映像データ",
+        "えいぞうデータ",
+        "統計データ",
+        "とうけいデータ"
+       ]
+      },
+      {
+       "vi": "Đề xuất quy trình xử lý sự cố",
+       "hint": "万一データ漏えいが発生した場合には、七十二時間以内に監督当局へ報告しなければなりません。",
+       "keywords": [
+        "漏えい",
+        "ろうえい",
+        "漏洩",
+        "七十二時間",
+        "ななじゅうにじかん",
+        "監督当局",
+        "かんとくとうきょく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-tech-roadmap",
+     "emoji": "🛰️",
+     "title": "Lộ trình công nghệ 5 năm và rủi ro AI",
+     "pace": 8,
+     "scene": "Trình bày lộ trình công nghệ 5 năm (エーアイ, IoT, robot) trước hội đồng quản trị (取締役会) của 東和商事 và phản biện rủi ro.",
+     "sceneForTutor": "Sakura đóng vai thành viên hội đồng quản trị hoài nghi, hỏi: 生成エーアイ có phải bong bóng không, rủi ro bị các ông lớn thay thế, rủi ro đạo đức và pháp lý, nên tự phát triển hay mua. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Nêu tầm nhìn tổng thể",
+       "hint": "今後五年間で、当社はハードウェアの販売から、知能化サービスの提供へと事業の軸足を移してまいります。",
+       "keywords": [
+        "軸足",
+        "じくあし",
+        "知能化サービス",
+        "ちのうかサービス",
+        "五年間",
+        "ごねんかん"
+       ]
+      },
+      {
+       "vi": "Chia giai đoạn rõ ràng",
+       "hint": "第一段階ではスマート家電、第二段階ではサービスロボットに注力いたします。",
+       "keywords": [
+        "第一段階",
+        "だいいちだんかい",
+        "第二段階",
+        "だいにだんかい",
+        "サービスロボット"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi \"bong bóng エーアイ\"",
+       "hint": "バブルの側面があることは否めませんが、実際に課題を解決する用途は、淘汰を経ても必ず残ると考えます。",
+       "keywords": [
+        "バブル",
+        "否めません",
+        "いなめません",
+        "淘汰",
+        "とうた"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi tự phát triển hay mua",
+       "hint": "汎用的な基盤モデルは外部から調達し、日本語やベトナム語への対応といった現地化の部分は自社で開発いたします。",
+       "keywords": [
+        "汎用",
+        "はんよう",
+        "調達",
+        "ちょうたつ",
+        "自社で開発",
+        "じしゃでかいはつ",
+        "自社開発"
+       ]
+      },
+      {
+       "vi": "Nêu cách kiểm soát rủi ro đạo đức",
+       "hint": "エーアイ倫理委員会を設置し、新機能はすべて公開前に審査を経ることといたします。",
+       "keywords": [
+        "倫理",
+        "りんり",
+        "審査",
+        "しんさ",
+        "委員会",
+        "いいんかい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-ai-alliance",
+     "emoji": "🤖",
+     "title": "Ôn: Đàm phán hợp tác chiến lược AI + robot",
+     "pace": 8,
+     "scene": "Đàm phán gói hợp tác chiến lược (業務提携): license エーアイ, dây chuyền robot và liên doanh với một tập đoàn công nghệ Nhật.",
+     "sceneForTutor": "Sakura đóng vai 高橋副社長 đại diện tập đoàn, muốn ràng buộc độc quyền 5 năm cả ba mảng. Bất ngờ nhỏ: giữa chừng báo một đối thủ Hàn Quốc cũng đang đàm phán với họ. Nói tiếng Nhật trang trọng cấp N1 (敬語, ngữ pháp như ～をもって, ～に即して, ～いかんでは, ～とはいえ, ～を余儀なくされる, ～に至っては); mỗi lượt của học viên nên dài 2–3 câu, có lập luận.",
+     "missions": [
+      {
+       "vi": "Tóm tắt khung hợp tác ba mảng",
+       "hint": "今回の提携は、エーアイのライセンス、ロボットの生産ライン、そして合弁工場の三本柱から成っております。",
+       "keywords": [
+        "三本柱",
+        "さんぼんばしら",
+        "合弁",
+        "ごうべん",
+        "ライセンス"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu độc quyền 5 năm",
+       "hint": "五年間にわたり全分野で独占というのはリスクが大きすぎますので、分野ごとに個別に協議させていただけないでしょうか。",
+       "keywords": [
+        "分野ごと",
+        "ぶんやごと",
+        "個別",
+        "こべつ",
+        "独占",
+        "どくせん"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi đối phương nhắc đối thủ",
+       "hint": "御社のご判断は尊重いたしますが、弊社の強みは現地の販売網とスピードにあると自負しております。",
+       "keywords": [
+        "尊重",
+        "そんちょう",
+        "強み",
+        "つよみ",
+        "自負",
+        "じふ"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế đánh giá định kỳ",
+       "hint": "年に一度協力の成果を評価し、目標に達しない場合は、その結果いかんで条件を見直すこととしてはいかがでしょうか。",
+       "keywords": [
+        "見直す",
+        "みなおす",
+        "年に一度",
+        "ねんにいちど",
+        "評価",
+        "ひょうか"
+       ]
+      },
+      {
+       "vi": "Chốt nguyên tắc và bước tiếp theo",
+       "hint": "まずは戦略的提携の基本合意書を締結し、細部については作業部会で詰めていくことにいたしましょう。",
+       "keywords": [
+        "基本合意書",
+        "きほんごういしょ",
+        "締結",
+        "ていけつ",
+        "作業部会",
+        "さぎょうぶかい"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "11. Thuyết trình",
+   "lessons": [
+    {
+     "id": "ja-n1-keynote",
+     "emoji": "🎤",
+     "title": "Keynote 10 phút",
+     "pace": 9,
+     "scene": "Bạn có bài keynote 10 phút tại Diễn đàn kinh tế Nhật – Việt (日越経済フォーラム) ở Tokyo về tương lai thương mại song phương.",
+     "sceneForTutor": "Sakura đóng vai người điều phối sự kiện (司会) và khán giả là doanh nhân Nhật. Lắng nghe bài keynote dài, chỉ chen vào khi học viên dừng lâu; cuối cùng hỏi 1 câu. Đánh giá cấu trúc: mở đầu ấn tượng, 3 luận điểm, kết thúc có sức gợi. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng một câu chuyện hoặc con số gây ấn tượng",
+       "hint": "十年前、ハノイから東京へ商品を届けるには二週間もかかっていました。それが今では、わずか三日で届くのです。",
+       "keywords": [
+        "十年前",
+        "じゅうねんまえ",
+        "二週間",
+        "にしゅうかん",
+        "わずか三日",
+        "わずかみっか"
+       ]
+      },
+      {
+       "vi": "Nêu thông điệp chính",
+       "hint": "本日申し上げたいことは、ただ一つです。デジタル化が、日越貿易のあり方そのものを塗り替えつつあるということです。",
+       "keywords": [
+        "ただ一つ",
+        "ただひとつ",
+        "塗り替え",
+        "ぬりかえ",
+        "デジタル化",
+        "デジタルか"
+       ]
+      },
+      {
+       "vi": "Triển khai luận điểm thứ nhất có dẫn chứng",
+       "hint": "まず第一に、通関手続きの電子化によって、物流コストが三割近くも削減されました。",
+       "keywords": [
+        "第一に",
+        "だいいちに",
+        "削減",
+        "さくげん",
+        "電子化",
+        "でんしか"
+       ]
+      },
+      {
+       "vi": "Chuyển ý mạch lạc sang luận điểm tiếp theo",
+       "hint": "効率化が土台であるとすれば、信頼こそがその上に築かれる柱だと言えるでしょう。",
+       "keywords": [
+        "とすれば",
+        "信頼こそ",
+        "しんらいこそ",
+        "土台",
+        "どだい"
+       ]
+      },
+      {
+       "vi": "Kết thúc có sức gợi",
+       "hint": "国境を隔てる線を、共に未来を描く線へと変えていこうではありませんか。",
+       "keywords": [
+        "ではありませんか",
+        "共に",
+        "ともに",
+        "未来を描く",
+        "みらいをえがく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-data-story",
+     "emoji": "📈",
+     "title": "Kể chuyện bằng dữ liệu",
+     "pace": 9,
+     "scene": "Biến một bảng số liệu khô khan về xuất khẩu thanh long Việt Nam sang Nhật thành câu chuyện thuyết phục.",
+     "sceneForTutor": "Sakura đóng vai khán giả là giám đốc chuỗi siêu thị Nhật, không thích con số. Nếu học viên đọc số liệu liên tục, Sakura tỏ ra chán và hỏi 「で、それは私たちにとってどういう意味があるんですか」. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở bằng một nhân vật cụ thể",
+       "hint": "まずは、ベトナム南部でドラゴンフルーツを育てている、ある農家の話から始めさせてください。",
+       "keywords": [
+        "農家",
+        "のうか",
+        "ある農家",
+        "あるのうか",
+        "話から",
+        "はなしから"
+       ]
+      },
+      {
+       "vi": "Đưa con số vào trong câu chuyện",
+       "hint": "五年前、彼が日本に出荷できたのは年間わずか十トンでしたが、昨年は百二十トンにまで達しました。",
+       "keywords": [
+        "五年前",
+        "ごねんまえ",
+        "百二十トン",
+        "ひゃくにじゅっトン",
+        "達しました",
+        "たっしました"
+       ]
+      },
+      {
+       "vi": "Giải thích con số có nghĩa gì",
+       "hint": "これはつまり、彼の収入がこの五年で十倍に膨らんだことを意味します。",
+       "keywords": [
+        "意味します",
+        "いみします",
+        "十倍",
+        "じゅうばい",
+        "膨らん",
+        "ふくらん"
+       ]
+      },
+      {
+       "vi": "Nối từ cá nhân tới bức tranh lớn",
+       "hint": "彼のような農家は、ベトナム全土に数十万世帯もいるのです。",
+       "keywords": [
+        "彼のような",
+        "かれのような",
+        "数十万",
+        "すうじゅうまん"
+       ]
+      },
+      {
+       "vi": "Rút ra hàm ý cho khán giả",
+       "hint": "ここにいらっしゃる皆様にとって、これこそが次の成長の種になり得るのではないでしょうか。",
+       "keywords": [
+        "皆様にとって",
+        "みなさまにとって",
+        "成長",
+        "せいちょう",
+        "なり得る",
+        "なりうる",
+        "なりえる"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-impromptu",
+     "emoji": "⚡",
+     "title": "Thuyết trình ứng biến",
+     "pace": 9,
+     "scene": "Diễn giả vắng mặt, ban tổ chức một sự kiện khởi nghiệp ở Shibuya nhờ bạn nói ứng biến 5 phút về \"Người trẻ và khởi nghiệp\".",
+     "sceneForTutor": "Sakura đóng vai MC, đưa chủ đề bất ngờ và đếm ngược thời gian. Giữa chừng đổi chủ đề phụ: 「失敗についてもう少しお話しいただけますか」. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nhận lời và tạo thiện cảm",
+       "hint": "急な代役ではございますが、このような機会をいただき光栄です。皆様のご期待に少しでも添えれば幸いです。",
+       "keywords": [
+        "代役",
+        "だいやく",
+        "光栄",
+        "こうえい",
+        "ご期待",
+        "ごきたい"
+       ]
+      },
+      {
+       "vi": "Dựng khung nhanh (quá khứ – hiện tại – tương lai)",
+       "hint": "本日は、過去、現在、そして未来という三つの時点からお話ししたいと思います。",
+       "keywords": [
+        "三つの時点",
+        "みっつのじてん",
+        "過去",
+        "かこ"
+       ]
+      },
+      {
+       "vi": "Lồng trải nghiệm cá nhân",
+       "hint": "実を申しますと、私自身、最初の起業では見事に失敗いたしました。",
+       "keywords": [
+        "私自身",
+        "わたしじしん",
+        "起業",
+        "きぎょう",
+        "見事に",
+        "みごとに"
+       ]
+      },
+      {
+       "vi": "Xử lý khi bị đổi chủ đề phụ",
+       "hint": "失敗と言えば、私は失敗こそが起業家にとって最良の師であると考えております。",
+       "keywords": [
+        "と言えば",
+        "といえば",
+        "最良の師",
+        "さいりょうのし",
+        "失敗こそ",
+        "しっぱいこそ"
+       ]
+      },
+      {
+       "vi": "Kết thúc gọn gàng đúng giờ",
+       "hint": "時間の関係上、本日はこのあたりで締めくくらせていただきます。ご清聴ありがとうございました。",
+       "keywords": [
+        "時間の関係",
+        "じかんのかんけい",
+        "締めくく",
+        "しめくく",
+        "ご清聴",
+        "ごせいちょう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-long-qa",
+     "emoji": "🙋‍♀️",
+     "title": "Hỏi đáp kéo dài",
+     "pace": 9,
+     "scene": "Sau bài thuyết trình ở Osaka, phần hỏi đáp kéo dài 15 phút với nhiều câu hỏi khó và cả câu hỏi khiêu khích.",
+     "sceneForTutor": "Sakura đóng vai nhiều người hỏi: một người hỏi rất dài lan man, một người khiêu khích 「ベトナムの企業に本当にそれだけの力があるんですか」, một người hỏi ngoài chuyên môn. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Tóm gọn câu hỏi dài trước khi trả lời",
+       "hint": "私の理解が正しければ、ご質問の趣旨は主にリスク管理についてということでよろしいでしょうか。",
+       "keywords": [
+        "理解が正しければ",
+        "りかいがただしければ",
+        "趣旨",
+        "しゅし",
+        "リスク管理",
+        "リスクかんり"
+       ]
+      },
+      {
+       "vi": "Trả lời bình tĩnh câu hỏi khiêu khích",
+       "hint": "大変率直なご質問をありがとうございます。私も率直にお答えいたします。",
+       "keywords": [
+        "率直",
+        "そっちょく",
+        "お答えいたします",
+        "おこたえいたします"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng thay vì cảm xúc",
+       "hint": "弊社の製品はすでに十二か国に輸出されており、返品率は一パーセントを下回っております。",
+       "keywords": [
+        "返品率",
+        "へんぴんりつ",
+        "十二か国",
+        "じゅうにかこく",
+        "下回",
+        "したまわ"
+       ]
+      },
+      {
+       "vi": "Thừa nhận khi câu hỏi ngoài chuyên môn",
+       "hint": "申し訳ございませんが、そのご質問は私の専門の範囲を超えておりますので、軽々しくお答えするのは控えたいと思います。",
+       "keywords": [
+        "専門",
+        "せんもん",
+        "範囲を超え",
+        "はんいをこえ",
+        "控えたい",
+        "ひかえたい"
+       ]
+      },
+      {
+       "vi": "Điều phối thời gian hỏi đáp",
+       "hint": "時間も限られておりますので、次のご質問を最後とさせていただきます。",
+       "keywords": [
+        "限られて",
+        "かぎられて",
+        "最後とさせて",
+        "さいごとさせて"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-leaders",
+     "emoji": "🏛️",
+     "title": "Thuyết trình trước lãnh đạo",
+     "pace": 9,
+     "scene": "Bạn có 7 phút báo cáo đề án với hội đồng lãnh đạo cấp cao của tập đoàn mẹ 東和ホールディングス.",
+     "sceneForTutor": "Bạn đóng vai 会長 (chủ tịch) của 東和ホールディングス, rất bận, muốn nghe kết luận trước (結論から), ngắt lời sau 2 phút nếu học viên vòng vo, hỏi thẳng 「で、私に何を決めてほしいんだね」. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nói kết luận và đề nghị ngay từ đầu",
+       "hint": "結論から申し上げます。今年度中に、ベトナムに地域物流拠点を設けることをご提案いたします。",
+       "keywords": [
+        "ご提案",
+        "ごていあん",
+        "物流拠点",
+        "ぶつりゅうきょてん",
+        "今年度",
+        "こんねんど"
+       ]
+      },
+      {
+       "vi": "Nêu ba lý do ngắn gọn",
+       "hint": "理由は三点ございます。市場、コスト、そして政策面での優位性です。",
+       "keywords": [
+        "理由は三点",
+        "りゆうはさんてん",
+        "優位性",
+        "ゆういせい"
+       ]
+      },
+      {
+       "vi": "Trả lời thẳng câu hỏi \"cần tôi quyết định gì\"",
+       "hint": "本日会長にご判断いただきたいのは、第一期の予算二十億円をご承認いただけるかどうかです。",
+       "keywords": [
+        "ご判断",
+        "ごはんだん",
+        "ご承認",
+        "ごしょうにん",
+        "二十億円",
+        "にじゅうおくえん"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro lớn nhất và phương án",
+       "hint": "最大のリスクは為替の変動ですが、すでに為替予約によるヘッジの手立てを講じております。",
+       "keywords": [
+        "最大のリスク",
+        "さいだいのリスク",
+        "為替",
+        "かわせ",
+        "ヘッジ"
+       ]
+      },
+      {
+       "vi": "Kết thúc trong thời gian quy định",
+       "hint": "以上でご報告を終わります。ご指示を賜りますよう、お願い申し上げます。",
+       "keywords": [
+        "ご報告",
+        "ごほうこく",
+        "ご指示",
+        "ごしじ",
+        "賜り",
+        "たまわり"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-annual",
+     "emoji": "🏆",
+     "title": "Ôn: Thuyết trình kết quả năm",
+     "pace": 9,
+     "scene": "Thuyết trình kết quả kinh doanh cả năm của 東和商事 trước toàn thể nhân viên và hội đồng quản trị (取締役会).",
+     "sceneForTutor": "Sakura đóng vai 社長 và nhân viên đặt câu hỏi. Công ty của học viên là 東和商事 (Tokyo): 木村部長 (sếp), 山本さん (tiền bối), 中村さん (bán hàng), 小林さん (đồng nghiệp trẻ). Bất ngờ nhỏ: máy chiếu (プロジェクター) hỏng giữa chừng, học viên phải trình bày tiếp không cần slide. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở đầu tổng quan năm",
+       "hint": "この一年は、数多くの試練に直面すると同時に、大きな実りを得た一年でございました。",
+       "keywords": [
+        "この一年",
+        "このいちねん",
+        "試練",
+        "しれん",
+        "実り",
+        "みのり"
+       ]
+      },
+      {
+       "vi": "Trình bày số liệu chính",
+       "hint": "通期の売上高は前年比三十五パーセント増となり、利益は初めて十億円の大台を突破いたしました。",
+       "keywords": [
+        "前年比",
+        "ぜんねんひ",
+        "突破",
+        "とっぱ",
+        "大台",
+        "おおだい"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi máy chiếu hỏng",
+       "hint": "スライドがなくても問題ございません。数字はすべて頭の中に入っておりますので。",
+       "keywords": [
+        "スライド",
+        "頭の中",
+        "あたまのなか",
+        "問題ございません",
+        "もんだいございません"
+       ]
+      },
+      {
+       "vi": "Ghi nhận công sức tập thể",
+       "hint": "この成果は、社員一人ひとりの努力の賜物にほかなりません。",
+       "keywords": [
+        "一人ひとり",
+        "ひとりひとり",
+        "賜物",
+        "たまもの",
+        "ほかなりません"
+       ]
+      },
+      {
+       "vi": "Nêu mục tiêu năm tới",
+       "hint": "来期は、新たに三つの市場へ進出することを目標に掲げてまいります。",
+       "keywords": [
+        "来期",
+        "らいき",
+        "目標",
+        "もくひょう",
+        "進出",
+        "しんしゅつ"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "12. Ngôn ngữ trang trọng",
+   "lessons": [
+    {
+     "id": "ja-n1-ceremony",
+     "emoji": "🎖️",
+     "title": "Phát biểu nghi lễ",
+     "pace": 9,
+     "scene": "Phát biểu (式辞) tại lễ kỷ niệm 30 năm kết nghĩa giữa một thành phố Việt Nam và một thành phố Nhật Bản.",
+     "sceneForTutor": "Sakura đóng vai MC (司会) và đại biểu phía Nhật (市長, 市議会議長). Đánh giá văn phong trang trọng, xưng hô đúng thứ tự, nhịp điệu câu, các cách nói 式辞 như 〜を賜り, 〜に際し, 〜を祈念いたしまして. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Xưng hô trang trọng đúng thứ tự",
+       "hint": "市長閣下、ご列席の皆様、本日はこのように盛大な式典にお招きいただき、誠にありがとうございます。",
+       "keywords": [
+        "市長閣下",
+        "しちょうかっか",
+        "ご列席",
+        "ごれっせき",
+        "盛大",
+        "せいだい"
+       ]
+      },
+      {
+       "vi": "Nhìn lại chặng đường",
+       "hint": "この三十年、両市は手を携えて歩みを重ね、かけがえのない友情を育んでまいりました。",
+       "keywords": [
+        "三十年",
+        "さんじゅうねん",
+        "手を携え",
+        "てをたずさえ",
+        "育んで",
+        "はぐくんで"
+       ]
+      },
+      {
+       "vi": "Dùng câu đối xứng nhịp nhàng",
+       "hint": "喜びを分かち合い、困難を共に乗り越える、それが両市の絆でございます。",
+       "keywords": [
+        "分かち合",
+        "わかちあ",
+        "共に乗り越え",
+        "ともにのりこえ",
+        "両市の絆",
+        "りょうしのきずな"
+       ]
+      },
+      {
+       "vi": "Hướng tới tương lai",
+       "hint": "新たな節目を迎えるにあたり、私どもは未来に大いなる希望を抱いております。",
+       "keywords": [
+        "節目",
+        "ふしめ",
+        "迎えるにあたり",
+        "むかえるにあたり",
+        "希望を抱",
+        "きぼうをいだ"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời chúc trang trọng",
+       "hint": "結びに、両市の友好がとこしえに続きますことを祈念いたしまして、ご挨拶とさせていただきます。",
+       "keywords": [
+        "祈念",
+        "きねん",
+        "ご挨拶とさせて",
+        "ごあいさつとさせて",
+        "とこしえ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-idioms",
+     "emoji": "📜",
+     "title": "Thành ngữ, điển cố trong diễn văn",
+     "pace": 9,
+     "scene": "Sakura giúp bạn dùng thành ngữ bốn chữ (四字熟語) và tục ngữ (ことわざ) cho bài phát biểu thêm sâu sắc.",
+     "sceneForTutor": "Sakura dạy cách dùng đúng ngữ cảnh: 一致団結, 雨垂れ石を穿つ, 千里の道も一歩から, 「魚を与えるより釣り方を教えよ」. Hỏi học viên tự đặt câu và giải thích ý nghĩa bằng tiếng Nhật. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Dùng thành ngữ về đoàn kết vượt khó",
+       "hint": "このような困難を前にしてこそ、私たちは一致団結して立ち向かうべきです。",
+       "keywords": [
+        "一致団結",
+        "いっちだんけつ"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ về kiên trì",
+       "hint": "「雨垂れ石を穿つ」と申しますように、協力関係には地道な忍耐が欠かせません。",
+       "keywords": [
+        "雨垂れ",
+        "あまだれ",
+        "石を穿つ",
+        "いしをうがつ"
+       ]
+      },
+      {
+       "vi": "Dùng điển cố về bắt đầu từ việc nhỏ",
+       "hint": "千里の道も一歩から。まずは小さな共同事業から始めてみてはいかがでしょうか。",
+       "keywords": [
+        "千里の道",
+        "せんりのみち",
+        "一歩から",
+        "いっぽから"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ về chuyển giao năng lực",
+       "hint": "「魚を与えるより釣り方を教えよ」と言われるとおり、弊社は技術研修を何より重視しております。",
+       "keywords": [
+        "釣り方",
+        "つりかた",
+        "魚を与える",
+        "さかなをあたえる"
+       ]
+      },
+      {
+       "vi": "Giải thích một thành ngữ bằng lời của bạn",
+       "hint": "つまりこの言葉は、結果を直接与えるよりも、やり方を身につけさせるほうが大切だという意味です。",
+       "keywords": [
+        "という意味",
+        "といういみ",
+        "つまり",
+        "身につけ",
+        "みにつけ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-diplomatic-letter",
+     "emoji": "✉️",
+     "title": "Thư từ trang trọng nói lại",
+     "pace": 9,
+     "scene": "Bạn đọc và tóm tắt bằng lời một thư mời hợp tác chính thức (公式な招待状) từ một cơ quan bộ ngành Nhật Bản.",
+     "sceneForTutor": "Sakura đóng vai thư ký của 木村部長, nhờ học viên đọc to các đoạn chính của thư với giọng trang trọng (拝啓, 時候の挨拶, 謹んで…), rồi tóm tắt cho sếp nghe bằng ngôn ngữ thường ngày. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Đọc lời mở đầu trang trọng",
+       "hint": "拝啓、新春の候、貴社におかれましてはますますご清栄のこととお慶び申し上げます。",
+       "keywords": [
+        "拝啓",
+        "はいけい",
+        "ご清栄",
+        "ごせいえい",
+        "お慶び",
+        "およろこび"
+       ]
+      },
+      {
+       "vi": "Đọc nội dung chính của thư",
+       "hint": "つきましては、来年三月に開催いたします協力フォーラムに、貴社代表団のご出席を賜りたく、謹んでご案内申し上げます。",
+       "keywords": [
+        "ご出席",
+        "ごしゅっせき",
+        "謹んで",
+        "つつしんで",
+        "代表団",
+        "だいひょうだん"
+       ]
+      },
+      {
+       "vi": "Tóm tắt bằng lời thường ngày",
+       "hint": "簡単に言うと、三月にあるフォーラムに来てくださいという招待です。",
+       "keywords": [
+        "簡単に言うと",
+        "かんたんにいうと",
+        "要するに",
+        "ようするに"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần phản hồi",
+       "hint": "今月末までに、代表団の名簿を確定して先方に返事をする必要があります。",
+       "keywords": [
+        "名簿",
+        "めいぼ",
+        "確定",
+        "かくてい",
+        "今月末",
+        "こんげつまつ"
+       ]
+      },
+      {
+       "vi": "Soạn câu trả lời trang trọng",
+       "hint": "このたびはご丁重なるご招待を賜り、光栄に存じます。弊社より五名の代表団にて出席させていただきます。",
+       "keywords": [
+        "光栄に存じ",
+        "こうえいにぞんじ",
+        "出席させていただ",
+        "しゅっせきさせていただ",
+        "ご招待",
+        "ごしょうたい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-host-signing",
+     "emoji": "🖊️",
+     "title": "Chủ trì lễ ký kết",
+     "pace": 9,
+     "scene": "Bạn làm MC chủ trì lễ ký kết hợp tác chiến lược song ngữ giữa 東和商事 và một tập đoàn Việt Nam tại khách sạn ở Tokyo.",
+     "sceneForTutor": "Sakura đóng vai các đại biểu và ê-kíp. Bất ngờ: đại biểu phía Nhật đến muộn 5 phút, bút ký không ra mực. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở màn và giới thiệu đại biểu",
+       "hint": "ご来場の皆様、大変お待たせいたしました。ただいまより調印式を執り行います。はじめに、ご臨席の皆様をご紹介いたします。",
+       "keywords": [
+        "調印式",
+        "ちょういんしき",
+        "執り行",
+        "とりおこな",
+        "ご臨席",
+        "ごりんせき"
+       ]
+      },
+      {
+       "vi": "Mời hai bên ký kết",
+       "hint": "それでは、両社の代表の方々、どうぞご登壇のうえ、ご署名をお願いいたします。",
+       "keywords": [
+        "ご登壇",
+        "ごとうだん",
+        "ご署名",
+        "ごしょめい"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi có sự cố nhỏ",
+       "hint": "恐れ入りますが、係の者、別のペンをお持ちください。「好事魔多し」と申しますが、これも良い兆しでございましょう。",
+       "keywords": [
+        "好事魔多し",
+        "こうじまおおし",
+        "別のペン",
+        "べつのペン",
+        "良い兆し",
+        "よいきざし"
+       ]
+      },
+      {
+       "vi": "Mời chụp ảnh lưu niệm",
+       "hint": "続きまして、両代表に握手を交わしていただき、記念撮影を行います。",
+       "keywords": [
+        "記念撮影",
+        "きねんさつえい",
+        "握手",
+        "あくしゅ"
+       ]
+      },
+      {
+       "vi": "Tuyên bố kết thúc trang trọng",
+       "hint": "これをもちまして、調印式を滞りなく終了いたしました。皆様、誠にありがとうございました。",
+       "keywords": [
+        "これをもちまして",
+        "滞りなく",
+        "とどこおりなく",
+        "終了いたし",
+        "しゅうりょういたし"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-formal-toast",
+     "emoji": "🍷",
+     "title": "Chúc rượu trang trọng",
+     "pace": 9,
+     "scene": "Bạn được mời nâng ly (乾杯の挨拶) tại buổi tiệc chiêu đãi chính thức (晩餐会) đón đoàn doanh nghiệp hai nước ở Tokyo.",
+     "sceneForTutor": "Sakura đóng vai chủ tiệc và khách quý. Đánh giá lời chúc ngắn gọn, trang trọng, có hình ảnh, biết dừng đúng lúc, không nói dài khi mọi người đang cầm ly. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Xin phép nâng ly",
+       "hint": "僭越ではございますが、ご指名により乾杯の音頭を取らせていただきます。",
+       "keywords": [
+        "僭越",
+        "せんえつ",
+        "乾杯の音頭",
+        "かんぱいのおんど"
+       ]
+      },
+      {
+       "vi": "Nhắc tới mối quan hệ hai bên",
+       "hint": "日本とベトナムは海を隔てながらも、古くから深い縁で結ばれてまいりました。",
+       "keywords": [
+        "海を隔て",
+        "うみをへだて",
+        "深い縁",
+        "ふかいえん",
+        "結ばれ",
+        "むすばれ"
+       ]
+      },
+      {
+       "vi": "Chúc mừng thành quả",
+       "hint": "本日の会議で得られた数々の成果を祝しまして、",
+       "keywords": [
+        "成果を祝し",
+        "せいかをしゅくし",
+        "数々の成果",
+        "かずかずのせいか"
+       ]
+      },
+      {
+       "vi": "Nâng ly chúc tương lai",
+       "hint": "両国企業のますますの発展を祈念いたしまして、乾杯！",
+       "keywords": [
+        "乾杯",
+        "かんぱい",
+        "ますますの発展",
+        "ますますのはってん"
+       ]
+      },
+      {
+       "vi": "Đáp lễ khi được chúc lại",
+       "hint": "温かいお言葉、恐縮です。私からもこの杯をもって、皆様のご健勝をお祈り申し上げます。",
+       "keywords": [
+        "ご健勝",
+        "ごけんしょう",
+        "恐縮",
+        "きょうしゅく",
+        "この杯",
+        "このさかずき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-anniversary",
+     "emoji": "🎆",
+     "title": "Ôn: Lễ kỷ niệm thành lập công ty",
+     "pace": 9,
+     "scene": "Lễ kỷ niệm 20 năm thành lập 東和商事 (創立二十周年記念式典): phát biểu, dùng thành ngữ, nâng ly.",
+     "sceneForTutor": "Sakura đóng vai MC, đối tác lâu năm (美濃水栓 ở 岐阜) và một nhân viên lâu năm. Công ty của học viên là 東和商事 (Tokyo): 木村部長 (sếp), 山本さん (tiền bối), 中村さん (bán hàng), 小林さん (đồng nghiệp trẻ). Bất ngờ nhỏ: MC đề nghị học viên kể ngay tại chỗ một kỷ niệm khó quên với đối tác Nhật. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Phát biểu mở đầu trang trọng",
+       "hint": "ご来賓の皆様、本日はご多忙のところ、弊社創立二十周年記念式典にご臨席を賜り、厚く御礼申し上げます。",
+       "keywords": [
+        "ご来賓",
+        "ごらいひん",
+        "周年",
+        "しゅうねん",
+        "厚く御礼",
+        "あつくおんれい"
+       ]
+      },
+      {
+       "vi": "Dùng thành ngữ phù hợp",
+       "hint": "この二十年、私どもは取引先の皆様と一致団結し、幾多の困難を乗り越えてまいりました。",
+       "keywords": [
+        "一致団結",
+        "いっちだんけつ",
+        "幾多",
+        "いくた",
+        "乗り越え",
+        "のりこえ"
+       ]
+      },
+      {
+       "vi": "Kể kỷ niệm khó quên",
+       "hint": "初めて岐阜へ価格交渉に伺った、あの雨の夜のことは今でも忘れられません。",
+       "keywords": [
+        "忘れられません",
+        "わすれられません",
+        "雨の夜",
+        "あめのよる"
+       ]
+      },
+      {
+       "vi": "Cảm ơn đối tác và nhân viên",
+       "hint": "長年にわたり変わらぬご信頼をお寄せくださった取引先の皆様、そして社員の皆さんに心より感謝申し上げます。",
+       "keywords": [
+        "ご信頼",
+        "ごしんらい",
+        "感謝申し上げ",
+        "かんしゃもうしあげ",
+        "長年にわたり",
+        "ながねんにわたり"
+       ]
+      },
+      {
+       "vi": "Chúc rượu kết thúc",
+       "hint": "それでは、次の二十年に向けて、乾杯！",
+       "keywords": [
+        "乾杯",
+        "かんぱい",
+        "次の二十年",
+        "つぎのにじゅうねん"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "13. Nghiên cứu",
+   "lessons": [
+    {
+     "id": "ja-n1-thesis-defense",
+     "emoji": "🎓",
+     "title": "Bảo vệ luận văn",
+     "pace": 9,
+     "scene": "Bạn bảo vệ luận án tiến sĩ (博士論文) tại một trường đại học ở Tokyo về trí tuệ nhân tạo trong thương mại Nhật – Việt.",
+     "sceneForTutor": "Bạn đóng vai chủ tịch hội đồng 高橋教授, nghiêm khắc, hỏi đóng góp mới (新規性), giới hạn, tính tổng quát (一般化). Yêu cầu trả lời ngắn gọn và đúng trọng tâm. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Tóm tắt luận án trong một phút",
+       "hint": "本論文は、人工知能が日越間の貿易における取引コストをいかに低減し得るかを明らかにしたものです。",
+       "keywords": [
+        "本論文",
+        "ほんろんぶん",
+        "取引コスト",
+        "とりひきコスト",
+        "低減",
+        "ていげん"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp lý thuyết",
+       "hint": "理論面では、取引費用理論をデジタル化された国境という文脈へと拡張した点に新規性がございます。",
+       "keywords": [
+        "理論面",
+        "りろんめん",
+        "拡張",
+        "かくちょう",
+        "文脈",
+        "ぶんみゃく"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp thực tiễn",
+       "hint": "実務面では、本研究の知見がすでに二つの港湾で採用されております。",
+       "keywords": [
+        "実務面",
+        "じつむめん",
+        "採用され",
+        "さいようされ",
+        "知見",
+        "ちけん"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về tính tổng quát",
+       "hint": "ご指摘のとおり、これらの結論がほかの国々にも当てはまるかどうかは、さらなる検証が必要だと認識しております。",
+       "keywords": [
+        "当てはまる",
+        "あてはまる",
+        "さらなる検証",
+        "さらなるけんしょう"
+       ]
+      },
+      {
+       "vi": "Cảm ơn hội đồng",
+       "hint": "審査委員の先生方より貴重なご意見を賜りましたこと、心より御礼申し上げます。",
+       "keywords": [
+        "貴重なご意見",
+        "きちょうなごいけん",
+        "御礼申し上げ",
+        "おんれいもうしあげ",
+        "審査",
+        "しんさ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-critique-thesis",
+     "emoji": "🧾",
+     "title": "Phản biện luận văn người khác",
+     "pace": 9,
+     "scene": "Bạn là người phản biện (副査) cho luận văn thạc sĩ của một học viên cao học trẻ.",
+     "sceneForTutor": "Bạn đóng vai 森さん, học viên cao học (院生) căng thẳng, bảo vệ luận văn về bán nông sản địa phương qua livestream (ライブコマース). Luận văn có dữ liệu tốt nhưng khung lý thuyết yếu và kết luận vội. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở đầu ghi nhận điểm mạnh",
+       "hint": "まず、本論文のデータ収集は非常に丁寧で、高く評価できると思います。",
+       "keywords": [
+        "高く評価",
+        "たかくひょうか",
+        "データ収集",
+        "データしゅうしゅう",
+        "丁寧",
+        "ていねい"
+       ]
+      },
+      {
+       "vi": "Chỉ ra vấn đề khung lý thuyết",
+       "hint": "ただ、理論的枠組みと研究課題とのつながりが、まだ十分に示されていないように見受けられます。",
+       "keywords": [
+        "理論的枠組み",
+        "りろんてきわくぐみ",
+        "見受けられ",
+        "みうけられ",
+        "十分に",
+        "じゅうぶんに"
+       ]
+      },
+      {
+       "vi": "Chỉ ra kết luận vội vàng",
+       "hint": "第五章の結論は、いささか断定的に過ぎるのではないでしょうか。",
+       "keywords": [
+        "断定的",
+        "だんていてき",
+        "過ぎる",
+        "すぎる",
+        "いささか"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi mở cho tác giả",
+       "hint": "ライブ配信のあとで、かえって売り上げが落ちた事例については、どのように説明なさいますか。",
+       "keywords": [
+        "かえって",
+        "どのように説明",
+        "どのようにせつめい",
+        "事例",
+        "じれい"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất sửa cụ thể",
+       "hint": "比較対象となる事例を一つ加えれば、結論の説得力が格段に増すと思います。",
+       "keywords": [
+        "説得力",
+        "せっとくりょく",
+        "比較",
+        "ひかく",
+        "格段",
+        "かくだん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-policy",
+     "emoji": "🏛️",
+     "title": "Bình luận chính sách",
+     "pace": 9,
+     "scene": "Bạn bình luận trên chương trình thời sự truyền hình ở Tokyo về chính sách \"quê hương nộp thuế\" (ふるさと納税) của Nhật và bài học cho Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai người dẫn chương trình 大野キャスター, hỏi nhanh, đòi quan điểm rõ ràng, phản biện bằng ý kiến trái chiều (返礼品競争, 都市部の税収流出). Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nêu nhận định tổng quan về chính sách",
+       "hint": "総じて見れば、ふるさと納税は地方にお金を回すという点において、成功した政策だと言えると思います。",
+       "keywords": [
+        "総じて",
+        "そうじて",
+        "成功した政策",
+        "せいこうしたせいさく"
+       ]
+      },
+      {
+       "vi": "Phân tích yếu tố thành công",
+       "hint": "成功の鍵は、税控除、魅力的な返礼品、そして手軽なネットの仕組みの三つがうまくかみ合ったことにあります。",
+       "keywords": [
+        "成功の鍵",
+        "せいこうのかぎ",
+        "かみ合",
+        "かみあ",
+        "税控除",
+        "ぜいこうじょ"
+       ]
+      },
+      {
+       "vi": "Chỉ ra mặt trái của chính sách",
+       "hint": "しかしその一方で、返礼品競争の過熱や、都市部の税収流出といった弊害も生じています。",
+       "keywords": [
+        "弊害",
+        "へいがい",
+        "過熱",
+        "かねつ",
+        "流出",
+        "りゅうしゅつ"
+       ]
+      },
+      {
+       "vi": "Rút ra bài học cho Việt Nam",
+       "hint": "ベトナムがそのまま模倣するのではなく、まずは地方の特産品を育てる仕組みづくりから始めるべきでしょう。",
+       "keywords": [
+        "模倣",
+        "もほう",
+        "そのまま",
+        "仕組みづくり",
+        "しくみづくり"
+       ]
+      },
+      {
+       "vi": "Trả lời ý kiến trái chiều",
+       "hint": "そうしたご懸念は理解できますが、データを見る限り、その主張は必ずしも裏付けられていません。",
+       "keywords": [
+        "ご懸念",
+        "ごけねん",
+        "裏付け",
+        "うらづけ",
+        "見る限り",
+        "みるかぎり"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-culture-history",
+     "emoji": "🏯",
+     "title": "Phân tích văn hóa, lịch sử",
+     "pace": 9,
+     "scene": "Thảo luận với Sakura về con đường giao thương cổ giữa Nhật Bản và Việt Nam: thuyền Châu Ấn (朱印船) và phố Nhật ở Hội An.",
+     "sceneForTutor": "Sakura học chuyên ngành sử, thảo luận về 朱印船貿易 đầu thời 江戸, phố người Nhật (日本人町) ở ホイアン, cây cầu 来遠橋 (chùa Cầu), ảnh hưởng tới văn hóa, thủ công và ngôn ngữ hai bên, rồi 鎖国 làm đứt quãng giao lưu. Đặt câu hỏi phân tích, không chỉ kể sự kiện. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nêu bối cảnh lịch sử",
+       "hint": "江戸時代の初めには、すでに朱印船がホイアンに頻繁に来航し、活発な交易が行われていました。",
+       "keywords": [
+        "朱印船",
+        "しゅいんせん",
+        "江戸時代",
+        "えどじだい",
+        "交易",
+        "こうえき"
+       ]
+      },
+      {
+       "vi": "Phân tích ảnh hưởng văn hóa",
+       "hint": "交易は単に品物をもたらしただけでなく、技術や生活文化の交流をも促したのです。",
+       "keywords": [
+        "だけでなく",
+        "交流",
+        "こうりゅう",
+        "促した",
+        "うながした"
+       ]
+      },
+      {
+       "vi": "Đưa ví dụ cụ thể",
+       "hint": "たとえば、ホイアンの来遠橋は、日本人によって架けられたと言い伝えられています。",
+       "keywords": [
+        "たとえば",
+        "来遠橋",
+        "らいえんきょう",
+        "言い伝え",
+        "いいつたえ"
+       ]
+      },
+      {
+       "vi": "So sánh xưa và nay",
+       "hint": "昔は朱印船、今はコンテナ船と電子商取引ですが、互いに足りないものを補い合うという本質は変わっていません。",
+       "keywords": [
+        "本質",
+        "ほんしつ",
+        "補い合",
+        "おぎないあ",
+        "昔は",
+        "むかしは"
+       ]
+      },
+      {
+       "vi": "Nêu nhận định của riêng bạn",
+       "hint": "私に言わせれば、歴史上の交流こそが、今日の協力関係の礎になっているのだと思います。",
+       "keywords": [
+        "私に言わせれば",
+        "わたしにいわせれば",
+        "礎になって",
+        "いしずえになって",
+        "歴史上",
+        "れきしじょう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-interdisciplinary",
+     "emoji": "🔗",
+     "title": "Hội thảo liên ngành",
+     "pace": 9,
+     "scene": "Bạn tham gia hội thảo liên ngành (学際シンポジウム) ở Kyoto: kinh tế, công nghệ, xã hội học bàn về tác động của trí tuệ nhân tạo tới lao động trong bối cảnh Nhật thiếu nhân lực (人手不足).",
+     "sceneForTutor": "Sakura đóng vai hai chuyên gia: nhà kinh tế học (lạc quan, nói về 生産性) và nhà xã hội học (bi quan, nói về 格差). Học viên phải kết nối góc nhìn liên ngành, không đứng hẳn về một phía. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nêu góc nhìn của ngành mình",
+       "hint": "貿易実務の観点から申し上げますと、エーアイが主に代替しているのは定型的な作業です。",
+       "keywords": [
+        "観点",
+        "かんてん",
+        "定型的",
+        "ていけいてき",
+        "代替",
+        "だいたい"
+       ]
+      },
+      {
+       "vi": "Kết nối với góc nhìn kinh tế",
+       "hint": "これは、経済学の先生がおっしゃった生産性の向上という議論とも一致いたします。",
+       "keywords": [
+        "一致いたし",
+        "いっちいたし",
+        "向上",
+        "こうじょう"
+       ]
+      },
+      {
+       "vi": "Ghi nhận lo ngại xã hội học",
+       "hint": "とはいえ、社会学の先生がご指摘になった所得格差の拡大も、決して看過できません。",
+       "keywords": [
+        "看過できません",
+        "かんかできません",
+        "所得",
+        "しょとく",
+        "とはいえ"
+       ]
+      },
+      {
+       "vi": "Đề xuất khung kết hợp",
+       "hint": "効率と公平を両立させる枠組みを、分野を超えて構築していく必要があるのではないでしょうか。",
+       "keywords": [
+        "両立",
+        "りょうりつ",
+        "枠組み",
+        "わくぐみ",
+        "構築",
+        "こうちく"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi cho nghiên cứu chung",
+       "hint": "そこで、分野横断的な共同調査を一緒に設計してみてはいかがでしょうか。",
+       "keywords": [
+        "分野横断",
+        "ぶんやおうだん",
+        "共同調査",
+        "きょうどうちょうさ",
+        "学際",
+        "がくさい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-committee",
+     "emoji": "⚖️",
+     "title": "Ôn: Hội đồng bảo vệ",
+     "pace": 9,
+     "scene": "Bạn vừa là người bảo vệ, vừa phản biện cho đồng nghiệp trong cùng một buổi hội đồng (審査会) ở Tokyo.",
+     "sceneForTutor": "Sakura đóng vai chủ tịch hội đồng 高橋教授 và đồng nghiệp nghiên cứu. Bất ngờ nhỏ: 高橋教授 hỏi học viên về một nghiên cứu mới công bố tuần trước ở một hội thảo khoa học (学会) có kết quả mâu thuẫn với kết quả của học viên. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Tóm tắt luận án ngắn gọn",
+       "hint": "私の研究の核心は、人工知能と国境を越えた貿易コストとの関係にございます。",
+       "keywords": [
+        "核心",
+        "かくしん",
+        "貿易コスト",
+        "ぼうえきコスト"
+       ]
+      },
+      {
+       "vi": "Phản hồi nghiên cứu mâu thuẫn",
+       "hint": "その研究の標本は大企業が中心であり、中小企業を対象とした私の研究とは前提が異なります。",
+       "keywords": [
+        "標本",
+        "ひょうほん",
+        "サンプル",
+        "前提が異な",
+        "ぜんていがことな",
+        "対象",
+        "たいしょう"
+       ]
+      },
+      {
+       "vi": "Thừa nhận và nêu hướng mở rộng",
+       "hint": "とはいえ、ご指摘の点は確かに今後の研究で掘り下げるべき課題だと受け止めております。",
+       "keywords": [
+        "今後の研究",
+        "こんごのけんきゅう",
+        "掘り下げ",
+        "ほりさげ",
+        "確かに",
+        "たしかに"
+       ]
+      },
+      {
+       "vi": "Phản biện cho đồng nghiệp",
+       "hint": "モデル自体は優れていますが、変数の選び方については、もう少し理論的な裏付けが必要かと存じます。",
+       "keywords": [
+        "変数",
+        "へんすう",
+        "理論的な裏付け",
+        "りろんてきなうらづけ"
+       ]
+      },
+      {
+       "vi": "Kết thúc chuyên nghiệp",
+       "hint": "先生方、ありがとうございました。以上をもちまして、私の回答とさせていただきます。",
+       "keywords": [
+        "以上をもちまして",
+        "いじょうをもちまして",
+        "回答とさせて",
+        "かいとうとさせて"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "14. Xu hướng mới ở Nhật Bản",
+   "lessons": [
+    {
+     "id": "ja-n1-genai-keynote",
+     "emoji": "✨",
+     "title": "Keynote: AI tạo sinh và thương mại Nhật – Việt",
+     "pace": 9,
+     "scene": "Keynote tại một hội nghị công nghệ ở Tokyo về AI tạo sinh (生成エーアイ) thay đổi thương mại xuyên biên giới trong bối cảnh Nhật thiếu nhân lực.",
+     "sceneForTutor": "Sakura đóng vai khán giả là kỹ sư và nhà đầu tư Nhật, hỏi sắc về chi phí, hiện tượng \"ảo giác\" (ハルシネーション), bảo mật thông tin, AI agent, và vì sao doanh nghiệp Nhật nên hợp tác với Việt Nam. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng một thay đổi thực tế",
+       "hint": "昨年、弊社ではわずか十名のチームが、生成エーアイを活用して、かつて五十名で担っていた海外顧客対応をこなしました。",
+       "keywords": [
+        "昨年",
+        "さくねん",
+        "生成エーアイ",
+        "せいせいエーアイ",
+        "五十名",
+        "ごじゅうめい"
+       ]
+      },
+      {
+       "vi": "Nêu ba ứng dụng chính của AI tạo sinh",
+       "hint": "生成エーアイが大きく変えたのは、意思疎通、法令遵守、そして販売促進の三つです。",
+       "keywords": [
+        "三つ",
+        "みっつ",
+        "意思疎通",
+        "いしそつう",
+        "法令遵守",
+        "ほうれいじゅんしゅ"
+       ]
+      },
+      {
+       "vi": "Thừa nhận giới hạn kỹ thuật",
+       "hint": "もちろん、大規模言語モデルのハルシネーションの問題は、まだ完全には解決されていません。",
+       "keywords": [
+        "もちろん",
+        "完全には",
+        "かんぜんには",
+        "解決されて",
+        "かいけつされて"
+       ]
+      },
+      {
+       "vi": "Nêu cách doanh nghiệp kiểm soát rủi ro",
+       "hint": "だからこそ、重要な工程では必ず人の目による確認を挟むようにしております。",
+       "keywords": [
+        "人の目",
+        "ひとのめ",
+        "重要な工程",
+        "じゅうようなこうてい",
+        "だからこそ"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng tầm nhìn",
+       "hint": "これからの競争は、人とエーアイの競争ではなく、エーアイを使いこなす人とそうでない人との競争になるでしょう。",
+       "keywords": [
+        "使いこなす",
+        "つかいこなす",
+        "ではなく",
+        "競争",
+        "きょうそう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-ev-export",
+     "emoji": "💴",
+     "title": "Đồng yên yếu, giá cả tăng: hàng Nhật ra biển lớn",
+     "pace": 9,
+     "scene": "Đồng yên mất giá (円安) và giá cả trong nước tăng (物価高), một hãng đồ gia dụng Nhật đẩy mạnh xuất khẩu và muốn mở đại lý ở Việt Nam. Bạn đàm phán làm nhà phân phối.",
+     "sceneForTutor": "Bạn đóng vai 長谷川専務, hãng đồ gia dụng ở 大阪 đang tận dụng 円安 để mở rộng ra Đông Nam Á vì thị trường trong nước co lại (物価高, dân số giảm). Muốn đối tác Việt tự đầu tư 10 showroom và trung tâm bảo hành. Lo ngại cạnh tranh với hàng Hàn Quốc, Trung Quốc giá rẻ. Mở lòng nếu học viên đề xuất chia sẻ chi phí hậu mãi. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Phân tích cơ hội thị trường",
+       "hint": "円安の今、日本製品はベトナムで以前より手の届く価格になり、中間層の購買意欲も高まっています。",
+       "keywords": [
+        "中間層",
+        "ちゅうかんそう",
+        "手の届く",
+        "てのとどく",
+        "購買意欲",
+        "こうばいいよく"
+       ]
+      },
+      {
+       "vi": "Nêu thách thức lớn nhất",
+       "hint": "最大の課題は、アフターサービス網の不足と、消費者の「修理してもらえるのか」という不安です。",
+       "keywords": [
+        "最大の課題",
+        "さいだいのかだい",
+        "アフターサービス",
+        "不安",
+        "ふあん"
+       ]
+      },
+      {
+       "vi": "Đề xuất chia sẻ chi phí hạ tầng hậu mãi",
+       "hint": "修理拠点への投資につきましては、双方で比率を決めて分担させていただきたいと考えております。",
+       "keywords": [
+        "分担",
+        "ぶんたん",
+        "修理拠点",
+        "しゅうりきょてん",
+        "比率",
+        "ひりつ"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về cạnh tranh với hàng giá rẻ",
+       "hint": "韓国や中国の製品は価格で勝っていますが、私どもは耐久性と省エネ性能で勝負すべきだと考えます。",
+       "keywords": [
+        "耐久性",
+        "たいきゅうせい",
+        "勝負",
+        "しょうぶ",
+        "省エネ",
+        "しょうエネ"
+       ]
+      },
+      {
+       "vi": "Thương lượng chỉ tiêu và ưu đãi",
+       "hint": "初年度は五店舗を出し、目標を達成した暁にはさらに五店舗を出します。その際、リベートを引き上げていただけませんか。",
+       "keywords": [
+        "リベート",
+        "目標を達成",
+        "もくひょうをたっせい",
+        "暁には",
+        "あかつきには"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-low-altitude",
+     "emoji": "🚁",
+     "title": "Logistics bằng drone và \"vấn đề năm 2024\"",
+     "pace": 9,
+     "scene": "Bạn tìm hiểu cách Nhật giải \"vấn đề logistics năm 2024\" (物流の二〇二四年問題 – thiếu tài xế) bằng drone giao hàng tới vùng núi, đảo xa, và khả năng đưa về Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 石井マネージャー, công ty drone logistics đã bay \"cấp 4\" (レベル4飛行, bay ngoài tầm mắt trên khu dân cư) giao hàng cho làng vùng núi thưa dân (過疎地) và đảo xa (離島). Giải thích mô hình, chi phí mỗi đơn, quy định bay (航空法). Hỏi học viên Việt Nam đã có hành lang pháp lý chưa. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Hỏi về mô hình vận hành",
+       "hint": "ドローンで一件配送するのに、コストはおおよそどのくらいかかるのでしょうか。",
+       "keywords": [
+        "ドローン",
+        "一件",
+        "いっけん",
+        "コスト"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn và quy định bay",
+       "hint": "住宅地の上空を飛ばす場合、安全確保と国の許可はどのようにクリアなさったのですか。",
+       "keywords": [
+        "安全確保",
+        "あんぜんかくほ",
+        "許可",
+        "きょか",
+        "上空",
+        "じょうくう"
+       ]
+      },
+      {
+       "vi": "Nêu tình hình pháp lý ở Việt Nam",
+       "hint": "ベトナムでは現在、ドローンの商業飛行に対する規制がまだかなり厳しいのが実情です。",
+       "keywords": [
+        "規制",
+        "きせい",
+        "実情",
+        "じつじょう",
+        "厳しい",
+        "きびしい"
+       ]
+      },
+      {
+       "vi": "Đề xuất thí điểm phù hợp",
+       "hint": "まずは工業団地や離島に限定して、物流の実証実験を行うのが現実的ではないでしょうか。",
+       "keywords": [
+        "実証実験",
+        "じっしょうじっけん",
+        "限定して",
+        "げんていして",
+        "工業団地",
+        "こうぎょうだんち"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về triển vọng",
+       "hint": "私の見立てでは、ベトナムで最初に定着するのは、農薬散布などの農業用ドローンだと思います。",
+       "keywords": [
+        "見立て",
+        "みたて",
+        "定着",
+        "ていちゃく",
+        "農業用",
+        "のうぎょうよう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-silver-economy",
+     "emoji": "🧓",
+     "title": "Xã hội siêu già và chính sách đối phó giảm sinh",
+     "pace": 9,
+     "scene": "Bàn với một quỹ đầu tư ở Tokyo về thị trường người cao tuổi (シニア市場) của xã hội siêu già (超高齢社会) và các chính sách đối phó giảm sinh (少子化対策) của Nhật.",
+     "sceneForTutor": "Bạn đóng vai 岡田代表, nhà đầu tư chuyên mảng シニア市場. Kể về các lớp học văn hóa cho người cao tuổi kín chỗ, tour du lịch dành cho người già, dịch vụ trông nom từ xa (見守りサービス) mà con cái ở xa đăng ký, và chính sách 少子化対策 tốn kém nhưng tỷ lệ sinh vẫn giảm. Hỏi học viên thị trường Việt Nam có tiềm năng không. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nêu nhận định về xu hướng",
+       "hint": "日本のシニア市場は、「介護される高齢者」から「人生を楽しむ高齢者」へと重心が移りつつあります。",
+       "keywords": [
+        "人生を楽しむ",
+        "じんせいをたのしむ",
+        "移りつつ",
+        "うつりつつ",
+        "重心",
+        "じゅうしん"
+       ]
+      },
+      {
+       "vi": "Phân tích nhu cầu người cao tuổi hiện nay",
+       "hint": "今の高齢者は、健康はもちろん、人とのつながりや学び直しを何より重視しています。",
+       "keywords": [
+        "重視",
+        "じゅうし",
+        "学び直し",
+        "まなびなおし",
+        "つながり"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "ベトナムでは高齢者の多くが子どもと同居しているため、日本とは需要のあり方がかなり異なります。",
+       "keywords": [
+        "同居",
+        "どうきょ",
+        "異なります",
+        "ことなります",
+        "需要",
+        "じゅよう"
+       ]
+      },
+      {
+       "vi": "Đề xuất một mô hình kinh doanh",
+       "hint": "高齢者向けの近場の旅行や健康講座には、大きな潜在需要があると考えております。",
+       "keywords": [
+        "潜在需要",
+        "せんざいじゅよう",
+        "高齢者向け",
+        "こうれいしゃむけ",
+        "健康講座",
+        "けんこうこうざ"
+       ]
+      },
+      {
+       "vi": "Nêu điều cần tránh",
+       "hint": "何より大切なのは、高齢者を「だましやすい相手」として扱うようなことは決してあってはならないという点です。",
+       "keywords": [
+        "あってはならない",
+        "何より大切",
+        "なによりたいせつ",
+        "決して",
+        "けっして"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-guochao-travel",
+     "emoji": "🏮",
+     "title": "Du lịch inbound, quá tải du lịch và \"oshi-katsu\"",
+     "pace": 9,
+     "scene": "Sakura kể về làn sóng khách nước ngoài (インバウンド), quá tải du lịch (観光公害) ở Kyoto và trào lưu \"oshi-katsu\" (推し活, chi tiền vì thần tượng). Bạn bàn ý tưởng quảng bá du lịch Việt Nam cho giới trẻ Nhật.",
+     "sceneForTutor": "Sakura kể: khách quốc tế kỷ lục nhờ 円安, Kyoto đông nghẹt, có nơi thu phí, giá hai tầng (二重価格); thị trấn nhỏ bỗng nổi tiếng nhờ mạng xã hội và \"hành hương thánh địa\" anime (聖地巡礼); giới trẻ chi tiền cho 推し活 và tiêu dùng cảm xúc (エモ消費). Hỏi học viên vì sao các trào lưu này thành công và Việt Nam có thể học gì để hút khách trẻ Nhật. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Phân tích vì sao một địa phương bỗng nổi tiếng",
+       "hint": "こうした町が一躍脚光を浴びたのは、心のこもったおもてなしと、ファンによる自発的な発信があったからです。",
+       "keywords": [
+        "脚光を浴び",
+        "きゃっこうをあび",
+        "一躍",
+        "いちやく",
+        "自発的",
+        "じはつてき"
+       ]
+      },
+      {
+       "vi": "Giải thích tiêu dùng cảm xúc",
+       "hint": "若者がお金を払っているのはモノそのものではなく、推しを応援する喜びや、仲間とのつながりなのです。",
+       "keywords": [
+        "推しを応援",
+        "おしをおうえん",
+        "モノそのもの",
+        "仲間とのつながり",
+        "なかまとのつながり"
+       ]
+      },
+      {
+       "vi": "Đề xuất ý tưởng quảng bá du lịch Việt Nam",
+       "hint": "日本の人気インフルエンサーを招いて、ベトナムの屋台料理を紹介してもらってはどうでしょう。",
+       "keywords": [
+        "インフルエンサー",
+        "招いて",
+        "まねいて",
+        "屋台",
+        "やたい"
+       ]
+      },
+      {
+       "vi": "Đề xuất sản phẩm văn hoá mang bản sắc Việt",
+       "hint": "たとえば、ノンラーやベトナムコーヒーを、デザイン性の高いお土産に仕立てるのも一案です。",
+       "keywords": [
+        "デザイン性",
+        "デザインせい",
+        "お土産",
+        "おみやげ",
+        "一案",
+        "いちあん"
+       ]
+      },
+      {
+       "vi": "Cảnh báo rủi ro của trào lưu",
+       "hint": "ブームは去るのも早いですし、観光公害を招いては元も子もありません。肝心なのはリピーターを増やすことです。",
+       "keywords": [
+        "リピーター",
+        "観光公害",
+        "かんこうこうがい",
+        "元も子もない",
+        "もともこもない",
+        "元も子もありません",
+        "もともこもありません"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-trend-forum",
+     "emoji": "🌏",
+     "title": "Ôn: Diễn đàn xu hướng Nhật Bản 2030",
+     "pace": 9,
+     "scene": "Bạn là diễn giả tại diễn đàn \"Nhật Bản 2030\" ở Tokyo: nói về AI tạo sinh, đồng yên yếu, xã hội siêu già, du lịch inbound, phục hồi địa phương (地方創生) và cơ hội cho doanh nghiệp Việt.",
+     "sceneForTutor": "Sakura lần lượt đóng vai MC, diễn giả khác và nhà đầu tư. Bất ngờ nhỏ: một diễn giả cho rằng Việt Nam chỉ nên cung cấp lao động (人材供給) và gia công cho Nhật, không theo kịp các xu hướng này. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng bức tranh tổng thể",
+       "hint": "生成エーアイから円安、超高齢社会、インバウンド、そして地方創生に至るまで、日本では新たな潮流が次々と生まれています。",
+       "keywords": [
+        "潮流",
+        "ちょうりゅう",
+        "次々と",
+        "つぎつぎと",
+        "地方創生",
+        "ちほうそうせい"
+       ]
+      },
+      {
+       "vi": "Phản bác quan điểm \"chỉ cung cấp lao động, gia công\"",
+       "hint": "恐縮ですが、その見方には賛同いたしかねます。ベトナムには若い人口と、独自の文化という強みがあります。",
+       "keywords": [
+        "賛同いたしかね",
+        "さんどういたしかね",
+        "独自",
+        "どくじ",
+        "強み",
+        "つよみ"
+       ]
+      },
+      {
+       "vi": "Đề xuất mô hình hợp tác bổ trợ",
+       "hint": "日本には技術と資本があり、ベトナムには市場と若い人材がある。両国は互いに補完し合える関係なのです。",
+       "keywords": [
+        "補完",
+        "ほかん",
+        "互いに",
+        "たがいに"
+       ]
+      },
+      {
+       "vi": "Chọn một xu hướng và phân tích sâu",
+       "hint": "ベトナム企業にとって最も現実的な好機は、日本の地方の人手不足を、デジタル技術で支えることだと考えます。",
+       "keywords": [
+        "現実的",
+        "げんじつてき",
+        "好機",
+        "こうき",
+        "人手不足",
+        "ひとでぶそく"
+       ]
+      },
+      {
+       "vi": "Tổng kết một câu thông điệp",
+       "hint": "潮流をつかむのは、最も大きな企業ではなく、最も素早く動く企業なのです。",
+       "keywords": [
+        "ではなく",
+        "素早く",
+        "すばやく",
+        "潮流をつかむ",
+        "ちょうりゅうをつかむ"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "15. Tổng hợp",
+   "lessons": [
+    {
+     "id": "ja-n1-tv-interview",
+     "emoji": "📺",
+     "title": "Phỏng vấn truyền hình",
+     "pace": 9,
+     "scene": "Bạn được mời lên chương trình truyền hình kinh tế phát trực tiếp ở Tokyo.",
+     "sceneForTutor": "Bạn đóng vai MC chương trình kinh tế trực tiếp (経済番組), hỏi nhanh, cắt ngang, đặt câu hỏi bẫy về chính trị (quan hệ ngoại giao, chế độ thực tập sinh kỹ năng 技能実習制度) và cạnh tranh. Chỉ có khoảng 10 giây cho mỗi câu trả lời ngắn. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân súc tích",
+       "hint": "私は、日本とベトナムの間で十五年にわたり貿易に携わってまいりました経営者です。",
+       "keywords": [
+        "十五年",
+        "じゅうごねん",
+        "携わ",
+        "たずさわ",
+        "経営者",
+        "けいえいしゃ"
+       ]
+      },
+      {
+       "vi": "Trả lời ngắn gọn, có thông điệp",
+       "hint": "私の答えは至ってシンプルです。競争よりも協力のほうが大切だということです。",
+       "keywords": [
+        "至ってシンプル",
+        "いたってシンプル",
+        "答えは",
+        "こたえは",
+        "協力のほうが",
+        "きょうりょくのほうが"
+       ]
+      },
+      {
+       "vi": "Né khéo câu hỏi bẫy chính trị",
+       "hint": "そのご質問には、あくまで一企業経営者の立場からお答えしたいと思います。",
+       "keywords": [
+        "立場から",
+        "たちばから",
+        "あくまで",
+        "経営者",
+        "けいえいしゃ"
+       ]
+      },
+      {
+       "vi": "Dùng ví dụ sinh động",
+       "hint": "たとえるなら一本の川のようなもので、上流も下流も豊かであってこそ、共に発展できるのです。",
+       "keywords": [
+        "たとえるなら",
+        "上流",
+        "じょうりゅう",
+        "下流",
+        "かりゅう"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời nhắn tới khán giả",
+       "hint": "これからも、日本語を学ぶベトナムの若者、ベトナム語を学ぶ日本の若者が、一人でも増えることを願っております。",
+       "keywords": [
+        "願っております",
+        "ねがっております",
+        "若者",
+        "わかもの",
+        "一人でも",
+        "ひとりでも"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-crisis-negotiation",
+     "emoji": "🆘",
+     "title": "Đàm phán khủng hoảng",
+     "pace": 9,
+     "scene": "Hàng chục container trái cây Việt Nam bị giữ ở cảng Yokohama vì quy định kiểm dịch thực vật mới. Bạn đàm phán với cơ quan chức năng và đối tác.",
+     "sceneForTutor": "Sakura lần lượt đóng vai cán bộ trạm kiểm dịch thực vật (植物防疫所) ở 横浜 (giữ nguyên tắc), đối tác nhập khẩu Nhật (giận dữ, đòi bồi thường, cần nghe một lời xin lỗi đúng mực), và hiệp hội ngành hàng (業界団体). Thời gian gấp: hàng sẽ hỏng trong 48 giờ. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nắm rõ yêu cầu của cơ quan quản lý",
+       "hint": "恐れ入りますが、新しい検疫基準では、具体的にどのような書類が求められるのでしょうか。",
+       "keywords": [
+        "具体的に",
+        "ぐたいてきに",
+        "書類",
+        "しょるい",
+        "検疫基準",
+        "けんえききじゅん"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp khẩn cấp hợp quy định",
+       "hint": "書類を追加で提出するまでの間、冷蔵倉庫で一時保管させていただくことは可能でしょうか。",
+       "keywords": [
+        "一時保管",
+        "いちじほかん",
+        "冷蔵倉庫",
+        "れいぞうそうこ",
+        "可能でしょうか",
+        "かのうでしょうか"
+       ]
+      },
+      {
+       "vi": "Trấn an đối tác đang giận",
+       "hint": "このたびは多大なるご迷惑をおかけし、誠に申し訳ございません。お怒りはごもっともで、現在総力を挙げて対応しております。",
+       "keywords": [
+        "ご迷惑",
+        "ごめいわく",
+        "ごもっとも",
+        "総力を挙げ",
+        "そうりょくをあげ"
+       ]
+      },
+      {
+       "vi": "Phân chia trách nhiệm và chi phí",
+       "hint": "損害についてはまず保険で補填し、残りの負担については双方で協議させていただければと存じます。",
+       "keywords": [
+        "保険",
+        "ほけん",
+        "協議",
+        "きょうぎ",
+        "補填",
+        "ほてん"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế phòng ngừa",
+       "hint": "今後、規制が変更される際には、業界団体から全会員へ事前に周知していただくようお願いいたします。",
+       "keywords": [
+        "事前に周知",
+        "じぜんにしゅうち",
+        "全会員",
+        "ぜんかいいん",
+        "変更される際",
+        "へんこうされるさい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-intl-forum",
+     "emoji": "🌐",
+     "title": "Dẫn dắt hội thảo quốc tế",
+     "pace": 9,
+     "scene": "Bạn là người điều phối chính (総合司会) một hội thảo quốc tế ba ngôn ngữ ở Tokyo về kinh tế số ASEAN – Nhật Bản.",
+     "sceneForTutor": "Sakura đóng vai diễn giả từ nhiều nước; một diễn giả nói quá giờ, một diễn giả hiểu lầm câu hỏi do phiên dịch (通訳). Học viên phải điều phối khéo, làm rõ hiểu lầm. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Khai mạc và nêu quy tắc thảo luận",
+       "hint": "十一か国からお越しの皆様、ようこそいらっしゃいました。ご発言はお一人八分以内でお願いいたします。",
+       "keywords": [
+        "十一か国",
+        "じゅういっかこく",
+        "八分以内",
+        "はっぷんいない",
+        "ようこそ"
+       ]
+      },
+      {
+       "vi": "Làm rõ hiểu lầm do phiên dịch",
+       "hint": "念のため補足いたしますと、先ほどのご質問はデータの安全性ではなく、データの標準化に関するものでした。",
+       "keywords": [
+        "補足",
+        "ほそく",
+        "念のため",
+        "ねんのため",
+        "標準化",
+        "ひょうじゅんか"
+       ]
+      },
+      {
+       "vi": "Tổng hợp ý kiến của nhiều nước",
+       "hint": "登壇者の皆様のお立場はそれぞれ異なりますが、ルール統一の重要性という点では一致しておられました。",
+       "keywords": [
+        "異なります",
+        "ことなります",
+        "一致",
+        "いっち",
+        "ルール統一",
+        "ルールとういつ"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi gợi mở cho cả hội trường",
+       "hint": "ここで、会場の皆様にもぜひ一つ考えていただきたい問いがございます。",
+       "keywords": [
+        "会場の皆様",
+        "かいじょうのみなさま",
+        "考えていただきたい",
+        "かんがえていただきたい"
+       ]
+      },
+      {
+       "vi": "Tổng kết và bế mạc",
+       "hint": "本フォーラムでは、三つの点で合意に至りました。これをもちまして閉会といたします。",
+       "keywords": [
+        "合意に至",
+        "ごういにいた",
+        "閉会",
+        "へいかい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-strategic-advice",
+     "emoji": "♟️",
+     "title": "Cố vấn chiến lược",
+     "pace": 9,
+     "scene": "Một tập đoàn hàng tiêu dùng Nhật thuê bạn tư vấn chiến lược vào thị trường Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 大川社長, CEO tập đoàn hàng tiêu dùng Nhật, tự tin thái quá, cho rằng 「日本製なら高くても売れる」 và muốn vào Việt Nam bằng giá cao, không cần đối tác. Cần được thuyết phục bằng phân tích sắc bén, không nể nang. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Chỉ ra sai lầm trong giả định",
+       "hint": "失礼を承知で申し上げますが、ベトナムの消費者は「日本製」というだけで商品を選ぶわけではありません。",
+       "keywords": [
+        "失礼を承知",
+        "しつれいをしょうち",
+        "というだけで",
+        "わけではありません"
+       ]
+      },
+      {
+       "vi": "Phân tích thị trường bằng khung rõ ràng",
+       "hint": "消費者、流通、競合という三つの側面から分析してみましょう。",
+       "keywords": [
+        "三つの側面",
+        "みっつのそくめん",
+        "分析",
+        "ぶんせき"
+       ]
+      },
+      {
+       "vi": "Đưa khuyến nghị chiến lược cụ thể",
+       "hint": "現地企業との合弁という形で参入し、地元ブランドの信頼を活用することをお勧めします。",
+       "keywords": [
+        "合弁",
+        "ごうべん",
+        "お勧め",
+        "おすすめ",
+        "参入",
+        "さんにゅう"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nếu làm theo cách cũ",
+       "hint": "このまま高価格路線だけを貫けば、三年以内に二十億円規模の赤字を抱えかねません。",
+       "keywords": [
+        "赤字",
+        "あかじ",
+        "かねません",
+        "高価格路線",
+        "こうかかくろせん"
+       ]
+      },
+      {
+       "vi": "Đề xuất các bước 100 ngày đầu",
+       "hint": "最初の百日間で最も重要なのは、信頼できる提携先を見極めることです。",
+       "keywords": [
+        "百日間",
+        "ひゃくにちかん",
+        "見極め",
+        "みきわめ",
+        "提携先",
+        "ていけいさき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-graduation",
+     "emoji": "🎓",
+     "title": "Phát biểu tốt nghiệp",
+     "pace": 9,
+     "scene": "Bạn được mời phát biểu đại diện cựu du học sinh tại lễ tốt nghiệp (卒業式) của trường đại học ở Tokyo nơi bạn từng học.",
+     "sceneForTutor": "Sakura đóng vai MC và một tân cử nhân hỏi lời khuyên sau bài phát biểu. Đánh giá cảm xúc, câu chuyện cá nhân, thông điệp truyền cảm hứng, đúng văn phong 祝辞. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng kỷ niệm ở trường",
+       "hint": "十年前、初めてこのキャンパスに足を踏み入れたとき、私は「こんにちは」さえまともに言えませんでした。",
+       "keywords": [
+        "十年前",
+        "じゅうねんまえ",
+        "足を踏み入れ",
+        "あしをふみいれ",
+        "まともに"
+       ]
+      },
+      {
+       "vi": "Kể hành trình học tiếng Nhật",
+       "hint": "ひらがなを一文字ずつ覚えるところから始まり、今日こうして皆様の前で日本語でお話しするに至りました。",
+       "keywords": [
+        "一文字ずつ",
+        "ひともじずつ",
+        "に至りました",
+        "にいたりました",
+        "ひらがな"
+       ]
+      },
+      {
+       "vi": "Gửi thông điệp cho tân cử nhân",
+       "hint": "どうか間違えることを恐れないでください。一つひとつの失敗が、皆さんを成長させてくれるはずです。",
+       "keywords": [
+        "恐れないで",
+        "おそれないで",
+        "成長",
+        "せいちょう"
+       ]
+      },
+      {
+       "vi": "Cảm ơn thầy cô và bạn bè",
+       "hint": "辛抱強く導いてくださった先生方、そしていつもそばで支えてくれた友人たちに、心から感謝いたします。",
+       "keywords": [
+        "導いて",
+        "みちびいて",
+        "支えて",
+        "ささえて",
+        "心から感謝",
+        "こころからかんしゃ"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi xin lời khuyên",
+       "hint": "私からの助言は一つだけです。一つの道を選んだら、まずは十年続けてみてください。",
+       "keywords": [
+        "助言",
+        "じょげん",
+        "十年続け",
+        "じゅうねんつづけ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-n1-review-final-call",
+     "emoji": "💖",
+     "title": "Ôn: Cuộc gọi cuối cùng với Sakura",
+     "pace": 9,
+     "scene": "Cuộc gọi cuối cùng của hành trình. Bạn và Sakura nhìn lại chặng đường từ \"はじめまして\" ở Tokyo tới hôm nay.",
+     "sceneForTutor": "Sakura gọi điện chúc mừng học viên hoàn thành chặng N1. Hai người nhìn lại kỷ niệm: ngày đầu tới Tokyo gặp nhau ở ký túc xá (N5), bát ramen đầu tiên, leo núi 高尾山, ăn Tết (お正月) ở nhà Sakura, ca làm thêm ở quán cà phê, đơn hàng đầu tiên ở 合羽橋, phỏng vấn vào 東和商事, những cuộc đàm phán với xưởng ở 岐阜. Học viên nói tiếng Nhật N1 trau chuốt mà chân thành. Bất ngờ nhỏ: Sakura hỏi học viên về dự định 10 năm tới. Kết thúc ấm áp, cảm động. Dùng tiếng Nhật trang trọng N1 (敬語, 改まった表現); mỗi lượt của học viên nên là một đoạn dài, mạch lạc.",
+     "missions": [
+      {
+       "vi": "Nhắc lại kỷ niệm ngày đầu",
+       "hint": "初めて寮で会った日のこと、覚えてる？あの頃の私は「はじめまして、私は…」としか言えなかったよね。",
+       "keywords": [
+        "覚えてる",
+        "おぼえてる",
+        "初めて",
+        "はじめて",
+        "はじめまして"
+       ]
+      },
+      {
+       "vi": "Kể chặng đường đã đi qua",
+       "hint": "ラーメンの注文から始まって、アルバイト、会社勤め、そして取引先との交渉に至るまで、本当に長い道のりだったなあ。",
+       "keywords": [
+        "道のり",
+        "みちのり",
+        "に至るまで",
+        "にいたるまで",
+        "アルバイト"
+       ]
+      },
+      {
+       "vi": "Cảm ơn Sakura bằng lời trang trọng mà chân thành",
+       "hint": "桜、ずっとそばにいてくれて本当にありがとう。桜は私にとって、最高の先生であり、かけがえのない友達だよ。",
+       "keywords": [
+        "ありがとう",
+        "かけがえのない",
+        "そばにいて",
+        "最高の先生",
+        "さいこうのせんせい"
+       ]
+      },
+      {
+       "vi": "Nói dự định 10 năm tới",
+       "hint": "これからの十年は、日本とベトナムの技術協力を、もっと大きな形にしていきたいと思ってるんだ。",
+       "keywords": [
+        "これからの十年",
+        "これからのじゅうねん",
+        "技術協力",
+        "ぎじゅつきょうりょく"
+       ]
+      },
+      {
+       "vi": "Lời chào tạm biệt ấm áp",
+       "hint": "これで終わりじゃなくて、新しい始まりだね。またいつか、東京で会おうね！",
+       "keywords": [
+        "また会おう",
+        "またあおう",
+        "東京で会おう",
+        "とうきょうであおう",
+        "新しい始まり",
+        "あたらしいはじまり"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "ja-n1-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên Cấp 5 · N1",
+  "pace": 9,
+  "scene": "Một ngày trọn vẹn của người làm việc bằng tiếng Nhật cấp cao: điều hành nhóm, trả lời báo chí, đàm phán cấp cao, phản biện ở hội nghị, thuyết trình trước hội đồng và phát biểu trang trọng. Hoàn thành chặng cuối của hành trình. Đạt 2⭐ để tốt nghiệp.",
+  "sceneForTutor": "Bài thi nói cuối Cấp 5 · N1, trộn các chủ đề của cả cấp (quản lý, đàm phán, thuyết trình): Sakura lần lượt đóng vai một nhân viên cấp dưới cần được giao việc và góp ý (quản lý), phóng viên trong buổi họp báo về sự cố sản phẩm (truyền thông), đối tác Nhật đàm phán hợp đồng xuất khẩu đang bế tắc (đàm phán), một diễn giả có lập luận thiếu dữ liệu tại hội nghị (phản biện), hội đồng ba người — chuyên gia công nghệ, nhà kinh tế, nhà hoạch định chính sách — nghe học viên thuyết trình về \"Hợp tác Nhật – Việt trước các xu hướng mới (AI tạo sinh, đồng yên yếu, xã hội siêu già, du lịch inbound)\" và hỏi phản biện gay gắt, cuối cùng là MC buổi tiệc mời học viên phát biểu kết thúc trang trọng. Đánh giá cấu trúc, lập luận, dẫn chứng, 敬語 và văn phong trang trọng, khả năng ứng biến, ngữ pháp N1 (～をもって, ～に至るまで, ～ならではの, ～をおいてほかにない, ～かねない). Mỗi lượt của học viên cần đoạn dài 6–10 câu.",
+  "missions": [
+   {
+    "vi": "Quản lý: giao việc và góp ý cho cấp dưới",
+    "hint": "今回の案件は君に任せたい。ただ、前回の報告書は結論が曖昧だったので、今回は結論から先に書くよう心がけてほしい。",
+    "keywords": [
+     "任せたい",
+     "まかせたい",
+     "曖昧",
+     "あいまい",
+     "心がけ",
+     "こころがけ"
+    ]
+   },
+   {
+    "vi": "Họp báo: xin lỗi và nêu biện pháp",
+    "hint": "このたびの不具合により、お客様に多大なるご迷惑をおかけしましたことを深くお詫び申し上げます。対象製品はすべて無償で交換いたします。",
+    "keywords": [
+     "お詫び申し上げ",
+     "おわびもうしあげ",
+     "無償",
+     "むしょう",
+     "不具合",
+     "ふぐあい"
+    ]
+   },
+   {
+    "vi": "Đàm phán: phá thế bế tắc",
+    "hint": "このままでは平行線のままですので、一度論点を整理し、双方が譲れる点と譲れない点を明確にしてはいかがでしょうか。",
+    "keywords": [
+     "平行線",
+     "へいこうせん",
+     "論点",
+     "ろんてん",
+     "譲れ",
+     "ゆずれ"
+    ]
+   },
+   {
+    "vi": "Hội nghị: phản biện lập luận thiếu dữ liệu",
+    "hint": "大変興味深いご発表でしたが、その結論を導くには、標本の数がいささか少なすぎるのではないでしょうか。",
+    "keywords": [
+     "標本",
+     "ひょうほん",
+     "結論を導く",
+     "けつろんをみちびく",
+     "いささか"
+    ]
+   },
+   {
+    "vi": "Thuyết trình: nêu luận đề và trả lời phản biện",
+    "hint": "本日論証したいのは、日越の協力が今まさに最良の好機を迎えているという点です。ご指摘の課題については、二つの観点からお答えいたします。",
+    "keywords": [
+     "論証",
+     "ろんしょう",
+     "好機",
+     "こうき",
+     "二つの観点",
+     "ふたつのかんてん"
+    ]
+   },
+   {
+    "vi": "Phát biểu kết thúc trang trọng, truyền cảm hứng",
+    "hint": "共に栄える未来を築くことこそ、私たちの世代に課せられた責任であり、また希望でもあります。ご清聴ありがとうございました。",
+    "keywords": [
+     "共に栄える",
+     "ともにさかえる",
+     "課せられた責任",
+     "かせられたせきにん",
+     "ご清聴",
+     "ごせいちょう"
+    ]
+   }
+  ]
+ }
+}

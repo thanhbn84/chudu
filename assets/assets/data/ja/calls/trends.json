@@ -1,0 +1,5080 @@
+{
+ "level": "Xu hướng",
+ "title": "🔥 Nhật Bản và châu Á đang hot",
+ "chapters": [
+  {
+   "title": "🇯🇵 Du khách ồ ạt tới Nhật (N4–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-kyoto-crowd",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🏯",
+     "title": "Kyoto đông nghẹt khách du lịch",
+     "scene": "Sakura vừa đi Kyoto cuối tuần với Yuki về, gọi kể cho bạn nghe: chùa nào cũng đông, xe buýt chật cứng.",
+     "sceneForTutor": "Bạn đóng vai Sakura (桜), vừa đi Kyoto với Yuki. Kể: 清水寺 và 伏見稲荷 rất đông người, phần lớn là khách nước ngoài (外国人観光客); xe buýt đầy không lên được, phải đi bộ; sáng sớm thì ít người hơn. Nhật đang đón lượng khách quốc tế kỷ lục (インバウンド). Hỏi học viên có muốn đi Kyoto không, muốn xem gì. Câu ngắn, ngữ pháp N4.",
+     "missions": [
+      {
+       "vi": "Hỏi chuyến đi Kyoto thế nào",
+       "hint": "京都はどうでしたか。楽しかったですか。",
+       "keywords": [
+        "どうでした",
+        "楽しかった",
+        "たのしかった"
+       ]
+      },
+      {
+       "vi": "Hỏi chùa có đông người không",
+       "hint": "お寺は人がたくさんいましたか。",
+       "keywords": [
+        "たくさん",
+        "混んで",
+        "こんで"
+       ]
+      },
+      {
+       "vi": "Hỏi bạn ấy đi lại bằng gì",
+       "hint": "何で移動しましたか。バスですか。",
+       "keywords": [
+        "移動",
+        "いどう",
+        "何で",
+        "なにで"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn đi vào sáng sớm",
+       "hint": "私は朝早く行きたいです。人が少ないですから。",
+       "keywords": [
+        "朝早く",
+        "あさはやく",
+        "少ない",
+        "すくない"
+       ]
+      },
+      {
+       "vi": "Kể nơi bạn muốn xem",
+       "hint": "金閣寺を見てみたいです。",
+       "keywords": [
+        "見てみたい",
+        "みてみたい",
+        "行ってみたい",
+        "いってみたい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-tax-free",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🛍️",
+     "title": "Mua đồ miễn thuế ở Don Quijote",
+     "scene": "Mẹ bạn sang Tokyo chơi. Hai mẹ con vào cửa hàng ドン・キホーテ ở Shinjuku mua mỹ phẩm, bánh kẹo làm quà, mẹ muốn mua miễn thuế (免税).",
+     "sceneForTutor": "Bạn đóng vai nhân viên cửa hàng (店員) ở ドン・キホーテ 新宿, lịch sự, nói chậm. Giải thích: khách du lịch mua miễn thuế cần hộ chiếu (パスポート), tổng tiền từ 5.000 yên trở lên, làm thủ tục ở quầy 免税カウンター tầng 1. Gợi ý bánh vị 抹茶 là quà rất được ưa chuộng. Ngữ pháp N4.",
+     "missions": [
+      {
+       "vi": "Hỏi món này có được miễn thuế không",
+       "hint": "これは免税になりますか。",
+       "keywords": [
+        "免税",
+        "めんぜい"
+       ]
+      },
+      {
+       "vi": "Hỏi cần mang theo gì",
+       "hint": "何が必要ですか。パスポートでいいですか。",
+       "keywords": [
+        "必要",
+        "ひつよう",
+        "パスポート"
+       ]
+      },
+      {
+       "vi": "Hỏi món quà nào được ưa chuộng",
+       "hint": "お土産に人気があるのはどれですか。",
+       "keywords": [
+        "お土産",
+        "おみやげ",
+        "人気",
+        "にんき"
+       ]
+      },
+      {
+       "vi": "Nói số lượng muốn mua",
+       "hint": "この抹茶のお菓子を五つください。",
+       "keywords": [
+        "五つ",
+        "いつつ",
+        "ください"
+       ]
+      },
+      {
+       "vi": "Hỏi quầy miễn thuế ở đâu",
+       "hint": "免税カウンターはどこですか。",
+       "keywords": [
+        "カウンター",
+        "どこですか"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-kyoto-bus",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🚌",
+     "title": "Bà của Kenta không lên được xe buýt",
+     "scene": "Kenta kể bà cậu ấy sống ở Kyoto than phiền: xe buýt toàn khách du lịch, người dân không lên được. Sakura gọi cho bạn bàn về \"ô nhiễm du lịch\" (観光公害).",
+     "sceneForTutor": "Bạn đóng vai Sakura. Kể: bà của Kenta (健太のおばあさん) ở Kyoto nhiều lần không lên được xe buýt đi bệnh viện vì xe đầy khách và vali (スーツケース). Thành phố đã chạy xe buýt nhanh dành cho du khách (観光特急バス) giá cao hơn và tăng thuế lưu trú (宿泊税). Hiện tượng này gọi là 観光公害 hay オーバーツーリズム. Hỏi quê học viên có chuyện tương tự không. Ngữ pháp N3.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao bà gặp khó khăn",
+       "hint": "健太のおばあさんは、どうして困っているんですか。",
+       "keywords": [
+        "困って",
+        "こまって",
+        "どうして"
+       ]
+      },
+      {
+       "vi": "Bày tỏ sự đồng cảm",
+       "hint": "毎日バスに乗れないなんて、大変ですね。",
+       "keywords": [
+        "大変",
+        "たいへん",
+        "乗れない",
+        "のれない"
+       ]
+      },
+      {
+       "vi": "Hỏi thành phố đã làm gì",
+       "hint": "市はどんな対策をしているんですか。",
+       "keywords": [
+        "対策",
+        "たいさく"
+       ]
+      },
+      {
+       "vi": "Kể chuyện ở quê bạn",
+       "hint": "ベトナムのホイアンも、観光客が多すぎて問題になっています。",
+       "keywords": [
+        "多すぎて",
+        "おおすぎて",
+        "問題",
+        "もんだい"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến của bạn",
+       "hint": "観光客も住んでいる人のことを考えるべきだと思います。",
+       "keywords": [
+        "考えるべき",
+        "かんがえるべき",
+        "住んでいる人",
+        "すんでいるひと"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-dual-price",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🏷️",
+     "title": "Giá hai tầng: khách du lịch trả nhiều hơn?",
+     "scene": "TV đang tranh luận về \"giá hai tầng\" (二重価格): một số lâu đài, nhà hàng thu khách du lịch giá cao hơn người địa phương. Sakura hỏi ý kiến bạn, vì bạn là người nước ngoài sống ở Nhật.",
+     "sceneForTutor": "Bạn đóng vai Sakura. Kể: một số nơi (ví dụ lâu đài 姫路城, vài quán hải sản ở khu du lịch) đã áp dụng hoặc đang bàn giá cao hơn cho người không sống ở địa phương; lý do: chi phí bảo trì, quá đông khách. Ý kiến phản đối: dễ thành phân biệt đối xử (差別), khó kiểm tra ai là cư dân. Hỏi học viên nghĩ sao. Ngữ pháp N2.",
+     "missions": [
+      {
+       "vi": "Hỏi lý do thu giá cao hơn",
+       "hint": "どうして観光客だけ料金を高くするんでしょうか。",
+       "keywords": [
+        "料金",
+        "りょうきん",
+        "高くする",
+        "たかくする"
+       ]
+      },
+      {
+       "vi": "Nêu điểm hợp lý",
+       "hint": "維持費がかかるなら、ある程度は仕方ないと思います。",
+       "keywords": [
+        "維持費",
+        "いじひ",
+        "仕方ない",
+        "しかたない",
+        "ある程度",
+        "あるていど"
+       ]
+      },
+      {
+       "vi": "Nêu điều lo ngại",
+       "hint": "ただ、国籍で値段を分けるのは差別につながりかねません。",
+       "keywords": [
+        "差別",
+        "さべつ",
+        "国籍",
+        "こくせき",
+        "かねません"
+       ]
+      },
+      {
+       "vi": "Hỏi người nước ngoài sống ở Nhật trả giá nào",
+       "hint": "日本に住んでいる外国人は、どちらの料金になるんですか。",
+       "keywords": [
+        "どちらの料金",
+        "どちらのりょうきん",
+        "住んでいる外国人",
+        "すんでいるがいこくじん"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách làm công bằng hơn",
+       "hint": "国籍ではなく、住民かどうかで分ければ、納得しやすいのではないでしょうか。",
+       "keywords": [
+        "住民",
+        "じゅうみん",
+        "納得",
+        "なっとく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-tourist-manners",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "📸",
+     "title": "Phố Gion và chuyện chụp ảnh maiko",
+     "scene": "Bạn đi dạo phố Gion (祇園) ở Kyoto, lỡ đi vào một ngõ riêng có biển cấm chụp ảnh. Một bác trong hội dân phố (町内会) đến nói chuyện.",
+     "sceneForTutor": "Bạn đóng vai ông Yamamoto (山本さん), 60 tuổi, người của 町内会 ở 祇園. Phàn nàn: du khách đuổi theo chụp ảnh maiko (舞妓さん), đi vào ngõ tư (私道), xả rác; giờ có ngõ cấm vào, vi phạm có thể bị phạt tiền. Nói lịch sự nhưng hơi bức xúc; nếu học viên tôn trọng thì vui vẻ chỉ chỗ tham quan đúng cách. Ngữ pháp N2.",
+     "missions": [
+      {
+       "vi": "Xin lỗi vì không biết",
+       "hint": "申し訳ありません。ここが私道だとは知りませんでした。",
+       "keywords": [
+        "申し訳",
+        "もうしわけ",
+        "知りませんでした",
+        "しりませんでした"
+       ]
+      },
+      {
+       "vi": "Hỏi chỗ nào không được chụp",
+       "hint": "撮影してはいけない場所は、どのあたりでしょうか。",
+       "keywords": [
+        "撮影",
+        "さつえい",
+        "いけない場所",
+        "いけないばしょ"
+       ]
+      },
+      {
+       "vi": "Thể hiện sự thông cảm",
+       "hint": "住んでいる方にとっては、毎日のことですから迷惑ですよね。",
+       "keywords": [
+        "迷惑",
+        "めいわく",
+        "住んでいる方",
+        "すんでいるかた"
+       ]
+      },
+      {
+       "vi": "Hỏi nơi nên tham quan",
+       "hint": "マナーを守って楽しめる場所があれば、教えていただけませんか。",
+       "keywords": [
+        "守って",
+        "まもって",
+        "教えていただけ",
+        "おしえていただけ"
+       ]
+      },
+      {
+       "vi": "Hứa sẽ nhắc bạn bè",
+       "hint": "これからは、友達にもマナーを伝えるようにします。",
+       "keywords": [
+        "伝える",
+        "つたえる",
+        "ようにします"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-tourism",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🔁",
+     "title": "Ôn: Phiên dịch cho buổi họp dân về du lịch",
+     "scene": "Bạn làm phiên dịch tình nguyện ở buổi họp (説明会) của thành phố Kyoto, giữa người dân, chủ nhà trọ và cán bộ thành phố, bàn chuyện du khách quá đông.",
+     "sceneForTutor": "Bạn lần lượt đóng vai: cán bộ thành phố (市の職員) giải thích tăng thuế lưu trú (宿泊税) và xe buýt riêng cho du khách; bà chủ nhà trọ (旅館の女将) lo khách giảm; người dân (住民) bức xúc vì ồn ào, rác. Bất ngờ: một người dân hỏi thẳng học viên, là người nước ngoài, nghĩ du khách có nên trả thêm không. Ngữ pháp N1, trang trọng.",
+     "missions": [
+      {
+       "vi": "Tự giới thiệu là phiên dịch",
+       "hint": "本日通訳を務めさせていただきます、ベトナム出身の…と申します。",
+       "keywords": [
+        "通訳",
+        "つうやく",
+        "務めさせて",
+        "つとめさせて"
+       ]
+      },
+      {
+       "vi": "Tóm tắt ý của hai phía",
+       "hint": "要するに、観光収入は欠かせない一方で、住民の生活が脅かされているということですね。",
+       "keywords": [
+        "要するに",
+        "ようするに",
+        "一方で",
+        "いっぽうで",
+        "欠かせない",
+        "かかせない"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi có nên trả thêm",
+       "hint": "外国人の立場から申しますと、環境の保全に使われるのであれば、負担もやむを得ないと思います。",
+       "keywords": [
+        "やむを得ない",
+        "やむをえない",
+        "負担",
+        "ふたん",
+        "立場",
+        "たちば"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "観光客を時間帯や地域で分散させる仕組みが求められるのではないでしょうか。",
+       "keywords": [
+        "分散",
+        "ぶんさん",
+        "仕組み",
+        "しくみ",
+        "求められる",
+        "もとめられる"
+       ]
+      },
+      {
+       "vi": "Kết luận",
+       "hint": "観光と暮らしの両立こそが、持続可能な観光の鍵だと存じます。",
+       "keywords": [
+        "両立",
+        "りょうりつ",
+        "持続可能",
+        "じぞくかのう"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇯🇵 Đu idol, anime & hành hương \"thánh địa\" (N5–N2)",
+   "lessons": [
+    {
+     "id": "ja-trend-oshi",
+     "level": "Cấp 1 · N5",
+     "pace": 2,
+     "emoji": "💖",
+     "title": "Yuki và \"oshi\" của bạn ấy",
+     "scene": "Yuki, bạn cùng phòng của Sakura, vừa đi concert về, mặc toàn đồ màu xanh. Sakura gọi để bạn cùng nghe Yuki kể về \"oshi\" (推し) – thần tượng bạn ấy yêu thích nhất.",
+     "sceneForTutor": "Bạn đóng vai Yuki (ゆき), 20 tuổi, bạn cùng phòng của Sakura. 推し là một ca sĩ trong nhóm nhạc nam (アイドル); màu của anh ấy là xanh (推し色), nên Yuki mặc đồ xanh. Vừa đi concert (ライブ) ở 東京ドーム. Hỏi học viên có 推し không. Câu rất ngắn, N5.",
+     "missions": [
+      {
+       "vi": "Hỏi concert thế nào",
+       "hint": "ライブはどうでしたか。",
+       "keywords": [
+        "ライブ",
+        "どうでした"
+       ]
+      },
+      {
+       "vi": "Hỏi oshi của Yuki là ai",
+       "hint": "ゆきさんの推しはだれですか。",
+       "keywords": [
+        "だれですか",
+        "誰ですか"
+       ]
+      },
+      {
+       "vi": "Khen thần tượng",
+       "hint": "かっこいいですね。",
+       "keywords": [
+        "かっこいい",
+        "すてき",
+        "素敵"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao mặc đồ xanh",
+       "hint": "どうして青い服ですか。",
+       "keywords": [
+        "青い",
+        "あおい",
+        "どうして"
+       ]
+      },
+      {
+       "vi": "Nói về thần tượng của bạn",
+       "hint": "わたしの推しは…です。歌が上手です。",
+       "keywords": [
+        "わたしの推し",
+        "私の推し",
+        "上手",
+        "じょうず"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-oshi-goods",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🧸",
+     "title": "Sắm đồ của \"oshi\": tượng mica, túi itabag",
+     "scene": "Yuki rủ bạn đi Ikebukuro (池袋) mua đồ của nhân vật anime yêu thích (グッズ): móc khoá, tượng mica (アクスタ), túi đầy huy hiệu (痛バッグ).",
+     "sceneForTutor": "Bạn đóng vai Yuki. Giải thích: アクスタ = アクリルスタンド; 痛バッグ = túi gắn đầy huy hiệu (缶バッジ) của oshi; nhiều món bán ngẫu nhiên (ランダム) nên hay bị trùng, phải đổi với người khác (交換). Mỗi tháng Yuki tiêu khoảng 1 vạn yên. Hỏi học viên thích nhân vật nào. N4.",
+     "missions": [
+      {
+       "vi": "Hỏi アクスタ là gì",
+       "hint": "アクスタって何ですか。",
+       "keywords": [
+        "アクスタ",
+        "何ですか",
+        "なんですか"
+       ]
+      },
+      {
+       "vi": "Hỏi mỗi tháng tiêu bao nhiêu",
+       "hint": "毎月いくらぐらい使いますか。",
+       "keywords": [
+        "いくら",
+        "毎月",
+        "まいつき"
+       ]
+      },
+      {
+       "vi": "Bày tỏ ngạc nhiên",
+       "hint": "えっ、そんなに使うんですか。",
+       "keywords": [
+        "そんなに"
+       ]
+      },
+      {
+       "vi": "Đề nghị đổi đồ bị trùng",
+       "hint": "同じのが出たら、交換しましょう。",
+       "keywords": [
+        "交換",
+        "こうかん"
+       ]
+      },
+      {
+       "vi": "Kể nhân vật bạn thích",
+       "hint": "私は『ワンピース』のルフィが好きです。",
+       "keywords": [
+        "好きです",
+        "すきです",
+        "ルフィ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-seichi",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🗻",
+     "title": "Hành hương \"thánh địa\" anime",
+     "scene": "Kenta rủ bạn và Sakura đi \"hành hương thánh địa\" (聖地巡礼): đến những nơi ngoài đời xuất hiện trong anime, chụp ảnh đúng góc như trong phim.",
+     "sceneForTutor": "Bạn đóng vai Kenta (健太), bạn cùng lớp, mê anime. Kể: đã đến bậc thang ở 須賀神社 (四谷) trong phim 『君の名は。』, có rất nhiều người nước ngoài; nhiều thị trấn nhỏ nhờ anime mà đông khách, nhưng cũng có người làm phiền dân địa phương. Lên kế hoạch đi chung cuối tuần. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi 聖地巡礼 nghĩa là gì",
+       "hint": "聖地巡礼って、どういう意味ですか。",
+       "keywords": [
+        "どういう意味",
+        "どういういみ"
+       ]
+      },
+      {
+       "vi": "Hỏi nơi nổi tiếng",
+       "hint": "有名な聖地はどこにありますか。",
+       "keywords": [
+        "有名",
+        "ゆうめい",
+        "どこにあります"
+       ]
+      },
+      {
+       "vi": "Nói bạn đã xem phim đó",
+       "hint": "『君の名は。』なら、ベトナムで見たことがあります。",
+       "keywords": [
+        "見たことがあります",
+        "みたことがあります"
+       ]
+      },
+      {
+       "vi": "Rủ đi chung",
+       "hint": "今度の週末、一緒に行きませんか。",
+       "keywords": [
+        "一緒に",
+        "いっしょに",
+        "行きませんか",
+        "いきませんか"
+       ]
+      },
+      {
+       "vi": "Nhắc giữ phép lịch sự",
+       "hint": "でも、住んでいる人の迷惑にならないように気をつけましょう。",
+       "keywords": [
+        "迷惑",
+        "めいわく",
+        "気をつけ",
+        "きをつけ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-vtuber",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🎮",
+     "title": "VTuber và tiền \"donate\"",
+     "scene": "Kenta khoe đêm qua xem livestream của một VTuber (ブイチューバー) – người phát sóng dùng nhân vật hoạt hình thay cho mặt thật – và đã gửi tiền ủng hộ (投げ銭).",
+     "sceneForTutor": "Bạn đóng vai Kenta. Kể: VTuber là người phát sóng (配信者) dùng hình nhân vật 2D/3D; người xem chat với nhau; gửi 投げ銭 (スパチャ) 500 yên để được đọc tên. Nhiều VTuber Nhật có fan nước ngoài, nói cả tiếng Anh. Hỏi học viên nghĩ sao về việc gửi tiền. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi VTuber khác người phát sóng thường thế nào",
+       "hint": "ブイチューバーって、普通の配信者と何が違うんですか。",
+       "keywords": [
+        "違う",
+        "ちがう",
+        "配信者",
+        "はいしんしゃ"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao gửi tiền",
+       "hint": "どうしてお金を送るんですか。",
+       "keywords": [
+        "お金",
+        "おかね",
+        "送る",
+        "おくる"
+       ]
+      },
+      {
+       "vi": "Khuyên đừng tiêu quá tay",
+       "hint": "応援したい気持ちはわかりますが、使いすぎに注意したほうがいいですよ。",
+       "keywords": [
+        "使いすぎ",
+        "つかいすぎ",
+        "注意",
+        "ちゅうい"
+       ]
+      },
+      {
+       "vi": "Nhờ giới thiệu kênh",
+       "hint": "おすすめのチャンネルを教えてください。",
+       "keywords": [
+        "おすすめ",
+        "チャンネル"
+       ]
+      },
+      {
+       "vi": "Nói có thể dùng để học tiếng Nhật",
+       "hint": "日本語の勉強にもなりそうですね。",
+       "keywords": [
+        "勉強",
+        "べんきょう",
+        "なりそう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-anime-world",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🌏",
+     "title": "Anime Nhật chinh phục thế giới",
+     "scene": "Trong lớp của 佐藤先生, chủ đề thảo luận: vì sao anime, manga Nhật ngày càng được yêu thích ở nước ngoài; bản phim người đóng (実写化) và kịch sân khấu \"2.5 chiều\" (2.5次元舞台).",
+     "sceneForTutor": "Bạn đóng vai thầy Satō (佐藤先生), giáo viên tiếng Nhật, dẫn thảo luận. Ý chính: nhờ các dịch vụ phát trực tuyến (配信サービス) chiếu toàn cầu cùng lúc, anime bùng nổ, doanh thu ở nước ngoài ngày càng lớn; manga đọc trên ứng dụng; nhưng hoạ sĩ hoạt hình (アニメーター) làm việc vất vả, lương thấp. Hỏi ý kiến học viên. N2.",
+     "missions": [
+      {
+       "vi": "Nêu lý do anime được yêu thích",
+       "hint": "配信サービスのおかげで、世界中で同時に見られるようになったからだと思います。",
+       "keywords": [
+        "おかげで",
+        "同時に",
+        "どうじに"
+       ]
+      },
+      {
+       "vi": "Kể về giới trẻ Việt Nam",
+       "hint": "ベトナムでも、若者の間でアニメの影響は大きいです。",
+       "keywords": [
+        "影響",
+        "えいきょう",
+        "若者",
+        "わかもの"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về phim người đóng",
+       "hint": "実写化は原作のイメージが壊れることもあるので、賛否が分かれますね。",
+       "keywords": [
+        "賛否",
+        "さんぴ",
+        "原作",
+        "げんさく"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề của ngành",
+       "hint": "一方で、アニメーターの労働環境が厳しいと聞きました。",
+       "keywords": [
+        "労働環境",
+        "ろうどうかんきょう",
+        "厳しい",
+        "きびしい"
+       ]
+      },
+      {
+       "vi": "Hỏi ý kiến thầy",
+       "hint": "先生は、この人気がこれからも続くとお考えですか。",
+       "keywords": [
+        "続く",
+        "つづく",
+        "お考え",
+        "おかんがえ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-comiket",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🔁",
+     "title": "Ôn: Đi Comiket cùng Yuki và Kenta",
+     "scene": "Mùa đông, bạn cùng Yuki và Kenta đi hội chợ truyện tranh lớn nhất Nhật – Comic Market (コミケ) ở Tokyo Big Sight. Đông nghịt, phải lên kế hoạch kỹ.",
+     "sceneForTutor": "Bạn lần lượt đóng vai Yuki, Kenta và một nhân viên tình nguyện (スタッフ). Yuki muốn mua sách tự xuất bản (同人誌) của oshi, Kenta muốn xem cosplay (コスプレ). Bất ngờ: Kenta bị lạc (はぐれた), điện thoại hết pin; học viên phải hỏi nhân viên và tả Kenta (cao, đeo ba lô xanh). Cuối cùng cả nhóm bàn chi tiêu cho 推し活 bao nhiêu là vừa. N2.",
+     "missions": [
+      {
+       "vi": "Đề xuất kế hoạch",
+       "hint": "混む前に、まず同人誌を買って、それからコスプレを見に行きましょう。",
+       "keywords": [
+        "混む前に",
+        "こむまえに",
+        "それから"
+       ]
+      },
+      {
+       "vi": "Nhờ nhân viên tìm bạn",
+       "hint": "すみません、友達とはぐれてしまったんですが、迷子の案内はどこでしょうか。",
+       "keywords": [
+        "はぐれて",
+        "迷子",
+        "まいご",
+        "案内",
+        "あんない"
+       ]
+      },
+      {
+       "vi": "Tả người bạn bị lạc",
+       "hint": "背が高くて、青いリュックを背負っている男性です。",
+       "keywords": [
+        "背が高く",
+        "せがたかく",
+        "背負って",
+        "せおって",
+        "リュック"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến về chi tiêu",
+       "hint": "推し活は生活に支障が出ない範囲で楽しむのが一番だと思います。",
+       "keywords": [
+        "支障",
+        "ししょう",
+        "範囲",
+        "はんい"
+       ]
+      },
+      {
+       "vi": "Tổng kết ngày đi chơi",
+       "hint": "大変だったけど、日本のオタク文化を肌で感じられてよかったです。",
+       "keywords": [
+        "肌で感じ",
+        "はだでかんじ",
+        "オタク文化",
+        "おたくぶんか"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇯🇵 AI, robot & thiếu người làm (N4–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-cat-robot",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🤖",
+     "title": "Robot mèo bưng món ở nhà hàng gia đình",
+     "scene": "Bạn và Sakura ăn trưa ở một nhà hàng gia đình (ファミレス). Đồ ăn được một robot hình mèo (配膳ロボット) mang ra tận bàn.",
+     "sceneForTutor": "Bạn đóng vai Sakura. Giải thích: gọi món bằng máy tính bảng (タブレット), robot mang đồ ăn tới, khách tự lấy đĩa; vì thiếu nhân viên (人手不足) nên nhiều quán dùng robot. Robot kêu \"ニャー\" và có mặt cười. Hỏi ở Việt Nam có không. N4.",
+     "missions": [
+      {
+       "vi": "Ngạc nhiên vì robot",
+       "hint": "わあ、ロボットが料理を運んできましたね。",
+       "keywords": [
+        "運んで",
+        "はこんで",
+        "ロボットが"
+       ]
+      },
+      {
+       "vi": "Hỏi cách gọi món",
+       "hint": "注文はどうやってするんですか。",
+       "keywords": [
+        "注文",
+        "ちゅうもん",
+        "どうやって"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao dùng robot",
+       "hint": "どうしてロボットを使っているんですか。",
+       "keywords": [
+        "どうして",
+        "使っている",
+        "つかっている"
+       ]
+      },
+      {
+       "vi": "Kể ở Việt Nam",
+       "hint": "ベトナムではまだあまり見ません。",
+       "keywords": [
+        "あまり見ません",
+        "あまりみません",
+        "見たことがない",
+        "みたことがない"
+       ]
+      },
+      {
+       "vi": "Nêu cảm nghĩ",
+       "hint": "便利ですが、人と話せないのは少しさびしいです。",
+       "keywords": [
+        "便利",
+        "べんり",
+        "さびしい",
+        "寂しい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-self-checkout",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🏪",
+     "title": "Konbini tự thanh toán và nhân viên ảo",
+     "scene": "Bạn làm thêm ở cửa hàng tiện lợi. Cửa hàng mới lắp máy tự thanh toán (セルフレジ) và có \"nhân viên ảo\" (アバター) trên màn hình. Chị quản lý giải thích.",
+     "sceneForTutor": "Bạn đóng vai chị Kobayashi (小林さん), quản lý (店長) konbini. Giải thích: セルフレジ giúp giảm việc; nhân viên ảo trên màn hình là người làm việc ở nhà điều khiển từ xa; ban đêm robot xếp đồ uống vào tủ. Dặn học viên hướng dẫn khách lớn tuổi cách dùng máy. Sau đó đóng vai một bà cụ (おばあさん) không biết dùng máy. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao lắp máy",
+       "hint": "どうしてセルフレジを入れることになったんですか。",
+       "keywords": [
+        "セルフレジ",
+        "入れる",
+        "いれる"
+       ]
+      },
+      {
+       "vi": "Hỏi về nhân viên ảo",
+       "hint": "画面の中の店員さんは、どこで働いているんですか。",
+       "keywords": [
+        "画面",
+        "がめん",
+        "どこで働いて",
+        "どこではたらいて"
+       ]
+      },
+      {
+       "vi": "Hướng dẫn bà cụ dùng máy",
+       "hint": "バーコードをここにかざしてから、お支払い方法を選んでください。",
+       "keywords": [
+        "かざして",
+        "支払い",
+        "しはらい",
+        "選んで",
+        "えらんで"
+       ]
+      },
+      {
+       "vi": "Nói nỗi lo mất việc",
+       "hint": "機械が増えると、私たちの仕事がなくなってしまうんじゃないでしょうか。",
+       "keywords": [
+        "なくなって",
+        "機械",
+        "きかい"
+       ]
+      },
+      {
+       "vi": "Tóm tắt điều đã học",
+       "hint": "つまり、機械に任せられることは任せて、人は接客に集中するということですね。",
+       "keywords": [
+        "任せ",
+        "まかせ",
+        "集中",
+        "しゅうちゅう",
+        "接客",
+        "せっきゃく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-labor-shortage",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🧑‍🍳",
+     "title": "Quán của bà Tanaka thiếu người làm",
+     "scene": "Bà Tanaka, chủ nhà của bạn, còn có một quán cơm nhỏ. Bà than không tuyển được nhân viên, phải đóng cửa sớm, và hỏi bạn có bạn người Việt nào muốn làm không.",
+     "sceneForTutor": "Bạn đóng vai bà Tanaka (田中さん), chủ nhà, ngoài 60 tuổi, có quán cơm suất (定食屋). Kể: người trẻ ít, đăng tuyển mãi không ai đến; nhiều quán phải giảm giờ mở cửa; nhiều người nước ngoài làm theo visa \"kỹ năng đặc định\" (特定技能). Lương giờ 1.200 yên, làm buổi tối. Nhờ học viên giới thiệu bạn. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi tình hình quán",
+       "hint": "最近、お店の調子はどうですか。",
+       "keywords": [
+        "調子",
+        "ちょうし",
+        "最近",
+        "さいきん"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao không tuyển được",
+       "hint": "どうしてアルバイトが集まらないんでしょうか。",
+       "keywords": [
+        "集まらない",
+        "あつまらない",
+        "アルバイト"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bạn của bạn",
+       "hint": "ベトナム人の友達で、飲食店で働きたい人がいます。",
+       "keywords": [
+        "働きたい",
+        "はたらきたい",
+        "飲食店",
+        "いんしょくてん"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện làm việc",
+       "hint": "時給や働く時間を教えていただけますか。",
+       "keywords": [
+        "時給",
+        "じきゅう",
+        "働く時間",
+        "はたらくじかん"
+       ]
+      },
+      {
+       "vi": "Hứa sẽ liên lạc lại",
+       "hint": "友達に聞いてみて、また連絡しますね。",
+       "keywords": [
+        "聞いてみて",
+        "きいてみて",
+        "連絡",
+        "れんらく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-genai-report",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "✍️",
+     "title": "Dùng AI viết báo cáo – được không?",
+     "scene": "Thầy Satō nhắc cả lớp vì nhiều sinh viên nộp báo cáo (レポート) do AI tạo sinh (生成エーアイ) viết. Sakura gọi hỏi bạn dùng AI để học thế nào cho đúng.",
+     "sceneForTutor": "Bạn đóng vai Sakura, nói thân mật. Kể: trường yêu cầu ghi rõ nếu dùng 生成エーアイ; 佐藤先生 nói dùng để tìm ý thì được, chép nguyên văn là gian lận (不正); AI đôi khi trả lời nghe rất hợp lý nhưng sai (もっともらしい嘘). Nhiều công ty Nhật cũng đã đưa AI vào công việc. Hỏi học viên dùng thế nào. N2.",
+     "missions": [
+      {
+       "vi": "Hỏi quy định của trường",
+       "hint": "大学では、生成エーアイの使用についてどんなルールがあるの？",
+       "keywords": [
+        "ルール",
+        "使用について",
+        "しようについて"
+       ]
+      },
+      {
+       "vi": "Kể cách bạn dùng",
+       "hint": "私はアイデアを整理するときだけ使っていて、文章は自分で書いてるよ。",
+       "keywords": [
+        "整理",
+        "せいり",
+        "自分で書",
+        "じぶんでか"
+       ]
+      },
+      {
+       "vi": "Nói về rủi ro",
+       "hint": "エーアイの答えはもっともらしいけど、間違っていることもあるから、必ず確認しないと。",
+       "keywords": [
+        "もっともらしい",
+        "間違って",
+        "まちがって",
+        "確認",
+        "かくにん"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm",
+       "hint": "丸写しは論外だけど、道具として使いこなす力も大事だと思う。",
+       "keywords": [
+        "丸写し",
+        "まるうつし",
+        "使いこなす",
+        "つかいこなす",
+        "論外",
+        "ろんがい"
+       ]
+      },
+      {
+       "vi": "Hỏi về công ty Nhật",
+       "hint": "日本の会社でも、もう仕事で使われてるのかな。",
+       "keywords": [
+        "仕事で",
+        "しごとで",
+        "会社でも",
+        "かいしゃでも"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-dx-hanko",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "📠",
+     "title": "Từ con dấu và fax sang chuyển đổi số",
+     "scene": "Bạn thực tập ở một công ty Nhật lâu đời, vẫn đóng dấu (ハンコ) và gửi fax. Trưởng nhóm cho bạn tham gia dự án chuyển đổi số (DX).",
+     "sceneForTutor": "Bạn đóng vai anh Morita (森田さん), 35 tuổi, trưởng nhóm. Giải thích: giấy tờ phải có ハンコ của 3 người, mất cả tuần; khách hàng cũ chỉ dùng fax; công ty muốn bỏ giấy (ペーパーレス), dùng hợp đồng điện tử (電子契約) và AI đọc hoá đơn; nhân viên lớn tuổi phản đối. Hỏi ý kiến học viên. N2, kính ngữ vừa phải.",
+     "missions": [
+      {
+       "vi": "Hỏi quy trình hiện tại mất bao lâu",
+       "hint": "現在、書類の承認にはどのくらい時間がかかっているんでしょうか。",
+       "keywords": [
+        "承認",
+        "しょうにん",
+        "どのくらい時間",
+        "どのくらいじかん"
+       ]
+      },
+      {
+       "vi": "Đề xuất hợp đồng điện tử",
+       "hint": "電子契約を導入すれば、ハンコをもらうために出社する必要がなくなります。",
+       "keywords": [
+        "導入",
+        "どうにゅう",
+        "電子契約",
+        "でんしけいやく",
+        "出社",
+        "しゅっしゃ"
+       ]
+      },
+      {
+       "vi": "Nói về người phản đối",
+       "hint": "ただ、慣れたやり方を変えることに抵抗がある方もいらっしゃるかと思います。",
+       "keywords": [
+        "抵抗",
+        "ていこう",
+        "慣れた",
+        "なれた"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách thuyết phục",
+       "hint": "まずは一つの部署で試して、効果を数字で示してはいかがでしょうか。",
+       "keywords": [
+        "試して",
+        "ためして",
+        "効果",
+        "こうか",
+        "数字",
+        "すうじ"
+       ]
+      },
+      {
+       "vi": "Xin nhận phần việc",
+       "hint": "もしよろしければ、マニュアル作りは私に担当させてください。",
+       "keywords": [
+        "担当",
+        "たんとう",
+        "マニュアル"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-care-robot",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🔁",
+     "title": "Ôn: Hội thảo về robot chăm sóc người già",
+     "scene": "Bạn tham gia hội thảo sinh viên quốc tế ở Tokyo: dân số già, thiếu người làm, và robot/AI trong chăm sóc người già (介護).",
+     "sceneForTutor": "Bạn lần lượt đóng vai: người dẫn chương trình (司会) Sakura; một điều dưỡng (介護士) kể robot hỗ trợ bế người, cảm biến ban đêm giúp giảm việc nhưng người già vẫn cần trò chuyện; một sinh viên phản biện rằng phụ thuộc máy móc sẽ làm mất tình người. Bất ngờ: được hỏi Việt Nam sau này cũng già hoá thì học được gì từ Nhật. N1, trang trọng.",
+     "missions": [
+      {
+       "vi": "Mở đầu phần phát biểu",
+       "hint": "少子高齢化が進む日本において、人手不足はもはや避けて通れない課題です。",
+       "keywords": [
+        "避けて通れない",
+        "さけてとおれない",
+        "少子高齢化",
+        "しょうしこうれいか",
+        "もはや"
+       ]
+      },
+      {
+       "vi": "Nêu lợi ích của robot",
+       "hint": "介護ロボットの導入により、職員の身体的な負担が大幅に軽減されると考えられます。",
+       "keywords": [
+        "軽減",
+        "けいげん",
+        "大幅",
+        "おおはば",
+        "身体的",
+        "しんたいてき"
+       ]
+      },
+      {
+       "vi": "Phản biện ý \"mất tình người\"",
+       "hint": "機械に任せるからこそ、人は心のケアに時間を割けるのではないでしょうか。",
+       "keywords": [
+        "からこそ",
+        "割ける",
+        "さける",
+        "心のケア",
+        "こころのケア"
+       ]
+      },
+      {
+       "vi": "Liên hệ với Việt Nam",
+       "hint": "ベトナムもいずれ高齢化に直面するため、日本の経験は大いに参考になります。",
+       "keywords": [
+        "直面",
+        "ちょくめん",
+        "参考",
+        "さんこう",
+        "いずれ"
+       ]
+      },
+      {
+       "vi": "Kết luận",
+       "hint": "技術と人の温かさを両立させてこそ、真の解決につながると確信しております。",
+       "keywords": [
+        "両立",
+        "りょうりつ",
+        "確信",
+        "かくしん",
+        "温かさ",
+        "あたたかさ"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇯🇵 Cách làm việc mới: nghề tay trái, nhảy việc (N3–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-fukugyo",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "💼",
+     "title": "Anh khoá trên làm nghề tay trái",
+     "scene": "Kenta kể anh khoá trên (先輩) vừa đi làm công ty vừa làm nghề tay trái (副業): dựng video cho YouTuber vào buổi tối.",
+     "sceneForTutor": "Bạn đóng vai Kenta. Kể: 高橋先輩 26 tuổi; công ty bây giờ cho phép 副業; nhận việc dựng video (動画編集) qua trang việc làm online (クラウドソーシング), thêm khoảng 5 vạn yên/tháng; nhưng ngủ ít, hay mệt. Hỏi học viên muốn làm 副業 gì. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi công ty có cho phép không",
+       "hint": "会社は副業をしてもいいんですか。",
+       "keywords": [
+        "してもいい",
+        "会社は",
+        "かいしゃは"
+       ]
+      },
+      {
+       "vi": "Hỏi kiếm được bao nhiêu",
+       "hint": "副業で月にどのくらい稼げるんですか。",
+       "keywords": [
+        "稼げる",
+        "かせげる",
+        "どのくらい"
+       ]
+      },
+      {
+       "vi": "Hỏi có vất vả không",
+       "hint": "本業と両方やるのは大変じゃないですか。",
+       "keywords": [
+        "両方",
+        "りょうほう",
+        "本業",
+        "ほんぎょう"
+       ]
+      },
+      {
+       "vi": "Nói nghề tay trái bạn muốn làm",
+       "hint": "私だったら、ベトナム語の翻訳の副業をしてみたいです。",
+       "keywords": [
+        "翻訳",
+        "ほんやく",
+        "してみたい"
+       ]
+      },
+      {
+       "vi": "Nêu nhận xét",
+       "hint": "好きなことでお金がもらえるなんて、いい時代になりましたね。",
+       "keywords": [
+        "いい時代",
+        "いいじだい",
+        "好きなこと",
+        "すきなこと"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-job-change",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🔄",
+     "title": "Nhảy việc không còn là chuyện lạ",
+     "scene": "Chị gái của Sakura, đi làm được 3 năm, đang tính chuyển việc (転職). Sakura gọi cùng bạn để nghe chị ấy chia sẻ.",
+     "sceneForTutor": "Bạn đóng vai chị Haruka (はるか), chị của Sakura, 25 tuổi, làm ở ngân hàng. Kể: ngày xưa làm một công ty cả đời (終身雇用), giờ 転職 rất phổ biến; dùng ứng dụng tìm việc (転職アプリ), có công ty chủ động mời (スカウト); bạn cô còn dùng dịch vụ báo nghỉ việc hộ (退職代行) để khỏi phải nói với sếp. Hỏi học viên nghĩ sao. N2.",
+     "missions": [
+      {
+       "vi": "Hỏi lý do muốn chuyển việc",
+       "hint": "どうして転職しようと思ったんですか。",
+       "keywords": [
+        "転職しよう",
+        "てんしょくしよう",
+        "思ったんですか",
+        "おもったんですか"
+       ]
+      },
+      {
+       "vi": "So sánh xưa và nay",
+       "hint": "昔は一つの会社に一生勤めるのが当たり前だったそうですね。",
+       "keywords": [
+        "当たり前",
+        "あたりまえ",
+        "一生",
+        "いっしょう",
+        "勤める",
+        "つとめる"
+       ]
+      },
+      {
+       "vi": "Ngạc nhiên về dịch vụ báo nghỉ hộ",
+       "hint": "退職を代わりに伝えてくれるサービスがあるなんて、驚きました。",
+       "keywords": [
+        "代わりに",
+        "かわりに",
+        "驚き",
+        "おどろき"
+       ]
+      },
+      {
+       "vi": "Nêu ý kiến",
+       "hint": "キャリアアップのための転職なら、前向きな選択だと思います。",
+       "keywords": [
+        "前向き",
+        "まえむき",
+        "選択",
+        "せんたく",
+        "キャリアアップ"
+       ]
+      },
+      {
+       "vi": "Chúc chị ấy",
+       "hint": "新しい職場が見つかるといいですね。応援しています。",
+       "keywords": [
+        "応援",
+        "おうえん",
+        "見つかる",
+        "みつかる"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-four-day-week",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "📅",
+     "title": "Tuần làm 4 ngày và làm từ xa",
+     "scene": "Tin tức: chính quyền Tokyo và một số công ty cho nhân viên nghỉ 3 ngày/tuần (週休3日), làm từ xa (リモートワーク). Bạn và Sakura bàn xem sau này muốn làm việc kiểu nào.",
+     "sceneForTutor": "Bạn đóng vai Sakura, nói thân mật. Ý: 週休3日 thường là mỗi ngày làm dài hơn hoặc giảm lương tương ứng; giúp vừa nuôi con vừa chăm người thân; リモートワーク tiện nhưng cô đơn, khó trao đổi; sau dịch nhiều công ty lại yêu cầu lên văn phòng (出社回帰). Hỏi học viên chọn gì. N2.",
+     "missions": [
+      {
+       "vi": "Hỏi lương có giữ nguyên không",
+       "hint": "週休3日って、給料はそのままなの？",
+       "keywords": [
+        "給料",
+        "きゅうりょう",
+        "そのまま"
+       ]
+      },
+      {
+       "vi": "Nêu ưu điểm",
+       "hint": "休みが増えれば、子育てや介護と両立しやすくなるよね。",
+       "keywords": [
+        "両立",
+        "りょうりつ",
+        "子育て",
+        "こそだて"
+       ]
+      },
+      {
+       "vi": "Nêu nhược điểm của làm từ xa",
+       "hint": "でも、リモートだと同僚と雑談する機会が減って、孤独を感じそう。",
+       "keywords": [
+        "孤独",
+        "こどく",
+        "雑談",
+        "ざつだん",
+        "機会",
+        "きかい"
+       ]
+      },
+      {
+       "vi": "Nói kiểu làm việc bạn chọn",
+       "hint": "私なら、週に2日は出社して、残りは在宅にしたいな。",
+       "keywords": [
+        "在宅",
+        "ざいたく",
+        "出社",
+        "しゅっしゃ"
+       ]
+      },
+      {
+       "vi": "Hỏi lại Sakura",
+       "hint": "桜はどんな働き方が理想？",
+       "keywords": [
+        "理想",
+        "りそう",
+        "働き方",
+        "はたらきかた"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-reskilling",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "📚",
+     "title": "Học lại kỹ năng ở tuổi 45",
+     "scene": "Ông Suzuki, hàng xóm, 45 tuổi, làm ở nhà máy. Công ty khuyến khích học lại kỹ năng (リスキリング) về dữ liệu và AI, nhà nước còn hỗ trợ học phí. Ông nhờ bạn cho lời khuyên.",
+     "sceneForTutor": "Bạn đóng vai ông Suzuki (鈴木さん), 45 tuổi, hàng xóm, quản lý sản xuất ở nhà máy ô tô. Lo: công việc bị tự động hoá; phân vân học lập trình (プログラミング) hay phân tích dữ liệu (データ分析) online buổi tối; sợ lớn tuổi rồi khó học. Học viên học IT nên cho lời khuyên. N2.",
+     "missions": [
+      {
+       "vi": "Hỏi điều gì khiến ông bắt đầu",
+       "hint": "リスキリングを始めようと思われたきっかけは何ですか。",
+       "keywords": [
+        "きっかけ",
+        "思われた",
+        "おもわれた"
+       ]
+      },
+      {
+       "vi": "Động viên ông",
+       "hint": "年齢は関係ないと思います。経験がある分、理解も早いはずです。",
+       "keywords": [
+        "関係ない",
+        "かんけいない",
+        "経験がある分",
+        "けいけんがあるぶん"
+       ]
+      },
+      {
+       "vi": "Khuyên chọn môn học",
+       "hint": "工場のデータを扱ってこられたなら、データ分析のほうが活かせるのではないでしょうか。",
+       "keywords": [
+        "データ分析",
+        "データぶんせき",
+        "活かせる",
+        "いかせる"
+       ]
+      },
+      {
+       "vi": "Hỏi về hỗ trợ học phí",
+       "hint": "国の補助金を使えば、受講料はどのくらい安くなるんですか。",
+       "keywords": [
+        "補助金",
+        "ほじょきん",
+        "受講料",
+        "じゅこうりょう"
+       ]
+      },
+      {
+       "vi": "Đề nghị giúp đỡ",
+       "hint": "わからないことがあれば、いつでも聞いてください。一緒に勉強しましょう。",
+       "keywords": [
+        "いつでも",
+        "一緒に",
+        "いっしょに"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-quiet-quitting",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "😶",
+     "title": "\"Nghỉ việc trong im lặng\" – chỉ làm đủ phần mình",
+     "scene": "Một bài báo về \"nghỉ việc trong im lặng\" (静かな退職): người trẻ vẫn đi làm nhưng chỉ làm đúng phần tối thiểu, không làm thêm giờ, không mong thăng chức. Sakura và bạn tranh luận.",
+     "sceneForTutor": "Bạn đóng vai Sakura, đứng ở phía phản biện (hơi bênh cách làm việc chăm chỉ kiểu cũ), nói thân mật. Ý: thế hệ trẻ coi trọng cân bằng (ワークライフバランス); văn hoá làm thêm giờ (残業) và chết vì làm việc quá sức (過労死) từng là vấn đề lớn; nhưng nếu ai cũng làm tối thiểu thì tổ chức mất sức sống; cấp trên khó đánh giá. N1, lập luận chặt.",
+     "missions": [
+      {
+       "vi": "Định nghĩa bằng lời của bạn",
+       "hint": "要は、辞めずに必要最低限の仕事だけをこなす働き方ということだよね。",
+       "keywords": [
+        "最低限",
+        "さいていげん",
+        "要は",
+        "ようは",
+        "こなす"
+       ]
+      },
+      {
+       "vi": "Bênh vực người trẻ",
+       "hint": "長時間労働が美徳とされてきた反動とも言えるんじゃないかな。",
+       "keywords": [
+        "反動",
+        "はんどう",
+        "美徳",
+        "びとく",
+        "長時間労働",
+        "ちょうじかんろうどう"
+       ]
+      },
+      {
+       "vi": "Thừa nhận mặt trái",
+       "hint": "とはいえ、皆がそうなれば組織の活力が失われかねないのも事実だね。",
+       "keywords": [
+        "とはいえ",
+        "失われかねない",
+        "うしなわれかねない",
+        "活力",
+        "かつりょく"
+       ]
+      },
+      {
+       "vi": "Chỉ ra nguyên nhân gốc",
+       "hint": "結局は、評価制度が努力に見合っていないことが根本的な原因だと思う。",
+       "keywords": [
+        "見合って",
+        "みあって",
+        "根本的",
+        "こんぽんてき",
+        "評価制度",
+        "ひょうかせいど"
+       ]
+      },
+      {
+       "vi": "Hỏi lại Sakura",
+       "hint": "桜自身は、就職したらどこまで仕事に打ち込むつもり？",
+       "keywords": [
+        "打ち込む",
+        "うちこむ",
+        "どこまで"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-interview",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "🔁",
+     "title": "Ôn: Phỏng vấn ở công ty có cách làm việc mới",
+     "scene": "Bạn phỏng vấn vòng cuối (最終面接) ở một công ty IT ở Tokyo, nơi cho làm từ xa, cho phép nghề tay trái và có chế độ học lại kỹ năng.",
+     "sceneForTutor": "Bạn lần lượt đóng vai trưởng phòng nhân sự (人事部長, ông Ishikawa 石川部長) và một nhân viên trẻ ngồi cùng. Hỏi: lý do chọn công ty, quan điểm về 副業, kế hoạch nghề nghiệp 5 năm. Bất ngờ: hỏi thẳng \"nếu nơi khác trả lương cao hơn thì có nhảy việc không\". N1, kính ngữ.",
+     "missions": [
+      {
+       "vi": "Nêu lý do chọn công ty",
+       "hint": "御社の柔軟な働き方と、社員の学び直しを支援する姿勢に強く惹かれました。",
+       "keywords": [
+        "柔軟",
+        "じゅうなん",
+        "惹かれ",
+        "ひかれ",
+        "姿勢",
+        "しせい"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về nghề tay trái",
+       "hint": "副業で得た知見を本業に還元できれば、双方にとって有益だと考えております。",
+       "keywords": [
+        "還元",
+        "かんげん",
+        "有益",
+        "ゆうえき",
+        "知見",
+        "ちけん"
+       ]
+      },
+      {
+       "vi": "Nói kế hoạch 5 năm",
+       "hint": "五年後には、日本とベトナムの架け橋となるプロジェクトを率いていたいと存じます。",
+       "keywords": [
+        "架け橋",
+        "かけはし",
+        "率いて",
+        "ひきいて"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi bất ngờ",
+       "hint": "給与も大切ですが、それ以上に成長できる環境を重視しておりますので、安易に転職するつもりはございません。",
+       "keywords": [
+        "安易",
+        "あんい",
+        "重視",
+        "じゅうし",
+        "成長",
+        "せいちょう"
+       ]
+      },
+      {
+       "vi": "Cảm ơn khi kết thúc",
+       "hint": "本日は貴重なお時間をいただき、誠にありがとうございました。",
+       "keywords": [
+        "貴重",
+        "きちょう",
+        "誠に",
+        "まことに"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇯🇵 Đồng yên yếu, giá tăng & sống tiết kiệm (N5–N2)",
+   "lessons": [
+    {
+     "id": "ja-trend-100yen-shop",
+     "level": "Cấp 1 · N5",
+     "pace": 2,
+     "emoji": "💯",
+     "title": "Đi cửa hàng 100 yên với Yuki",
+     "scene": "Bạn mới sang Nhật. Yuki dẫn bạn đi cửa hàng đồng giá 100 yên (100円ショップ) mua đồ dùng cho phòng.",
+     "sceneForTutor": "Bạn đóng vai Yuki. Cửa hàng có cốc, đũa, hộp, văn phòng phẩm; hầu hết 100 yên (cộng thuế là 110 yên), một số món 300 hoặc 500 yên. Giá cả tăng nên rất nhiều người thích mua ở đây. Câu rất ngắn, N5.",
+     "missions": [
+      {
+       "vi": "Hỏi giá",
+       "hint": "これはいくらですか。",
+       "keywords": [
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Ngạc nhiên vì rẻ",
+       "hint": "とても安いですね。",
+       "keywords": [
+        "安い",
+        "やすい"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn mua cốc và đũa",
+       "hint": "コップとはしがほしいです。",
+       "keywords": [
+        "コップ",
+        "ほしい"
+       ]
+      },
+      {
+       "vi": "Hỏi chỗ để cốc",
+       "hint": "コップはどこですか。",
+       "keywords": [
+        "どこですか"
+       ]
+      },
+      {
+       "vi": "Nói bạn mua hai cái",
+       "hint": "これを二つ買います。",
+       "keywords": [
+        "買います",
+        "かいます",
+        "二つ",
+        "ふたつ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-mercari",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "📦",
+     "title": "Bán quần áo cũ trên Mercari",
+     "scene": "Trước khi về nước nghỉ hè, Yuki chỉ bạn bán quần áo không mặc nữa trên ứng dụng chợ đồ cũ (フリマアプリ) メルカリ.",
+     "sceneForTutor": "Bạn đóng vai Yuki. Hướng dẫn: chụp ảnh, viết mô tả, đặt giá; bán được thì mang ra konbini gửi đi; đồ hiệu bán được giá. Giới trẻ Nhật thích mua đồ cũ (古着) vì giá cả tăng và tốt cho môi trường. N4.",
+     "missions": [
+      {
+       "vi": "Hỏi cách bán",
+       "hint": "メルカリで売りたいんですが、どうすればいいですか。",
+       "keywords": [
+        "売りたい",
+        "うりたい",
+        "どうすれば"
+       ]
+      },
+      {
+       "vi": "Hỏi nên bán giá bao nhiêu",
+       "hint": "このセーターはいくらで売れると思いますか。",
+       "keywords": [
+        "売れる",
+        "うれる",
+        "いくらで"
+       ]
+      },
+      {
+       "vi": "Hỏi cách gửi hàng",
+       "hint": "売れたら、どうやって送りますか。",
+       "keywords": [
+        "送ります",
+        "おくります",
+        "どうやって"
+       ]
+      },
+      {
+       "vi": "Nói bạn cũng muốn mua đồ cũ",
+       "hint": "私も古着を買ってみたいです。",
+       "keywords": [
+        "古着",
+        "ふるぎ",
+        "買ってみたい",
+        "かってみたい"
+       ]
+      },
+      {
+       "vi": "Cảm ơn Yuki",
+       "hint": "教えてくれて、ありがとう。助かります。",
+       "keywords": [
+        "助かり",
+        "たすかり",
+        "ありがとう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-cashless",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "📱",
+     "title": "Trả tiền bằng điện thoại",
+     "scene": "Bạn đi ăn ramen với Sakura. Quán chỉ có máy bán vé (券売機) nhận tiền mặt, nhưng ở konbini sau đó Sakura trả bằng mã QR trên điện thoại.",
+     "sceneForTutor": "Bạn đóng vai Sakura. Kể: người Nhật trước đây thích tiền mặt, giờ nhiều người trả bằng điện thoại (QRコード決済) hoặc thẻ đi tàu (Suica); nhưng vẫn có quán nhỏ chỉ nhận tiền mặt (現金のみ). N4.",
+     "missions": [
+      {
+       "vi": "Hỏi bạn ấy trả bằng gì",
+       "hint": "何で払いましたか。",
+       "keywords": [
+        "払い",
+        "はらい",
+        "何で",
+        "なにで"
+       ]
+      },
+      {
+       "vi": "Hỏi dùng có dễ không",
+       "hint": "スマホで払うのは、かんたんですか。",
+       "keywords": [
+        "かんたん",
+        "簡単"
+       ]
+      },
+      {
+       "vi": "Kể ở Việt Nam",
+       "hint": "ベトナムでも、スマホで払う人が多いですよ。",
+       "keywords": [
+        "多い",
+        "おおい",
+        "ベトナムでも"
+       ]
+      },
+      {
+       "vi": "Hỏi về quán chỉ nhận tiền mặt",
+       "hint": "現金しか使えない店も、まだありますか。",
+       "keywords": [
+        "現金",
+        "げんきん",
+        "しか使えない",
+        "しかつかえない"
+       ]
+      },
+      {
+       "vi": "Nói sẽ mang theo tiền mặt",
+       "hint": "じゃあ、少し現金も持っていきます。",
+       "keywords": [
+        "持っていき",
+        "もっていき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-poikatsu",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🎯",
+     "title": "Săn điểm thưởng (poi-katsu) mỗi ngày",
+     "scene": "Sakura khoe tháng này \"kiếm\" được 3.000 yên nhờ săn điểm thưởng (ポイ活): trả tiền bằng ứng dụng, đi bộ đủ bước, mua vào ngày được nhiều điểm.",
+     "sceneForTutor": "Bạn đóng vai Sakura, nói thân mật. Kể: chọn 1 loại điểm chính, dùng thẻ tín dụng + ứng dụng thanh toán để tích điểm 2 lần; có ứng dụng đi bộ cho điểm; có ngày trong tháng điểm nhiều hơn. Nhưng mua đồ không cần chỉ vì điểm thì không phải tiết kiệm. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi làm sao tích được nhiều điểm",
+       "hint": "どうやってそんなにポイントをためたの？",
+       "keywords": [
+        "ためた",
+        "貯めた"
+       ]
+      },
+      {
+       "vi": "Nhờ chỉ ứng dụng",
+       "hint": "どのアプリを使えばいいか、教えて。",
+       "keywords": [
+        "アプリ",
+        "教えて",
+        "おしえて"
+       ]
+      },
+      {
+       "vi": "Ngạc nhiên về ứng dụng đi bộ",
+       "hint": "歩くだけでポイントがもらえるなんて、すごいね。",
+       "keywords": [
+        "歩くだけ",
+        "あるくだけ",
+        "もらえる"
+       ]
+      },
+      {
+       "vi": "Cảnh báo mặt trái",
+       "hint": "でも、ポイントのために要らない物を買ったら意味がないよね。",
+       "keywords": [
+        "意味がない",
+        "いみがない",
+        "要らない",
+        "いらない"
+       ]
+      },
+      {
+       "vi": "Nói bạn sẽ thử",
+       "hint": "私も今日から始めてみようかな。",
+       "keywords": [
+        "始めてみよう",
+        "はじめてみよう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-weak-yen",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🍚",
+     "title": "Đồng yên yếu và giá gạo tăng vọt",
+     "scene": "Bà Tanaka phàn nàn giá gạo, rau, tiền điện đều tăng. Bạn cũng thấy tiền gửi về nhà ít đi vì đồng yên yếu (円安).",
+     "sceneForTutor": "Bạn đóng vai bà Tanaka (田中さん). Kể: mấy năm gần đây giá gạo tăng mạnh, có lúc siêu thị hết gạo, nhà nước phải bán gạo dự trữ (備蓄米); vì 円安 nên đồ nhập khẩu, xăng, điện đắt; lương tăng chậm hơn giá cả. Hỏi sinh viên nước ngoài như học viên có khó khăn không. N2.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao giá gạo tăng",
+       "hint": "お米の値段は、どうしてそんなに上がったんでしょうか。",
+       "keywords": [
+        "値段",
+        "ねだん",
+        "上がった",
+        "あがった"
+       ]
+      },
+      {
+       "vi": "Kể khó khăn của bạn",
+       "hint": "円安のせいで、アルバイト代を国に送っても、以前ほど価値がないんです。",
+       "keywords": [
+        "価値",
+        "かち",
+        "以前ほど",
+        "いぜんほど"
+       ]
+      },
+      {
+       "vi": "Nói cách bạn tiết kiệm",
+       "hint": "最近は自炊を増やして、外食をなるべく控えています。",
+       "keywords": [
+        "自炊",
+        "じすい",
+        "控えて",
+        "ひかえて"
+       ]
+      },
+      {
+       "vi": "Xin mẹo mua đồ",
+       "hint": "安くておいしい食材を買うコツがあれば、教えていただけませんか。",
+       "keywords": [
+        "コツ",
+        "食材",
+        "しょくざい"
+       ]
+      },
+      {
+       "vi": "Nêu nhận xét",
+       "hint": "物価に見合うだけ給料が上がらないと、生活は苦しくなる一方ですね。",
+       "keywords": [
+        "一方",
+        "いっぽう",
+        "見合う",
+        "みあう",
+        "物価",
+        "ぶっか"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-budget",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🔁",
+     "title": "Ôn: Lập kế hoạch chi tiêu tháng với Yuki",
+     "scene": "Cuối tháng, bạn và Yuki xem lại ứng dụng sổ chi tiêu (家計簿アプリ). Tiền điện tăng, Yuki tiêu nhiều cho oshi, còn bạn muốn để dành tiền về Tết.",
+     "sceneForTutor": "Bạn đóng vai Yuki, rồi đóng vai nhân viên cửa hàng điện thoại tư vấn gói cước giá rẻ (格安スマホ). Bất ngờ: hoá đơn điện tháng này gấp đôi vì để máy sưởi cả ngày. Cùng bàn: mua đồ cũ, 100円ショップ, săn điểm, đổi sang 格安スマホ, đặt ngân sách cho 推し活. N2.",
+     "missions": [
+      {
+       "vi": "Phân tích chi tiêu",
+       "hint": "家計簿を見ると、食費と電気代が予算をかなりオーバーしているね。",
+       "keywords": [
+        "家計簿",
+        "かけいぼ",
+        "予算",
+        "よさん"
+       ]
+      },
+      {
+       "vi": "Đề xuất tiết kiệm điện",
+       "hint": "暖房をつけっぱなしにしないで、厚着をするようにしよう。",
+       "keywords": [
+        "つけっぱなし",
+        "厚着",
+        "あつぎ"
+       ]
+      },
+      {
+       "vi": "Hỏi gói cước giá rẻ",
+       "hint": "格安スマホに乗り換えると、月々どのくらい節約できますか。",
+       "keywords": [
+        "乗り換え",
+        "のりかえ",
+        "節約",
+        "せつやく",
+        "月々",
+        "つきづき"
+       ]
+      },
+      {
+       "vi": "Góp ý chuyện chi cho oshi",
+       "hint": "推し活も大事だけど、予算を決めておいたほうが後で困らないよ。",
+       "keywords": [
+        "決めておいた",
+        "きめておいた",
+        "困らない",
+        "こまらない"
+       ]
+      },
+      {
+       "vi": "Chốt kế hoạch tiết kiệm",
+       "hint": "毎月二万円ずつ貯金すれば、お正月には帰国できそう。",
+       "keywords": [
+        "貯金",
+        "ちょきん",
+        "帰国",
+        "きこく"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🇯🇵 Đồ ăn, konbini & sống khoẻ (N5–N2)",
+   "lessons": [
+    {
+     "id": "ja-trend-konbini-sweets",
+     "level": "Cấp 1 · N5",
+     "pace": 2,
+     "emoji": "🍮",
+     "title": "Bánh ngọt konbini mới ra",
+     "scene": "Sakura mua một món tráng miệng mới ở cửa hàng tiện lợi (コンビニスイーツ) và mời bạn \"ăn thử\" qua video.",
+     "sceneForTutor": "Bạn đóng vai Sakura. Món: プリン (bánh flan) vị 抹茶, 300 yên, mới ra tuần này, rất nổi trên mạng xã hội. Hỏi học viên thích đồ ngọt không. Câu rất ngắn, N5.",
+     "missions": [
+      {
+       "vi": "Hỏi đó là món gì",
+       "hint": "それは何ですか。",
+       "keywords": [
+        "何ですか",
+        "なんですか"
+       ]
+      },
+      {
+       "vi": "Hỏi có ngon không",
+       "hint": "おいしいですか。",
+       "keywords": [
+        "おいしい",
+        "美味しい"
+       ]
+      },
+      {
+       "vi": "Hỏi giá",
+       "hint": "いくらでしたか。",
+       "keywords": [
+        "いくら"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích đồ ngọt",
+       "hint": "わたしもあまいものが大好きです。",
+       "keywords": [
+        "大好き",
+        "だいすき",
+        "あまいもの",
+        "甘いもの"
+       ]
+      },
+      {
+       "vi": "Nói ngày mai bạn sẽ mua",
+       "hint": "あした、わたしも買います。",
+       "keywords": [
+        "買います",
+        "かいます",
+        "あした",
+        "明日"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-retro-kissa",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🍹",
+     "title": "Quán cà phê kiểu Showa và soda kem",
+     "scene": "Yuki rủ bạn đến một quán cà phê kiểu cũ thời Showa (昭和レトロ喫茶). Giới trẻ Nhật đang mê phong cách \"retro\", gọi soda kem (クリームソーダ) màu xanh để chụp ảnh.",
+     "sceneForTutor": "Bạn đóng vai Yuki. Giới thiệu: quán mở từ năm 1970, ghế đỏ, đèn vàng; món nổi tiếng là クリームソーダ và ナポリタン (mì Ý sốt cà chua kiểu Nhật); người trẻ thấy vừa mới lạ vừa hoài niệm (エモい). Gần đây \"retro Heisei\" (平成レトロ) – máy ảnh số cũ, đồ thập niên 2000 – cũng đang hot. N4.",
+     "missions": [
+      {
+       "vi": "Khen quán",
+       "hint": "古いけど、すてきなお店ですね。",
+       "keywords": [
+        "すてき",
+        "素敵",
+        "古い",
+        "ふるい"
+       ]
+      },
+      {
+       "vi": "Hỏi món nổi tiếng",
+       "hint": "この店で人気があるのは何ですか。",
+       "keywords": [
+        "人気",
+        "にんき"
+       ]
+      },
+      {
+       "vi": "Gọi món",
+       "hint": "クリームソーダとナポリタンをお願いします。",
+       "keywords": [
+        "お願いします",
+        "おねがいします",
+        "ナポリタン"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao giới trẻ thích",
+       "hint": "どうして若い人に人気があるんですか。",
+       "keywords": [
+        "若い人",
+        "わかいひと"
+       ]
+      },
+      {
+       "vi": "Kể ở Việt Nam cũng có",
+       "hint": "ベトナムにも、昔のスタイルのカフェがありますよ。",
+       "keywords": [
+        "昔の",
+        "むかしの",
+        "カフェ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-machi-chuka",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🥟",
+     "title": "Quán Trung Hoa bình dân trong khu phố",
+     "scene": "Kenta dẫn bạn đến một quán Trung Hoa bình dân (町中華) do hai ông bà mở đã 50 năm. Quán đang được giới trẻ săn lùng nhờ TV và mạng xã hội.",
+     "sceneForTutor": "Bạn đóng vai Kenta, sau đó là bà chủ quán (おかみさん). Món: チャーハン, 餃子, ラーメン, phần to, rẻ; quán sắp đóng cửa vì ông chủ đã già mà không có người nối nghiệp (後継者). Kenta muốn ăn trước khi quán đóng. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi Kenta nên gọi gì",
+       "hint": "何を頼んだらいいと思う？",
+       "keywords": [
+        "頼んだら",
+        "たのんだら"
+       ]
+      },
+      {
+       "vi": "Gọi món với bà chủ",
+       "hint": "すみません、チャーハンと餃子を一つずつください。",
+       "keywords": [
+        "一つずつ",
+        "ひとつずつ",
+        "餃子",
+        "ぎょうざ"
+       ]
+      },
+      {
+       "vi": "Nhận xét món ăn",
+       "hint": "量が多いのに、値段がすごく安いね。",
+       "keywords": [
+        "量が多い",
+        "りょうがおおい",
+        "値段",
+        "ねだん"
+       ]
+      },
+      {
+       "vi": "Hỏi quán mở từ bao giờ",
+       "hint": "このお店は、いつから続いているんですか。",
+       "keywords": [
+        "いつから",
+        "続いて",
+        "つづいて"
+       ]
+      },
+      {
+       "vi": "Bày tỏ tiếc nuối",
+       "hint": "後を継ぐ人がいないなんて、もったいないですね。",
+       "keywords": [
+        "もったいない",
+        "継ぐ",
+        "つぐ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-sauna",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🧖",
+     "title": "Cơn sốt xông hơi và cảm giác \"totonou\"",
+     "scene": "Kenta mê xông hơi (サウナ), rủ bạn đi một nhà tắm công cộng có sauna và giải thích cảm giác \"totonou\" (ととのう) – đầu óc nhẹ bẫng sau khi xông, ngâm nước lạnh rồi nghỉ.",
+     "sceneForTutor": "Bạn đóng vai Kenta. Giải thích: xông 8–10 phút → ngâm bồn nước lạnh (水風呂) khoảng 1 phút → ngồi nghỉ ngoài trời (外気浴) → lặp 3 lần; lưu ý: tắm sạch trước, không cho khăn vào bồn, uống đủ nước; có nơi không cho người có hình xăm vào. N3.",
+     "missions": [
+      {
+       "vi": "Hỏi ととのう là cảm giác gì",
+       "hint": "ととのうって、どんな感じなんですか。",
+       "keywords": [
+        "どんな感じ",
+        "どんなかんじ"
+       ]
+      },
+      {
+       "vi": "Hỏi xông bao lâu thì ngâm nước lạnh",
+       "hint": "何分ぐらい入ったら、水風呂に入るんですか。",
+       "keywords": [
+        "何分",
+        "なんぷん",
+        "入ったら",
+        "はいったら"
+       ]
+      },
+      {
+       "vi": "Nói bạn sợ nước lạnh",
+       "hint": "水風呂は冷たすぎて、ちょっと怖いです。",
+       "keywords": [
+        "冷たすぎ",
+        "つめたすぎ",
+        "怖い",
+        "こわい"
+       ]
+      },
+      {
+       "vi": "Hỏi phép lịch sự cần nhớ",
+       "hint": "サウナで気をつけなければならないマナーはありますか。",
+       "keywords": [
+        "気をつけなければ",
+        "きをつけなければ"
+       ]
+      },
+      {
+       "vi": "Hẹn đi cùng",
+       "hint": "じゃあ、土曜日に一緒に行ってみましょう。",
+       "keywords": [
+        "土曜日",
+        "どようび",
+        "行ってみましょう",
+        "いってみましょう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-healthy",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "💪",
+     "title": "Protein, đi bộ, ngủ đủ: trào lưu sống khoẻ",
+     "scene": "Konbini giờ đầy đồ uống protein, ức gà (サラダチキン), đồ ít đường. Sakura kể bố cô 50 tuổi bắt đầu đi bộ 8.000 bước mỗi ngày và đo giấc ngủ bằng đồng hồ thông minh.",
+     "sceneForTutor": "Bạn đóng vai Sakura, nói thân mật. Ý: người Nhật ngày càng chú ý sức khoẻ (健康志向) – protein, đồ ít đường (糖質オフ), đi bộ, tập ở nhà (宅トレ), phòng gym 24 giờ giá rẻ, ngủ đủ (睡眠). Nhưng có người quá đà, uống protein thay bữa ăn. Hỏi học viên giữ sức khoẻ thế nào. N2.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao trào lưu này tăng",
+       "hint": "最近、健康に気を使う人が増えているのはなぜだと思う？",
+       "keywords": [
+        "なぜだと",
+        "増えている",
+        "ふえている"
+       ]
+      },
+      {
+       "vi": "Kể thói quen của bạn",
+       "hint": "私は毎朝三十分歩くようにしていて、なるべく階段を使ってるよ。",
+       "keywords": [
+        "ようにして",
+        "階段",
+        "かいだん"
+       ]
+      },
+      {
+       "vi": "Nói nỗi lo",
+       "hint": "プロテインばかりに頼るのは、栄養のバランスが偏りそうで心配だな。",
+       "keywords": [
+        "偏り",
+        "かたより",
+        "栄養",
+        "えいよう",
+        "頼る",
+        "たよる"
+       ]
+      },
+      {
+       "vi": "Hỏi về giấc ngủ",
+       "hint": "睡眠の質を上げるために、何か工夫してることある？",
+       "keywords": [
+        "睡眠",
+        "すいみん",
+        "工夫",
+        "くふう"
+       ]
+      },
+      {
+       "vi": "Rủ đi tập thử",
+       "hint": "今度一緒に二十四時間ジムの体験に行ってみない？",
+       "keywords": [
+        "体験",
+        "たいけん",
+        "ジム"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-food-vlog",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🔁",
+     "title": "Ôn: Quay vlog một ngày ăn uống ở Tokyo",
+     "scene": "Bạn và Sakura quay vlog \"Một ngày ăn uống ở Tokyo\" cho kênh của bạn: sáng ở konbini, trưa ở quán 町中華, chiều ở quán cà phê retro, tối đi sauna.",
+     "sceneForTutor": "Bạn lần lượt đóng vai Sakura (cùng dẫn), ông chủ quán 町中華 (không thích bị quay phim nên phải xin phép lịch sự), và một người xem để lại bình luận. Bất ngờ: quán không cho quay bên trong, chỉ cho chụp món ăn. N2.",
+     "missions": [
+      {
+       "vi": "Mở đầu vlog",
+       "hint": "皆さん、こんにちは。今日は東京の話題のグルメを一日で紹介します。",
+       "keywords": [
+        "紹介",
+        "しょうかい",
+        "皆さん",
+        "みなさん"
+       ]
+      },
+      {
+       "vi": "Xin phép quay trong quán",
+       "hint": "お店の中を撮影させていただいてもよろしいでしょうか。",
+       "keywords": [
+        "撮影させて",
+        "さつえいさせて",
+        "よろしいでしょうか"
+       ]
+      },
+      {
+       "vi": "Đáp khi bị từ chối",
+       "hint": "かしこまりました。では、料理だけ撮らせていただきます。",
+       "keywords": [
+        "かしこまりました",
+        "料理だけ",
+        "りょうりだけ"
+       ]
+      },
+      {
+       "vi": "Giới thiệu món soda kem",
+       "hint": "こちらのクリームソーダは、見た目がレトロで写真映えしますね。",
+       "keywords": [
+        "写真映え",
+        "しゃしんばえ",
+        "見た目",
+        "みため"
+       ]
+      },
+      {
+       "vi": "Kết thúc vlog",
+       "hint": "今日のおすすめはどれでしたか。コメントで教えてくださいね。",
+       "keywords": [
+        "コメント",
+        "おすすめ"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🛒 Thương mại điện tử xuyên biên giới vào Nhật (N3–N2)",
+   "lessons": [
+    {
+     "id": "ja-trend-tiktok-shop",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🛒",
+     "title": "Mở gian hàng TikTok Shop Nhật",
+     "scene": "TikTok Shop vừa mở ở Nhật. Bạn muốn bán cà phê Việt Nam cho khách Nhật trên đó. Hỏi Sakura cách bắt đầu.",
+     "sceneForTutor": "Sakura từng làm thêm cho một gian hàng trên ティックトックショップ (TikTok Shop ra mắt ở Nhật năm 2025). Giải thích: cần đăng ký kinh doanh (開業届 hoặc lập công ty), đồ ăn nhập khẩu phải có nhãn tiếng Nhật (食品表示); video ngắn 15–30 giây, quay cảnh pha phin cho \"bắt mắt\"; phí sàn (販売手数料) khoảng 5–10%. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn bán gì trên mạng",
+       "hint": "ネットでベトナムのコーヒーを売りたいです。",
+       "keywords": [
+        "ネットで",
+        "売りたい",
+        "うりたい",
+        "コーヒー"
+       ]
+      },
+      {
+       "vi": "Hỏi cần chuẩn bị gì",
+       "hint": "お店を始めるには、何を準備すればいいですか。",
+       "keywords": [
+        "準備",
+        "じゅんび",
+        "始める",
+        "はじめる"
+       ]
+      },
+      {
+       "vi": "Hỏi cách làm video thu hút",
+       "hint": "どんな動画が人気がありますか。",
+       "keywords": [
+        "動画",
+        "どうが",
+        "人気",
+        "にんき"
+       ]
+      },
+      {
+       "vi": "Hỏi về phí của sàn",
+       "hint": "手数料はどのくらいかかりますか。",
+       "keywords": [
+        "手数料",
+        "てすうりょう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-temu-supplier",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "📦",
+     "title": "Làm nhà cung cấp cho Temu/SHEIN Nhật",
+     "scene": "Một sàn giá rẻ kiểu Temu/SHEIN đang bùng nổ ở Nhật mời xưởng của bạn làm nhà cung cấp theo \"mô hình ủy thác toàn phần\" (全面委託). Bạn gọi văn phòng Tokyo hỏi điều kiện.",
+     "sceneForTutor": "Bạn đóng vai anh Mori (森さん), phụ trách tuyển nhà cung cấp ở văn phòng Tokyo của một sàn TMĐT xuyên biên giới kiểu Temu/SHEIN (rất hot ở Nhật vì giá rẻ). Mô hình 全面委託: nhà cung cấp chỉ giao hàng vào kho, sàn tự định giá bán, lo vận chuyển và chăm sóc khách; giá nhập bị ép thấp, hàng lỗi bị phạt (ペナルティ). Nói kính ngữ lịch sự.",
+     "missions": [
+      {
+       "vi": "Hỏi mô hình ủy thác toàn phần là gì",
+       "hint": "「全面委託」というのは、具体的にどういう仕組みですか。",
+       "keywords": [
+        "全面委託",
+        "ぜんめんいたく",
+        "仕組み",
+        "しくみ"
+       ]
+      },
+      {
+       "vi": "Hỏi ai quyết định giá bán",
+       "hint": "販売価格はどなたが決めるのでしょうか。",
+       "keywords": [
+        "販売価格",
+        "はんばいかかく",
+        "決める",
+        "きめる"
+       ]
+      },
+      {
+       "vi": "Nêu lo ngại về giá nhập quá thấp",
+       "hint": "仕入れ値がそこまで低いと、こちらの利益がなくなってしまいます。",
+       "keywords": [
+        "利益",
+        "りえき",
+        "仕入れ値",
+        "しいれね"
+       ]
+      },
+      {
+       "vi": "Hỏi về quy định phạt",
+       "hint": "品質に問題があった場合、どのようなペナルティがありますか。",
+       "keywords": [
+        "ペナルティ",
+        "罰金",
+        "ばっきん",
+        "品質",
+        "ひんしつ"
+       ]
+      },
+      {
+       "vi": "Nói bạn cần cân nhắc",
+       "hint": "一度持ち帰って、原価を計算してから決めさせてください。",
+       "keywords": [
+        "持ち帰って",
+        "もちかえって",
+        "原価",
+        "げんか",
+        "計算してから",
+        "けいさんしてから"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-live-selling",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🎥",
+     "title": "Livestream bán hàng cho khán giả Nhật",
+     "scene": "Lần đầu bạn livestream (ライブコマース) bán khô gà lá chanh Việt Nam cho khán giả Nhật.",
+     "sceneForTutor": "Bạn đóng vai các khán giả Nhật bình luận trong buổi ライブ配信: hỏi vị có cay không, bao lâu thì nhận được hàng, có ưu đãi gì không, thỉnh thoảng khen \"おいしそう！\". Nói 2–3 câu mỗi lượt, tiếng Nhật thân thiện.",
+     "missions": [
+      {
+       "vi": "Chào khán giả",
+       "hint": "皆さん、私のライブ配信へようこそ！",
+       "keywords": [
+        "ようこそ",
+        "ライブ配信",
+        "ライブはいしん"
+       ]
+      },
+      {
+       "vi": "Giới thiệu sản phẩm",
+       "hint": "これはベトナムのレモンの葉のチキンジャーキーで、香りがよくて少し辛いです。",
+       "keywords": [
+        "ジャーキー",
+        "香り",
+        "かおり",
+        "辛い",
+        "からい"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi ship bao lâu",
+       "hint": "ベトナムから発送するので、五日から一週間ぐらいで届きます。",
+       "keywords": [
+        "発送",
+        "はっそう",
+        "届きます",
+        "とどきます",
+        "一週間",
+        "いっしゅうかん"
+       ]
+      },
+      {
+       "vi": "Tạo ưu đãi để chốt đơn",
+       "hint": "今日注文すると、二つ買えばもう一つプレゼントします！",
+       "keywords": [
+        "プレゼント",
+        "注文",
+        "ちゅうもん",
+        "もう一つ",
+        "もうひとつ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-cross-logistics",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🚚",
+     "title": "Logistics khi bán trên Rakuten/Amazon Nhật",
+     "scene": "Gian hàng của bạn trên 楽天 và Amazon Nhật có đơn tăng gấp ba, kho ở TP.HCM quá tải. Bàn với công ty logistics Nhật về kho trong nước Nhật và hàng hoàn.",
+     "sceneForTutor": "Bạn đóng vai chị Ishii (石井さん), công ty logistics ở Chiba chuyên kho cho người bán nước ngoài (giống フルフィルメント của Amazon/楽天). Kho Nhật giúp giao trong 1–2 ngày thay vì 7 ngày; phí lưu kho tính theo thể tích và số ngày (保管料); hàng hoàn có thể kiểm tra, đóng gói lại hoặc hủy. Lịch sự, kính ngữ.",
+     "missions": [
+      {
+       "vi": "Mô tả vấn đề hiện tại",
+       "hint": "最近注文が三倍に増えて、ホーチミンの倉庫ではもう対応しきれません。",
+       "keywords": [
+        "三倍",
+        "さんばい",
+        "倉庫",
+        "そうこ",
+        "対応しきれ",
+        "たいおうしきれ"
+       ]
+      },
+      {
+       "vi": "Hỏi về kho tại Nhật",
+       "hint": "日本国内の倉庫を使えば、配送日数はどのくらい短縮できますか。",
+       "keywords": [
+        "国内",
+        "こくない",
+        "短縮",
+        "たんしゅく",
+        "配送日数",
+        "はいそうにっすう"
+       ]
+      },
+      {
+       "vi": "Hỏi chi phí lưu kho",
+       "hint": "保管料はどのように計算されるのでしょうか。",
+       "keywords": [
+        "保管料",
+        "ほかんりょう"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề hàng hoàn",
+       "hint": "返品率が八パーセントほどあるのですが、返品された商品はどう処理しますか。",
+       "keywords": [
+        "返品",
+        "へんぴん",
+        "処理",
+        "しょり"
+       ]
+      },
+      {
+       "vi": "Đề xuất thử nghiệm",
+       "hint": "まずは売れ筋の三商品で、一か月試してみたいと思います。",
+       "keywords": [
+        "売れ筋",
+        "うれすじ",
+        "試して",
+        "ためして",
+        "一か月",
+        "いっかげつ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-kol-deal",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🤳",
+     "title": "Thuê influencer Nhật bán hàng",
+     "scene": "Bạn thương lượng với một influencer Nhật có 300 vạn (300万) người theo dõi để quảng bá sản phẩm của bạn.",
+     "sceneForTutor": "Bạn đóng vai quản lý của influencer Kobayashi Mio (小林みおさん, 300万フォロワー). Đòi phí cố định (出演料) 50万円 cộng hoa hồng (成果報酬) 15%, yêu cầu \"giá thấp nhất trên mạng\" (最安値). Nhắc phải ghi rõ là quảng cáo (＃ＰＲ) theo luật cấm quảng cáo trá hình (ステマ規制) từ 2023. Chấp nhận bỏ phí cố định nếu hoa hồng tăng.",
+     "missions": [
+      {
+       "vi": "Giới thiệu sản phẩm và lý do chọn influencer",
+       "hint": "小林さんのフォロワーは、うちの商品にぴったりだと思っております。",
+       "keywords": [
+        "フォロワー",
+        "ぴったり"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện hợp tác",
+       "hint": "今回の案件の報酬は、どのように計算されますか。",
+       "keywords": [
+        "報酬",
+        "ほうしゅう",
+        "案件",
+        "あんけん"
+       ]
+      },
+      {
+       "vi": "Thương lượng bỏ phí cố định",
+       "hint": "固定の出演料をなくしていただく代わりに、成果報酬を多めにお支払いするのはいかがでしょうか。",
+       "keywords": [
+        "出演料",
+        "しゅつえんりょう",
+        "代わりに",
+        "かわりに",
+        "多めに",
+        "おおめに"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu giá thấp nhất",
+       "hint": "最安値はお出しできますが、配信当日に限らせていただきます。",
+       "keywords": [
+        "最安値",
+        "さいやすね",
+        "当日",
+        "とうじつ",
+        "限らせて",
+        "かぎらせて"
+       ]
+      },
+      {
+       "vi": "Chốt lịch live",
+       "hint": "では、来週の金曜日の夜八時に決定ということで。",
+       "keywords": [
+        "金曜日",
+        "きんようび",
+        "夜八時",
+        "よるはちじ",
+        "決定",
+        "けってい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-ecom",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🔁",
+     "title": "Ôn: Một ngày bán hàng xuyên biên giới sang Nhật",
+     "scene": "Một ngày bận rộn: mở live cho khán giả Nhật, chốt với influencer, xử lý kho quá tải.",
+     "sceneForTutor": "Bài ôn: Sakura lần lượt đóng vai khán giả live (hỏi hàng còn không — hàng đã hết giữa chừng), quản lý influencer đòi thêm hoa hồng, nhân viên kho báo quá tải, rồi đồng nghiệp hỏi tổng kết ngày. Chuyển vai rõ ràng.",
+     "missions": [
+      {
+       "vi": "Mở live hấp dẫn",
+       "hint": "皆さん、今日はお得な特典がたくさんありますよ！",
+       "keywords": [
+        "特典",
+        "とくてん",
+        "お得",
+        "おとく"
+       ]
+      },
+      {
+       "vi": "Xử lý khi hàng hết giữa live",
+       "hint": "申し訳ありません、こちらは売り切れました。予約を受け付けますね。",
+       "keywords": [
+        "売り切れ",
+        "うりきれ",
+        "予約",
+        "よやく"
+       ]
+      },
+      {
+       "vi": "Thương lượng với influencer",
+       "hint": "成果報酬をあと五パーセント上乗せできます。",
+       "keywords": [
+        "上乗せ",
+        "うわのせ",
+        "五パーセント",
+        "ごパーセント"
+       ]
+      },
+      {
+       "vi": "Giải quyết kho quá tải",
+       "hint": "まず売れ筋の商品を日本の倉庫に移しましょう。",
+       "keywords": [
+        "移しましょう",
+        "うつしましょう",
+        "売れ筋",
+        "うれすじ",
+        "日本の倉庫",
+        "にほんのそうこ"
+       ]
+      },
+      {
+       "vi": "Tổng kết ngày làm việc",
+       "hint": "今日の売上は先週の二倍になりました。",
+       "keywords": [
+        "売上",
+        "うりあげ",
+        "二倍",
+        "にばい"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🔋 Xe điện Trung Quốc vào Nhật (N2–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-ev-test-drive",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🚗",
+     "title": "Lái thử xe điện Trung Quốc ở Yokohama",
+     "scene": "Bạn tới showroom (ディーラー) của một hãng xe điện Trung Quốc kiểu BYD vừa mở ở Yokohama và hỏi nhân viên.",
+     "sceneForTutor": "Bạn đóng vai anh Endō (遠藤さん), nhân viên showroom xe điện Trung Quốc ở Yokohama. Giới thiệu: quãng đường (航続距離) khoảng 500 km mỗi lần sạc đầy, sạc nhanh chuẩn チャデモ 30 phút từ 30% lên 80%, bảo hành pin 8 năm, được trợ giá của nhà nước (補助金), tiền điện rẻ hơn xăng nhiều. Nhiệt tình, kính ngữ.",
+     "missions": [
+      {
+       "vi": "Hỏi quãng đường đi được",
+       "hint": "満充電で何キロ走れますか。",
+       "keywords": [
+        "満充電",
+        "まんじゅうでん",
+        "何キロ",
+        "なんキロ"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian sạc",
+       "hint": "急速充電だと、どのくらい時間がかかりますか。",
+       "keywords": [
+        "急速充電",
+        "きゅうそくじゅうでん"
+       ]
+      },
+      {
+       "vi": "Hỏi về bảo hành pin",
+       "hint": "バッテリーの保証は何年ですか。",
+       "keywords": [
+        "バッテリー",
+        "保証",
+        "ほしょう"
+       ]
+      },
+      {
+       "vi": "So sánh với xe xăng",
+       "hint": "ガソリン車と比べて、一か月でいくら節約できますか。",
+       "keywords": [
+        "ガソリン車",
+        "ガソリンしゃ",
+        "節約",
+        "せつやく"
+       ]
+      },
+      {
+       "vi": "Đặt lịch lái thử",
+       "hint": "週末の試乗を予約したいんですが。",
+       "keywords": [
+        "試乗",
+        "しじょう",
+        "予約",
+        "よやく"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-ev-dealer",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🏬",
+     "title": "Đàm phán làm đại lý xe điện ở Kansai",
+     "scene": "Bạn là quản lý của một công ty bán ô tô ở Osaka, đàm phán làm đại lý (販売代理店) khu vực Kansai cho một hãng xe điện Trung Quốc vừa vào Nhật.",
+     "sceneForTutor": "Bạn đóng vai ông Hirano (平野本部長), giám đốc kinh doanh của chi nhánh Nhật của hãng xe điện Trung Quốc. Yêu cầu showroom chuẩn, tồn kho tối thiểu 30 xe, chỉ tiêu 600 xe năm đầu. Chấp nhận giảm tồn kho nếu đối tác cam kết mở thêm điểm hậu mãi. Nói kính ngữ trang trọng, đàm phán cứng rắn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu năng lực của bạn",
+       "hint": "弊社は関西で十年にわたり自動車販売を手がけてまいりました。",
+       "keywords": [
+        "関西",
+        "かんさい",
+        "手がけて",
+        "てがけて",
+        "自動車販売",
+        "じどうしゃはんばい"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu tồn kho",
+       "hint": "三十台の在庫を抱えるとなると、資金面での負担が大きすぎます。",
+       "keywords": [
+        "在庫",
+        "ざいこ",
+        "資金面",
+        "しきんめん",
+        "負担",
+        "ふたん"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất thay thế",
+       "hint": "まずは十五台から始め、その分アフターサービスの拠点を二か所増やすというのはいかがでしょうか。",
+       "keywords": [
+        "十五台",
+        "じゅうごだい",
+        "拠点",
+        "きょてん",
+        "アフターサービス"
+       ]
+      },
+      {
+       "vi": "Thương lượng chỉ tiêu năm",
+       "hint": "初年度六百台は現実的ではなく、四百台が妥当な線かと存じます。",
+       "keywords": [
+        "初年度",
+        "しょねんど",
+        "現実的",
+        "げんじつてき",
+        "妥当",
+        "だとう",
+        "四百台",
+        "よんひゃくだい"
+       ]
+      },
+      {
+       "vi": "Hỏi chính sách hỗ trợ",
+       "hint": "広告や研修の面で、メーカーとしてどの程度ご支援いただけますか。",
+       "keywords": [
+        "広告",
+        "こうこく",
+        "研修",
+        "けんしゅう",
+        "支援",
+        "しえん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-ev-charging",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "⚡",
+     "title": "Hợp tác xây trạm sạc ở Nhật",
+     "scene": "Bạn làm cho một công ty năng lượng Nhật, bàn với đối tác Trung Quốc về mạng lưới sạc nhanh dọc cao tốc 東名 và ở các trạm dừng chân 道の駅.",
+     "sceneForTutor": "Bạn đóng vai ông Chen (陳さん), đại diện nói tiếng Nhật của một công ty trạm sạc Trung Quốc muốn vào Nhật. Bối cảnh: Nhật đặt mục tiêu 30万 cổng sạc vào 2030 nhưng ở vùng quê và cao tốc vẫn thiếu. Đề xuất: bên Trung Quốc lo thiết bị, bên Nhật lo vận hành, chia doanh thu 7:3 nghiêng về bên mình. Máy sạc hỗ trợ chuẩn チャデモ.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu thị trường",
+       "hint": "日本では、地方の道の駅や高速道路に急速充電器がまだ足りていません。",
+       "keywords": [
+        "急速充電器",
+        "きゅうそくじゅうでんき",
+        "足りていません",
+        "たりていません",
+        "道の駅",
+        "みちのえき"
+       ]
+      },
+      {
+       "vi": "Hỏi về mô hình hợp tác",
+       "hint": "設備と運営は、それぞれどちらが担当することになりますか。",
+       "keywords": [
+        "設備",
+        "せつび",
+        "運営",
+        "うんえい"
+       ]
+      },
+      {
+       "vi": "Thương lượng tỷ lệ chia doanh thu",
+       "hint": "収益の配分が七対三というのは、もう少し協議の余地があるかと思います。",
+       "keywords": [
+        "配分",
+        "はいぶん",
+        "七対三",
+        "ななたいさん",
+        "余地",
+        "よち"
+       ]
+      },
+      {
+       "vi": "Hỏi tiêu chuẩn kỹ thuật",
+       "hint": "御社の充電器は、チャデモ規格や他社の車にも対応できますか。",
+       "keywords": [
+        "規格",
+        "きかく",
+        "チャデモ",
+        "他社",
+        "たしゃ"
+       ]
+      },
+      {
+       "vi": "Đề xuất thí điểm",
+       "hint": "まずは東名高速沿いの十か所で、実証実験から始めましょう。",
+       "keywords": [
+        "実証実験",
+        "じっしょうじっけん",
+        "十か所",
+        "じっかしょ",
+        "じゅっかしょ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-ev-aftersales",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🔧",
+     "title": "Hậu mãi và linh kiện xe điện",
+     "scene": "Bạn làm ở đại lý xe điện Trung Quốc tại Nhật. Khách hàng phàn nàn chờ linh kiện quá lâu. Bạn gọi trụ sở hãng.",
+     "sceneForTutor": "Bạn đóng vai chị Wang (王さん), phụ trách hậu mãi thị trường Nhật ở trụ sở hãng, nói tiếng Nhật. Ban đầu giải thích linh kiện phải gửi từ Trung Quốc mất 2–3 tuần, sau đó cân nhắc đề xuất kho linh kiện tại Nhật và cử kỹ sư sang đào tạo. Khách Nhật rất khắt khe về hậu mãi.",
+     "missions": [
+      {
+       "vi": "Nêu phàn nàn của khách hàng",
+       "hint": "お客様が部品を三週間も待たされていて、大変ご不満です。",
+       "keywords": [
+        "三週間",
+        "さんしゅうかん",
+        "部品",
+        "ぶひん",
+        "不満",
+        "ふまん"
+       ]
+      },
+      {
+       "vi": "Đưa số liệu",
+       "hint": "今月だけで二十台以上が部品待ちの状態です。",
+       "keywords": [
+        "部品待ち",
+        "ぶひんまち",
+        "二十台",
+        "にじゅうだい"
+       ]
+      },
+      {
+       "vi": "Đề xuất kho linh kiện tại chỗ",
+       "hint": "日本国内に部品倉庫を設けることをご提案します。",
+       "keywords": [
+        "部品倉庫",
+        "ぶひんそうこ",
+        "提案",
+        "ていあん"
+       ]
+      },
+      {
+       "vi": "Đề nghị đào tạo kỹ thuật viên",
+       "hint": "また、技術者を派遣して、こちらの整備士の研修をお願いできますか。",
+       "keywords": [
+        "整備士",
+        "せいびし",
+        "派遣",
+        "はけん",
+        "研修",
+        "けんしゅう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-ev-debate",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "⚖️",
+     "title": "Tranh luận: xe điện có thật sự xanh?",
+     "scene": "Sakura phản biện: ở Nhật điện phần lớn vẫn từ nhiệt điện, xe hybrid của Nhật lại rất tiết kiệm — xe điện có thật sự thân thiện môi trường?",
+     "sceneForTutor": "Sakura đứng phe hoài nghi: điện ở Nhật phần lớn từ nhiệt điện (火力発電: than, khí LNG), sản xuất pin thải nhiều CO2, tái chế pin khó, xe hybrid (ハイブリッド車) của Toyota đã rất sạch. Phản biện sắc, dùng lập luận và số liệu, văn phong trang trọng; chịu nhượng bộ khi học viên lập luận tốt.",
+     "missions": [
+      {
+       "vi": "Nêu quan điểm",
+       "hint": "全体として見れば、電気自動車の二酸化炭素排出量はガソリン車より少ないと言えます。",
+       "keywords": [
+        "排出量",
+        "はいしゅつりょう",
+        "二酸化炭素",
+        "にさんかたんそ"
+       ]
+      },
+      {
+       "vi": "Thừa nhận điểm hợp lý của đối phương",
+       "hint": "おっしゃる通り、電池のリサイクルは確かに大きな課題です。",
+       "keywords": [
+        "おっしゃる通り",
+        "おっしゃるとおり",
+        "リサイクル",
+        "課題",
+        "かだい"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ về vòng đời sản phẩm",
+       "hint": "ライフサイクル全体で考えると、電気自動車の優位性は今後ますます明らかになるでしょう。",
+       "keywords": [
+        "ライフサイクル",
+        "優位性",
+        "ゆういせい"
+       ]
+      },
+      {
+       "vi": "Đưa giải pháp",
+       "hint": "鍵となるのは、再生可能エネルギーの普及と電池の再利用産業の育成です。",
+       "keywords": [
+        "再生可能エネルギー",
+        "さいせいかのうエネルギー",
+        "再エネ",
+        "さいエネ",
+        "再利用",
+        "さいりよう"
+       ]
+      },
+      {
+       "vi": "Kết luận cân bằng",
+       "hint": "つまり、電気自動車はゴールではなく、エネルギー転換の一過程にすぎません。",
+       "keywords": [
+        "エネルギー転換",
+        "エネルギーてんかん",
+        "一過程",
+        "いっかてい",
+        "ゴール"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-ev",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "🔁",
+     "title": "Ôn: Ra mắt hãng xe điện ở Nhật",
+     "scene": "Lễ ra mắt hãng xe điện Trung Quốc tại Tokyo: bạn là người phát ngôn của chi nhánh Nhật — phát biểu, trả lời báo chí, đàm phán bên lề.",
+     "sceneForTutor": "Bài ôn: Sakura lần lượt đóng vai người dẫn chương trình, phóng viên báo kinh tế Nhật (hỏi gắt về độ bền pin, hậu mãi vì người Nhật quen xe nội địa), và đại diện trụ sở đòi tăng chỉ tiêu. Chuyển vai rõ ràng, kính ngữ trang trọng.",
+     "missions": [
+      {
+       "vi": "Phát biểu khai mạc",
+       "hint": "本日、スマートな電気自動車を日本の皆様にお届けできることを、大変光栄に存じます。",
+       "keywords": [
+        "光栄",
+        "こうえい",
+        "お届け",
+        "おとどけ"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về độ bền",
+       "hint": "データでお答えします。電池は八年保証で、故障率は業界平均を下回っております。",
+       "keywords": [
+        "八年保証",
+        "はちねんほしょう",
+        "故障率",
+        "こしょうりつ",
+        "業界平均",
+        "ぎょうかいへいきん"
+       ]
+      },
+      {
+       "vi": "Giới thiệu mạng lưới hậu mãi",
+       "hint": "年内に全国で二十か所のサービス拠点を開設する予定です。",
+       "keywords": [
+        "サービス拠点",
+        "サービスきょてん",
+        "開設",
+        "かいせつ"
+       ]
+      },
+      {
+       "vi": "Đàm phán bên lề về chỉ tiêu",
+       "hint": "来年の目標は、さらに二十パーセント上方修正することも可能です。",
+       "keywords": [
+        "上方修正",
+        "じょうほうしゅうせい",
+        "二十パーセント",
+        "にじゅっパーセント",
+        "にじゅうパーセント"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng thông điệp",
+       "hint": "環境にやさしい移動を、日本のご家庭の日常に。",
+       "keywords": [
+        "日常",
+        "にちじょう",
+        "環境",
+        "かんきょう"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🚁 Kinh tế tầm thấp: drone, xe bay (N2–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-drone-food",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🍱",
+     "title": "Drone giao hàng ở vùng núi Nhật",
+     "scene": "Bạn về thăm một thị trấn vùng núi ở Nagano đang thử giao hàng bằng drone (ドローン物流). Bạn đặt đồ ăn và hỏi nhân viên vận hành.",
+     "sceneForTutor": "Bạn đóng vai anh Kubota (久保田さん), nhân viên vận hành drone của dự án giao hàng cho vùng núi hẻo lánh (過疎地) ở Nagano, nơi nhiều người già không lái xe được. Đơn tới trong khoảng 15 phút, bay theo tuyến cố định đã được cấp phép, nhận hàng ở bãi nhận (受け取り場所) gần nhà văn hóa; gió mạnh hay mưa to thì tạm dừng. Thân thiện, giải thích tự nhiên.",
+     "missions": [
+      {
+       "vi": "Hỏi drone giao trong bao lâu",
+       "hint": "ドローンで配送すると、注文してから大体どのくらいで届くものなんですか。",
+       "keywords": [
+        "届く",
+        "とどく",
+        "大体",
+        "だいたい",
+        "注文してから",
+        "ちゅうもんしてから"
+       ]
+      },
+      {
+       "vi": "Hỏi cách nhận hàng",
+       "hint": "受け取りはどこでするんでしょうか。",
+       "keywords": [
+        "受け取り",
+        "うけとり"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn khi trời mưa gió",
+       "hint": "風が強かったり雨が降ったりしても、飛行できるんですか。",
+       "keywords": [
+        "風が強",
+        "かぜがつよ",
+        "雨が降",
+        "あめがふ",
+        "飛行",
+        "ひこう"
+       ]
+      },
+      {
+       "vi": "Nói cảm nhận",
+       "hint": "まるで映画の世界みたいで、驚きました！",
+       "keywords": [
+        "映画",
+        "えいが",
+        "驚き",
+        "おどろき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-evtol",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "🛸",
+     "title": "Xe bay (空飛ぶクルマ) sau Osaka Expo",
+     "scene": "Sau khi xe bay trình diễn ở Expo Osaka 2025, bạn dự hội thảo ở Osaka và thảo luận với kỹ sư về chi phí, an toàn và quy hoạch.",
+     "sceneForTutor": "Bạn đóng vai kỹ sư Takeda (武田さん), công ty phát triển xe bay (空飛ぶクルマ, máy bay điện cất hạ cánh thẳng đứng) từng bay trình diễn ở 大阪・関西万博. Dự kiến: chặng 20 km mất 10 phút, giá ban đầu khoảng 3万円, cần sân cất hạ cánh (離着陸場) trên nóc tòa nhà, lo ngại tiếng ồn, phải theo luật hàng không (航空法). Văn phong chuyên môn.",
+     "missions": [
+      {
+       "vi": "Hỏi về chi phí cho người dùng",
+       "hint": "一回の飛行で、利用者の負担はどの程度になると見込まれていますか。",
+       "keywords": [
+        "利用者",
+        "りようしゃ",
+        "負担",
+        "ふたん",
+        "見込まれ",
+        "みこまれ"
+       ]
+      },
+      {
+       "vi": "Hỏi về an toàn",
+       "hint": "飛行中に故障した場合、どのような安全対策が講じられているのでしょうか。",
+       "keywords": [
+        "安全対策",
+        "あんぜんたいさく",
+        "故障",
+        "こしょう"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề quy hoạch đô thị",
+       "hint": "都市部に離着陸場を数多く整備するのは、容易ではないと思います。",
+       "keywords": [
+        "離着陸場",
+        "りちゃくりくじょう",
+        "容易",
+        "ようい"
+       ]
+      },
+      {
+       "vi": "Nêu lo ngại tiếng ồn",
+       "hint": "住民の方々は、騒音を懸念されるのではないでしょうか。",
+       "keywords": [
+        "騒音",
+        "そうおん",
+        "懸念",
+        "けねん"
+       ]
+      },
+      {
+       "vi": "Nêu nhận định về thời điểm phổ biến",
+       "hint": "私見ですが、今後十年はまだ一部の人のための乗り物にとどまるでしょう。",
+       "keywords": [
+        "十年",
+        "じゅうねん",
+        "乗り物",
+        "のりもの",
+        "一部の人",
+        "いちぶのひと"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-ag-drone",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🌾",
+     "title": "Mua drone phun thuốc của Nhật",
+     "scene": "Nhật đi đầu về máy bay phun thuốc nông nghiệp. Bạn gọi một hãng Nhật để mua drone phun thuốc cho hợp tác xã lúa ở miền Tây.",
+     "sceneForTutor": "Bạn đóng vai anh Yamada (山田さん), phòng kinh doanh nước ngoài của một hãng máy nông nghiệp Nhật (làm trực thăng phun thuốc không người lái từ thập niên 1980). Drone phun được khoảng 4 ha/giờ, có khóa đào tạo phi công (操縦者研修) 5 ngày, mua từ 5 chiếc giảm 8%. Kính ngữ lịch sự.",
+     "missions": [
+      {
+       "vi": "Nói nhu cầu của hợp tác xã",
+       "hint": "私たちの組合には五百ヘクタールの田んぼがあって、農業用ドローンが必要なんです。",
+       "keywords": [
+        "五百ヘクタール",
+        "ごひゃくヘクタール",
+        "田んぼ",
+        "たんぼ",
+        "農業用",
+        "のうぎょうよう"
+       ]
+      },
+      {
+       "vi": "Hỏi năng suất làm việc",
+       "hint": "一時間でどのくらいの面積を散布できますか。",
+       "keywords": [
+        "面積",
+        "めんせき",
+        "散布",
+        "さんぷ"
+       ]
+      },
+      {
+       "vi": "Hỏi về đào tạo người lái",
+       "hint": "操縦者の研修もしていただけますか。",
+       "keywords": [
+        "操縦者",
+        "そうじゅうしゃ",
+        "操縦",
+        "そうじゅう"
+       ]
+      },
+      {
+       "vi": "Hỏi mua nhiều có giảm giá không",
+       "hint": "五台まとめて買うと、どのくらい安くなりますか。",
+       "keywords": [
+        "五台",
+        "ごだい",
+        "まとめて",
+        "安くなり",
+        "やすくなり"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-drone-rules",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "📋",
+     "title": "Luật hàng không và xin phép bay drone ở Nhật",
+     "scene": "Một đối tác Trung Quốc muốn đưa dịch vụ drone thương mại vào Nhật. Bạn giải thích luật hàng không (航空法) và cách xin phép.",
+     "sceneForTutor": "Bạn đóng vai ông Liu (劉さん), giám đốc dự án của công ty drone Trung Quốc, nói tiếng Nhật, quen với chính sách \"mở cửa không phận tầm thấp\" (低空開放) ở Trung Quốc nên nghĩ ở Nhật cũng dễ. Thực tế ở Nhật: drone từ 100 g phải đăng ký (機体登録), bay ngoài tầm mắt trên khu dân cư (レベル4) cần chứng chỉ phi công hạng 1 và chứng nhận máy bay, xin phép 国土交通省. Hỏi lại, tỏ ra sốt ruột.",
+     "missions": [
+      {
+       "vi": "Giải thích quy định ở Nhật",
+       "hint": "日本では、人のいる地域での目視外飛行には国土交通省の許可が必要です。",
+       "keywords": [
+        "国土交通省",
+        "こくどこうつうしょう",
+        "目視外",
+        "もくしがい",
+        "許可",
+        "きょか"
+       ]
+      },
+      {
+       "vi": "So sánh với Trung Quốc",
+       "hint": "これは中国の低空開放政策とはかなり事情が異なります。",
+       "keywords": [
+        "低空開放",
+        "ていくうかいほう",
+        "事情",
+        "じじょう",
+        "異なります",
+        "ことなります"
+       ]
+      },
+      {
+       "vi": "Đề xuất lộ trình xin phép",
+       "hint": "まずは人の少ない山間部で、試験飛行の許可を申請するのが現実的でしょう。",
+       "keywords": [
+        "山間部",
+        "さんかんぶ",
+        "試験飛行",
+        "しけんひこう",
+        "申請",
+        "しんせい"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro nếu làm sai quy định",
+       "hint": "違反すれば、罰金どころか事業停止になりかねません。",
+       "keywords": [
+        "罰金",
+        "ばっきん",
+        "事業停止",
+        "じぎょうていし",
+        "違反",
+        "いはん"
+       ]
+      },
+      {
+       "vi": "Đề xuất hợp tác với cơ quan",
+       "hint": "自治体と連携して、モデル事業を立ち上げるのが得策かと思います。",
+       "keywords": [
+        "自治体",
+        "じちたい",
+        "モデル事業",
+        "モデルじぎょう",
+        "連携",
+        "れんけい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-low-altitude-invest",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "💹",
+     "title": "Gọi vốn startup drone trước quỹ Nhật",
+     "scene": "Bạn pitch startup giao hàng bằng drone cho các đảo xa ở Việt Nam trước một quỹ đầu tư mạo hiểm ở Tokyo — quỹ từng rót vốn cho drone ra đảo (離島) ở Nhật.",
+     "sceneForTutor": "Bạn đóng vai bà Fujii (藤井さん), partner của một quỹ đầu tư mạo hiểm (ベンチャーキャピタル) ở Tokyo, từng đầu tư dự án drone chở thuốc ra đảo ở Nagasaki. Hỏi gắt: thị trường lớn cỡ nào, chi phí mỗi đơn, rào cản pháp lý ở Việt Nam, đội ngũ, cần bao nhiêu vốn. Trang trọng, hoài nghi.",
+     "missions": [
+      {
+       "vi": "Nêu bài toán thị trường",
+       "hint": "ベトナムには離島が数多くあり、物資の輸送は船頼みで、時間もコストもかかります。",
+       "keywords": [
+        "離島",
+        "りとう",
+        "船頼み",
+        "ふなだのみ",
+        "輸送",
+        "ゆそう"
+       ]
+      },
+      {
+       "vi": "Nêu giải pháp",
+       "hint": "ドローンなら医薬品や緊急物資をわずか二十分で届けられます。",
+       "keywords": [
+        "医薬品",
+        "いやくひん",
+        "緊急物資",
+        "きんきゅうぶっし",
+        "二十分",
+        "にじゅっぷん",
+        "にじっぷん"
+       ]
+      },
+      {
+       "vi": "Trình bày kinh tế đơn vị",
+       "hint": "一件あたりのコストは船便の三分の一です。",
+       "keywords": [
+        "三分の一",
+        "さんぶんのいち",
+        "一件あたり",
+        "いっけんあたり",
+        "船便",
+        "ふなびん"
+       ]
+      },
+      {
+       "vi": "Trả lời về rào cản pháp lý",
+       "hint": "すでに一つの省で実証実験の許可を取得しております。",
+       "keywords": [
+        "実証実験",
+        "じっしょうじっけん",
+        "取得",
+        "しゅとく"
+       ]
+      },
+      {
+       "vi": "Nêu số vốn cần",
+       "hint": "今回のラウンドでは、二百万ドルの資金調達を目指しています。",
+       "keywords": [
+        "資金調達",
+        "しきんちょうたつ",
+        "二百万ドル",
+        "にひゃくまんドル"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-low-altitude",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "🔁",
+     "title": "Ôn: Triển lãm drone ở Makuhari",
+     "scene": "Một ngày ở triển lãm drone và xe bay tại Makuhari Messe (幕張メッセ, Chiba): drone giao hàng, xe bay, drone nông nghiệp.",
+     "sceneForTutor": "Bài ôn: Sakura lần lượt đóng vai nhân viên gian hàng drone (tầm bay tối đa 30 km), nhà báo hỏi về an toàn, chuyên gia hỏi ứng dụng nào sẽ phổ biến trước ở Việt Nam, và giám đốc hãng Nhật nghe đề nghị làm đại lý. Chuyển vai rõ ràng, văn phong chuyên môn.",
+     "missions": [
+      {
+       "vi": "Hỏi về sản phẩm ở gian hàng",
+       "hint": "このドローンは最大で何キロまで飛べますか。",
+       "keywords": [
+        "最大",
+        "さいだい",
+        "何キロ",
+        "なんキロ"
+       ]
+      },
+      {
+       "vi": "Thảo luận về an toàn",
+       "hint": "安全こそが、この産業の生命線だと思います。",
+       "keywords": [
+        "生命線",
+        "せいめいせん",
+        "安全こそ",
+        "あんぜんこそ"
+       ]
+      },
+      {
+       "vi": "Trả lời ứng dụng nào thành công trước",
+       "hint": "ベトナムでは、農業用ドローンが真っ先に普及すると考えています。",
+       "keywords": [
+        "農業用",
+        "のうぎょうよう",
+        "普及",
+        "ふきゅう",
+        "真っ先",
+        "まっさき"
+       ]
+      },
+      {
+       "vi": "Đề xuất hợp tác",
+       "hint": "御社のベトナムにおける独占代理店を務めさせていただけないでしょうか。",
+       "keywords": [
+        "独占代理店",
+        "どくせんだいりてん",
+        "代理店",
+        "だいりてん"
+       ]
+      },
+      {
+       "vi": "Tổng kết nhận định",
+       "hint": "空の産業はもはや夢物語ではなく、すでに私たちの生活を変え始めています。",
+       "keywords": [
+        "夢物語",
+        "ゆめものがたり",
+        "変え始め",
+        "かえはじめ"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧓 Kinh tế bạc: xã hội già nhất thế giới (N2–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-senior-university",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🎓",
+     "title": "Đại học cho người cao tuổi ở Nhật",
+     "scene": "Sakura kể bà ngoại cô ấy vừa giành được suất học ở một \"đại học cho người cao tuổi\" (シニア大学) ở Saitama. Bàn về trào lưu này.",
+     "sceneForTutor": "Sakura kể Nhật là xã hội già nhất thế giới (gần 30% dân số trên 65 tuổi). Các trường シニア大学 và lớp ở nhà văn hóa (公民館) hết chỗ rất nhanh: các cụ học thơ haiku, khiêu vũ, dùng smartphone, cả lập trình. Bà cô 75 tuổi vẫn đi học mỗi tuần. Hỏi người cao tuổi ở Việt Nam sống thế nào khi về hưu. Nói tự nhiên.",
+     "missions": [
+      {
+       "vi": "Hỏi các cụ học những môn gì",
+       "hint": "シニア大学では、どんな授業があるんですか。",
+       "keywords": [
+        "授業",
+        "じゅぎょう",
+        "シニア大学",
+        "シニアだいがく"
+       ]
+      },
+      {
+       "vi": "Nói vì sao trào lưu này hot",
+       "hint": "今のお年寄りは、自分らしい人生を楽しみたいと思っているんですね。",
+       "keywords": [
+        "自分らしい",
+        "じぶんらしい",
+        "人生",
+        "じんせい"
+       ]
+      },
+      {
+       "vi": "Kể về người cao tuổi ở Việt Nam",
+       "hint": "私の両親は退職してから、毎朝公園で運動しています。",
+       "keywords": [
+        "退職",
+        "たいしょく",
+        "公園",
+        "こうえん",
+        "運動",
+        "うんどう"
+       ]
+      },
+      {
+       "vi": "Nêu ý tưởng ở Việt Nam",
+       "hint": "ベトナムでも、お年寄りにスマホの使い方を教える講座を開けばいいと思います。",
+       "keywords": [
+        "スマホ",
+        "講座",
+        "こうざ",
+        "使い方",
+        "つかいかた"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-senior-travel",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🧳",
+     "title": "Tour Việt Nam cho khách cao tuổi Nhật",
+     "scene": "Bạn làm ở công ty du lịch, thiết kế tour Việt Nam cho một nhóm khách cao tuổi Nhật (シニア旅行).",
+     "sceneForTutor": "Bạn đóng vai bà Okada (岡田さん), trưởng nhóm 20 người về hưu ở Kobe. Quan tâm: lịch trình không mệt, có nhân viên y tế đi cùng, đồ ăn thanh đạm không quá cay, giá hợp lý, xe và khách sạn không bậc thang (バリアフリー). Hỏi kỹ từng điểm, lịch sự kiểu người lớn tuổi.",
+     "missions": [
+      {
+       "vi": "Giới thiệu lịch trình nhẹ nhàng",
+       "hint": "一日に回る観光地は二か所だけで、お昼には休憩の時間があります。",
+       "keywords": [
+        "二か所",
+        "にかしょ",
+        "休憩",
+        "きゅうけい"
+       ]
+      },
+      {
+       "vi": "Trả lời về chăm sóc sức khỏe",
+       "hint": "全行程に看護師が一人同行しますので、ご安心ください。",
+       "keywords": [
+        "看護師",
+        "かんごし",
+        "同行",
+        "どうこう"
+       ]
+      },
+      {
+       "vi": "Nói về ăn uống phù hợp",
+       "hint": "お料理はどれも薄味で、辛すぎることはありません。",
+       "keywords": [
+        "薄味",
+        "うすあじ",
+        "辛すぎ",
+        "からすぎ"
+       ]
+      },
+      {
+       "vi": "Báo giá và ưu đãi",
+       "hint": "四泊五日でお一人様十五万円、二十名以上なら一割引きになります。",
+       "keywords": [
+        "四泊五日",
+        "よんぱくいつか",
+        "一割引",
+        "いちわりびき",
+        "十五万円",
+        "じゅうごまんえん"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về đi lại",
+       "hint": "移動はすべてバリアフリーのバスですので、ご安心ください。",
+       "keywords": [
+        "バリアフリー",
+        "移動",
+        "いどう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-smart-elderly",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "⌚",
+     "title": "Thiết bị \"trông chừng\" (見守り) cho người già",
+     "scene": "Nhật rất mạnh về dịch vụ \"trông chừng\" người già sống một mình (見守りサービス). Bạn bàn nhập đồng hồ thông minh báo té ngã của một hãng Nhật về Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai ông Nishimura (西村さん), giám đốc xuất khẩu của một hãng Nhật làm thiết bị 見守り: đồng hồ báo té ngã (転倒検知) độ chính xác khoảng 95%, tự gọi người nhà, đo nhịp tim. Hiện chỉ có tiếng Nhật và tiếng Anh; muốn bán giá sỉ 1万2千円/chiếc, nhận đơn tối thiểu 1.000 chiếc. Kính ngữ trang trọng.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu của người cao tuổi sống một mình",
+       "hint": "ベトナムの都市部でも、一人暮らしの高齢者が年々増えています。",
+       "keywords": [
+        "一人暮らし",
+        "ひとりぐらし",
+        "高齢者",
+        "こうれいしゃ"
+       ]
+      },
+      {
+       "vi": "Hỏi tính năng cảnh báo té ngã",
+       "hint": "転倒検知の精度は、どの程度なのでしょうか。",
+       "keywords": [
+        "転倒検知",
+        "てんとうけんち",
+        "精度",
+        "せいど"
+       ]
+      },
+      {
+       "vi": "Hỏi về tiếng Việt và mạng điện thoại",
+       "hint": "この時計はベトナム語や、ベトナムの携帯電話会社の回線に対応していますか。",
+       "keywords": [
+        "ベトナム語",
+        "ベトナムご",
+        "回線",
+        "かいせん"
+       ]
+      },
+      {
+       "vi": "Đề xuất kênh bán",
+       "hint": "販売は薬局や病院を通じて行う予定です。",
+       "keywords": [
+        "薬局",
+        "やっきょく",
+        "病院",
+        "びょういん"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá sỉ",
+       "hint": "初回に千台発注する場合、単価を一万円まで下げていただけませんか。",
+       "keywords": [
+        "千台",
+        "せんだい",
+        "単価",
+        "たんか",
+        "一万円",
+        "いちまんえん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-care-app",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "📲",
+     "title": "App đặt người chăm sóc (介護テック) vào Việt Nam",
+     "scene": "Một startup 介護テック của Nhật có app cho con cái ở xa đặt người giúp việc, chăm sóc bố mẹ. Họ muốn vào Việt Nam và hỏi ý kiến bạn.",
+     "sceneForTutor": "Bạn đóng vai anh Ogawa (小川さん), CEO một startup 介護テック ở Tokyo: app đặt nhân viên chăm sóc theo giờ, có camera và báo cáo hằng ngày cho con cái. Ở Nhật thành công vì thiếu nhân lực điều dưỡng (介護人材不足). Hỏi về văn hóa Việt Nam, mức giá, cách xây dựng lòng tin. Lịch sự, tò mò.",
+     "missions": [
+      {
+       "vi": "Nhận định về văn hóa Việt Nam",
+       "hint": "ベトナムでは、親の面倒を見るのは子どもの務めだと考えられています。",
+       "keywords": [
+        "面倒を見る",
+        "めんどうをみる",
+        "務め",
+        "つとめ"
+       ]
+      },
+      {
+       "vi": "Chỉ ra nhu cầu thật",
+       "hint": "とはいえ、地元を離れて都会で働く若者が多く、人手が必要なのも事実です。",
+       "keywords": [
+        "若者",
+        "わかもの",
+        "人手",
+        "ひとで",
+        "事実",
+        "じじつ"
+       ]
+      },
+      {
+       "vi": "Gợi ý định vị dịch vụ",
+       "hint": "サービスは子どもの代わりではなく、手助けとして位置づけたほうがいいでしょう。",
+       "keywords": [
+        "手助け",
+        "てだすけ",
+        "位置づけ",
+        "いちづけ"
+       ]
+      },
+      {
+       "vi": "Gợi ý mức giá",
+       "hint": "料金は一時間五万ドン程度なら、受け入れられやすいと思います。",
+       "keywords": [
+        "五万ドン",
+        "ごまんドン",
+        "受け入れ",
+        "うけいれ"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu về niềm tin",
+       "hint": "介護スタッフの身元確認と研修は、徹底していただく必要があります。",
+       "keywords": [
+        "身元確認",
+        "みもとかくにん",
+        "徹底",
+        "てってい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-silver-debate",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "🗣️",
+     "title": "Tranh luận: Có nên làm việc tới 70 tuổi?",
+     "scene": "Sakura kể Nhật đang khuyến khích làm việc tới 70 tuổi và cho nhận lương hưu muộn tới 75 tuổi. Bạn tranh luận về chính sách này.",
+     "sceneForTutor": "Sakura kể: luật Nhật yêu cầu doanh nghiệp cố gắng cho làm việc tới 70 tuổi (努力義務), có thể nhận lương hưu muộn (繰り下げ受給) tới 75 tuổi để được nhiều hơn; bố cô lo phải làm suốt đời. Phản biện từng lập luận, văn phong trang trọng, đòi số liệu và giải pháp cụ thể.",
+     "missions": [
+      {
+       "vi": "Nêu bối cảnh",
+       "hint": "少子高齢化によって、年金財政への圧力はますます強まっています。",
+       "keywords": [
+        "少子高齢化",
+        "しょうしこうれいか",
+        "年金",
+        "ねんきん"
+       ]
+      },
+      {
+       "vi": "Lập luận ủng hộ",
+       "hint": "定年の引き上げは、年金の財源不足を和らげる効果があります。",
+       "keywords": [
+        "定年",
+        "ていねん",
+        "財源不足",
+        "ざいげんぶそく",
+        "和らげる",
+        "やわらげる"
+       ]
+      },
+      {
+       "vi": "Lập luận phản đối",
+       "hint": "しかし、肉体労働に従事する人にとって、あと数年働くのはあまりに過酷です。",
+       "keywords": [
+        "肉体労働",
+        "にくたいろうどう",
+        "過酷",
+        "かこく"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp linh hoạt",
+       "hint": "望ましいのは、本人が時期を選べる柔軟な制度ではないでしょうか。",
+       "keywords": [
+        "柔軟",
+        "じゅうなん",
+        "選べる",
+        "えらべる"
+       ]
+      },
+      {
+       "vi": "Liên hệ Việt Nam",
+       "hint": "ベトナムも定年を段階的に引き上げているので、日本の経験は参考になるはずです。",
+       "keywords": [
+        "段階的",
+        "だんかいてき",
+        "参考",
+        "さんこう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-silver",
+     "level": "Cấp 5 · N1",
+     "pace": 8,
+     "emoji": "🔁",
+     "title": "Ôn: Khởi nghiệp kinh tế bạc",
+     "scene": "Tại một cuộc thi khởi nghiệp ở Tokyo, bạn pitch ý tưởng phục vụ người cao tuổi Việt Nam trước hội đồng giám khảo Nhật – Việt.",
+     "sceneForTutor": "Bài ôn: Sakura đóng vai chủ tịch hội đồng giám khảo, rồi lần lượt các giám khảo hỏi về thị trường, mô hình, ai trả tiền, số liệu thử nghiệm, và so sánh với kinh nghiệm xã hội già của Nhật. Trang trọng, hỏi vặn.",
+     "missions": [
+      {
+       "vi": "Nêu cơ hội thị trường",
+       "hint": "ベトナムは急速に高齢化が進んでいるにもかかわらず、高齢者向けサービスはまだ乏しいのが現状です。",
+       "keywords": [
+        "高齢化",
+        "こうれいか",
+        "乏しい",
+        "とぼしい",
+        "高齢者向け",
+        "こうれいしゃむけ"
+       ]
+      },
+      {
+       "vi": "Giới thiệu mô hình",
+       "hint": "私たちは、シニア向けの教室と旅行を組み合わせた会員制サービスを提供します。",
+       "keywords": [
+        "会員制",
+        "かいいんせい",
+        "組み合わせ",
+        "くみあわせ"
+       ]
+      },
+      {
+       "vi": "Trả lời ai là người trả tiền",
+       "hint": "実際にお金を払うのは子ども世代が多いため、若者向けのマーケティングに力を入れています。",
+       "keywords": [
+        "子ども世代",
+        "こどもせだい",
+        "マーケティング",
+        "若者向け",
+        "わかものむけ"
+       ]
+      },
+      {
+       "vi": "Nêu số liệu thử nghiệm",
+       "hint": "三か月の試験運用で、すでに八百人の会員を獲得しました。",
+       "keywords": [
+        "八百人",
+        "はっぴゃくにん",
+        "試験運用",
+        "しけんうんよう",
+        "獲得",
+        "かくとく"
+       ]
+      },
+      {
+       "vi": "Kết thúc ấn tượng",
+       "hint": "すべてのお年寄りが、楽しく年を重ねられる社会を目指します。",
+       "keywords": [
+        "年を重ね",
+        "としをかさね",
+        "目指します",
+        "めざします"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🏮 Du lịch theo trend, lễ hội địa phương (N4–N2)",
+   "lessons": [
+    {
+     "id": "ja-trend-zibo-bbq",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🍢",
+     "title": "Phố quán vỉa hè (屋台) Fukuoka nổi nhờ mạng",
+     "scene": "Sakura rủ bạn đi Fukuoka ăn ở các quán vỉa hè (屋台) đang hot trên mạng. Hỏi han và lên kế hoạch.",
+     "sceneForTutor": "Sakura hào hứng kể các 屋台 bên sông ở Fukuoka đang rất hot nhờ video trên mạng: tối đến mới mở, ngồi sát nhau, ăn ラーメン とんこつ và 焼き鳥, nói chuyện với người lạ. Từ Tokyo đi máy bay mất 2 tiếng. Rủ đi thứ Bảy. Nói 1–2 câu mỗi lượt, tiếng Nhật đơn giản.",
+     "missions": [
+      {
+       "vi": "Hỏi quán ở đó có gì đặc biệt",
+       "hint": "福岡の屋台は何が特別なんですか。",
+       "keywords": [
+        "屋台",
+        "やたい",
+        "特別",
+        "とくべつ"
+       ]
+      },
+      {
+       "vi": "Hỏi đi từ đây mất bao lâu",
+       "hint": "ここから福岡まで、どのくらいかかりますか。",
+       "keywords": [
+        "福岡まで",
+        "ふくおかまで",
+        "かかりますか"
+       ]
+      },
+      {
+       "vi": "Đồng ý đi và hẹn ngày",
+       "hint": "いいですね。土曜日に行きましょう！",
+       "keywords": [
+        "土曜日",
+        "どようび",
+        "行きましょう",
+        "いきましょう"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn thử món gì",
+       "hint": "私はとんこつラーメンを食べてみたいです。",
+       "keywords": [
+        "とんこつ",
+        "ラーメン",
+        "食べてみたい",
+        "たべてみたい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-harbin-ice",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "❄️",
+     "title": "Lễ hội tuyết Sapporo đang cực hot",
+     "scene": "Sakura kể vì sao lễ hội tuyết Sapporo (さっぽろ雪まつり) cực hot với khách nước ngoài mùa đông này. Bạn muốn đi ngắm băng tuyết.",
+     "sceneForTutor": "Sakura kể さっぽろ雪まつり (tháng 2) hot vì video trên mạng: tượng tuyết khổng lồ, đèn chiếu ban đêm, ăn ラーメン nóng giữa trời -10°C, khách Đông Nam Á chưa từng thấy tuyết đổ về rất đông. Khuyên mang áo khoác dày, găng tay, giày chống trượt. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao lễ hội lại hot đến vậy",
+       "hint": "雪まつりはどうしてそんなに人気なんですか。",
+       "keywords": [
+        "雪まつり",
+        "ゆきまつり",
+        "人気",
+        "にんき"
+       ]
+      },
+      {
+       "vi": "Hỏi trời lạnh tới mức nào",
+       "hint": "冬の札幌はどのくらい寒いんですか。",
+       "keywords": [
+        "寒い",
+        "さむい",
+        "札幌",
+        "さっぽろ"
+       ]
+      },
+      {
+       "vi": "Hỏi cần mang quần áo gì",
+       "hint": "どんな服を持っていけばいいですか。",
+       "keywords": [
+        "どんな服",
+        "どんなふく",
+        "持っていけば",
+        "もっていけば"
+       ]
+      },
+      {
+       "vi": "Nói bạn muốn xem gì nhất",
+       "hint": "一番見たいのは、大きな雪の像です。",
+       "keywords": [
+        "雪の像",
+        "ゆきのぞう",
+        "一番見たい",
+        "いちばんみたい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-village-super-league",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "💃",
+     "title": "Lễ hội địa phương Awa Odori",
+     "scene": "Sakura kể về lễ hội múa Awa Odori ở Tokushima (徳島): ai cũng nhảy cùng được, mỗi năm hơn 100 vạn người tới xem. Bàn vì sao nó hot.",
+     "sceneForTutor": "Sakura kể 阿波おどり (tháng 8, Tokushima): người dân trong phố, học sinh, công ty lập đội (連) múa trên đường; khách du lịch cũng có thể nhảy cùng trong \"にわか連\". Video lên mạng rất nhiều. Hỏi Việt Nam có lễ hội nào giống không. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi ai nhảy trong lễ hội",
+       "hint": "踊っているのはどんな人たちですか。",
+       "keywords": [
+        "踊って",
+        "おどって",
+        "どんな人",
+        "どんなひと"
+       ]
+      },
+      {
+       "vi": "Nói vì sao bạn thấy thú vị",
+       "hint": "誰でも参加できるので、とても面白いと思います。",
+       "keywords": [
+        "誰でも",
+        "だれでも",
+        "参加",
+        "さんか",
+        "面白い",
+        "おもしろい"
+       ]
+      },
+      {
+       "vi": "Kể về lễ hội ở Việt Nam",
+       "hint": "ベトナムにも、中秋節のような楽しいお祭りがあります。",
+       "keywords": [
+        "中秋節",
+        "ちゅうしゅうせつ",
+        "楽しいお祭り",
+        "たのしいおまつり"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm tương tự ở quê bạn",
+       "hint": "私の町でも、こんなお祭りをやってみたいです。",
+       "keywords": [
+        "私の町",
+        "わたしのまち",
+        "やってみたい",
+        "こんなお祭り",
+        "こんなおまつり"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-citywalk",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🚶",
+     "title": "\"Đi bộ khám phá phố\" (街歩き) và du lịch kiểu mới",
+     "scene": "Sakura rủ bạn đi \"街歩き\" khám phá khu phố cổ Yanaka–Nezu–Sendagi (谷根千) ở Tokyo theo kiểu giới trẻ, không theo tour.",
+     "sceneForTutor": "Sakura giải thích 街歩き (citywalk): đi bộ chậm, ghé quán cà phê nhỏ, tiệm đồ cũ, chụp mèo ở 谷中銀座, không có lịch trình cứng. Ngược lại có kiểu \"弾丸旅行\" — 2 ngày đi 5 thành phố. Hỏi học viên thích kiểu nào và gợi ý điểm ở Việt Nam cho giới trẻ Nhật.",
+     "missions": [
+      {
+       "vi": "Hỏi 街歩き là gì",
+       "hint": "「街歩き」って、具体的にはどういう旅のスタイルなんですか。",
+       "keywords": [
+        "街歩き",
+        "まちあるき",
+        "スタイル"
+       ]
+      },
+      {
+       "vi": "Nói bạn thích kiểu du lịch nào",
+       "hint": "私は観光地を急いで回るより、ゆっくり散歩するほうが好きです。",
+       "keywords": [
+        "ゆっくり",
+        "散歩",
+        "さんぽ",
+        "急いで",
+        "いそいで"
+       ]
+      },
+      {
+       "vi": "Hỏi về \"du lịch tốc hành\"",
+       "hint": "二日で五つの都市を回る「弾丸旅行」って、疲れないんでしょうか。",
+       "keywords": [
+        "弾丸旅行",
+        "だんがんりょこう",
+        "疲れない",
+        "つかれない"
+       ]
+      },
+      {
+       "vi": "Gợi ý điểm đến Việt Nam cho giới trẻ",
+       "hint": "ハノイに来たら、旧市街でコーヒーを飲みながら列車を眺めてみてください。",
+       "keywords": [
+        "旧市街",
+        "きゅうしがい",
+        "列車",
+        "れっしゃ",
+        "眺めて",
+        "ながめて"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-viral-marketing",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "📈",
+     "title": "Làm điểm đến thành \"thánh địa\" check-in",
+     "scene": "Một sở du lịch Việt Nam nhờ bạn (đang sống ở Tokyo) tư vấn cách thu hút khách trẻ Nhật qua mạng xã hội, tạo \"điểm sống ảo\" (映えスポット) và \"thánh địa\" (聖地).",
+     "sceneForTutor": "Bạn đóng vai chị Matsumoto (松本さん), chuyên gia marketing du lịch ở Tokyo. Kể các ví dụ ở Nhật: 聖地巡礼 (fan anime tới nơi trong phim), 映えスポット trên インスタ; bí quyết là câu chuyện + ảnh đẹp + trải nghiệm thật. Hỏi điểm mạnh của điểm đến Việt Nam, kênh quảng bá, rủi ro \"chặt chém\".",
+     "missions": [
+      {
+       "vi": "Hỏi bí quyết thành công",
+       "hint": "話題になった観光地の成功のカギは何だと思いますか。",
+       "keywords": [
+        "成功",
+        "せいこう",
+        "カギ",
+        "かぎ"
+       ]
+      },
+      {
+       "vi": "Nêu điểm đặc biệt của điểm đến Việt Nam",
+       "hint": "ホイアンの旧市街の灯籠の夜景は、写真映えにぴったりです。",
+       "keywords": [
+        "灯籠",
+        "とうろう",
+        "映え",
+        "ばえ",
+        "ホイアン"
+       ]
+      },
+      {
+       "vi": "Đề xuất kênh quảng bá",
+       "hint": "インスタグラムやティックトックで宣伝するつもりです。",
+       "keywords": [
+        "インスタ",
+        "ティックトック",
+        "宣伝",
+        "せんでん"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro cần tránh",
+       "hint": "一番怖いのはぼったくりで、一度悪い評判が広がると取り返しがつきません。",
+       "keywords": [
+        "ぼったくり",
+        "評判",
+        "ひょうばん"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách giữ chân khách",
+       "hint": "観光客にまた来たいと思ってもらい、友達にも勧めてもらうことが大切です。",
+       "keywords": [
+        "また来たい",
+        "またきたい",
+        "勧めて",
+        "すすめて"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-culture-travel",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🔁",
+     "title": "Ôn: Chuyến du lịch theo trend ở Nhật",
+     "scene": "Cùng Sakura lên kế hoạch một chuyến đi theo trend: ăn 屋台 ở Fukuoka, xem Awa Odori ở Tokushima, đi 街歩き ở Kyoto.",
+     "sceneForTutor": "Bài ôn: Sakura cùng lên kế hoạch, đưa ra trục trặc: vé 新幹線 hết chỗ, ngân sách eo hẹp, muốn đổi thứ tự. Hỏi học viên đề xuất. Nói tự nhiên như bạn bè.",
+     "missions": [
+      {
+       "vi": "Đề xuất lịch trình",
+       "hint": "一日目は福岡で屋台を楽しんで、それから徳島で阿波おどりを見ましょう。",
+       "keywords": [
+        "屋台",
+        "やたい",
+        "阿波おどり",
+        "あわおどり",
+        "一日目",
+        "いちにちめ"
+       ]
+      },
+      {
+       "vi": "Xử lý khi hết vé tàu",
+       "hint": "新幹線が満席なら、飛行機にするか順番を変えればいいですよ。",
+       "keywords": [
+        "飛行機",
+        "ひこうき",
+        "順番",
+        "じゅんばん",
+        "満席",
+        "まんせき"
+       ]
+      },
+      {
+       "vi": "Đề xuất trải nghiệm 街歩き",
+       "hint": "最終日は京都で街歩きをしませんか。",
+       "keywords": [
+        "街歩き",
+        "まちあるき",
+        "最終日",
+        "さいしゅうび"
+       ]
+      },
+      {
+       "vi": "Bàn ngân sách",
+       "hint": "一人五万円の予算で足りるでしょうか。",
+       "keywords": [
+        "予算",
+        "よさん",
+        "五万円",
+        "ごまんえん"
+       ]
+      },
+      {
+       "vi": "Chốt kế hoạch",
+       "hint": "じゃあ、それで決まりですね。ホテルは私が予約します。",
+       "keywords": [
+        "決まり",
+        "きまり",
+        "ホテル"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧸 Tiêu dùng cảm xúc: gacha, 推し, hàng nội địa (N4–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-blind-box",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🎁",
+     "title": "Gacha và thú bông đang hot",
+     "scene": "Sakura khoe vừa quay gacha (ガチャ) được một con thú bông hiếm. Bạn hỏi chuyện.",
+     "sceneForTutor": "Sakura là fan ガチャガチャ (máy quay đồ chơi trong viên nhộng) và hộp mù thú bông đang hot ở Tokyo; vừa được bản hiếm (シークレット). Một lần quay 300–500円, hộp mù khoảng 2.000円. Giải thích vì sao thích: vui, bất ngờ, sưu tầm. Nói 1–2 câu mỗi lượt, tiếng Nhật đơn giản.",
+     "missions": [
+      {
+       "vi": "Hỏi gacha là gì",
+       "hint": "ガチャって何ですか。",
+       "keywords": [
+        "ガチャ"
+       ]
+      },
+      {
+       "vi": "Hỏi giá bao nhiêu",
+       "hint": "一回いくらですか。",
+       "keywords": [
+        "いくら",
+        "一回",
+        "いっかい"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao bạn ấy thích",
+       "hint": "どうしてそんなに好きなんですか。",
+       "keywords": [
+        "どうして",
+        "好きなんですか",
+        "すきなんですか"
+       ]
+      },
+      {
+       "vi": "Nói ý kiến của bạn",
+       "hint": "ちょっと高いと思いますけど、かわいいですね。",
+       "keywords": [
+        "高い",
+        "たかい",
+        "かわいい"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-guochao-brand",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "🎌",
+     "title": "Thương hiệu nội địa phong cách \"Hòa hiện đại\"",
+     "scene": "Sakura kể giới trẻ Nhật giờ thích mua thương hiệu nội địa (国産ブランド) mang phong cách Nhật hiện đại (和モダン).",
+     "sceneForTutor": "Sakura kể về trào lưu 国産ブランド và 和モダン: quần áo dùng họa tiết truyền thống (和柄), giày sneaker làm ở Nhật, mỹ phẩm từ trà xanh, gạo; lý do: chất lượng tốt, tự hào văn hóa, ủng hộ làng nghề. Hỏi người Việt có chuộng hàng Việt không. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi 和モダン là gì",
+       "hint": "「和モダン」ってどういう意味ですか。",
+       "keywords": [
+        "和モダン",
+        "わモダン",
+        "意味",
+        "いみ"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao giới trẻ thích hàng nội địa",
+       "hint": "どうして若い人は国産ブランドが好きになったんですか。",
+       "keywords": [
+        "国産",
+        "こくさん",
+        "若い人",
+        "わかいひと"
+       ]
+      },
+      {
+       "vi": "Kể về hàng Việt Nam",
+       "hint": "ベトナムでも、ベトナムのブランドを応援する人がたくさんいます。",
+       "keywords": [
+        "応援",
+        "おうえん",
+        "ベトナムのブランド"
+       ]
+      },
+      {
+       "vi": "Nói bạn từng mua thương hiệu nào",
+       "hint": "私は日本のスニーカーを買ったことがありますが、品質がよかったです。",
+       "keywords": [
+        "買ったこと",
+        "かったこと",
+        "品質",
+        "ひんしつ",
+        "スニーカー"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-emotional-spending",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "💗",
+     "title": "Chi tiền cho \"推し\": mua niềm vui",
+     "scene": "Sakura nói đùa cô ấy chi 3万円 mỗi tháng cho \"推し活\" (ủng hộ thần tượng). Bàn về tiêu dùng cảm xúc.",
+     "sceneForTutor": "Sakura kể 推し活: mua đĩa, vé concert, đồ lưu niệm (グッズ) của thần tượng, trang trí \"祭壇\" trong phòng; với cô đó là cách giảm stress sau giờ học và làm thêm. Hỏi học viên chi tiền gì để vui, có thấy lãng phí không. Tự nhiên, vui vẻ.",
+     "missions": [
+      {
+       "vi": "Hỏi 推し活 là gì",
+       "hint": "「推し活」にお金を使うって、どういうことなんですか。",
+       "keywords": [
+        "推し活",
+        "おしかつ"
+       ]
+      },
+      {
+       "vi": "Kể khoản bạn chi để vui",
+       "hint": "私はストレス解消のために、コンサートにお金を使うことがあります。",
+       "keywords": [
+        "ストレス解消",
+        "ストレスかいしょう",
+        "コンサート"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về lãng phí",
+       "hint": "予算の範囲内なら、別に悪いことじゃないと思いますよ。",
+       "keywords": [
+        "範囲内",
+        "はんいない",
+        "悪いこと",
+        "わるいこと"
+       ]
+      },
+      {
+       "vi": "Đưa lời khuyên chi tiêu hợp lý",
+       "hint": "毎月、楽しむためのお金を別に取っておくといいですよ。",
+       "keywords": [
+        "取っておく",
+        "とっておく",
+        "毎月",
+        "まいつき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-ip-licensing",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🧸",
+     "title": "Nhập đồ nhân vật bản quyền Nhật về Việt Nam",
+     "scene": "Bạn muốn làm nhà phân phối chính hãng đồ nhân vật (キャラクターグッズ) và gacha của Nhật ở Việt Nam. Gọi cho công ty sở hữu nhân vật ở Tokyo.",
+     "sceneForTutor": "Bạn đóng vai anh Sakai (酒井さん), phòng cấp phép (ライセンス事業部) của một công ty nhân vật dễ thương ở Tokyo. Điều kiện làm đại lý chính hãng (正規代理店): có pháp nhân, kênh bán ổn định, chống hàng giả, đơn tối thiểu năm đầu 500万円. Chấp nhận giảm nếu đối tác có kế hoạch bán rõ ràng. Kính ngữ.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bản thân và mong muốn",
+       "hint": "御社のベトナムにおける正規代理店になりたいと考えております。",
+       "keywords": [
+        "正規代理店",
+        "せいきだいりてん",
+        "代理店",
+        "だいりてん"
+       ]
+      },
+      {
+       "vi": "Nói về tình trạng hàng giả",
+       "hint": "ベトナムの市場には偽物が多く、正規品はとても人気があります。",
+       "keywords": [
+        "偽物",
+        "にせもの",
+        "正規品",
+        "せいきひん"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện để được ủy quyền",
+       "hint": "正規代理店になるには、どのような条件を満たす必要がありますか。",
+       "keywords": [
+        "条件",
+        "じょうけん",
+        "満たす",
+        "みたす"
+       ]
+      },
+      {
+       "vi": "Thương lượng đơn tối thiểu",
+       "hint": "最低発注額が五百万円というのは、新規の代理店には少し厳しいです。",
+       "keywords": [
+        "最低発注額",
+        "さいていはっちゅうがく",
+        "厳しい",
+        "きびしい",
+        "新規",
+        "しんき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-fan-economy",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🎤",
+     "title": "Kinh tế người hâm mộ và fan meeting",
+     "scene": "Bàn với công ty quản lý Nhật về tổ chức fan meeting ở Hà Nội cho một ca sĩ idol Nhật đang hot ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai chị Kondō (近藤さん), quản lý của một công ty giải trí ở Tokyo. Muốn biết lượng fan ở Việt Nam, địa điểm, quy mô, giá vé, doanh thu グッズ; lo nhất là phe vé (転売). Ở Nhật vé phải ghi tên và kiểm tra giấy tờ (本人確認). Trang trọng, chuyên nghiệp.",
+     "missions": [
+      {
+       "vi": "Đánh giá lượng fan ở Việt Nam",
+       "hint": "彼のベトナムでのファンは、主に大学生です。",
+       "keywords": [
+        "大学生",
+        "だいがくせい",
+        "主に",
+        "おもに"
+       ]
+      },
+      {
+       "vi": "Đề xuất địa điểm và quy mô",
+       "hint": "まずはハノイで、二千人規模のファンミーティングを開催してはいかがでしょうか。",
+       "keywords": [
+        "二千人",
+        "にせんにん",
+        "規模",
+        "きぼ",
+        "ファンミーティング"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ cấu giá vé",
+       "hint": "チケットは三段階の価格にして、学生券は安めに設定すべきです。",
+       "keywords": [
+        "三段階",
+        "さんだんかい",
+        "学生券",
+        "がくせいけん"
+       ]
+      },
+      {
+       "vi": "Nói về doanh thu đồ lưu niệm",
+       "hint": "グッズの売上がチケット収入を上回る可能性もあります。",
+       "keywords": [
+        "グッズ",
+        "上回る",
+        "うわまわる"
+       ]
+      },
+      {
+       "vi": "Nêu rủi ro cần kiểm soát",
+       "hint": "最大のリスクは転売なので、チケットは本人確認制にする必要があります。",
+       "keywords": [
+        "転売",
+        "てんばい",
+        "本人確認",
+        "ほんにんかくにん"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-emotion",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🔁",
+     "title": "Ôn: Mở cửa hàng đồ \"chữa lành\"",
+     "scene": "Bạn và Sakura bàn mở một cửa hàng nhỏ bán gacha, đồ 推し và đồ phong cách 和モダン ở TP.HCM.",
+     "sceneForTutor": "Bài ôn: Sakura hỏi kỹ ý tưởng: bán gì, khách là ai, quảng bá thế nào, nếu trend hết hot thì sao; cuối cùng chờ học viên mời góp vốn. Vừa hào hứng vừa hơi nghi ngờ.",
+     "missions": [
+      {
+       "vi": "Nêu ý tưởng cửa hàng",
+       "hint": "ガチャや和モダンの雑貨を売る小さな店を開きたいんです。",
+       "keywords": [
+        "雑貨",
+        "ざっか",
+        "店を開き",
+        "みせをひらき",
+        "ガチャ"
+       ]
+      },
+      {
+       "vi": "Nói khách hàng mục tiêu",
+       "hint": "メインのお客さんは若者と学生です。",
+       "keywords": [
+        "若者",
+        "わかもの",
+        "学生",
+        "がくせい"
+       ]
+      },
+      {
+       "vi": "Nói cách quảng bá",
+       "hint": "ネットにかわいい写真をたくさん載せて宣伝します。",
+       "keywords": [
+        "写真",
+        "しゃしん",
+        "載せて",
+        "のせて",
+        "宣伝",
+        "せんでん",
+        "SNS"
+       ]
+      },
+      {
+       "vi": "Trả lời khi trend hết hot",
+       "hint": "ブームが終わったら、新しい商品に入れ替えればいいんです。",
+       "keywords": [
+        "ブーム",
+        "入れ替え",
+        "いれかえ"
+       ]
+      },
+      {
+       "vi": "Mời Sakura góp vốn",
+       "hint": "一緒に出資してみない？",
+       "keywords": [
+        "出資",
+        "しゅっし",
+        "一緒に",
+        "いっしょに"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🧋 Trà sữa, cà phê Trung Quốc đổ bộ Tokyo (N4–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-milk-tea-order",
+     "level": "Cấp 2 · N4",
+     "pace": 3,
+     "emoji": "🧋",
+     "title": "Gọi trà sữa ở chuỗi Trung Quốc mới mở",
+     "scene": "Chuỗi trà sữa Trung Quốc Mixue (蜜雪氷城) vừa mở ở Tokyo, ngay gần trường Sakura. Bạn gọi đồ uống bằng tiếng Nhật.",
+     "sceneForTutor": "Bạn đóng vai nhân viên quán trà sữa 蜜雪氷城 ở Harajuku (原宿). Hỏi: cỡ ly, độ ngọt (甘さ: 0%, 50%, 100%), đá (氷), thêm topping (タピオカ). Món hot: レモンティー giá 300円; hôm nay khai trương giảm giá. Nói 1 câu mỗi lượt, tiếng Nhật đơn giản.",
+     "missions": [
+      {
+       "vi": "Gọi một ly trà",
+       "hint": "レモンティーを一つください。",
+       "keywords": [
+        "レモンティー",
+        "一つ",
+        "ひとつ"
+       ]
+      },
+      {
+       "vi": "Nói độ ngọt",
+       "hint": "甘さ半分、氷少なめでお願いします。",
+       "keywords": [
+        "甘さ",
+        "あまさ",
+        "半分",
+        "はんぶん",
+        "少なめ",
+        "すくなめ"
+       ]
+      },
+      {
+       "vi": "Hỏi món nào ngon nhất",
+       "hint": "一番おいしいのはどれですか。",
+       "keywords": [
+        "一番",
+        "いちばん",
+        "おいしい"
+       ]
+      },
+      {
+       "vi": "Hỏi có giảm giá không",
+       "hint": "今日は割引がありますか。",
+       "keywords": [
+        "割引",
+        "わりびき",
+        "セール"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-coffee-war",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "☕",
+     "title": "Cuộc chiến cà phê giá rẻ ở Nhật",
+     "scene": "Sakura kể về cuộc chiến cà phê: chuỗi cà phê Trung Quốc mở ở Tokyo bán qua app với coupon, cạnh tranh cà phê konbini 100円 và Starbucks. Bàn về chiến lược giá.",
+     "sceneForTutor": "Sakura kể các chuỗi cà phê Trung Quốc (kiểu Luckin, Cotti) mở ở Tokyo, đặt qua app, có coupon, một ly khoảng 200円; trong khi cà phê ở konbini chỉ 100円 còn スタバ khoảng 500円. Hỏi học viên cà phê Việt Nam có cơ hội ở Nhật không và nên cạnh tranh thế nào.",
+     "missions": [
+      {
+       "vi": "Hỏi vì sao bán rẻ được",
+       "hint": "一杯二百円で、どうやって利益を出しているんでしょうか。",
+       "keywords": [
+        "利益",
+        "りえき",
+        "二百円",
+        "にひゃくえん"
+       ]
+      },
+      {
+       "vi": "Nêu điểm mạnh của cà phê Việt",
+       "hint": "ベトナムコーヒーは味が濃くて、独特の個性があります。",
+       "keywords": [
+        "味が濃",
+        "あじがこ",
+        "個性",
+        "こせい",
+        "独特",
+        "どくとく"
+       ]
+      },
+      {
+       "vi": "Nêu khó khăn khi cạnh tranh giá",
+       "hint": "価格競争になったら、私たちに勝ち目はありません。",
+       "keywords": [
+        "価格競争",
+        "かかくきょうそう",
+        "勝ち目",
+        "かちめ"
+       ]
+      },
+      {
+       "vi": "Đề xuất chiến lược khác",
+       "hint": "高級路線にして、ベトナムコーヒーの物語を伝えるべきです。",
+       "keywords": [
+        "高級路線",
+        "こうきゅうろせん",
+        "物語",
+        "ものがたり"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-franchise",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🏪",
+     "title": "Nhượng quyền chuỗi trà sữa ở Osaka",
+     "scene": "Bạn đang sống ở Nhật và muốn nhận nhượng quyền (フランチャイズ) một chuỗi trà sữa Trung Quốc để mở ở Osaka. Gọi văn phòng Nhật của chuỗi.",
+     "sceneForTutor": "Bạn đóng vai chị Zhang (張さん), phụ trách nhượng quyền ở văn phòng Tokyo của chuỗi trà sữa Trung Quốc. Phí gia nhập (加盟金) 300万円, nội thất khoảng 1.500万円, nguyên liệu bắt buộc mua từ tổng bộ (本部), thường hoàn vốn 2–3 năm, tổng bộ cử người đào tạo 2 tuần. Lịch sự, kính ngữ.",
+     "missions": [
+      {
+       "vi": "Nói bạn muốn nhận nhượng quyền",
+       "hint": "大阪で御社のフランチャイズに加盟したいと考えています。",
+       "keywords": [
+        "加盟",
+        "かめい",
+        "フランチャイズ"
+       ]
+      },
+      {
+       "vi": "Hỏi tổng chi phí",
+       "hint": "加盟金と内装費で、合計いくらかかりますか。",
+       "keywords": [
+        "内装費",
+        "ないそうひ",
+        "合計",
+        "ごうけい"
+       ]
+      },
+      {
+       "vi": "Hỏi về nguồn nguyên liệu",
+       "hint": "原材料は必ず本部から仕入れなければなりませんか。",
+       "keywords": [
+        "原材料",
+        "げんざいりょう",
+        "仕入れ",
+        "しいれ"
+       ]
+      },
+      {
+       "vi": "Hỏi thời gian hoàn vốn",
+       "hint": "投資の回収には、通常どのくらいかかりますか。",
+       "keywords": [
+        "回収",
+        "かいしゅう",
+        "投資",
+        "とうし"
+       ]
+      },
+      {
+       "vi": "Hỏi hỗ trợ từ công ty",
+       "hint": "本部からスタッフの研修に来ていただけますか。",
+       "keywords": [
+        "研修",
+        "けんしゅう",
+        "来ていただけ",
+        "きていただけ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-store-location",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "📍",
+     "title": "Chọn mặt bằng cho cửa hàng ở Tokyo",
+     "scene": "Bàn với giám đốc phát triển của chuỗi đồ uống Trung Quốc về chọn địa điểm cửa hàng đầu tiên ở Tokyo: gần trường đại học hay ở Harajuku.",
+     "sceneForTutor": "Bạn đóng vai ông Li (李さん), giám đốc phát triển thị trường Nhật của chuỗi đồ uống Trung Quốc, muốn mở cửa hàng đầu tiên ở 原宿 vì hình ảnh thương hiệu dù tiền thuê rất đắt. Nghe học viên đề xuất khu 高田馬場 (gần 早稲田, đông sinh viên), phản biện rồi chấp nhận phương án thỏa hiệp.",
+     "missions": [
+      {
+       "vi": "Đề xuất địa điểm",
+       "hint": "一号店は大学の近く、高田馬場に出すことを提案します。",
+       "keywords": [
+        "高田馬場",
+        "たかだのばば",
+        "一号店",
+        "いちごうてん"
+       ]
+      },
+      {
+       "vi": "Đưa lý do bằng số liệu",
+       "hint": "あそこは一日の人通りが二万人を超えます。",
+       "keywords": [
+        "人通り",
+        "ひとどおり",
+        "二万人",
+        "にまんにん"
+       ]
+      },
+      {
+       "vi": "So sánh chi phí thuê",
+       "hint": "家賃は原宿の半分ほどです。",
+       "keywords": [
+        "家賃",
+        "やちん",
+        "半分",
+        "はんぶん"
+       ]
+      },
+      {
+       "vi": "Thừa nhận ưu điểm của khu trung tâm",
+       "hint": "もちろん、原宿のほうがブランドのイメージには有利です。",
+       "keywords": [
+        "有利",
+        "ゆうり",
+        "イメージ"
+       ]
+      },
+      {
+       "vi": "Đề xuất thỏa hiệp",
+       "hint": "まず大学の近くに出して、その後で旗艦店を出すのはどうでしょうか。",
+       "keywords": [
+        "旗艦店",
+        "きかんてん",
+        "その後",
+        "そのあと"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-localize-menu",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "📝",
+     "title": "Bản địa hoá thực đơn cho khách Nhật",
+     "scene": "Chuỗi trà sữa Trung Quốc muốn có món riêng cho thị trường Nhật. Bạn họp với đội phát triển sản phẩm (商品開発).",
+     "sceneForTutor": "Bạn đóng vai anh Huang (黄さん), trưởng nhóm phát triển sản phẩm, muốn giữ nguyên menu Trung Quốc vì đã thành công. Nghe học viên lập luận: khẩu vị Nhật thích ít ngọt, mê \"giới hạn theo mùa\" (季節限定) như hoa anh đào, trà rang ほうじ茶; đòi bằng chứng và cách thử nghiệm. Văn phong họp công ty.",
+     "missions": [
+      {
+       "vi": "Nêu vì sao cần bản địa hoá",
+       "hint": "日本の消費者の好みは、中国とは必ずしも同じではありません。",
+       "keywords": [
+        "消費者",
+        "しょうひしゃ",
+        "好み",
+        "このみ"
+       ]
+      },
+      {
+       "vi": "Đề xuất món mới",
+       "hint": "春限定の桜ほうじ茶ラテを発売してはどうでしょうか。",
+       "keywords": [
+        "ほうじ茶",
+        "ほうじちゃ",
+        "春限定",
+        "はるげんてい",
+        "発売",
+        "はつばい"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng thị trường",
+       "hint": "日本では「季節限定」に弱い若者が非常に多いんです。",
+       "keywords": [
+        "季節限定",
+        "きせつげんてい"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách thử nghiệm",
+       "hint": "まずは三店舗で一か月限定販売して、反応を見てみましょう。",
+       "keywords": [
+        "三店舗",
+        "さんてんぽ",
+        "限定販売",
+        "げんていはんばい",
+        "反応",
+        "はんのう"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa với thương hiệu",
+       "hint": "そうすれば、ブランドに親しみを感じてもらえるはずです。",
+       "keywords": [
+        "親しみ",
+        "したしみ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-drinks",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🔁",
+     "title": "Ôn: Khai trương quán trà sữa nhượng quyền",
+     "scene": "Ngày khai trương quán trà sữa nhượng quyền của bạn ở Osaka: phục vụ khách, xử lý sự cố, báo cáo tổng bộ.",
+     "sceneForTutor": "Bài ôn: Sakura lần lượt đóng vai khách xếp hàng, khách sốt ruột khi máy dán nắp ly hỏng, rồi người phụ trách ở tổng bộ (本部) gọi hỏi doanh thu ngày đầu. Chuyển vai rõ ràng.",
+     "missions": [
+      {
+       "vi": "Chào đón khách khai trương",
+       "hint": "いらっしゃいませ！本日オープンにつき、全品二割引です！",
+       "keywords": [
+        "二割引",
+        "にわりびき",
+        "いらっしゃいませ",
+        "オープン"
+       ]
+      },
+      {
+       "vi": "Xử lý sự cố máy móc",
+       "hint": "シール機が故障したので、五分ほどお待ちください。",
+       "keywords": [
+        "故障",
+        "こしょう",
+        "お待ちください",
+        "おまちください"
+       ]
+      },
+      {
+       "vi": "Xin lỗi và bù đắp cho khách",
+       "hint": "お待たせして申し訳ありません。こちらのクーポンをどうぞ。",
+       "keywords": [
+        "クーポン",
+        "申し訳",
+        "もうしわけ"
+       ]
+      },
+      {
+       "vi": "Báo cáo doanh thu ngày đầu",
+       "hint": "初日は八百杯売れて、予想の二倍でした。",
+       "keywords": [
+        "八百杯",
+        "はっぴゃくはい",
+        "予想",
+        "よそう",
+        "二倍",
+        "にばい"
+       ]
+      },
+      {
+       "vi": "Đề xuất điều chỉnh",
+       "hint": "明日はスタッフをあと二人増やすべきだと思います。",
+       "keywords": [
+        "増やす",
+        "ふやす",
+        "あと二人",
+        "あとふたり"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "🎬 Phim ngắn ショートドラマ (N3–N1)",
+   "lessons": [
+    {
+     "id": "ja-trend-short-drama-chat",
+     "level": "Cấp 3 · N3",
+     "pace": 4,
+     "emoji": "📱",
+     "title": "Phim ngắn (ショートドラマ) đang gây nghiện",
+     "scene": "Sakura thú nhận thức tới 2 giờ sáng xem phim ngắn trên app, mỗi tập 1 phút. Bạn hỏi chuyện.",
+     "sceneForTutor": "Sakura kể về ショートドラマ đang hot ở Nhật: mỗi tập 1–2 phút, xem trên điện thoại màn hình dọc (縦型), cốt truyện đảo ngược liên tục (giám đốc giàu có, trả thù, xuyên không); vài tập đầu miễn phí, sau đó phải trả tiền hoặc xem quảng cáo. Hỏi học viên có xem không. Nói 2–3 câu mỗi lượt.",
+     "missions": [
+      {
+       "vi": "Hỏi phim ngắn là gì",
+       "hint": "ショートドラマってどんなドラマですか。",
+       "keywords": [
+        "ショートドラマ",
+        "どんなドラマ"
+       ]
+      },
+      {
+       "vi": "Hỏi vì sao lại nghiện",
+       "hint": "どうしてそんなにハマっちゃうんですか。",
+       "keywords": [
+        "ハマっちゃう",
+        "はまっちゃう",
+        "ハマる",
+        "はまる"
+       ]
+      },
+      {
+       "vi": "Hỏi xem có mất tiền không",
+       "hint": "ショートドラマを見るのに、お金はかかりますか。",
+       "keywords": [
+        "お金",
+        "おかね",
+        "無料",
+        "むりょう"
+       ]
+      },
+      {
+       "vi": "Khuyên Sakura ngủ sớm",
+       "hint": "あまり遅くまで見ないで。体によくないよ。",
+       "keywords": [
+        "遅くまで",
+        "おそくまで",
+        "体によくない",
+        "からだによくない"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-drama-plot",
+     "level": "Cấp 4 · N2",
+     "pace": 5,
+     "emoji": "🎬",
+     "title": "Kể tóm tắt một phim ngắn",
+     "scene": "Bạn vừa xem một phim ngắn kiểu \"giám đốc bá đạo\" (御曹司もの). Kể lại cho Sakura, kèm nhận xét.",
+     "sceneForTutor": "Sakura muốn nghe học viên kể tóm tắt phim, chú ý có mở đầu, tình tiết đảo ngược, cao trào, kết thúc. Hỏi lại chi tiết, rồi hỏi vì sao cốt truyện \"sến\" vẫn hút người xem. Nói tự nhiên.",
+     "missions": [
+      {
+       "vi": "Giới thiệu nhân vật chính",
+       "hint": "主人公は普通のアルバイトの女の子なんです。",
+       "keywords": [
+        "主人公",
+        "しゅじんこう",
+        "普通",
+        "ふつう"
+       ]
+      },
+      {
+       "vi": "Kể tình tiết đảo ngược",
+       "hint": "ところが、実は大富豪の生き別れの娘だったんです。",
+       "keywords": [
+        "大富豪",
+        "だいふごう",
+        "生き別れ",
+        "いきわかれ",
+        "実は",
+        "じつは"
+       ]
+      },
+      {
+       "vi": "Kể cao trào và kết thúc",
+       "hint": "最後に、彼女をいじめていた人たちをみんな見返すんです。",
+       "keywords": [
+        "見返す",
+        "みかえす",
+        "いじめて"
+       ]
+      },
+      {
+       "vi": "Nhận xét vì sao vẫn hút người xem",
+       "hint": "話は大げさですけど、見ていてスカッとするんですよ。",
+       "keywords": [
+        "大げさ",
+        "おおげさ",
+        "スカッと",
+        "すかっと"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-drama-vietnam",
+     "level": "Cấp 4 · N2",
+     "pace": 6,
+     "emoji": "🇻🇳",
+     "title": "Đưa phim ngắn Nhật sang Việt Nam",
+     "scene": "Một công ty phim ngắn ở Tokyo muốn đưa phim của họ sang Việt Nam. Bạn tư vấn cách bản địa hóa.",
+     "sceneForTutor": "Bạn đóng vai anh Hayashi (林さん), giám đốc kinh doanh nước ngoài của một app ショートドラマ ở Tokyo. Định chỉ thêm phụ đề tiếng Việt và giữ giá như ở Nhật. Hỏi học viên về thị trường, thể loại phù hợp, giá, có nên làm phim với diễn viên Việt không. Lịch sự.",
+     "missions": [
+      {
+       "vi": "Đánh giá tiềm năng thị trường",
+       "hint": "ベトナムの若者も、スマホでドラマを見るのが大好きです。",
+       "keywords": [
+        "スマホ",
+        "若者",
+        "わかもの"
+       ]
+      },
+      {
+       "vi": "Đề xuất lồng tiếng thay vì phụ đề",
+       "hint": "字幕だけでは不十分で、ベトナム語の吹き替えがあったほうがいいです。",
+       "keywords": [
+        "吹き替え",
+        "ふきかえ",
+        "字幕",
+        "じまく"
+       ]
+      },
+      {
+       "vi": "Gợi ý thể loại phù hợp",
+       "hint": "ベトナムでは家族ものや復讐ものが一番人気です。",
+       "keywords": [
+        "復讐",
+        "ふくしゅう",
+        "家族もの",
+        "かぞくもの"
+       ]
+      },
+      {
+       "vi": "Đề xuất mức giá xem",
+       "hint": "一話あたりの料金は、日本より安く設定すべきです。",
+       "keywords": [
+        "一話あたり",
+        "いちわあたり",
+        "安く設定",
+        "やすくせってい"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm phim với diễn viên Việt",
+       "hint": "長い目で見れば、ベトナムの俳優と共同制作するのもいいと思います。",
+       "keywords": [
+        "共同制作",
+        "きょうどうせいさく",
+        "俳優",
+        "はいゆう",
+        "長い目",
+        "ながいめ"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-drama-production",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🎥",
+     "title": "Hợp tác sản xuất phim ngắn Nhật – Việt",
+     "scene": "Bàn hợp tác sản xuất 80 tập phim ngắn quay tại Việt Nam với một hãng phim ngắn Nhật.",
+     "sceneForTutor": "Bạn đóng vai ông Ōno (大野プロデューサー), nhà sản xuất của hãng phim ngắn ở Tokyo: muốn quay 80 tập trong 7 ngày (ở Nhật thường làm vậy), muốn chia lợi nhuận 7:3 nghiêng về mình. Hỏi về chi phí, giấy phép quay ở Việt Nam. Đàm phán cứng rắn, kính ngữ.",
+     "missions": [
+      {
+       "vi": "Hỏi về kế hoạch quay",
+       "hint": "八十話を七日で撮り終えるというのは、スケジュール的に厳しすぎませんか。",
+       "keywords": [
+        "八十話",
+        "はちじゅうわ",
+        "スケジュール",
+        "厳しすぎ",
+        "きびしすぎ"
+       ]
+      },
+      {
+       "vi": "Trả lời về chi phí ở Việt Nam",
+       "hint": "ベトナムの俳優やロケ地の費用は、日本より三割ほど安く済みます。",
+       "keywords": [
+        "三割",
+        "さんわり",
+        "ロケ地",
+        "ロケち",
+        "安く済み",
+        "やすくすみ"
+       ]
+      },
+      {
+       "vi": "Nhắc về giấy phép",
+       "hint": "ベトナムでの撮影には、事前に許可を申請する必要があります。",
+       "keywords": [
+        "撮影",
+        "さつえい",
+        "許可",
+        "きょか",
+        "事前",
+        "じぜん"
+       ]
+      },
+      {
+       "vi": "Thương lượng chia lợi nhuận",
+       "hint": "撮影と配信はこちらが担いますので、収益は折半が妥当かと思います。",
+       "keywords": [
+        "折半",
+        "せっぱん",
+        "妥当",
+        "だとう"
+       ]
+      },
+      {
+       "vi": "Đề xuất làm thử",
+       "hint": "まずは一本撮って、市場の反応を見てみましょう。",
+       "keywords": [
+        "一本",
+        "いっぽん",
+        "反応",
+        "はんのう",
+        "市場",
+        "しじょう"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-drama-ai",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🤖",
+     "title": "AI trong sản xuất phim ngắn",
+     "scene": "Đội phim muốn dùng AI viết kịch bản và lồng tiếng. Bạn thảo luận ưu nhược và giới hạn.",
+     "sceneForTutor": "Bạn đóng vai chị Ueda (上田さん), biên kịch phim ngắn ở Tokyo, lo AI (エーアイ) cướp việc và giọng nói của diễn viên lồng tiếng (声優) bị dùng trái phép — vấn đề đang gây tranh cãi ở Nhật. Phản biện, cảm xúc nhưng lịch sự, chịu nghe khi học viên đề xuất quy trình hợp lý.",
+     "missions": [
+      {
+       "vi": "Nêu lợi ích của AI",
+       "hint": "エーアイで初稿を書けば、時間を半分に短縮できます。",
+       "keywords": [
+        "エーアイ",
+        "AI",
+        "初稿",
+        "しょこう",
+        "短縮",
+        "たんしゅく"
+       ]
+      },
+      {
+       "vi": "Nêu giới hạn của AI",
+       "hint": "ただ、エーアイが書くせりふには、本物の感情が欠けていることが多いです。",
+       "keywords": [
+        "感情",
+        "かんじょう",
+        "欠けて",
+        "かけて",
+        "せりふ",
+        "台詞"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề bản quyền giọng nói",
+       "hint": "エーアイで吹き替えるなら、必ず声優本人の許諾を得なければなりません。",
+       "keywords": [
+        "許諾",
+        "きょだく",
+        "声優",
+        "せいゆう"
+       ]
+      },
+      {
+       "vi": "Trấn an biên kịch",
+       "hint": "エーアイはあくまで道具であって、いい物語は結局人が作るものです。",
+       "keywords": [
+        "道具",
+        "どうぐ",
+        "あくまで",
+        "物語",
+        "ものがたり"
+       ]
+      },
+      {
+       "vi": "Đề xuất quy trình kết hợp",
+       "hint": "エーアイが下書きを作り、脚本家が仕上げとチェックを担当する流れにしましょう。",
+       "keywords": [
+        "脚本家",
+        "きゃくほんか",
+        "仕上げ",
+        "しあげ",
+        "下書き",
+        "したがき"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ja-trend-review-drama",
+     "level": "Cấp 5 · N1",
+     "pace": 7,
+     "emoji": "🔁",
+     "title": "Ôn: Ra mắt phim ngắn Nhật – Việt",
+     "scene": "Buổi ra mắt ở Tokyo bộ phim ngắn hợp tác Nhật – Việt đầu tiên: phát biểu, phỏng vấn, đàm phán phát hành.",
+     "sceneForTutor": "Bài ôn: Sakura lần lượt đóng vai MC, phóng viên báo giải trí Nhật (hỏi phim ngắn có cạnh tranh với phim điện ảnh không), rồi đại diện một app phát hành đòi độc quyền. Chuyển vai rõ ràng, kính ngữ trang trọng.",
+     "missions": [
+      {
+       "vi": "Giới thiệu bộ phim",
+       "hint": "これは日本とベトナムが初めて共同制作したショートドラマです。",
+       "keywords": [
+        "共同制作",
+        "きょうどうせいさく",
+        "初めて",
+        "はじめて"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về thị hiếu",
+       "hint": "ショートドラマはすき間時間の娯楽なので、映画とぶつかるものではありません。",
+       "keywords": [
+        "すき間時間",
+        "すきまじかん",
+        "隙間時間",
+        "娯楽",
+        "ごらく"
+       ]
+      },
+      {
+       "vi": "Nêu số liệu kỳ vọng",
+       "hint": "配信開始から一か月で、再生回数一億回突破を目指しています。",
+       "keywords": [
+        "再生回数",
+        "さいせいかいすう",
+        "一億回",
+        "いちおくかい",
+        "突破",
+        "とっぱ"
+       ]
+      },
+      {
+       "vi": "Đàm phán điều kiện phát hành",
+       "hint": "独占配信にするのであれば、配信側の配分比率を引き上げていただきたいです。",
+       "keywords": [
+        "独占配信",
+        "どくせんはいしん",
+        "配分比率",
+        "はいぶんひりつ"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và kết thúc",
+       "hint": "両国のスタッフの皆様に感謝いたします。どうぞ応援よろしくお願いします！",
+       "keywords": [
+        "感謝",
+        "かんしゃ",
+        "応援",
+        "おうえん"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ]
+}

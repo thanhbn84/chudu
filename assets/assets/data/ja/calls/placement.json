@@ -1,0 +1,107 @@
+{
+ "id": "ja-placement",
+ "level": "Cấp 1–4",
+ "emoji": "🧭",
+ "title": "Bài xếp lớp",
+ "scene": "Sakura hỏi vài câu từ dễ tới khó để biết bạn nên bắt đầu từ cấp nào (N5 → N2). Không dùng gợi ý nếu muốn kết quả đúng.",
+ "sceneForTutor": "Sakura trò chuyện làm quen để xếp lớp: bắt đầu bằng câu rất dễ (N5), rồi hỏi khó dần theo thứ tự nhiệm vụ (N4, N3, N2). Lượt đầu nói thật đơn giản, chậm; khi học viên trả lời tốt thì nâng dần độ khó của câu hỏi.",
+ "minutes": 5,
+ "turn": "1 câu ngắn lúc đầu, dài dần tới 2–3 câu ở các nhiệm vụ cuối",
+ "missions": [
+  {
+   "vi": "Cấp 1 · N5: Giới thiệu tên và quốc tịch",
+   "hint": "はじめまして。…です。ベトナム人です。",
+   "keywords": [
+    "ベトナム",
+    "べとなむ",
+    "はじめまして"
+   ],
+   "level": 1
+  },
+  {
+   "vi": "Cấp 1 · N5: Nói nhà bạn có mấy người",
+   "hint": "かぞくは四人です。",
+   "keywords": [
+    "かぞく",
+    "家族",
+    "四人",
+    "よにん",
+    "三人",
+    "さんにん",
+    "五人",
+    "ごにん"
+   ],
+   "level": 1
+  },
+  {
+   "vi": "Cấp 2 · N4: Kể hôm qua bạn đã làm gì",
+   "hint": "きのう、友だちと映画を見に行きました。",
+   "keywords": [
+    "きのう",
+    "昨日",
+    "先週",
+    "せんしゅう",
+    "週末に"
+   ],
+   "level": 2
+  },
+  {
+   "vi": "Cấp 2 · N4: Nói cuối tuần bạn thường làm gì",
+   "hint": "週末はたいてい家で料理をしたり、散歩したりします。",
+   "keywords": [
+    "週末",
+    "しゅうまつ",
+    "たいてい",
+    "よく",
+    "たりします"
+   ],
+   "level": 2
+  },
+  {
+   "vi": "Cấp 3 · N3: So sánh món Việt và món Nhật",
+   "hint": "ベトナム料理は日本料理より、味が濃いと思います。",
+   "keywords": [
+    "より",
+    "ほうが",
+    "ほど"
+   ],
+   "level": 3
+  },
+  {
+   "vi": "Cấp 3 · N3: Nói bạn học tiếng Nhật bao lâu rồi và để làm gì",
+   "hint": "日本の会社で働けるように、一年前から日本語を勉強しています。",
+   "keywords": [
+    "ように",
+    "前から",
+    "まえから",
+    "勉強しています",
+    "べんきょうしています"
+   ],
+   "level": 3
+  },
+  {
+   "vi": "Cấp 4 · N2: Nêu ý kiến về làm việc từ xa và lý do",
+   "hint": "在宅勤務は便利な反面、コミュニケーションが不足しがちだと思います。",
+   "keywords": [
+    "反面",
+    "はんめん",
+    "一方で",
+    "いっぽうで",
+    "がちだ",
+    "とはいえ"
+   ],
+   "level": 4
+  },
+  {
+   "vi": "Cấp 4 · N2: Nói nếu có cơ hội bạn muốn làm gì",
+   "hint": "機会があれば、日本とベトナムをつなぐ仕事をしてみたいと考えております。",
+   "keywords": [
+    "機会があれば",
+    "きかいがあれば",
+    "チャンスがあれば",
+    "てみたい"
+   ],
+   "level": 4
+  }
+ ]
+}
