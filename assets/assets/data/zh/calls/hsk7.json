@@ -1,0 +1,1556 @@
+{
+ "level": "HSK 7",
+ "title": "Chuyên môn",
+ "chapters": [
+  {
+   "title": "1. Quản lý",
+   "lessons": [
+    {
+     "id": "zh-hsk7-delegate",
+     "emoji": "🎯",
+     "title": "Giao việc và theo dõi",
+     "scene": "Bạn lên trưởng nhóm kinh doanh. Giao dự án mở đại lý ở Hải Phòng cho Tiểu Vương và thống nhất cách theo dõi.",
+     "sceneForTutor": "Bạn đóng vai 小王, nhân viên giỏi nhưng hay ôm việc và báo cáo muộn. Hỏi lại về quyền quyết định, ngân sách, và có cần báo cáo hằng ngày không.",
+     "missions": [
+      {
+       "vi": "Giao việc kèm mục tiêu đo được",
+       "hint": "这个项目交给你负责，目标是三个月内在海防发展五家代理商。",
+       "keywords": [
+        "交给你负责",
+        "目标"
+       ]
+      },
+      {
+       "vi": "Nói rõ phạm vi quyền hạn",
+       "hint": "五万以内的费用你可以自己决定，超过的话要先跟我商量。",
+       "keywords": [
+        "以内",
+        "自己决定",
+        "商量"
+       ]
+      },
+      {
+       "vi": "Thống nhất cách báo cáo",
+       "hint": "不用每天汇报，每周一早上给我一个简短的进度。",
+       "keywords": [
+        "汇报",
+        "进度",
+        "每周"
+       ]
+      },
+      {
+       "vi": "Nói trước các mốc kiểm tra",
+       "hint": "第一个月底我们一起检查一下阶段性成果。",
+       "keywords": [
+        "阶段性",
+        "检查"
+       ]
+      },
+      {
+       "vi": "Thể hiện sự tin tưởng và hỗ trợ",
+       "hint": "我相信你能做好，遇到困难随时找我。",
+       "keywords": [
+        "相信",
+        "随时"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-performance",
+     "emoji": "📈",
+     "title": "Nhận xét hiệu suất nhân viên",
+     "scene": "Đánh giá cuối năm với Tiểu Trương: kết quả tốt nhưng hay trễ hạn.",
+     "sceneForTutor": "Bạn đóng vai 小张, tự thấy mình làm rất tốt, mong được tăng lương, hơi phản ứng khi bị nhắc chuyện trễ hạn. Dịu lại nếu nhận xét có ví dụ cụ thể và có kế hoạch phát triển.",
+     "missions": [
+      {
+       "vi": "Ghi nhận thành tích cụ thể",
+       "hint": "今年你的销售额超额完成了百分之二十，这一点非常突出。",
+       "keywords": [
+        "超额完成",
+        "突出"
+       ]
+      },
+      {
+       "vi": "Nêu điểm cần cải thiện kèm ví dụ",
+       "hint": "不过有三个项目的报告都晚交了，影响了团队的进度。",
+       "keywords": [
+        "不过",
+        "晚交",
+        "影响"
+       ]
+      },
+      {
+       "vi": "Lắng nghe phản hồi của nhân viên",
+       "hint": "你自己怎么看这个问题？",
+       "keywords": [
+        "怎么看",
+        "你觉得"
+       ]
+      },
+      {
+       "vi": "Thống nhất mục tiêu năm sau",
+       "hint": "明年我们把按时完成率作为一个重要指标。",
+       "keywords": [
+        "指标",
+        "明年"
+       ]
+      },
+      {
+       "vi": "Trả lời về tăng lương khéo léo",
+       "hint": "加薪的事我会向公司争取，但要看明年上半年的表现。",
+       "keywords": [
+        "争取",
+        "表现"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-conflict",
+     "emoji": "⚔️",
+     "title": "Giải quyết mâu thuẫn trong nhóm",
+     "scene": "Chị Hà và Tiểu Trương mâu thuẫn về chia hoa hồng một khách hàng lớn. Bạn hòa giải.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai 何姐 (người tìm ra khách) và 小张 (người chốt đơn). Ai cũng cho rằng mình đóng góp nhiều hơn. Phản ứng gay gắt nếu học viên thiên vị.",
+     "missions": [
+      {
+       "vi": "Mời từng người nói, giữ trung lập",
+       "hint": "我想先分别听听你们两位的想法。",
+       "keywords": [
+        "分别",
+        "想法",
+        "听听"
+       ]
+      },
+      {
+       "vi": "Tóm tắt khách quan lập trường hai bên",
+       "hint": "何姐的贡献在于开发客户，小张的贡献在于成交。",
+       "keywords": [
+        "贡献",
+        "在于"
+       ]
+      },
+      {
+       "vi": "Hướng tới lợi ích chung",
+       "hint": "我们的目标是一样的，就是让团队拿下更多客户。",
+       "keywords": [
+        "目标",
+        "一样"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp công bằng",
+       "hint": "这次的提成按六四分，以后我们写一个明确的规则。",
+       "keywords": [
+        "提成",
+        "规则"
+       ]
+      },
+      {
+       "vi": "Xác nhận cả hai đồng ý",
+       "hint": "两位都能接受吗？",
+       "keywords": [
+        "接受",
+        "同意"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-hiring",
+     "emoji": "🧑‍💻",
+     "title": "Phỏng vấn tuyển người",
+     "scene": "Bạn phỏng vấn ứng viên cho vị trí nhân viên kinh doanh biết tiếng Việt.",
+     "sceneForTutor": "Bạn đóng vai ứng viên 李明, nói tiếng Việt khá, nhiều kinh nghiệm nhưng hay nhảy việc (3 công ty trong 4 năm). Trả lời trơn tru, né câu hỏi về nhảy việc nếu học viên không hỏi sâu.",
+     "missions": [
+      {
+       "vi": "Mở đầu và giới thiệu vị trí",
+       "hint": "这个职位主要负责越南市场的客户开发。",
+       "keywords": [
+        "职位",
+        "负责"
+       ]
+      },
+      {
+       "vi": "Hỏi theo phương pháp hành vi",
+       "hint": "请举一个你成功说服难缠客户的具体例子。",
+       "keywords": [
+        "举一个",
+        "例子"
+       ]
+      },
+      {
+       "vi": "Hỏi thẳng về việc nhảy việc",
+       "hint": "我注意到你四年换了三家公司，能说说原因吗？",
+       "keywords": [
+        "换了",
+        "原因"
+       ]
+      },
+      {
+       "vi": "Hỏi tiếp khi câu trả lời mơ hồ",
+       "hint": "能说得具体一点吗？",
+       "keywords": [
+        "具体"
+       ]
+      },
+      {
+       "vi": "Giải thích bước tiếp theo",
+       "hint": "我们会在一周内通知你结果。",
+       "keywords": [
+        "通知",
+        "结果"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-one-on-one",
+     "emoji": "☕",
+     "title": "Họp một-một",
+     "scene": "Họp một-một hằng tháng với Tiểu Vương, gần đây cậu ấy có vẻ mất động lực.",
+     "sceneForTutor": "Bạn đóng vai 小王, gần đây mất động lực vì thấy không có cơ hội thăng tiến, đang nghĩ nghỉ việc nhưng chưa nói thẳng. Mở lòng nếu học viên hỏi khéo và lắng nghe.",
+     "missions": [
+      {
+       "vi": "Mở đầu thoải mái",
+       "hint": "今天不谈具体工作，就随便聊聊你最近的状态。",
+       "keywords": [
+        "随便聊聊",
+        "状态"
+       ]
+      },
+      {
+       "vi": "Hỏi mở để tìm vấn đề",
+       "hint": "最近工作上有什么让你觉得不太顺心的吗？",
+       "keywords": [
+        "顺心",
+        "有什么"
+       ]
+      },
+      {
+       "vi": "Phản hồi thấu cảm",
+       "hint": "我能理解你的感受，换成是我也会这样想。",
+       "keywords": [
+        "理解",
+        "感受"
+       ]
+      },
+      {
+       "vi": "Đưa ra con đường phát triển cụ thể",
+       "hint": "如果海防项目做得好，明年你可以带一个小组。",
+       "keywords": [
+        "带一个小组",
+        "如果"
+       ]
+      },
+      {
+       "vi": "Hẹn theo dõi",
+       "hint": "我们下个月再聊，看看有没有变化。",
+       "keywords": [
+        "下个月",
+        "再聊"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-review-team-lead",
+     "emoji": "👥",
+     "title": "Ôn: Một tuần làm trưởng nhóm",
+     "scene": "Một tuần làm trưởng nhóm: giao việc, xử lý mâu thuẫn, họp một-một.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai 小王, 何姐, 小张 và sếp 陈总. Bất ngờ nhỏ: cuối tuần 陈总 yêu cầu cắt 20% ngân sách nhóm, học viên phải thông báo cho nhóm mà giữ được tinh thần.",
+     "missions": [
+      {
+       "vi": "Giao việc rõ ràng",
+       "hint": "这周的重点是完成海防的方案，小王负责。",
+       "keywords": [
+        "重点",
+        "负责"
+       ]
+      },
+      {
+       "vi": "Hòa giải mâu thuẫn",
+       "hint": "我们先把事实弄清楚，再讨论怎么分。",
+       "keywords": [
+        "事实",
+        "弄清楚"
+       ]
+      },
+      {
+       "vi": "Phản hồi sếp về việc cắt ngân sách",
+       "hint": "削减预算我理解，但能不能保留培训的部分？",
+       "keywords": [
+        "削减",
+        "保留"
+       ]
+      },
+      {
+       "vi": "Thông báo tin xấu cho nhóm",
+       "hint": "有一个不太好的消息要跟大家说。",
+       "keywords": [
+        "消息",
+        "不太好"
+       ]
+      },
+      {
+       "vi": "Giữ tinh thần nhóm",
+       "hint": "困难是暂时的，只要我们方向对，就一定能做好。",
+       "keywords": [
+        "暂时",
+        "只要"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Kinh doanh",
+   "lessons": [
+    {
+     "id": "zh-hsk7-market",
+     "emoji": "🗺️",
+     "title": "Phân tích thị trường",
+     "scene": "Bạn trình bày phân tích thị trường thiết bị nhà thông minh ở Việt Nam cho ban lãnh đạo.",
+     "sceneForTutor": "Bạn đóng vai 陈总, hỏi quy mô thị trường, tốc độ tăng trưởng, đối thủ, phân khúc khách hàng, rào cản. Chất vấn nếu số liệu không có nguồn.",
+     "missions": [
+      {
+       "vi": "Nêu quy mô và tăng trưởng thị trường",
+       "hint": "越南智能家居市场规模约五亿美元，年增长率超过百分之十五。",
+       "keywords": [
+        "市场规模",
+        "增长率"
+       ]
+      },
+      {
+       "vi": "Phân tích đối thủ",
+       "hint": "主要竞争对手是小米和几个本地品牌。",
+       "keywords": [
+        "竞争对手",
+        "对手"
+       ]
+      },
+      {
+       "vi": "Xác định khách hàng mục tiêu",
+       "hint": "我们的目标客户是大城市的年轻家庭。",
+       "keywords": [
+        "目标客户"
+       ]
+      },
+      {
+       "vi": "Nêu rào cản gia nhập",
+       "hint": "最大的障碍是消费者对数据安全的担心。",
+       "keywords": [
+        "障碍",
+        "担心"
+       ]
+      },
+      {
+       "vi": "Nêu nguồn số liệu",
+       "hint": "这些数据来自越南工贸部和第三方咨询公司的报告。",
+       "keywords": [
+        "来自",
+        "报告"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-biz-plan",
+     "emoji": "📑",
+     "title": "Kế hoạch kinh doanh",
+     "scene": "Trình bày kế hoạch kinh doanh 3 năm cho thương hiệu nhà thông minh của bạn.",
+     "sceneForTutor": "Bạn đóng vai 陈总, quan tâm doanh thu, chi phí, điểm hòa vốn và rủi ro. Hỏi vì sao dám đặt mục tiêu cao như vậy.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu theo năm",
+       "hint": "第一年的目标是收入八百万，第三年达到三千万。",
+       "keywords": [
+        "目标",
+        "第一年"
+       ]
+      },
+      {
+       "vi": "Nêu chiến lược chính",
+       "hint": "我们的策略是线上先打品牌，再进入电器连锁店。",
+       "keywords": [
+        "策略",
+        "先",
+        "再"
+       ]
+      },
+      {
+       "vi": "Nói điểm hòa vốn",
+       "hint": "预计第二年下半年实现盈亏平衡。",
+       "keywords": [
+        "盈亏平衡",
+        "预计"
+       ]
+      },
+      {
+       "vi": "Phân tích rủi ro chính",
+       "hint": "主要风险是汇率波动和供应链中断。",
+       "keywords": [
+        "风险",
+        "波动"
+       ]
+      },
+      {
+       "vi": "Bảo vệ mục tiêu khi bị chất vấn",
+       "hint": "这个目标是根据前三个月的试销数据定的。",
+       "keywords": [
+        "根据",
+        "数据"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-quarterly",
+     "emoji": "💰",
+     "title": "Báo cáo tài chính quý",
+     "scene": "Báo cáo kết quả tài chính quý 3 trước ban giám đốc.",
+     "sceneForTutor": "Bạn đóng vai giám đốc tài chính 林总, hỏi kỹ về biên lợi nhuận giảm, dòng tiền, khoản phải thu tăng. Doanh thu tăng 18% nhưng lợi nhuận gộp giảm từ 32% xuống 27%.",
+     "missions": [
+      {
+       "vi": "Nêu kết quả tổng quan",
+       "hint": "第三季度收入同比增长百分之十八。",
+       "keywords": [
+        "同比增长",
+        "收入"
+       ]
+      },
+      {
+       "vi": "Giải thích biên lợi nhuận giảm",
+       "hint": "毛利率从百分之三十二降到二十七，主要是芯片成本上涨。",
+       "keywords": [
+        "毛利率",
+        "成本"
+       ]
+      },
+      {
+       "vi": "Nói về dòng tiền và công nợ",
+       "hint": "应收账款增加了，我们正在加强催收。",
+       "keywords": [
+        "应收账款",
+        "催收",
+        "现金流"
+       ]
+      },
+      {
+       "vi": "Đề xuất cải thiện lợi nhuận",
+       "hint": "下个季度我们会调整产品组合，提高高毛利产品的比例。",
+       "keywords": [
+        "调整",
+        "比例"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi chất vấn",
+       "hint": "这个问题我补充一点数据。",
+       "keywords": [
+        "补充",
+        "数据"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-investor",
+     "emoji": "💼",
+     "title": "Gọi vốn, nói chuyện nhà đầu tư",
+     "scene": "Gặp quỹ đầu tư ở Thâm Quyến để gọi vốn vòng A cho startup nhà thông minh.",
+     "sceneForTutor": "Bạn đóng vai 周总, đối tác quỹ đầu tư mạo hiểm, hỏi sắc: định giá dựa vào đâu, rào cản cạnh tranh, đội ngũ, dùng tiền vào việc gì, khi nào thoái vốn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu ngắn gọn công ty và số liệu chính",
+       "hint": "我们是越南的智能家居品牌，现在月活用户五万，每月增长百分之十。",
+       "keywords": [
+        "月活",
+        "用户",
+        "增长"
+       ]
+      },
+      {
+       "vi": "Nêu số vốn cần và cách dùng",
+       "hint": "这轮我们想融资三百万美元，主要用于研发和市场。",
+       "keywords": [
+        "融资",
+        "用于"
+       ]
+      },
+      {
+       "vi": "Giải thích định giá",
+       "hint": "估值是参考同行业的市销率定的。",
+       "keywords": [
+        "估值",
+        "参考"
+       ]
+      },
+      {
+       "vi": "Trả lời về rào cản cạnh tranh",
+       "hint": "我们的护城河是本地化的AI语音助手和售后网络。",
+       "keywords": [
+        "护城河",
+        "本地化",
+        "优势"
+       ]
+      },
+      {
+       "vi": "Nói về đội ngũ",
+       "hint": "我们团队有中越两国的工程师，平均有八年经验。",
+       "keywords": [
+        "团队",
+        "工程师"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-alliance",
+     "emoji": "🤝",
+     "title": "Hợp tác chiến lược",
+     "scene": "Đàm phán hợp tác chiến lược với một chuỗi điện máy ở Việt Nam để phân phối sản phẩm.",
+     "sceneForTutor": "Bạn đóng vai ông 黎总, CEO chuỗi điện máy 200 cửa hàng ở Việt Nam, muốn độc quyền phân phối 3 năm, chiết khấu 35%. Chấp nhận độc quyền 1 năm + chỉ tiêu doanh số nếu học viên thuyết phục.",
+     "missions": [
+      {
+       "vi": "Nêu giá trị hợp tác hai bên",
+       "hint": "我们的产品加上贵公司的渠道，可以实现双赢。",
+       "keywords": [
+        "双赢",
+        "渠道"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu độc quyền",
+       "hint": "三年独家时间太长了，我们建议先签一年。",
+       "keywords": [
+        "独家",
+        "建议"
+       ]
+      },
+      {
+       "vi": "Đề xuất chỉ tiêu ràng buộc",
+       "hint": "如果一年内达到销售目标，自动续约两年。",
+       "keywords": [
+        "续约",
+        "目标"
+       ]
+      },
+      {
+       "vi": "Thương lượng chiết khấu",
+       "hint": "百分之三十五的折扣我们承受不了，百分之二十八怎么样？",
+       "keywords": [
+        "折扣",
+        "承受"
+       ]
+      },
+      {
+       "vi": "Đề xuất bước tiếp theo",
+       "hint": "我们先签一个合作备忘录。",
+       "keywords": [
+        "备忘录"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-review-board",
+     "emoji": "🏛️",
+     "title": "Ôn: Họp ban giám đốc",
+     "scene": "Họp ban giám đốc quyết định có mở nhà máy lắp ráp ở Việt Nam không.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 陈总 (CEO), 林总 (CFO) và một thành viên độc lập hay phản biện. Bất ngờ nhỏ: thành viên độc lập phản đối mạnh vì rủi ro, học viên phải bảo vệ đề xuất bằng số liệu.",
+     "missions": [
+      {
+       "vi": "Trình bày đề xuất",
+       "hint": "我建议在越南北宁建一个组装厂。",
+       "keywords": [
+        "建议",
+        "组装厂"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ chi phí",
+       "hint": "在越南组装可以节省百分之十二的关税和物流成本。",
+       "keywords": [
+        "节省",
+        "关税"
+       ]
+      },
+      {
+       "vi": "Trả lời phản biện về rủi ro",
+       "hint": "您说的风险确实存在，我们准备了三个应对措施。",
+       "keywords": [
+        "确实",
+        "应对"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách làm từng bước",
+       "hint": "我们可以先租厂房，第一年小规模生产。",
+       "keywords": [
+        "先",
+        "小规模"
+       ]
+      },
+      {
+       "vi": "Đề nghị biểu quyết",
+       "hint": "请各位董事对这个方案进行表决。",
+       "keywords": [
+        "表决"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Truyền thông",
+   "lessons": [
+    {
+     "id": "zh-hsk7-press",
+     "emoji": "📰",
+     "title": "Trả lời phỏng vấn báo chí",
+     "scene": "Phóng viên tạp chí kinh tế phỏng vấn bạn về thị trường nhà thông minh Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai phóng viên 钱记者, hỏi về xu hướng, chiến lược công ty, quan hệ kinh tế Việt – Trung, và một câu hỏi nhạy cảm về chất lượng hàng Trung Quốc.",
+     "missions": [
+      {
+       "vi": "Nhận định xu hướng thị trường",
+       "hint": "我认为未来五年越南智能家居会进入快速发展期。",
+       "keywords": [
+        "未来",
+        "发展期",
+        "趋势"
+       ]
+      },
+      {
+       "vi": "Giới thiệu chiến lược công ty",
+       "hint": "我们的战略是用中国的供应链，做越南人自己的品牌。",
+       "keywords": [
+        "战略",
+        "供应链"
+       ]
+      },
+      {
+       "vi": "Trả lời khéo câu hỏi nhạy cảm",
+       "hint": "质量跟产地没有必然关系，关键在于管理。",
+       "keywords": [
+        "关键在于",
+        "没有必然"
+       ]
+      },
+      {
+       "vi": "Nói về quan hệ kinh tế hai nước",
+       "hint": "中越经贸合作给两国企业都带来了很多机会。",
+       "keywords": [
+        "经贸",
+        "机会"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng thông điệp chính",
+       "hint": "我们希望让每个越南家庭都用得起智能产品。",
+       "keywords": [
+        "希望",
+        "用得起"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-crisis",
+     "emoji": "🔥",
+     "title": "Phát ngôn khi có khủng hoảng",
+     "scene": "Có tin camera của công ty bị lộ video người dùng. Bạn phát ngôn với báo chí.",
+     "sceneForTutor": "Bạn đóng vai các phóng viên hỏi dồn dập: có bao nhiêu người bị ảnh hưởng, dữ liệu ở đâu, công ty che giấu không, có bồi thường không. Rất gay gắt.",
+     "missions": [
+      {
+       "vi": "Thừa nhận sự việc, thể hiện trách nhiệm",
+       "hint": "对于这次事件，我们深表歉意，并承担全部责任。",
+       "keywords": [
+        "深表歉意",
+        "责任"
+       ]
+      },
+      {
+       "vi": "Công bố sự thật đã xác minh",
+       "hint": "经过调查，受影响的用户约有三百人。",
+       "keywords": [
+        "经过调查",
+        "受影响"
+       ]
+      },
+      {
+       "vi": "Nêu các biện pháp đã thực hiện",
+       "hint": "我们已经修复了漏洞，并通知了所有用户。",
+       "keywords": [
+        "修复",
+        "漏洞"
+       ]
+      },
+      {
+       "vi": "Từ chối suy đoán khi chưa rõ",
+       "hint": "具体原因还在调查中，我们不会进行猜测。",
+       "keywords": [
+        "调查中",
+        "猜测"
+       ]
+      },
+      {
+       "vi": "Cam kết minh bạch",
+       "hint": "有新的进展，我们会第一时间公布。",
+       "keywords": [
+        "第一时间",
+        "公布"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-livestream",
+     "emoji": "📱",
+     "title": "Livestream bán hàng",
+     "scene": "Bạn livestream bán ổ cắm thông minh trên Douyin cho khán giả Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai người xem livestream, bình luận liên tục: hỏi giá, nghi ngờ chất lượng, đòi quà tặng, so sánh với Xiaomi. Học viên phải nói hấp dẫn, trả lời nhanh, tạo cảm giác khan hiếm.",
+     "missions": [
+      {
+       "vi": "Chào khán giả và tạo không khí",
+       "hint": "欢迎来到直播间的朋友们！今天给大家带来超值好物！",
+       "keywords": [
+        "直播间",
+        "欢迎"
+       ]
+      },
+      {
+       "vi": "Trình diễn tính năng",
+       "hint": "大家看，我在手机上点一下，灯就关了。",
+       "keywords": [
+        "大家看",
+        "点一下"
+       ]
+      },
+      {
+       "vi": "Trả lời so sánh với đối thủ",
+       "hint": "跟小米相比，我们的优势是支持越南语和中文语音控制。",
+       "keywords": [
+        "相比",
+        "优势"
+       ]
+      },
+      {
+       "vi": "Tạo cảm giác khan hiếm",
+       "hint": "今天只有五百个名额，抢完就没有了！",
+       "keywords": [
+        "名额",
+        "抢完"
+       ]
+      },
+      {
+       "vi": "Kêu gọi đặt hàng",
+       "hint": "喜欢的朋友赶紧点下面的小黄车！",
+       "keywords": [
+        "小黄车",
+        "下单",
+        "赶紧"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-press-release",
+     "emoji": "🗞️",
+     "title": "Viết và đọc thông cáo",
+     "scene": "Đọc thông cáo báo chí ra mắt văn phòng R&D ở Thâm Quyến.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai biên tập viên, nghe học viên đọc bản thông cáo và góp ý: ngôn ngữ phải trang trọng, có 5W. Hỏi lại các thông tin còn thiếu.",
+     "missions": [
+      {
+       "vi": "Nêu tiêu đề và sự kiện",
+       "hint": "本公司深圳研发中心于今日正式成立。",
+       "keywords": [
+        "正式成立",
+        "于"
+       ]
+      },
+      {
+       "vi": "Nêu mục đích",
+       "hint": "研发中心将专注于人工智能和物联网技术。",
+       "keywords": [
+        "专注于",
+        "人工智能",
+        "物联网"
+       ]
+      },
+      {
+       "vi": "Đưa trích dẫn của lãnh đạo",
+       "hint": "总经理表示，这是公司发展史上的重要里程碑。",
+       "keywords": [
+        "表示",
+        "里程碑"
+       ]
+      },
+      {
+       "vi": "Nêu kế hoạch tương lai",
+       "hint": "未来三年计划投入两千万元，招聘一百名工程师。",
+       "keywords": [
+        "计划",
+        "投入"
+       ]
+      },
+      {
+       "vi": "Nêu thông tin liên hệ",
+       "hint": "媒体垂询请联系公关部。",
+       "keywords": [
+        "联系",
+        "垂询"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-kol",
+     "emoji": "🌟",
+     "title": "Trao đổi với KOL",
+     "scene": "Bạn đàm phán hợp tác với một KOL công nghệ ở Trung Quốc để review camera AI.",
+     "sceneForTutor": "Bạn đóng vai 小鱼, KOL công nghệ 200 vạn follower, chào giá 5 vạn một video, muốn được nói thẳng cả ưu và nhược điểm. Không nhận nếu bị ép nói tốt hoàn toàn.",
+     "missions": [
+      {
+       "vi": "Giới thiệu sản phẩm và lý do chọn KOL",
+       "hint": "我们很喜欢你测评的风格，客观又专业。",
+       "keywords": [
+        "风格",
+        "客观"
+       ]
+      },
+      {
+       "vi": "Nêu mong muốn hợp tác",
+       "hint": "希望你能做一期我们AI摄像头的测评。",
+       "keywords": [
+        "测评",
+        "希望"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá",
+       "hint": "五万有点超出预算，能不能加上分成的方式？",
+       "keywords": [
+        "预算",
+        "分成"
+       ]
+      },
+      {
+       "vi": "Tôn trọng sự độc lập của KOL",
+       "hint": "优缺点你都可以真实地说，我们尊重你的观点。",
+       "keywords": [
+        "尊重",
+        "真实"
+       ]
+      },
+      {
+       "vi": "Chốt chi tiết hợp tác",
+       "hint": "视频下个月十号以前发布，可以吗？",
+       "keywords": [
+        "发布",
+        "可以吗"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-review-launch",
+     "emoji": "🎉",
+     "title": "Ôn: Ra mắt sản phẩm mới",
+     "scene": "Sự kiện ra mắt trợ lý giọng nói AI tiếng Việt – Trung: phát biểu, livestream, trả lời báo chí.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC, khán giả livestream và phóng viên. Bất ngờ nhỏ: lúc demo trực tiếp, trợ lý AI nghe nhầm câu lệnh, học viên phải xử lý tình huống khéo léo.",
+     "missions": [
+      {
+       "vi": "Mở đầu sự kiện",
+       "hint": "今天我们非常荣幸地向大家介绍我们的新产品。",
+       "keywords": [
+        "荣幸",
+        "介绍"
+       ]
+      },
+      {
+       "vi": "Giới thiệu điểm nổi bật",
+       "hint": "它是第一个同时听懂越南语和中文的AI助手。",
+       "keywords": [
+        "第一个",
+        "听懂"
+       ]
+      },
+      {
+       "vi": "Xử lý sự cố demo một cách khéo léo",
+       "hint": "看来它今天有点紧张，我们再试一次。",
+       "keywords": [
+        "再试一次",
+        "看来"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi báo chí",
+       "hint": "这个问题问得很好，我来回答一下。",
+       "keywords": [
+        "回答"
+       ]
+      },
+      {
+       "vi": "Kết thúc và kêu gọi",
+       "hint": "欢迎大家今天就下载体验！",
+       "keywords": [
+        "下载",
+        "体验"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Học thuật nhập môn",
+   "lessons": [
+    {
+     "id": "zh-hsk7-research-topic",
+     "emoji": "🔭",
+     "title": "Giới thiệu đề tài nghiên cứu",
+     "scene": "Bạn học thạc sĩ bán thời gian. Giới thiệu đề tài với giáo sư hướng dẫn.",
+     "sceneForTutor": "Bạn đóng vai 刘教授, giáo sư kinh tế số, hỏi câu hỏi nghiên cứu là gì, vì sao quan trọng, đóng góp mới, phạm vi có quá rộng không.",
+     "missions": [
+      {
+       "vi": "Nêu đề tài",
+       "hint": "我的研究题目是“人工智能对越南中小企业跨境贸易的影响”。",
+       "keywords": [
+        "研究题目",
+        "影响"
+       ]
+      },
+      {
+       "vi": "Nêu câu hỏi nghiên cứu",
+       "hint": "核心问题是AI工具能不能降低中小企业的交易成本。",
+       "keywords": [
+        "核心问题",
+        "能不能"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa nghiên cứu",
+       "hint": "这个研究对政策制定有一定的参考价值。",
+       "keywords": [
+        "参考价值",
+        "意义"
+       ]
+      },
+      {
+       "vi": "Thu hẹp phạm vi khi được góp ý",
+       "hint": "您说得对，我可以只研究电子产品行业。",
+       "keywords": [
+        "只研究",
+        "范围",
+        "缩小"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-literature",
+     "emoji": "📚",
+     "title": "Tổng quan tài liệu",
+     "scene": "Trình bày tổng quan tài liệu trong buổi họp nhóm nghiên cứu.",
+     "sceneForTutor": "Bạn đóng vai 刘教授, hỏi các trường phái chính, khoảng trống nghiên cứu, tài liệu mới nhất. Nhắc phải phân biệt mô tả và đánh giá.",
+     "missions": [
+      {
+       "vi": "Chia các hướng nghiên cứu chính",
+       "hint": "现有研究主要分为两类。",
+       "keywords": [
+        "分为",
+        "现有研究"
+       ]
+      },
+      {
+       "vi": "Tóm tắt một nghiên cứu tiêu biểu",
+       "hint": "张教授二〇二三年的研究发现，AI翻译能提高出口效率。",
+       "keywords": [
+        "研究发现",
+        "发现"
+       ]
+      },
+      {
+       "vi": "Đánh giá hạn chế của nghiên cứu trước",
+       "hint": "但是这些研究大多以大企业为样本。",
+       "keywords": [
+        "大多",
+        "样本",
+        "局限"
+       ]
+      },
+      {
+       "vi": "Chỉ ra khoảng trống nghiên cứu",
+       "hint": "关于东南亚中小企业的研究还很少。",
+       "keywords": [
+        "还很少",
+        "空白"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-method",
+     "emoji": "🧪",
+     "title": "Phương pháp nghiên cứu",
+     "scene": "Bảo vệ lựa chọn phương pháp nghiên cứu trước giáo sư.",
+     "sceneForTutor": "Bạn đóng vai 刘教授, chất vấn: vì sao dùng khảo sát mà không phỏng vấn sâu, mẫu bao nhiêu, đảm bảo độ tin cậy thế nào, có sai lệch chọn mẫu không.",
+     "missions": [
+      {
+       "vi": "Nêu phương pháp chính",
+       "hint": "我打算采用问卷调查和深度访谈相结合的方法。",
+       "keywords": [
+        "问卷调查",
+        "相结合",
+        "方法"
+       ]
+      },
+      {
+       "vi": "Giải thích lý do chọn",
+       "hint": "问卷可以覆盖更多企业，访谈可以了解深层原因。",
+       "keywords": [
+        "覆盖",
+        "深层"
+       ]
+      },
+      {
+       "vi": "Nêu cỡ mẫu",
+       "hint": "计划收集三百份有效问卷。",
+       "keywords": [
+        "有效问卷",
+        "样本"
+       ]
+      },
+      {
+       "vi": "Nói cách giảm sai lệch",
+       "hint": "为了减少偏差，我会按行业和规模分层抽样。",
+       "keywords": [
+        "偏差",
+        "分层抽样"
+       ]
+      },
+      {
+       "vi": "Thừa nhận hạn chế",
+       "hint": "当然，这种方法也有一定的局限性。",
+       "keywords": [
+        "局限性",
+        "当然"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-professor",
+     "emoji": "👨‍🏫",
+     "title": "Thảo luận với giáo sư",
+     "scene": "Giáo sư cho rằng kết quả sơ bộ của bạn chưa đủ thuyết phục. Thảo luận.",
+     "sceneForTutor": "Bạn đóng vai 刘教授, thẳng thắn, cho rằng tương quan không phải nhân quả. Đánh giá cao nếu học viên tiếp thu, đặt câu hỏi lại và đề xuất cách bổ sung.",
+     "missions": [
+      {
+       "vi": "Tiếp thu góp ý",
+       "hint": "谢谢老师指出这个问题。",
+       "keywords": [
+        "指出",
+        "谢谢老师"
+       ]
+      },
+      {
+       "vi": "Hỏi lại để hiểu đúng",
+       "hint": "您的意思是我需要证明因果关系，对吗？",
+       "keywords": [
+        "您的意思是",
+        "因果关系"
+       ]
+      },
+      {
+       "vi": "Giải thích quan điểm của bạn",
+       "hint": "我的考虑是先找出相关性，再做进一步分析。",
+       "keywords": [
+        "考虑",
+        "相关性"
+       ]
+      },
+      {
+       "vi": "Đề xuất bổ sung",
+       "hint": "我可以加一个对照组。",
+       "keywords": [
+        "对照组",
+        "补充"
+       ]
+      },
+      {
+       "vi": "Hẹn nộp bản sửa",
+       "hint": "下周三我把修改稿发给您。",
+       "keywords": [
+        "修改稿"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-peer-review",
+     "emoji": "✍️",
+     "title": "Góp ý bài của bạn",
+     "scene": "Góp ý bài nghiên cứu của bạn cùng nhóm Tiểu Lâm một cách xây dựng.",
+     "sceneForTutor": "Bạn đóng vai 小林, bạn cùng nhóm, hơi nhạy cảm với phê bình. Bài có ý tưởng hay nhưng dữ liệu cũ, kết luận vượt quá dữ liệu.",
+     "missions": [
+      {
+       "vi": "Mở đầu bằng điểm mạnh",
+       "hint": "你的选题很新颖，结构也很清楚。",
+       "keywords": [
+        "新颖",
+        "清楚"
+       ]
+      },
+      {
+       "vi": "Góp ý về dữ liệu",
+       "hint": "不过数据是五年前的，可能需要更新。",
+       "keywords": [
+        "不过",
+        "更新"
+       ]
+      },
+      {
+       "vi": "Góp ý về kết luận",
+       "hint": "结论好像有点超出了数据能支持的范围。",
+       "keywords": [
+        "超出",
+        "支持"
+       ]
+      },
+      {
+       "vi": "Đưa gợi ý cụ thể",
+       "hint": "你可以参考一下今年的统计年鉴。",
+       "keywords": [
+        "参考",
+        "可以"
+       ]
+      },
+      {
+       "vi": "Kết thúc động viên",
+       "hint": "总的来说是一篇很有潜力的论文。",
+       "keywords": [
+        "潜力",
+        "总的来说"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-review-seminar",
+     "emoji": "🎓",
+     "title": "Ôn: Seminar nhóm nghiên cứu",
+     "scene": "Seminar nhóm: trình bày tiến độ nghiên cứu, nhận phản biện, góp ý bài người khác.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 刘教授 và 小林. Bất ngờ nhỏ: giáo sư hỏi bất ngờ về một lý thuyết học viên chưa đọc.",
+     "missions": [
+      {
+       "vi": "Trình bày tiến độ",
+       "hint": "目前我已经完成了文献综述和问卷设计。",
+       "keywords": [
+        "完成",
+        "目前"
+       ]
+      },
+      {
+       "vi": "Nêu khó khăn",
+       "hint": "最大的困难是企业回收率比较低。",
+       "keywords": [
+        "困难",
+        "回收率"
+       ]
+      },
+      {
+       "vi": "Thành thật khi chưa đọc tài liệu",
+       "hint": "这个理论我还没有深入研究，会后我会认真看一下。",
+       "keywords": [
+        "还没有",
+        "会后"
+       ]
+      },
+      {
+       "vi": "Góp ý cho bạn",
+       "hint": "我有一个小建议。",
+       "keywords": [
+        "建议"
+       ]
+      },
+      {
+       "vi": "Tổng kết buổi seminar",
+       "hint": "今天的讨论对我很有启发。",
+       "keywords": [
+        "启发"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Phát triển sản phẩm AI/IoT",
+   "lessons": [
+    {
+     "id": "zh-hsk7-product-idea",
+     "emoji": "💡",
+     "title": "Trình bày ý tưởng sản phẩm AI/IoT",
+     "scene": "Bạn trình bày ý tưởng \"hộp điều khiển nhà thông minh có trợ lý AI nói tiếng Việt\" với đối tác công nghệ Thâm Quyến.",
+     "sceneForTutor": "Bạn đóng vai 吴总, CTO công ty phần mềm 深圳智联科技, có đội AI và IoT. Hỏi: người dùng là ai, vấn đề thật là gì, khác gì sản phẩm có sẵn, dữ liệu huấn luyện tiếng Việt lấy ở đâu.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề của người dùng",
+       "hint": "越南很多老人不会用手机APP控制家电。",
+       "keywords": [
+        "不会用",
+        "老人"
+       ]
+      },
+      {
+       "vi": "Nêu giải pháp",
+       "hint": "我们的想法是做一个能听懂越南语的AI中控盒。",
+       "keywords": [
+        "AI",
+        "中控",
+        "听懂"
+       ]
+      },
+      {
+       "vi": "Nêu điểm khác biệt",
+       "hint": "跟现有产品不同，它可以离线识别方言。",
+       "keywords": [
+        "不同",
+        "离线",
+        "方言"
+       ]
+      },
+      {
+       "vi": "Trả lời về dữ liệu huấn luyện",
+       "hint": "训练数据我们会跟越南的大学合作采集。",
+       "keywords": [
+        "训练数据",
+        "采集"
+       ]
+      },
+      {
+       "vi": "Đề nghị hợp tác",
+       "hint": "希望贵公司负责硬件和算法，我们负责市场和本地化。",
+       "keywords": [
+        "负责",
+        "本地化"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-requirements",
+     "emoji": "📐",
+     "title": "Bàn yêu cầu và phạm vi MVP",
+     "scene": "Họp với trưởng nhóm dev Trung Quốc để chốt phạm vi phiên bản đầu tiên (MVP).",
+     "sceneForTutor": "Bạn đóng vai 郑工, trưởng nhóm phát triển, muốn làm đủ 20 tính năng; nói thời gian cần 9 tháng. Đồng ý cắt còn tính năng cốt lõi để ra mắt trong 4 tháng nếu học viên ưu tiên rõ ràng.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu của MVP",
+       "hint": "第一版的目标是尽快验证用户需不需要这个产品。",
+       "keywords": [
+        "第一版",
+        "验证"
+       ]
+      },
+      {
+       "vi": "Ưu tiên tính năng cốt lõi",
+       "hint": "核心功能只有三个：语音控制、定时开关和远程查看。",
+       "keywords": [
+        "核心功能",
+        "只有"
+       ]
+      },
+      {
+       "vi": "Đề nghị lùi tính năng phụ",
+       "hint": "其他功能可以放到第二版。",
+       "keywords": [
+        "第二版",
+        "放到"
+       ]
+      },
+      {
+       "vi": "Thống nhất tiêu chí nghiệm thu",
+       "hint": "验收标准是越南语识别准确率达到百分之九十。",
+       "keywords": [
+        "验收标准",
+        "准确率"
+       ]
+      },
+      {
+       "vi": "Chốt thời hạn",
+       "hint": "这样四个月能上线吗？",
+       "keywords": [
+        "上线",
+        "四个月"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-outsourcing",
+     "emoji": "🧮",
+     "title": "Thuê ngoài: báo giá dự án phần mềm",
+     "scene": "Thương lượng báo giá phát triển app và nền tảng đám mây với công ty phần mềm.",
+     "sceneForTutor": "Bạn đóng vai 吴总. Báo giá 12 người × 4 tháng, 2 vạn/người/tháng = 96 vạn tệ, thanh toán 30-40-30. Có thể giảm 10% nếu học viên ký hợp đồng bảo trì năm thứ hai, hoặc chuyển một phần việc cho đội Việt Nam.",
+     "missions": [
+      {
+       "vi": "Hỏi cơ cấu báo giá",
+       "hint": "这个报价是怎么算出来的？",
+       "keywords": [
+        "怎么算",
+        "报价"
+       ]
+      },
+      {
+       "vi": "Đề nghị giảm nhân lực",
+       "hint": "测试部分我们越南团队可以做，这样能减少两个人吧？",
+       "keywords": [
+        "减少",
+        "测试"
+       ]
+      },
+      {
+       "vi": "Thương lượng giá có điều kiện",
+       "hint": "如果我们签第二年的维护合同，总价能不能打九折？",
+       "keywords": [
+        "维护合同",
+        "打九折"
+       ]
+      },
+      {
+       "vi": "Đề nghị điều khoản thanh toán theo mốc",
+       "hint": "付款按里程碑来，验收通过再付。",
+       "keywords": [
+        "里程碑",
+        "验收"
+       ]
+      },
+      {
+       "vi": "Hỏi về quyền sở hữu mã nguồn",
+       "hint": "源代码的知识产权归我们公司，对吧？",
+       "keywords": [
+        "源代码",
+        "知识产权"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-sprint",
+     "emoji": "🏃‍♂️",
+     "title": "Họp tiến độ, xử lý trễ hạn",
+     "scene": "Họp tiến độ hai tuần một lần: đội dev báo trễ 3 tuần vì nhận dạng giọng tiếng Việt chưa đạt.",
+     "sceneForTutor": "Bạn đóng vai 郑工, báo độ chính xác nhận dạng tiếng Việt mới 78% (mục tiêu 90%), đề xuất lùi ra mắt 3 tuần. Mở lòng với giải pháp: bổ sung dữ liệu, giới hạn câu lệnh.",
+     "missions": [
+      {
+       "vi": "Hỏi rõ tình hình",
+       "hint": "现在识别准确率是多少？差距主要在哪儿？",
+       "keywords": [
+        "准确率",
+        "差距"
+       ]
+      },
+      {
+       "vi": "Phân tích nguyên nhân cùng đội dev",
+       "hint": "是不是因为南方口音的训练数据不够？",
+       "keywords": [
+        "是不是",
+        "口音",
+        "数据"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "我们可以先限定五十个常用指令，提高识别率。",
+       "keywords": [
+        "限定",
+        "指令"
+       ]
+      },
+      {
+       "vi": "Thương lượng lịch mới",
+       "hint": "能不能只推迟一周，其他的放到下个版本？",
+       "keywords": [
+        "推迟",
+        "下个版本"
+       ]
+      },
+      {
+       "vi": "Thống nhất cách cập nhật",
+       "hint": "以后每周五把测试数据发给我。",
+       "keywords": [
+        "每周五",
+        "测试数据"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-security",
+     "emoji": "🔒",
+     "title": "Bảo mật dữ liệu và an toàn AI",
+     "scene": "Bàn với đội kỹ thuật về bảo mật dữ liệu giọng nói và camera của người dùng.",
+     "sceneForTutor": "Bạn đóng vai 郑工, muốn gửi toàn bộ giọng nói lên đám mây để huấn luyện AI. Học viên phải đặt yêu cầu: xử lý tại chỗ, ẩn danh, người dùng đồng ý, mã hóa, tuân thủ luật Việt Nam.",
+     "missions": [
+      {
+       "vi": "Nêu nguyên tắc bảo vệ dữ liệu",
+       "hint": "用户的语音数据必须经过本人同意才能上传。",
+       "keywords": [
+        "同意",
+        "上传"
+       ]
+      },
+      {
+       "vi": "Đề nghị xử lý tại thiết bị",
+       "hint": "能在设备端处理的，尽量不要上云。",
+       "keywords": [
+        "设备端",
+        "上云"
+       ]
+      },
+      {
+       "vi": "Yêu cầu ẩn danh và mã hóa",
+       "hint": "上传的数据要匿名化，并且全程加密。",
+       "keywords": [
+        "匿名",
+        "加密"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu pháp lý",
+       "hint": "越南的个人数据保护法对跨境传输有严格要求。",
+       "keywords": [
+        "个人数据保护",
+        "跨境"
+       ]
+      },
+      {
+       "vi": "Phân công kiểm tra bảo mật",
+       "hint": "上线以前请第三方做一次安全测试。",
+       "keywords": [
+        "安全测试",
+        "第三方"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk7-review-demo",
+     "emoji": "🖥️",
+     "title": "Ôn: Demo sản phẩm cho nhà đầu tư",
+     "scene": "Demo hộp điều khiển AI cho quỹ đầu tư và khách hàng lớn, trả lời câu hỏi kỹ thuật và kinh doanh.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 周总 (nhà đầu tư) và 黎总 (chuỗi điện máy). Bất ngờ nhỏ: nhà đầu tư hỏi \"Nếu Xiaomi làm tính năng tiếng Việt thì sao?\" và khách hỏi chi phí bảo trì máy chủ.",
+     "missions": [
+      {
+       "vi": "Mở đầu demo bằng vấn đề người dùng",
+       "hint": "先给大家看一个真实的用户场景。",
+       "keywords": [
+        "场景",
+        "用户"
+       ]
+      },
+      {
+       "vi": "Trình diễn tính năng chính",
+       "hint": "我用越南语说“关灯”，大家看，灯马上就关了。",
+       "keywords": [
+        "大家看",
+        "关灯"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về đối thủ lớn",
+       "hint": "大公司做得快，但我们更懂越南用户，而且服务更近。",
+       "keywords": [
+        "更懂",
+        "但"
+       ]
+      },
+      {
+       "vi": "Trả lời về chi phí vận hành",
+       "hint": "每个用户每月的云服务成本不到两块钱。",
+       "keywords": [
+        "成本",
+        "每个用户"
+       ]
+      },
+      {
+       "vi": "Đưa lộ trình phát triển",
+       "hint": "明年我们会加入机器人和安防功能。",
+       "keywords": [
+        "明年",
+        "机器人"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "zh-hsk7-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 7",
+  "scene": "Chủ trì một cuộc họp 10 phút về dự án sản phẩm AI bị trễ hạn và vượt ngân sách. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 7: học viên chủ trì cuộc họp. Tiểu Mỹ lần lượt đóng vai trưởng nhóm dev (báo trễ 1 tháng), giám đốc tài chính (vượt ngân sách 15%), trưởng nhóm kinh doanh (khách hàng đang hối). Học viên phải mở đầu, điều phối, tóm tắt, ra quyết định và chia việc. Mỗi lượt của học viên cần 4–6 câu mạch lạc.",
+  "missions": [
+   {
+    "vi": "Mở đầu, nêu mục tiêu và chương trình họp",
+    "hint": "今天的会议有三个目的：了解延期原因、控制预算、确定新的时间表。",
+    "keywords": [
+     "目的",
+     "会议"
+    ]
+   },
+   {
+    "vi": "Điều phối, mời các bên phát biểu",
+    "hint": "先请郑工介绍一下技术上的情况。",
+    "keywords": [
+     "先请",
+     "介绍"
+    ]
+   },
+   {
+    "vi": "Tóm tắt khách quan các ý kiến",
+    "hint": "总结一下，问题的关键在于语音识别和预算。",
+    "keywords": [
+     "总结",
+     "关键在于"
+    ]
+   },
+   {
+    "vi": "Đưa ra quyết định có lý do",
+    "hint": "考虑到客户的时间，我决定先上线核心功能。",
+    "keywords": [
+     "决定",
+     "考虑到"
+    ]
+   },
+   {
+    "vi": "Chia việc và chốt thời hạn",
+    "hint": "郑工负责技术方案，林总负责预算调整，下周三以前完成。",
+    "keywords": [
+     "负责",
+     "以前"
+    ]
+   },
+   {
+    "vi": "Kết thúc và hẹn theo dõi",
+    "hint": "下周三我们再开会检查进度。",
+    "keywords": [
+     "检查",
+     "进度"
+    ]
+   }
+  ]
+ }
+}

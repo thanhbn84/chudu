@@ -1,0 +1,1562 @@
+{
+ "level": "HSK 8",
+ "title": "Đàm phán và phản biện",
+ "chapters": [
+  {
+   "title": "1. Đàm phán cấp cao",
+   "lessons": [
+    {
+     "id": "zh-hsk8-strategy",
+     "emoji": "♟️",
+     "title": "Chuẩn bị chiến lược đàm phán",
+     "scene": "Trước khi đàm phán hợp đồng phân phối độc quyền với tập đoàn điện máy Trung Quốc, bạn bàn chiến lược với sếp.",
+     "sceneForTutor": "Bạn đóng vai 陈总, hỏi học viên: mục tiêu tối đa và tối thiểu, BATNA (phương án thay thế), điểm có thể nhượng bộ, cách đọc ý đồ đối phương. Phản biện nếu kế hoạch thiếu phương án dự phòng.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu tối đa và điểm giới hạn",
+       "hint": "我们的理想目标是百分之三十的利润率，底线是百分之二十。",
+       "keywords": [
+        "底线",
+        "理想目标"
+       ]
+      },
+      {
+       "vi": "Nêu phương án thay thế",
+       "hint": "如果谈不成，我们还有日本的一家供应商可以选择。",
+       "keywords": [
+        "如果谈不成",
+        "选择",
+        "替代"
+       ]
+      },
+      {
+       "vi": "Liệt kê các điểm có thể nhượng bộ",
+       "hint": "在付款期限上我们可以让步，但价格不能让。",
+       "keywords": [
+        "让步",
+        "但"
+       ]
+      },
+      {
+       "vi": "Phân tích nhu cầu của đối phương",
+       "hint": "他们最需要的是打开东南亚市场。",
+       "keywords": [
+        "最需要",
+        "对方"
+       ]
+      },
+      {
+       "vi": "Phân công vai trò trong đoàn đàm phán",
+       "hint": "您负责定方向，我负责具体条款，法务负责合同措辞。",
+       "keywords": [
+        "负责",
+        "分工"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-multi-party",
+     "emoji": "🔺",
+     "title": "Đàm phán đa bên",
+     "scene": "Đàm phán ba bên: bạn (nhà phân phối Việt Nam), xưởng sản xuất Trung Quốc và công ty logistics.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai 张总 (xưởng) và 林总 (logistics). Hai bên đẩy trách nhiệm hàng hư hỏng cho nhau. Học viên phải điều phối, tìm lợi ích chung và phân chia rủi ro.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu chung của ba bên",
+       "hint": "我们三方的共同目标是让货物安全、准时到达客户手里。",
+       "keywords": [
+        "共同目标",
+        "三方"
+       ]
+      },
+      {
+       "vi": "Ngăn hai bên đổ lỗi cho nhau",
+       "hint": "互相指责解决不了问题，我们先看数据。",
+       "keywords": [
+        "互相指责",
+        "先看数据"
+       ]
+      },
+      {
+       "vi": "Đề xuất phân chia rủi ro rõ ràng",
+       "hint": "出厂前的问题由工厂负责，运输途中的由物流公司负责。",
+       "keywords": [
+        "由",
+        "负责"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế giải quyết tranh chấp",
+       "hint": "有争议的时候，请第三方检验机构来判定。",
+       "keywords": [
+        "第三方",
+        "争议"
+       ]
+      },
+      {
+       "vi": "Xác nhận sự đồng thuận từng bên",
+       "hint": "张总、林总，这个方案两位都同意吗？",
+       "keywords": [
+        "同意",
+        "两位"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-deadlock",
+     "emoji": "🧱",
+     "title": "Xử lý bế tắc",
+     "scene": "Đàm phán giá bị bế tắc hai tiếng. Bạn tìm cách phá thế bế tắc.",
+     "sceneForTutor": "Bạn đóng vai 刘总, kiên quyết không giảm giá thêm, bắt đầu mất kiên nhẫn và dọa dừng đàm phán. Mềm lại nếu học viên đổi góc nhìn, đề xuất phương án sáng tạo hoặc nghỉ giải lao.",
+     "missions": [
+      {
+       "vi": "Thừa nhận bế tắc một cách bình tĩnh",
+       "hint": "看来我们在价格上暂时谈不拢。",
+       "keywords": [
+        "谈不拢",
+        "暂时"
+       ]
+      },
+      {
+       "vi": "Đề nghị tạm dừng",
+       "hint": "我们休息十五分钟，各自再考虑一下，好吗？",
+       "keywords": [
+        "休息",
+        "考虑"
+       ]
+      },
+      {
+       "vi": "Chuyển sang lợi ích sâu hơn",
+       "hint": "其实您关心的是利润，我们关心的是成本，能不能换个思路？",
+       "keywords": [
+        "换个思路",
+        "其实"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án sáng tạo",
+       "hint": "价格不变，但是我们把订单期限延长到两年，怎么样？",
+       "keywords": [
+        "延长",
+        "怎么样"
+       ]
+      },
+      {
+       "vi": "Giữ cửa đàm phán mở",
+       "hint": "即使今天谈不成，我们也希望保持联系。",
+       "keywords": [
+        "即使",
+        "保持联系"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-legal",
+     "emoji": "⚖️",
+     "title": "Điều khoản pháp lý",
+     "scene": "Rà soát các điều khoản pháp lý của hợp đồng với luật sư phía đối tác.",
+     "sceneForTutor": "Bạn đóng vai 赵律师, luật sư phía Trung Quốc, muốn: luật áp dụng là luật Trung Quốc, trọng tài tại Thâm Quyến, giới hạn bồi thường 10% giá trị hợp đồng. Chấp nhận trọng tài Singapore nếu học viên lập luận tốt.",
+     "missions": [
+      {
+       "vi": "Thảo luận luật áp dụng",
+       "hint": "关于适用法律，我们建议选择中立的第三国法律。",
+       "keywords": [
+        "适用法律",
+        "中立"
+       ]
+      },
+      {
+       "vi": "Đề xuất nơi giải quyết tranh chấp",
+       "hint": "争议解决可以放在新加坡国际仲裁中心。",
+       "keywords": [
+        "仲裁",
+        "新加坡"
+       ]
+      },
+      {
+       "vi": "Phản đối giới hạn bồi thường",
+       "hint": "赔偿上限百分之十太低了，不足以保护我方利益。",
+       "keywords": [
+        "赔偿上限",
+        "太低"
+       ]
+      },
+      {
+       "vi": "Yêu cầu điều khoản bảo mật",
+       "hint": "合同里还需要加上保密条款，期限五年。",
+       "keywords": [
+        "保密条款"
+       ]
+      },
+      {
+       "vi": "Xác nhận từng điểm đã thống nhất",
+       "hint": "我们逐条确认一下已经达成一致的内容。",
+       "keywords": [
+        "逐条",
+        "达成一致"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-signing",
+     "emoji": "🖋️",
+     "title": "Ký kết và phát biểu",
+     "scene": "Phát biểu tại lễ ký kết hợp đồng phân phối với tập đoàn Trung Quốc.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC và đại diện đối tác. Sau phát biểu có phóng viên hỏi 1 câu về kế hoạch hợp tác.",
+     "missions": [
+      {
+       "vi": "Chào khách quý trang trọng",
+       "hint": "尊敬的刘董事长，各位嘉宾，女士们，先生们：",
+       "keywords": [
+        "尊敬的",
+        "各位嘉宾"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa của hợp tác",
+       "hint": "今天的签约标志着我们双方的合作进入了一个新阶段。",
+       "keywords": [
+        "标志着",
+        "新阶段"
+       ]
+      },
+      {
+       "vi": "Cảm ơn các bên",
+       "hint": "感谢双方团队几个月来的努力。",
+       "keywords": [
+        "感谢",
+        "努力"
+       ]
+      },
+      {
+       "vi": "Nêu tầm nhìn chung",
+       "hint": "我们相信，这次合作将为两国消费者带来更好的产品。",
+       "keywords": [
+        "相信",
+        "带来"
+       ]
+      },
+      {
+       "vi": "Trả lời phóng viên ngắn gọn",
+       "hint": "第一步我们会在越南开设二十家体验店。",
+       "keywords": [
+        "第一步",
+        "开设"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-review-export-contract",
+     "emoji": "📜",
+     "title": "Ôn: Đàm phán hợp đồng xuất khẩu",
+     "scene": "Đàm phán trọn vẹn hợp đồng xuất khẩu cà phê Việt Nam sang chuỗi đồ uống Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 孙总, giám đốc mua hàng chuỗi cà phê 500 cửa hàng, muốn giá thấp, độc quyền, trả chậm 90 ngày. Bất ngờ nhỏ: giữa chừng báo đối thủ Brazil chào giá thấp hơn 12%.",
+     "missions": [
+      {
+       "vi": "Mở đầu, khẳng định giá trị sản phẩm",
+       "hint": "我们的罗布斯塔咖啡在品质和稳定供应上都有明显优势。",
+       "keywords": [
+        "优势",
+        "品质"
+       ]
+      },
+      {
+       "vi": "Phản hồi thông tin đối thủ chào giá thấp",
+       "hint": "巴西的价格低，但是运输时间长了二十天，综合成本未必更低。",
+       "keywords": [
+        "未必",
+        "综合成本"
+       ]
+      },
+      {
+       "vi": "Thương lượng thời hạn thanh toán",
+       "hint": "九十天账期太长，我们最多能接受四十五天。",
+       "keywords": [
+        "账期",
+        "最多"
+       ]
+      },
+      {
+       "vi": "Xử lý yêu cầu độc quyền",
+       "hint": "独家可以，但需要每年最低采购量五百吨。",
+       "keywords": [
+        "独家",
+        "最低采购量"
+       ]
+      },
+      {
+       "vi": "Chốt và xác nhận điều khoản",
+       "hint": "那我把今天达成的条款整理成备忘录。",
+       "keywords": [
+        "备忘录",
+        "达成"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Phản biện",
+   "lessons": [
+    {
+     "id": "zh-hsk8-critique",
+     "emoji": "🧐",
+     "title": "Phản biện một đề xuất",
+     "scene": "Đồng nghiệp đề xuất giảm giá 20% để giành thị phần. Bạn phản biện trong cuộc họp.",
+     "sceneForTutor": "Bạn đóng vai 小张, tự tin vào đề xuất giảm giá mạnh, có số liệu về thị phần đối thủ. Phản bác lại nếu học viên không có luận cứ cụ thể.",
+     "missions": [
+      {
+       "vi": "Ghi nhận mặt hợp lý của đề xuất",
+       "hint": "你的出发点是对的，抢占市场份额确实很重要。",
+       "keywords": [
+        "出发点",
+        "确实"
+       ]
+      },
+      {
+       "vi": "Chỉ ra rủi ro cốt lõi",
+       "hint": "但是降价百分之二十，毛利率会变成负数。",
+       "keywords": [
+        "但是",
+        "负数",
+        "毛利"
+       ]
+      },
+      {
+       "vi": "Đưa luận cứ bằng dữ liệu",
+       "hint": "根据去年的数据，降价对销量的拉动不到百分之十。",
+       "keywords": [
+        "根据",
+        "数据"
+       ]
+      },
+      {
+       "vi": "Nêu hậu quả dài hạn",
+       "hint": "而且一旦降价，品牌定位就很难再回来了。",
+       "keywords": [
+        "一旦",
+        "品牌定位"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án thay thế",
+       "hint": "与其降价，不如加大售后服务的投入。",
+       "keywords": [
+        "与其",
+        "不如"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-defend",
+     "emoji": "🛡️",
+     "title": "Bảo vệ quan điểm khi bị chất vấn",
+     "scene": "Bạn đề xuất chuyển 30% ngân sách quảng cáo sang thương mại điện tử. Ban giám đốc chất vấn.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai ba giám đốc chất vấn liên tiếp: \"Có bằng chứng không?\", \"Nếu thất bại thì ai chịu?\", \"Sao không làm thử nhỏ trước?\". Gây áp lực, ngắt lời.",
+     "missions": [
+      {
+       "vi": "Giữ bình tĩnh, nhắc lại luận điểm chính",
+       "hint": "我的核心观点是：线上渠道的投资回报率是线下的两倍。",
+       "keywords": [
+        "核心观点",
+        "回报率"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "这是过去六个月的对比数据。",
+       "keywords": [
+        "对比数据",
+        "数据"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về trách nhiệm",
+       "hint": "我愿意对结果负责，我们可以设定三个月的考核指标。",
+       "keywords": [
+        "负责",
+        "考核"
+       ]
+      },
+      {
+       "vi": "Tiếp thu một phần ý kiến",
+       "hint": "您建议先小规模试点，这个我完全同意。",
+       "keywords": [
+        "同意",
+        "试点"
+       ]
+      },
+      {
+       "vi": "Tóm tắt lại để chốt",
+       "hint": "所以我的建议调整为：先拿百分之十的预算试点三个月。",
+       "keywords": [
+        "调整为",
+        "建议"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-data-argue",
+     "emoji": "📉",
+     "title": "Lập luận bằng số liệu",
+     "scene": "Tranh luận với Tiểu Mỹ: tự động hóa có làm mất việc làm ở Việt Nam không?",
+     "sceneForTutor": "Tiểu Mỹ cho rằng robot sẽ khiến hàng triệu công nhân mất việc. Học viên phải lập luận bằng số liệu, phân biệt ngắn hạn – dài hạn, và nhận ra hạn chế của số liệu.",
+     "missions": [
+      {
+       "vi": "Nêu luận điểm",
+       "hint": "我认为自动化短期会减少一部分岗位，但长期会创造更多新岗位。",
+       "keywords": [
+        "短期",
+        "长期"
+       ]
+      },
+      {
+       "vi": "Dẫn số liệu có nguồn",
+       "hint": "世界经济论坛的报告预测，到二〇三〇年新增岗位会多于消失的岗位。",
+       "keywords": [
+        "报告",
+        "预测"
+       ]
+      },
+      {
+       "vi": "Giải thích số liệu",
+       "hint": "这说明问题不在于岗位总数，而在于技能是否匹配。",
+       "keywords": [
+        "不在于",
+        "而在于"
+       ]
+      },
+      {
+       "vi": "Thừa nhận giới hạn của số liệu",
+       "hint": "当然，这些预测也有不确定性。",
+       "keywords": [
+        "不确定性",
+        "当然"
+       ]
+      },
+      {
+       "vi": "Rút ra đề xuất chính sách",
+       "hint": "所以关键是加强职业培训。",
+       "keywords": [
+        "关键",
+        "培训"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-logic-gap",
+     "emoji": "🔍",
+     "title": "Chỉ ra lỗ hổng logic",
+     "scene": "Một bài thuyết trình kết luận \"doanh số tăng nhờ đổi logo\". Bạn chỉ ra lỗ hổng logic.",
+     "sceneForTutor": "Bạn đóng vai 小林, người thuyết trình, tin rằng đổi logo làm doanh số tăng 25%. Thực tế cùng lúc có Tết và chương trình khuyến mãi. Bảo vệ ý mình lúc đầu.",
+     "missions": [
+      {
+       "vi": "Đặt câu hỏi gợi mở",
+       "hint": "我想请教一下，同一时期还有没有其他因素？",
+       "keywords": [
+        "其他因素",
+        "请教"
+       ]
+      },
+      {
+       "vi": "Chỉ ra nhầm lẫn tương quan – nhân quả",
+       "hint": "两件事同时发生，不代表有因果关系。",
+       "keywords": [
+        "因果关系",
+        "不代表"
+       ]
+      },
+      {
+       "vi": "Đưa yếu tố gây nhiễu",
+       "hint": "那段时间正好是春节，还有促销活动。",
+       "keywords": [
+        "正好",
+        "促销"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách kiểm chứng",
+       "hint": "可以比较一下没换标志的地区的销售情况。",
+       "keywords": [
+        "比较",
+        "对照"
+       ]
+      },
+      {
+       "vi": "Phê bình mang tính xây dựng",
+       "hint": "你的分析很有意思，只是结论需要更多证据支持。",
+       "keywords": [
+        "证据",
+        "只是"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-consensus",
+     "emoji": "🤲",
+     "title": "Đi tới đồng thuận",
+     "scene": "Phòng kinh doanh và phòng kỹ thuật bất đồng về ngày ra mắt sản phẩm. Bạn dẫn dắt tới đồng thuận.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai trưởng phòng kinh doanh (muốn ra mắt trước Tết) và trưởng phòng kỹ thuật (cần thêm 6 tuần kiểm thử). Hai bên dần nhượng bộ nếu học viên tìm được điểm chung.",
+     "missions": [
+      {
+       "vi": "Làm rõ lợi ích cốt lõi của mỗi bên",
+       "hint": "销售部最关心的是春节档期，技术部最关心的是质量。",
+       "keywords": [
+        "最关心",
+        "档期"
+       ]
+      },
+      {
+       "vi": "Tìm điểm chung",
+       "hint": "大家都不希望产品上市以后出问题。",
+       "keywords": [
+        "都不希望",
+        "共同"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án dung hòa",
+       "hint": "春节前先小范围预售，正式发货推迟到节后。",
+       "keywords": [
+        "预售",
+        "推迟"
+       ]
+      },
+      {
+       "vi": "Kiểm tra sự đồng ý của từng bên",
+       "hint": "这个方案两个部门都能接受吗？",
+       "keywords": [
+        "接受",
+        "两个部门"
+       ]
+      },
+      {
+       "vi": "Chốt và phân công",
+       "hint": "那就这么定，下周一各部门提交详细计划。",
+       "keywords": [
+        "这么定",
+        "提交"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-review-debate",
+     "emoji": "🎙️",
+     "title": "Ôn: Tranh biện có trọng tài",
+     "scene": "Tranh biện có trọng tài: \"Doanh nghiệp vừa và nhỏ có nên đầu tư vào AI ngay bây giờ?\" Bạn ở phe ủng hộ.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai trọng tài và phe phản đối. Phe phản đối đưa luận điểm chi phí cao và thiếu nhân lực. Bất ngờ nhỏ: trọng tài đột ngột yêu cầu học viên đổi sang bảo vệ phe phản đối trong 1 phút.",
+     "missions": [
+      {
+       "vi": "Nêu luận điểm mở đầu",
+       "hint": "我方认为，中小企业现在投资AI正当其时。",
+       "keywords": [
+        "我方认为",
+        "正当其时"
+       ]
+      },
+      {
+       "vi": "Phản bác luận điểm chi phí",
+       "hint": "对方说成本高，但现在很多AI工具按月付费，门槛已经很低了。",
+       "keywords": [
+        "对方",
+        "门槛"
+       ]
+      },
+      {
+       "vi": "Dẫn chứng thực tế",
+       "hint": "比如我们公司用AI客服以后，人工成本降低了百分之三十。",
+       "keywords": [
+        "比如",
+        "降低"
+       ]
+      },
+      {
+       "vi": "Đổi phe và lập luận ngược lại",
+       "hint": "如果站在反方的角度，最大的问题是数据和人才不足。",
+       "keywords": [
+        "反方",
+        "角度"
+       ]
+      },
+      {
+       "vi": "Tổng kết",
+       "hint": "综上所述，关键不是要不要用AI，而是怎么用。",
+       "keywords": [
+        "综上所述",
+        "关键"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Hội nghị",
+   "lessons": [
+    {
+     "id": "zh-hsk8-opening-speech",
+     "emoji": "🎊",
+     "title": "Phát biểu khai mạc",
+     "scene": "Phát biểu khai mạc Diễn đàn thương mại Việt – Trung tại Nam Ninh.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC dẫn chương trình và nhắc thời gian (3 phút). Sau đó hỏi một câu về kỳ vọng với diễn đàn.",
+     "missions": [
+      {
+       "vi": "Chào hỏi theo thứ tự trang trọng",
+       "hint": "尊敬的各位领导、各位来宾，女士们、先生们，大家上午好！",
+       "keywords": [
+        "尊敬的",
+        "各位来宾"
+       ]
+      },
+      {
+       "vi": "Nêu bối cảnh của diễn đàn",
+       "hint": "今年是中越全面战略合作伙伴关系深化发展的重要一年。",
+       "keywords": [
+        "重要一年",
+        "合作"
+       ]
+      },
+      {
+       "vi": "Nêu chủ đề và mục tiêu",
+       "hint": "本届论坛的主题是“数字贸易与绿色发展”。",
+       "keywords": [
+        "主题",
+        "论坛"
+       ]
+      },
+      {
+       "vi": "Bày tỏ kỳ vọng",
+       "hint": "希望大家在这两天里充分交流，结出合作的硕果。",
+       "keywords": [
+        "希望",
+        "交流"
+       ]
+      },
+      {
+       "vi": "Tuyên bố khai mạc",
+       "hint": "现在我宣布，论坛正式开幕！",
+       "keywords": [
+        "宣布",
+        "开幕"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-moderate",
+     "emoji": "🎛️",
+     "title": "Điều phối phiên thảo luận",
+     "scene": "Bạn điều phối phiên thảo luận với ba diễn giả về chuỗi cung ứng.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai ba diễn giả: một người nói quá giờ, một người lạc đề, một người rất ít nói. Học viên phải phân bổ thời gian và giữ đúng chủ đề.",
+     "missions": [
+      {
+       "vi": "Giới thiệu diễn giả và quy tắc",
+       "hint": "每位嘉宾有五分钟发言时间。",
+       "keywords": [
+        "发言时间",
+        "嘉宾"
+       ]
+      },
+      {
+       "vi": "Nhắc khéo người nói quá giờ",
+       "hint": "王总，时间差不多了，请您用一句话总结一下。",
+       "keywords": [
+        "时间差不多了",
+        "总结"
+       ]
+      },
+      {
+       "vi": "Kéo người lạc đề về chủ đề",
+       "hint": "这个话题很有意思，不过我们回到供应链的问题上。",
+       "keywords": [
+        "回到",
+        "不过"
+       ]
+      },
+      {
+       "vi": "Mời người ít nói phát biểu",
+       "hint": "李教授，您对这个问题怎么看？",
+       "keywords": [
+        "怎么看"
+       ]
+      },
+      {
+       "vi": "Nối ý giữa các diễn giả",
+       "hint": "刚才两位的观点正好形成了对比。",
+       "keywords": [
+        "刚才",
+        "对比"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-ask-speaker",
+     "emoji": "🙋",
+     "title": "Hỏi diễn giả",
+     "scene": "Bạn đặt câu hỏi cho diễn giả về ứng dụng AI trong logistics xuyên biên giới.",
+     "sceneForTutor": "Bạn đóng vai diễn giả 马博士, chuyên gia logistics thông minh. Trả lời chung chung nếu câu hỏi không cụ thể; trả lời sâu nếu câu hỏi sắc.",
+     "missions": [
+      {
+       "vi": "Giới thiệu ngắn bản thân",
+       "hint": "您好，我是越南一家贸易公司的负责人。",
+       "keywords": [
+        "负责人",
+        "我是"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi rõ ràng, cụ thể",
+       "hint": "您刚才提到AI可以预测通关时间，准确率大概有多少？",
+       "keywords": [
+        "提到",
+        "准确率"
+       ]
+      },
+      {
+       "vi": "Hỏi tiếp khi câu trả lời chung chung",
+       "hint": "能不能举一个具体的案例？",
+       "keywords": [
+        "案例",
+        "具体"
+       ]
+      },
+      {
+       "vi": "Hỏi về khả năng áp dụng cho doanh nghiệp nhỏ",
+       "hint": "这项技术中小企业用得起吗？",
+       "keywords": [
+        "中小企业",
+        "用得起"
+       ]
+      },
+      {
+       "vi": "Cảm ơn diễn giả",
+       "hint": "谢谢马博士的精彩回答。",
+       "keywords": [
+        "谢谢",
+        "精彩"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-wrap-up",
+     "emoji": "🧷",
+     "title": "Tổng kết hội nghị",
+     "scene": "Bạn tổng kết hội nghị sau hai ngày thảo luận.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai ban tổ chức, yêu cầu học viên tổng kết trong 3 phút: điểm chính, đồng thuận, việc tiếp theo.",
+     "missions": [
+      {
+       "vi": "Nêu kết quả tổng quan",
+       "hint": "两天来，共有三百多位代表参加了十二场讨论。",
+       "keywords": [
+        "代表",
+        "参加"
+       ]
+      },
+      {
+       "vi": "Tóm tắt các điểm đồng thuận chính",
+       "hint": "大家普遍认为，数字化是降低贸易成本的关键。",
+       "keywords": [
+        "普遍认为",
+        "关键"
+       ]
+      },
+      {
+       "vi": "Nêu vấn đề còn tranh luận",
+       "hint": "在数据跨境流动方面，还存在不同看法。",
+       "keywords": [
+        "存在",
+        "不同看法"
+       ]
+      },
+      {
+       "vi": "Nêu kế hoạch tiếp theo",
+       "hint": "我们将成立一个工作组，明年继续推进。",
+       "keywords": [
+        "工作组",
+        "推进"
+       ]
+      },
+      {
+       "vi": "Cảm ơn và bế mạc",
+       "hint": "再次感谢各位的参与，祝大家归途平安！",
+       "keywords": [
+        "感谢",
+        "参与"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-networking",
+     "emoji": "🥂",
+     "title": "Giao lưu bên lề",
+     "scene": "Giờ giải lao, bạn làm quen một CEO công ty robot và tìm cơ hội hợp tác.",
+     "sceneForTutor": "Bạn đóng vai 冯总, CEO công ty robot kho vận ở Hàng Châu, bận, chỉ có 3 phút. Hứng thú nếu học viên giới thiệu ngắn gọn và nêu được giá trị cụ thể.",
+     "missions": [
+      {
+       "vi": "Mở lời tự nhiên",
+       "hint": "冯总您好，刚才听了您的演讲，很受启发。",
+       "keywords": [
+        "受启发",
+        "演讲"
+       ]
+      },
+      {
+       "vi": "Giới thiệu bản thân trong một câu",
+       "hint": "我在越南做智能家居和物流设备的分销。",
+       "keywords": [
+        "分销",
+        "我在越南"
+       ]
+      },
+      {
+       "vi": "Nêu giá trị hợp tác cụ thể",
+       "hint": "越南的电商仓库正在快速增长，对仓储机器人需求很大。",
+       "keywords": [
+        "需求",
+        "增长"
+       ]
+      },
+      {
+       "vi": "Đề nghị bước tiếp theo",
+       "hint": "不知道下个月能不能约个时间详细谈谈？",
+       "keywords": [
+        "约个时间",
+        "详细谈谈"
+       ]
+      },
+      {
+       "vi": "Trao đổi liên lạc",
+       "hint": "我们加个微信吧，我把公司资料发给您。",
+       "keywords": [
+        "微信",
+        "资料"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-review-conference",
+     "emoji": "🏟️",
+     "title": "Ôn: Một ngày hội nghị",
+     "scene": "Một ngày hội nghị: khai mạc, điều phối, hỏi diễn giả, giao lưu.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC, diễn giả và khách mời. Bất ngờ nhỏ: diễn giả chính đến muộn 20 phút, học viên phải ứng biến lấp thời gian.",
+     "missions": [
+      {
+       "vi": "Khai mạc trang trọng",
+       "hint": "尊敬的各位来宾，欢迎参加本次论坛。",
+       "keywords": [
+        "尊敬的",
+        "欢迎"
+       ]
+      },
+      {
+       "vi": "Ứng biến khi diễn giả đến muộn",
+       "hint": "由于主讲嘉宾路上耽误了，我们先进行互动环节。",
+       "keywords": [
+        "由于",
+        "互动"
+       ]
+      },
+      {
+       "vi": "Điều phối thảo luận",
+       "hint": "请各位嘉宾控制一下时间。",
+       "keywords": [
+        "控制",
+        "时间"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi sắc",
+       "hint": "您认为最大的风险是什么？",
+       "keywords": [
+        "风险"
+       ]
+      },
+      {
+       "vi": "Tổng kết ngắn",
+       "hint": "今天的讨论让我们看到了合作的巨大空间。",
+       "keywords": [
+        "合作",
+        "空间"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Nghiên cứu",
+   "lessons": [
+    {
+     "id": "zh-hsk8-results",
+     "emoji": "🔬",
+     "title": "Trình bày kết quả nghiên cứu",
+     "scene": "Bạn trình bày kết quả nghiên cứu thạc sĩ tại hội thảo khoa học.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai chủ tọa và khán giả học thuật, yêu cầu trình bày rõ phát hiện chính, mức ý nghĩa thống kê, và đóng góp.",
+     "missions": [
+      {
+       "vi": "Nhắc lại câu hỏi nghiên cứu",
+       "hint": "本研究要回答的问题是AI工具能否降低跨境贸易成本。",
+       "keywords": [
+        "本研究",
+        "能否"
+       ]
+      },
+      {
+       "vi": "Nêu phát hiện chính",
+       "hint": "研究发现，使用AI翻译的企业沟通成本平均下降了百分之二十三。",
+       "keywords": [
+        "研究发现",
+        "下降"
+       ]
+      },
+      {
+       "vi": "Nêu độ tin cậy thống kê",
+       "hint": "这一结果在百分之五的水平上显著。",
+       "keywords": [
+        "显著"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp của nghiên cứu",
+       "hint": "本研究的贡献在于首次使用了东南亚中小企业的数据。",
+       "keywords": [
+        "贡献在于",
+        "首次"
+       ]
+      },
+      {
+       "vi": "Nêu hạn chế và hướng tiếp theo",
+       "hint": "不足之处是样本只覆盖了三个行业。",
+       "keywords": [
+        "不足之处",
+        "样本"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-complex-chart",
+     "emoji": "📊",
+     "title": "Giải thích biểu đồ phức tạp",
+     "scene": "Giải thích một biểu đồ hai trục về chi phí logistics và tỷ lệ dùng AI theo năm.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai khán giả không chuyên, hỏi lại khi học viên dùng quá nhiều thuật ngữ, yêu cầu giải thích đơn giản.",
+     "missions": [
+      {
+       "vi": "Giới thiệu cấu trúc biểu đồ",
+       "hint": "这张图有两个纵轴：左边是物流成本，右边是AI使用率。",
+       "keywords": [
+        "纵轴",
+        "左边"
+       ]
+      },
+      {
+       "vi": "Mô tả xu hướng chính",
+       "hint": "可以看出，两条线呈明显的反向变化。",
+       "keywords": [
+        "可以看出",
+        "反向"
+       ]
+      },
+      {
+       "vi": "Chỉ ra điểm đáng chú ý",
+       "hint": "值得注意的是二〇二二年出现了一个拐点。",
+       "keywords": [
+        "值得注意",
+        "拐点"
+       ]
+      },
+      {
+       "vi": "Giải thích đơn giản cho người không chuyên",
+       "hint": "简单地说，用AI的企业越多，物流成本就越低。",
+       "keywords": [
+        "简单地说",
+        "越"
+       ]
+      },
+      {
+       "vi": "Cảnh báo cách đọc sai",
+       "hint": "不过这并不能直接证明AI是唯一的原因。",
+       "keywords": [
+        "并不能",
+        "唯一"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-rebuttal",
+     "emoji": "🥊",
+     "title": "Trả lời phản biện",
+     "scene": "Giáo sư phản biện chất vấn phương pháp của bạn tại hội thảo.",
+     "sceneForTutor": "Bạn đóng vai 黄教授, phản biện gay gắt: mẫu tự chọn gây sai lệch, biến nội sinh, kết luận vượt dữ liệu. Ghi nhận nếu học viên trả lời có lý, thừa nhận đúng chỗ.",
+     "missions": [
+      {
+       "vi": "Cảm ơn và xác nhận câu hỏi",
+       "hint": "感谢黄教授的问题，您主要关心的是样本选择偏差，对吗？",
+       "keywords": [
+        "感谢",
+        "对吗"
+       ]
+      },
+      {
+       "vi": "Giải thích biện pháp đã dùng",
+       "hint": "为了解决这个问题，我们使用了倾向得分匹配的方法。",
+       "keywords": [
+        "为了解决",
+        "方法"
+       ]
+      },
+      {
+       "vi": "Thừa nhận hạn chế một cách thẳng thắn",
+       "hint": "您说得对，内生性问题还不能完全排除。",
+       "keywords": [
+        "您说得对",
+        "不能完全"
+       ]
+      },
+      {
+       "vi": "Nêu cách khắc phục trong nghiên cứu tiếp theo",
+       "hint": "下一步我们计划用工具变量做进一步检验。",
+       "keywords": [
+        "下一步",
+        "检验"
+       ]
+      },
+      {
+       "vi": "Giữ vững kết luận chính trong phạm vi hợp lý",
+       "hint": "不过在现有数据范围内，主要结论仍然成立。",
+       "keywords": [
+        "仍然成立",
+        "范围内"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-intl-collab",
+     "emoji": "🌐",
+     "title": "Hợp tác nghiên cứu quốc tế",
+     "scene": "Đề xuất hợp tác nghiên cứu giữa trường đại học Việt Nam và phòng thí nghiệm AI ở Thâm Quyến.",
+     "sceneForTutor": "Bạn đóng vai 周主任, giám đốc phòng thí nghiệm AI ngôn ngữ, quan tâm dữ liệu tiếng Việt, quyền sở hữu trí tuệ, chia công bố khoa học.",
+     "missions": [
+      {
+       "vi": "Nêu mục tiêu hợp tác",
+       "hint": "我们希望共同建立一个越南语语音数据库。",
+       "keywords": [
+        "共同",
+        "数据库"
+       ]
+      },
+      {
+       "vi": "Nêu đóng góp của mỗi bên",
+       "hint": "越方负责数据采集，中方负责模型训练。",
+       "keywords": [
+        "越方",
+        "中方",
+        "负责"
+       ]
+      },
+      {
+       "vi": "Thảo luận quyền sở hữu trí tuệ",
+       "hint": "研究成果的知识产权由双方共同所有。",
+       "keywords": [
+        "知识产权",
+        "共同所有"
+       ]
+      },
+      {
+       "vi": "Thảo luận cách công bố kết quả",
+       "hint": "论文的作者排序按实际贡献决定。",
+       "keywords": [
+        "作者",
+        "贡献"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu đạo đức dữ liệu",
+       "hint": "所有录音都必须获得参与者的书面同意。",
+       "keywords": [
+        "同意",
+        "必须"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-grant",
+     "emoji": "💶",
+     "title": "Xin tài trợ nghiên cứu",
+     "scene": "Trình bày xin tài trợ cho dự án robot hỗ trợ người già tại hội đồng quỹ.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai hội đồng xét duyệt, hỏi: tính cấp thiết, tính khả thi, ngân sách có hợp lý không, sản phẩm đầu ra, tác động xã hội.",
+     "missions": [
+      {
+       "vi": "Nêu tính cấp thiết",
+       "hint": "到二〇三五年，越南百分之二十的人口将超过六十岁。",
+       "keywords": [
+        "将超过",
+        "人口"
+       ]
+      },
+      {
+       "vi": "Nêu mục tiêu dự án",
+       "hint": "本项目旨在开发一款低成本的陪护机器人。",
+       "keywords": [
+        "旨在",
+        "机器人"
+       ]
+      },
+      {
+       "vi": "Chứng minh tính khả thi",
+       "hint": "我们团队已经完成了原型机的测试。",
+       "keywords": [
+        "原型机",
+        "已经完成"
+       ]
+      },
+      {
+       "vi": "Giải thích ngân sách",
+       "hint": "预算的百分之六十将用于硬件研发。",
+       "keywords": [
+        "预算",
+        "用于"
+       ]
+      },
+      {
+       "vi": "Nêu tác động xã hội",
+       "hint": "项目成功后，可以减轻家庭的照护负担。",
+       "keywords": [
+        "减轻",
+        "负担"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-review-proposal-defense",
+     "emoji": "🏅",
+     "title": "Ôn: Bảo vệ đề cương",
+     "scene": "Bảo vệ đề cương nghiên cứu tiến sĩ về AI trong thương mại trước hội đồng ba giáo sư.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai ba giáo sư: một người hỏi lý thuyết, một người hỏi phương pháp, một người hỏi tính ứng dụng. Bất ngờ nhỏ: một giáo sư cho rằng đề tài \"đã có người làm rồi\".",
+     "missions": [
+      {
+       "vi": "Giới thiệu đề tài và câu hỏi nghiên cứu",
+       "hint": "我的研究聚焦于AI如何改变中越边境贸易。",
+       "keywords": [
+        "聚焦于",
+        "研究"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi bị cho là đề tài đã có người làm",
+       "hint": "已有研究主要关注大企业，而我关注的是边民互市。",
+       "keywords": [
+        "已有研究",
+        "而"
+       ]
+      },
+      {
+       "vi": "Bảo vệ phương pháp",
+       "hint": "我会结合定量和定性两种方法。",
+       "keywords": [
+        "定量",
+        "定性"
+       ]
+      },
+      {
+       "vi": "Nêu tính ứng dụng",
+       "hint": "研究结果可以为边境口岸的数字化提供参考。",
+       "keywords": [
+        "参考",
+        "提供"
+       ]
+      },
+      {
+       "vi": "Tiếp thu góp ý của hội đồng",
+       "hint": "各位老师的意见我都记下来了，会认真修改。",
+       "keywords": [
+        "认真修改",
+        "意见"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Chiến lược công nghệ: AI, robot",
+   "lessons": [
+    {
+     "id": "zh-hsk8-ai-license",
+     "emoji": "🧠",
+     "title": "Đàm phán license mô hình AI",
+     "scene": "Bạn đàm phán bản quyền sử dụng mô hình AI giọng nói của một công ty Trung Quốc cho sản phẩm ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 高总, phó chủ tịch công ty AI giọng nói 声智科技. Đề xuất: phí bản quyền cố định 200 vạn tệ/năm, hoặc tính theo lượt gọi API 0,02 tệ/lượt; dữ liệu người dùng được dùng để cải tiến mô hình. Chấp nhận mô hình kết hợp và không dùng dữ liệu nếu học viên lập luận tốt.",
+     "missions": [
+      {
+       "vi": "So sánh hai mô hình tính phí",
+       "hint": "固定授权费和按调用量收费，各有什么利弊？",
+       "keywords": [
+        "利弊",
+        "按调用量"
+       ]
+      },
+      {
+       "vi": "Đề xuất mô hình kết hợp",
+       "hint": "我们建议采用“保底加分成”的模式。",
+       "keywords": [
+        "保底",
+        "分成"
+       ]
+      },
+      {
+       "vi": "Phản đối việc dùng dữ liệu người dùng",
+       "hint": "用户数据不能用于训练你们的模型，这是我们的底线。",
+       "keywords": [
+        "底线",
+        "不能用于"
+       ]
+      },
+      {
+       "vi": "Yêu cầu triển khai tại chỗ",
+       "hint": "模型需要能部署在越南本地的服务器上。",
+       "keywords": [
+        "部署",
+        "本地"
+       ]
+      },
+      {
+       "vi": "Thương lượng điều khoản chất lượng dịch vụ",
+       "hint": "如果服务可用率低于百分之九十九点五，要按比例退费。",
+       "keywords": [
+        "可用率",
+        "退费"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-robot-line",
+     "emoji": "🦾",
+     "title": "Mua dây chuyền robot tự động hóa",
+     "scene": "Bạn đàm phán mua dây chuyền robot lắp ráp cho nhà máy ổ cắm thông minh ở Bắc Ninh.",
+     "sceneForTutor": "Bạn đóng vai 孟总, giám đốc bán hàng công ty robot công nghiệp ở 苏州. Giá dây chuyền 800 vạn tệ, lắp đặt 3 tháng. Có thể cho trả góp và đào tạo miễn phí nếu học viên cam kết mua dây chuyền thứ hai.",
+     "missions": [
+      {
+       "vi": "Nêu nhu cầu và mục tiêu tự động hóa",
+       "hint": "我们希望把装配线的人工减少一半，同时提高良品率。",
+       "keywords": [
+        "减少一半",
+        "良品率"
+       ]
+      },
+      {
+       "vi": "Hỏi về thời gian hoàn vốn",
+       "hint": "按我们的产量，多长时间能收回投资？",
+       "keywords": [
+        "收回投资",
+        "回本"
+       ]
+      },
+      {
+       "vi": "Thương lượng điều kiện thanh toán",
+       "hint": "八百万一次性付款压力很大，能不能分三年付？",
+       "keywords": [
+        "分三年",
+        "一次性"
+       ]
+      },
+      {
+       "vi": "Yêu cầu đào tạo và chuyển giao kỹ thuật",
+       "hint": "请你们派工程师驻厂三个月，培训我们的员工。",
+       "keywords": [
+        "驻厂",
+        "培训"
+       ]
+      },
+      {
+       "vi": "Nêu cam kết đổi lại ưu đãi",
+       "hint": "如果第一条线顺利，明年我们会再订一条。",
+       "keywords": [
+        "如果",
+        "再订"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-joint-venture",
+     "emoji": "🏭",
+     "title": "Liên doanh lắp ráp thiết bị IoT",
+     "scene": "Đàm phán thành lập liên doanh lắp ráp thiết bị IoT tại Việt Nam với đối tác Trung Quốc.",
+     "sceneForTutor": "Bạn đóng vai 冯董, chủ tịch tập đoàn điện tử muốn chiếm 70% vốn và kiểm soát hội đồng quản trị. Chấp nhận 51/49 nếu học viên nêu được đóng góp phía Việt Nam (đất, giấy phép, kênh phân phối, ưu đãi thuế).",
+     "missions": [
+      {
+       "vi": "Nêu đóng góp của phía Việt Nam",
+       "hint": "越方可以提供土地、营业执照和全国的销售渠道。",
+       "keywords": [
+        "越方",
+        "提供"
+       ]
+      },
+      {
+       "vi": "Phản đối tỷ lệ vốn 70/30",
+       "hint": "七比三的股比我们很难接受。",
+       "keywords": [
+        "股比",
+        "难接受"
+       ]
+      },
+      {
+       "vi": "Đề xuất tỷ lệ vốn và cơ chế quản trị",
+       "hint": "我们建议五十一比四十九，董事会席位对等。",
+       "keywords": [
+        "董事会",
+        "对等"
+       ]
+      },
+      {
+       "vi": "Thảo luận chuyển giao công nghệ",
+       "hint": "合资公司成立后三年内，要完成核心技术转让。",
+       "keywords": [
+        "技术转让",
+        "三年内"
+       ]
+      },
+      {
+       "vi": "Thảo luận cơ chế rút lui",
+       "hint": "还需要约定一方退出时的股权回购条款。",
+       "keywords": [
+        "退出",
+        "回购"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-data-law",
+     "emoji": "📜",
+     "title": "Pháp lý dữ liệu và an ninh mạng",
+     "scene": "Họp với đối tác Trung Quốc về tuân thủ luật dữ liệu cá nhân Việt Nam cho sản phẩm camera AI.",
+     "sceneForTutor": "Bạn đóng vai 黄总监, giám đốc pháp chế đối tác, quen với luật Trung Quốc (个人信息保护法), chưa rõ luật Việt Nam, muốn đặt toàn bộ server ở Trung Quốc để tiết kiệm. Học viên phải giải thích yêu cầu và đưa giải pháp.",
+     "missions": [
+      {
+       "vi": "Giải thích yêu cầu của luật Việt Nam",
+       "hint": "越南的个人数据保护法要求跨境传输前进行影响评估。",
+       "keywords": [
+        "影响评估",
+        "跨境传输"
+       ]
+      },
+      {
+       "vi": "So sánh với luật Trung Quốc",
+       "hint": "这跟中国个人信息保护法的要求有相似之处。",
+       "keywords": [
+        "相似之处",
+        "个人信息保护法"
+       ]
+      },
+      {
+       "vi": "Phản đối đặt toàn bộ server ở Trung Quốc",
+       "hint": "所有数据都存在中国，在越南会有很大的合规风险。",
+       "keywords": [
+        "合规风险",
+        "合规"
+       ]
+      },
+      {
+       "vi": "Đề xuất kiến trúc tuân thủ",
+       "hint": "视频数据留在越南，只把匿名的统计数据传回总部。",
+       "keywords": [
+        "匿名",
+        "留在越南"
+       ]
+      },
+      {
+       "vi": "Đề xuất quy trình xử lý sự cố",
+       "hint": "发生数据泄露时，七十二小时内必须通知监管部门。",
+       "keywords": [
+        "七十二小时",
+        "通知"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-tech-roadmap",
+     "emoji": "🛰️",
+     "title": "Lộ trình công nghệ 5 năm và rủi ro AI",
+     "scene": "Trình bày lộ trình công nghệ 5 năm (AI, IoT, robot) trước hội đồng quản trị và phản biện rủi ro.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai thành viên hội đồng quản trị hoài nghi, hỏi: AI có phải bong bóng không, rủi ro bị thay thế bởi ông lớn, rủi ro đạo đức và pháp lý, có nên tự phát triển hay mua.",
+     "missions": [
+      {
+       "vi": "Nêu tầm nhìn tổng thể",
+       "hint": "未来五年，我们要从卖硬件转型为提供智能服务。",
+       "keywords": [
+        "转型",
+        "五年"
+       ]
+      },
+      {
+       "vi": "Chia giai đoạn rõ ràng",
+       "hint": "第一阶段做智能家居，第二阶段做服务机器人。",
+       "keywords": [
+        "第一阶段",
+        "第二阶段"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi \"bong bóng AI\"",
+       "hint": "泡沫确实存在，但真正解决问题的应用会留下来。",
+       "keywords": [
+        "泡沫",
+        "确实"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi tự phát triển hay mua",
+       "hint": "通用模型我们买，本地化的部分我们自己做。",
+       "keywords": [
+        "自己做",
+        "买"
+       ]
+      },
+      {
+       "vi": "Nêu cách kiểm soát rủi ro đạo đức",
+       "hint": "我们会成立AI伦理小组，所有新功能上线前都要评估。",
+       "keywords": [
+        "伦理",
+        "评估"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk8-review-ai-alliance",
+     "emoji": "🤖",
+     "title": "Ôn: Đàm phán hợp tác chiến lược AI + robot",
+     "scene": "Đàm phán gói hợp tác chiến lược: license AI, dây chuyền robot và liên doanh với một tập đoàn công nghệ.",
+     "sceneForTutor": "Bạn đóng vai 高总 đại diện tập đoàn, muốn ràng buộc độc quyền 5 năm cả ba mảng. Bất ngờ nhỏ: giữa chừng tập đoàn báo một đối thủ Hàn Quốc cũng đang đàm phán với họ.",
+     "missions": [
+      {
+       "vi": "Tóm tắt khung hợp tác ba mảng",
+       "hint": "这次合作包括三部分：AI授权、机器人产线和合资工厂。",
+       "keywords": [
+        "三部分",
+        "包括"
+       ]
+      },
+      {
+       "vi": "Phản hồi yêu cầu độc quyền 5 năm",
+       "hint": "五年全面独家风险太大，我们建议分领域谈。",
+       "keywords": [
+        "独家",
+        "分领域"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi đối phương nhắc đối thủ",
+       "hint": "我们尊重贵方的选择，但我们的优势是本地渠道和速度。",
+       "keywords": [
+        "尊重",
+        "优势"
+       ]
+      },
+      {
+       "vi": "Đề xuất cơ chế đánh giá định kỳ",
+       "hint": "每年进行一次合作评估，达不到目标可以调整。",
+       "keywords": [
+        "评估",
+        "调整"
+       ]
+      },
+      {
+       "vi": "Chốt nguyên tắc và bước tiếp theo",
+       "hint": "我们先签战略合作框架协议，细节由工作组谈。",
+       "keywords": [
+        "框架协议",
+        "工作组"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "zh-hsk8-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 8",
+  "scene": "Tranh biện hai phía về một chủ đề chính sách công nghệ, có trọng tài. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 8: chủ đề \"Có nên bắt buộc dán nhãn mọi nội dung do AI tạo ra không?\". Tiểu Mỹ là trọng tài kiêm phe đối lập. Vòng 1 học viên ủng hộ, vòng 2 đổi sang phản đối, vòng 3 tổng kết đề xuất chính sách cân bằng. Chất vấn gắt, ngắt lời khi học viên nói chung chung. Mỗi lượt học viên cần 5–7 câu, có số liệu hoặc ví dụ.",
+  "missions": [
+   {
+    "vi": "Nêu lập trường và định nghĩa vấn đề",
+    "hint": "我方认为，所有AI生成的内容都应该明确标注。",
+    "keywords": [
+     "我方认为",
+     "标注"
+    ]
+   },
+   {
+    "vi": "Đưa luận cứ có ví dụ hoặc số liệu",
+    "hint": "比如深度伪造视频已经造成了大量诈骗。",
+    "keywords": [
+     "比如",
+     "诈骗"
+    ]
+   },
+   {
+    "vi": "Phản bác luận điểm của đối phương",
+    "hint": "对方说标注会增加成本，但这个成本远低于虚假信息造成的损失。",
+    "keywords": [
+     "对方",
+     "远低于"
+    ]
+   },
+   {
+    "vi": "Đổi phe, lập luận phía ngược lại",
+    "hint": "站在反方的角度，强制标注很难执行，也可能限制创新。",
+    "keywords": [
+     "反方",
+     "限制创新"
+    ]
+   },
+   {
+    "vi": "Chỉ ra lỗ hổng logic của đối phương",
+    "hint": "对方的论证混淆了“技术可能”和“必然发生”。",
+    "keywords": [
+     "混淆",
+     "论证"
+    ]
+   },
+   {
+    "vi": "Đề xuất chính sách cân bằng và tổng kết",
+    "hint": "综上所述，我建议对高风险领域强制标注，其他领域鼓励自愿标注。",
+    "keywords": [
+     "综上所述",
+     "建议"
+    ]
+   }
+  ]
+ }
+}

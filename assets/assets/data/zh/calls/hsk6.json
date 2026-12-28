@@ -1,0 +1,1708 @@
+{
+ "level": "HSK 6",
+ "title": "Thương lượng và lập luận",
+ "chapters": [
+  {
+   "title": "1. Họp nhóm",
+   "lessons": [
+    {
+     "id": "zh-hsk6-open-meeting",
+     "emoji": "🗂️",
+     "title": "Mở đầu và giới thiệu mục tiêu cuộc họp",
+     "scene": "Bạn chủ trì cuộc họp dự án mở rộng thị trường miền Trung Việt Nam. Mở đầu cuộc họp.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 何姐 và các thành viên dự án. Học viên chủ trì cuộc họp 30 phút về mở rộng thị trường miền Trung. Thành viên hỏi lại mục tiêu và thời lượng.",
+     "missions": [
+      {
+       "vi": "Chào mọi người và nêu mục đích cuộc họp",
+       "hint": "各位好，今天开会主要是讨论中部市场的扩展计划。",
+       "keywords": [
+        "今天开会",
+        "讨论",
+        "主要"
+       ]
+      },
+      {
+       "vi": "Nêu các nội dung chính",
+       "hint": "今天有三个议题：市场情况、渠道和预算。",
+       "keywords": [
+        "议题",
+        "三个"
+       ]
+      },
+      {
+       "vi": "Nói thời lượng và cách họp",
+       "hint": "会议大概三十分钟，每个人先简单发言。",
+       "keywords": [
+        "三十分钟",
+        "发言"
+       ]
+      },
+      {
+       "vi": "Mời người đầu tiên phát biểu",
+       "hint": "何姐，先请您介绍一下市场情况吧。",
+       "keywords": [
+        "先请",
+        "请您"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-interrupt",
+     "emoji": "✋",
+     "title": "Đưa ý kiến, ngắt lời lịch sự",
+     "scene": "Trong cuộc họp, đồng nghiệp nói rất dài. Bạn ngắt lời lịch sự để đưa ý kiến.",
+     "sceneForTutor": "Bạn đóng vai 小张, nói dài về việc mở cửa hàng offline. Học viên cần ngắt lời lịch sự, đưa ý kiến khác (bán online trước), có lý do.",
+     "missions": [
+      {
+       "vi": "Ngắt lời lịch sự",
+       "hint": "不好意思，打断一下。",
+       "keywords": [
+        "打断一下",
+        "插一句"
+       ]
+      },
+      {
+       "vi": "Thừa nhận ý của người khác",
+       "hint": "你说的有道理，线下店确实能提高信任度。",
+       "keywords": [
+        "有道理",
+        "确实"
+       ]
+      },
+      {
+       "vi": "Đưa ý kiến khác",
+       "hint": "不过我的想法是先做线上，风险比较小。",
+       "keywords": [
+        "我的想法",
+        "不过",
+        "我认为"
+       ]
+      },
+      {
+       "vi": "Đưa lý do bằng con số",
+       "hint": "线上的成本只有线下的三分之一。",
+       "keywords": [
+        "成本",
+        "三分之一",
+        "只有"
+       ]
+      },
+      {
+       "vi": "Trả lời lại lượt cho người khác",
+       "hint": "您先说完，我再补充。",
+       "keywords": [
+        "您先说完",
+        "补充"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-summarize",
+     "emoji": "🔄",
+     "title": "Tóm tắt ý người khác",
+     "scene": "Sau khi mọi người phát biểu, bạn tóm tắt lại các ý chính và kiểm tra hiểu đúng chưa.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai các thành viên đã phát biểu: 何姐 muốn tăng ngân sách quảng cáo, 小张 muốn mở cửa hàng, 小王 muốn tuyển thêm sales. Học viên tóm tắt và hỏi xác nhận.",
+     "missions": [
+      {
+       "vi": "Mở đầu tóm tắt",
+       "hint": "我来总结一下刚才大家的意见。",
+       "keywords": [
+        "总结一下",
+        "总结"
+       ]
+      },
+      {
+       "vi": "Tóm tắt ý từng người",
+       "hint": "何姐认为应该加大广告投入，小张主张开线下店。",
+       "keywords": [
+        "认为",
+        "主张"
+       ]
+      },
+      {
+       "vi": "Chỉ ra điểm chung và điểm khác",
+       "hint": "大家都同意要扩大市场，分歧主要在于方式。",
+       "keywords": [
+        "都同意",
+        "分歧",
+        "在于"
+       ]
+      },
+      {
+       "vi": "Hỏi xác nhận",
+       "hint": "我这样理解对吗？",
+       "keywords": [
+        "理解对吗",
+        "对吗",
+        "没错吧"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-assign",
+     "emoji": "📋",
+     "title": "Chia việc, chốt hạn",
+     "scene": "Cuối cuộc họp, bạn chia việc cho từng người và chốt thời hạn.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai các thành viên. 小张 than là đang quá nhiều việc. Học viên phải chia việc rõ ràng, có hạn chót, và xử lý khi có người kêu quá tải.",
+     "missions": [
+      {
+       "vi": "Giao việc cho từng người",
+       "hint": "何姐负责市场调查，小王负责联系代理商。",
+       "keywords": [
+        "负责"
+       ]
+      },
+      {
+       "vi": "Chốt thời hạn rõ ràng",
+       "hint": "请大家在下周五以前把初步结果发给我。",
+       "keywords": [
+        "以前",
+        "下周五",
+        "截止"
+       ]
+      },
+      {
+       "vi": "Xử lý khi có người quá tải",
+       "hint": "小张，你手上的工作可以先交给小王一部分。",
+       "keywords": [
+        "先交给",
+        "一部分",
+        "分担"
+       ]
+      },
+      {
+       "vi": "Hẹn cuộc họp tiếp theo",
+       "hint": "我们下周五下午再开一次会。",
+       "keywords": [
+        "再开",
+        "下次会议"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-minutes",
+     "emoji": "🧾",
+     "title": "Biên bản họp nói lại",
+     "scene": "Sếp không dự họp, gọi hỏi bạn kết quả cuộc họp.",
+     "sceneForTutor": "Bạn đóng vai 陈经理, bận, chỉ muốn nghe kết quả chính: quyết định gì, ai làm gì, cần sếp duyệt gì. Ngắt lời nếu học viên nói lan man.",
+     "missions": [
+      {
+       "vi": "Nói kết luận chính",
+       "hint": "会议的主要结论是先在岘港试点线上销售。",
+       "keywords": [
+        "结论",
+        "试点"
+       ]
+      },
+      {
+       "vi": "Nói ai làm gì",
+       "hint": "何姐负责调查，小王负责找代理商。",
+       "keywords": [
+        "负责"
+       ]
+      },
+      {
+       "vi": "Nói vấn đề còn tồn",
+       "hint": "还有一个问题没有决定，就是预算。",
+       "keywords": [
+        "没有决定",
+        "问题",
+        "预算"
+       ]
+      },
+      {
+       "vi": "Đề nghị sếp quyết định",
+       "hint": "这个需要您来拍板。",
+       "keywords": [
+        "拍板",
+        "决定",
+        "批准"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-review-project-meeting",
+     "emoji": "🧩",
+     "title": "Ôn: Họp nhóm dự án",
+     "scene": "Chủ trì trọn một cuộc họp dự án: mở đầu, điều phối, tóm tắt, chia việc.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai các thành viên. Bất ngờ nhỏ: giữa cuộc họp, 何姐 và 小张 tranh cãi gay gắt, học viên phải điều hòa và kéo cuộc họp về đúng hướng.",
+     "missions": [
+      {
+       "vi": "Mở đầu và nêu mục tiêu",
+       "hint": "今天我们主要讨论新产品的推广方案。",
+       "keywords": [
+        "讨论",
+        "主要"
+       ]
+      },
+      {
+       "vi": "Điều hòa khi hai người tranh cãi",
+       "hint": "两位的意见都很重要，我们先冷静一下，一个一个说。",
+       "keywords": [
+        "冷静",
+        "一个一个"
+       ]
+      },
+      {
+       "vi": "Kéo cuộc họp về đúng hướng",
+       "hint": "我们先回到今天的主题。",
+       "keywords": [
+        "回到",
+        "主题"
+       ]
+      },
+      {
+       "vi": "Tóm tắt ý kiến",
+       "hint": "我总结一下，大家的分歧在于预算。",
+       "keywords": [
+        "总结",
+        "分歧"
+       ]
+      },
+      {
+       "vi": "Chia việc và chốt hạn",
+       "hint": "何姐负责方案，周三以前交。",
+       "keywords": [
+        "负责",
+        "以前"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "2. Thương lượng",
+   "lessons": [
+    {
+     "id": "zh-hsk6-price",
+     "emoji": "💹",
+     "title": "Thương lượng giá với nhà cung cấp",
+     "scene": "Bạn thương lượng giá năm nay với xưởng vòi sen 美佳卫浴.",
+     "sceneForTutor": "Bạn đóng vai 张经理, muốn tăng giá 8% vì giá đồng và lương công nhân tăng. Có thể chấp nhận tăng 3% nếu học viên cam kết tăng sản lượng 30%.",
+     "missions": [
+      {
+       "vi": "Mở đầu nhấn mạnh quan hệ hợp tác",
+       "hint": "我们合作三年了，一直很愉快。",
+       "keywords": [
+        "合作",
+        "愉快"
+       ]
+      },
+      {
+       "vi": "Phản đối mức tăng giá có lý do",
+       "hint": "涨百分之八太多了，我们的市场也很难接受。",
+       "keywords": [
+        "太多了",
+        "难接受"
+       ]
+      },
+      {
+       "vi": "Đưa dữ liệu thị trường",
+       "hint": "现在越南市场的竞争很激烈，很多对手在降价。",
+       "keywords": [
+        "竞争",
+        "降价"
+       ]
+      },
+      {
+       "vi": "Đưa đề xuất có điều kiện",
+       "hint": "如果我们把订单量增加百分之三十，价格能不能只涨百分之三？",
+       "keywords": [
+        "如果",
+        "订单量",
+        "能不能"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-delivery-terms",
+     "emoji": "🚢",
+     "title": "Điều khoản giao hàng",
+     "scene": "Thương lượng thời gian giao hàng, điều kiện FOB/CIF và phạt trễ hạn.",
+     "sceneForTutor": "Bạn đóng vai 张经理. Xưởng muốn giao 45 ngày, FOB Quảng Châu. Học viên muốn 30 ngày, CIF Hải Phòng, phạt 1% mỗi tuần trễ. Xưởng chịu 35 ngày nếu có cọc cao hơn.",
+     "missions": [
+      {
+       "vi": "Đề nghị thời gian giao hàng",
+       "hint": "交货期能不能缩短到三十天？",
+       "keywords": [
+        "交货期",
+        "缩短"
+       ]
+      },
+      {
+       "vi": "Đề nghị điều kiện giao hàng",
+       "hint": "我们希望按CIF海防报价。",
+       "keywords": [
+        "CIF",
+        "报价"
+       ]
+      },
+      {
+       "vi": "Đề xuất điều khoản phạt trễ",
+       "hint": "如果延迟交货，每周扣百分之一的货款。",
+       "keywords": [
+        "延迟",
+        "扣"
+       ]
+      },
+      {
+       "vi": "Chấp nhận phương án dung hòa",
+       "hint": "三十五天也可以，但是定金我们最多付百分之三十。",
+       "keywords": [
+        "也可以",
+        "最多"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-concession",
+     "emoji": "🔀",
+     "title": "Nhượng bộ có điều kiện",
+     "scene": "Đối tác muốn thanh toán trước 100%. Bạn chỉ nhượng bộ khi đổi lại điều kiện khác.",
+     "sceneForTutor": "Bạn đóng vai 张经理, muốn khách trả trước 100% vì từng gặp khách nợ. Chấp nhận 50% trước nếu học viên đưa thư bảo lãnh ngân hàng hoặc thanh toán qua L/C.",
+     "missions": [
+      {
+       "vi": "Thể hiện sự thông cảm",
+       "hint": "我理解您担心收款的风险。",
+       "keywords": [
+        "理解",
+        "担心"
+       ]
+      },
+      {
+       "vi": "Từ chối thanh toán trước toàn bộ",
+       "hint": "不过全额预付对我们的现金流压力太大了。",
+       "keywords": [
+        "全额预付",
+        "压力",
+        "不过"
+       ]
+      },
+      {
+       "vi": "Đưa nhượng bộ có điều kiện",
+       "hint": "我们可以先付百分之五十，前提是交货期提前一周。",
+       "keywords": [
+        "前提是",
+        "可以先付"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp giảm rủi ro",
+       "hint": "或者我们用信用证付款，这样双方都有保障。",
+       "keywords": [
+        "信用证",
+        "保障"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-decline-keep",
+     "emoji": "🫱",
+     "title": "Từ chối mà giữ quan hệ",
+     "scene": "Một xưởng mới chào hàng rất nhiệt tình, nhưng bạn đã có nhà cung cấp. Từ chối khéo.",
+     "sceneForTutor": "Bạn đóng vai 李总, giám đốc kinh doanh xưởng mới, rất nhiệt tình, giá thấp hơn 10%. Muốn học viên đặt thử ngay một đơn.",
+     "missions": [
+      {
+       "vi": "Cảm ơn và ghi nhận",
+       "hint": "非常感谢李总的介绍，你们的价格很有竞争力。",
+       "keywords": [
+        "感谢",
+        "竞争力"
+       ]
+      },
+      {
+       "vi": "Từ chối rõ ràng nhưng mềm mỏng",
+       "hint": "不过我们暂时还不考虑更换供应商。",
+       "keywords": [
+        "暂时",
+        "不考虑"
+       ]
+      },
+      {
+       "vi": "Đưa lý do",
+       "hint": "因为我们跟现在的工厂合作很稳定。",
+       "keywords": [
+        "因为",
+        "稳定"
+       ]
+      },
+      {
+       "vi": "Giữ cửa cho tương lai",
+       "hint": "以后如果有新的需求，我一定第一个联系您。",
+       "keywords": [
+        "以后",
+        "联系您"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-close-deal",
+     "emoji": "✍️",
+     "title": "Chốt thỏa thuận",
+     "scene": "Sau nhiều vòng, bạn tóm tắt và chốt các điều khoản với xưởng.",
+     "sceneForTutor": "Bạn đóng vai 张经理, đồng ý nhưng muốn sửa nhỏ một điều khoản: phạt trễ tối đa 5% tổng giá trị.",
+     "missions": [
+      {
+       "vi": "Tóm tắt các điều khoản đã thống nhất",
+       "hint": "我确认一下：价格涨百分之三，交货期三十五天，定金百分之三十。",
+       "keywords": [
+        "确认一下",
+        "确认"
+       ]
+      },
+      {
+       "vi": "Phản hồi đề nghị sửa đổi",
+       "hint": "罚款上限百分之五，我们可以接受。",
+       "keywords": [
+        "可以接受",
+        "上限"
+       ]
+      },
+      {
+       "vi": "Nói bước tiếp theo",
+       "hint": "我今天把合同草稿发给您。",
+       "keywords": [
+        "合同",
+        "草稿"
+       ]
+      },
+      {
+       "vi": "Kết thúc với lời chúc hợp tác",
+       "hint": "希望我们今年的合作更加顺利！",
+       "keywords": [
+        "合作",
+        "顺利"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-review-agri-deal",
+     "emoji": "🥭",
+     "title": "Ôn: Đàm phán đơn hàng nông sản",
+     "scene": "Bạn xuất khẩu sầu riêng sang Trung Quốc. Đàm phán với nhà nhập khẩu ở Quảng Tây.",
+     "sceneForTutor": "Bạn đóng vai 黄总, nhà nhập khẩu trái cây ở 南宁. Muốn giá thấp hơn 15%, giao trong 3 ngày qua cửa khẩu 友谊关. Bất ngờ nhỏ: giữa chừng báo cửa khẩu đang ùn tắc, đòi người bán chịu rủi ro hàng hỏng.",
+     "missions": [
+      {
+       "vi": "Giới thiệu chất lượng sản phẩm",
+       "hint": "我们的榴莲是越南最好的品种，已经通过了检疫。",
+       "keywords": [
+        "品种",
+        "检疫",
+        "质量"
+       ]
+      },
+      {
+       "vi": "Phản hồi đề nghị giảm giá",
+       "hint": "降百分之十五我们会亏本。",
+       "keywords": [
+        "亏本",
+        "太多"
+       ]
+      },
+      {
+       "vi": "Đề xuất mức giá dung hòa",
+       "hint": "最多降百分之五，这是我们的底价。",
+       "keywords": [
+        "底价",
+        "最多"
+       ]
+      },
+      {
+       "vi": "Thương lượng rủi ro hàng hỏng",
+       "hint": "堵车造成的损失，双方各承担一半，您看怎么样？",
+       "keywords": [
+        "各承担一半",
+        "损失"
+       ]
+      },
+      {
+       "vi": "Chốt thỏa thuận",
+       "hint": "那就这么定了，合作愉快！",
+       "keywords": [
+        "这么定了",
+        "合作愉快"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "3. Giải quyết vấn đề",
+   "lessons": [
+    {
+     "id": "zh-hsk6-root-cause",
+     "emoji": "🔬",
+     "title": "Phân tích nguyên nhân sự cố",
+     "scene": "Lô hàng tháng này bị khách trả về 8%. Bạn họp phân tích nguyên nhân.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 何姐 (QC) và 小王 (kho). Nguyên nhân thật: xưởng đổi nhà cung cấp gioăng cao su mà không báo. Học viên đặt câu hỏi để tìm ra.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề bằng số liệu",
+       "hint": "这个月退货率达到了百分之八，比上个月高了五个点。",
+       "keywords": [
+        "退货率",
+        "达到"
+       ]
+      },
+      {
+       "vi": "Đặt câu hỏi tìm nguyên nhân",
+       "hint": "问题主要出在哪个环节？",
+       "keywords": [
+        "哪个环节",
+        "出在"
+       ]
+      },
+      {
+       "vi": "Loại trừ một nguyên nhân",
+       "hint": "运输方面应该没有问题，因为包装都是完好的。",
+       "keywords": [
+        "没有问题",
+        "因为"
+       ]
+      },
+      {
+       "vi": "Kết luận nguyên nhân gốc",
+       "hint": "看来根本原因是工厂换了密封圈的供应商。",
+       "keywords": [
+        "根本原因",
+        "看来"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-options",
+     "emoji": "🅰️",
+     "title": "Đề xuất phương án A/B",
+     "scene": "Bạn trình bày hai phương án xử lý và so sánh ưu nhược.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 陈经理, nghe hai phương án: A thu hồi toàn bộ lô (tốn kém, an toàn), B chỉ đổi cho khách phàn nàn (rẻ, rủi ro uy tín). Hỏi chi phí và rủi ro.",
+     "missions": [
+      {
+       "vi": "Trình bày phương án A",
+       "hint": "方案A是全部召回，成本大约二十万。",
+       "keywords": [
+        "方案A",
+        "召回"
+       ]
+      },
+      {
+       "vi": "Trình bày phương án B",
+       "hint": "方案B是只给投诉的客户换货，成本低很多。",
+       "keywords": [
+        "方案B",
+        "换货"
+       ]
+      },
+      {
+       "vi": "So sánh rủi ro",
+       "hint": "方案B虽然便宜，但是可能影响品牌形象。",
+       "keywords": [
+        "虽然",
+        "但是",
+        "品牌"
+       ]
+      },
+      {
+       "vi": "Nêu khuyến nghị của bạn",
+       "hint": "综合考虑，我建议选择方案A。",
+       "keywords": [
+        "建议",
+        "综合考虑"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-persuade-boss",
+     "emoji": "🗣️",
+     "title": "Thuyết phục sếp duyệt",
+     "scene": "Sếp do dự vì phương án A tốn kém. Bạn thuyết phục.",
+     "sceneForTutor": "Bạn đóng vai 陈经理, lo chi phí 20 vạn ảnh hưởng lợi nhuận quý. Đặt câu hỏi khó. Đồng ý nếu học viên nêu được lợi ích dài hạn và cách giảm chi phí (đòi xưởng chịu một phần).",
+     "missions": [
+      {
+       "vi": "Thừa nhận nỗi lo của sếp",
+       "hint": "我明白二十万不是小数目。",
+       "keywords": [
+        "明白",
+        "不是小数目"
+       ]
+      },
+      {
+       "vi": "Nêu lợi ích dài hạn",
+       "hint": "但是从长远来看，保住客户的信任更重要。",
+       "keywords": [
+        "从长远来看",
+        "长远",
+        "信任"
+       ]
+      },
+      {
+       "vi": "Đưa cách giảm chi phí",
+       "hint": "而且我们可以要求工厂承担一半的费用。",
+       "keywords": [
+        "承担",
+        "工厂"
+       ]
+      },
+      {
+       "vi": "Xin sếp quyết định",
+       "hint": "您看能不能批准方案A？",
+       "keywords": [
+        "批准",
+        "能不能"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-apologize-client",
+     "emoji": "🙇",
+     "title": "Xin lỗi khách vì lỗi công ty",
+     "scene": "Gọi xin lỗi khách lớn ở Đà Nẵng vì lô hàng lỗi.",
+     "sceneForTutor": "Bạn đóng vai 阮先生, rất không hài lòng, nói đang cân nhắc đổi nhà cung cấp. Chỉ dịu lại khi học viên nhận lỗi rõ ràng, giải thích nguyên nhân và đưa cam kết cụ thể.",
+     "missions": [
+      {
+       "vi": "Xin lỗi nghiêm túc, nhận trách nhiệm",
+       "hint": "阮先生，这次的问题完全是我们的责任，我代表公司向您道歉。",
+       "keywords": [
+        "责任",
+        "道歉"
+       ]
+      },
+      {
+       "vi": "Giải thích ngắn nguyên nhân",
+       "hint": "原因是工厂更换了零件供应商，我们没有及时发现。",
+       "keywords": [
+        "原因是",
+        "没有及时"
+       ]
+      },
+      {
+       "vi": "Đưa phương án khắc phục",
+       "hint": "我们会在一周内全部召回，并补发新货。",
+       "keywords": [
+        "召回",
+        "补发"
+       ]
+      },
+      {
+       "vi": "Đưa cam kết cải thiện",
+       "hint": "以后每批货我们都会派人到工厂验货。",
+       "keywords": [
+        "以后",
+        "验货"
+       ]
+      },
+      {
+       "vi": "Mong giữ hợp tác",
+       "hint": "希望您能再给我们一次机会。",
+       "keywords": [
+        "机会",
+        "希望"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-lessons",
+     "emoji": "📚",
+     "title": "Rút kinh nghiệm",
+     "scene": "Họp rút kinh nghiệm sau sự cố, đề xuất thay đổi quy trình.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai 陈经理 và 何姐. Hỏi học viên học được gì, cần thay đổi quy trình nào, ai chịu trách nhiệm theo dõi.",
+     "missions": [
+      {
+       "vi": "Nêu bài học chính",
+       "hint": "这次最大的教训是对供应链的管理不够。",
+       "keywords": [
+        "教训",
+        "不够"
+       ]
+      },
+      {
+       "vi": "Đề xuất thay đổi quy trình",
+       "hint": "以后供应商换零件，必须提前书面通知我们。",
+       "keywords": [
+        "必须",
+        "提前",
+        "通知"
+       ]
+      },
+      {
+       "vi": "Đề xuất cách giám sát",
+       "hint": "每个月我们做一次抽检报告。",
+       "keywords": [
+        "抽检",
+        "报告"
+       ]
+      },
+      {
+       "vi": "Phân công theo dõi",
+       "hint": "这件事由何姐负责跟进。",
+       "keywords": [
+        "负责",
+        "跟进"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-review-delay-crisis",
+     "emoji": "🚨",
+     "title": "Ôn: Khủng hoảng giao hàng trễ",
+     "scene": "Lô hàng lớn trước Tết bị trễ 2 tuần. Bạn xử lý trọn vẹn từ phân tích tới báo khách.",
+     "sceneForTutor": "Tiểu Mỹ lần lượt đóng vai 张经理 (xưởng), 陈经理 (sếp), 阮先生 (khách). Bất ngờ nhỏ: khách đe dọa hủy hợp đồng nếu không giao trước 25 tháng Chạp.",
+     "missions": [
+      {
+       "vi": "Tìm nguyên nhân trễ với xưởng",
+       "hint": "为什么会延迟两周？问题出在哪儿？",
+       "keywords": [
+        "为什么",
+        "出在"
+       ]
+      },
+      {
+       "vi": "Đề xuất phương án với sếp",
+       "hint": "我建议先空运一部分，剩下的走海运。",
+       "keywords": [
+        "建议",
+        "空运"
+       ]
+      },
+      {
+       "vi": "Xin lỗi khách và nói rõ tình hình",
+       "hint": "很抱歉，这批货会晚两周，原因是…",
+       "keywords": [
+        "抱歉",
+        "原因"
+       ]
+      },
+      {
+       "vi": "Thuyết phục khách không hủy hợp đồng",
+       "hint": "我们保证腊月二十五以前先送到一半。",
+       "keywords": [
+        "保证",
+        "以前"
+       ]
+      },
+      {
+       "vi": "Rút kinh nghiệm",
+       "hint": "以后旺季的订单我们要提前一个月下。",
+       "keywords": [
+        "以后",
+        "提前"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "4. Xã hội",
+   "lessons": [
+    {
+     "id": "zh-hsk6-aging",
+     "emoji": "👵",
+     "title": "Già hóa dân số",
+     "scene": "Tiểu Mỹ lo bố mẹ già đi mà cô ấy ở xa. Bàn về già hóa dân số.",
+     "sceneForTutor": "Tiểu Mỹ là con một, lo chuyện chăm sóc bố mẹ sau này. Hỏi học viên tình hình ở Việt Nam, quan điểm về viện dưỡng lão, giải pháp xã hội.",
+     "missions": [
+      {
+       "vi": "Nêu thực trạng",
+       "hint": "中国的老龄化越来越严重了。",
+       "keywords": [
+        "老龄化",
+        "越来越"
+       ]
+      },
+      {
+       "vi": "So sánh với Việt Nam",
+       "hint": "越南也开始进入老龄化社会，只是速度慢一些。",
+       "keywords": [
+        "越南",
+        "速度"
+       ]
+      },
+      {
+       "vi": "Nêu quan điểm về viện dưỡng lão",
+       "hint": "我觉得养老院不一定不好，关键是服务质量。",
+       "keywords": [
+        "养老院",
+        "关键"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "政府和社区应该一起承担养老的责任。",
+       "keywords": [
+        "应该",
+        "责任",
+        "政府"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-urban-rural",
+     "emoji": "🏘️",
+     "title": "Thành thị và nông thôn",
+     "scene": "Bàn về khoảng cách thành thị – nông thôn và làn sóng người trẻ bỏ quê.",
+     "sceneForTutor": "Tiểu Mỹ kể về làng quê bà ngoại chỉ còn người già và trẻ em (留守儿童). Hỏi Việt Nam có hiện tượng tương tự không, nên làm gì.",
+     "missions": [
+      {
+       "vi": "Nêu hiện tượng",
+       "hint": "很多年轻人去城市打工，农村只剩下老人和孩子。",
+       "keywords": [
+        "只剩下",
+        "农村"
+       ]
+      },
+      {
+       "vi": "Phân tích nguyên nhân",
+       "hint": "主要原因是城市的工作机会和收入比农村多。",
+       "keywords": [
+        "主要原因",
+        "收入"
+       ]
+      },
+      {
+       "vi": "Nêu hậu quả",
+       "hint": "这样会导致农村发展更慢。",
+       "keywords": [
+        "导致",
+        "发展"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "可以发展乡村旅游，吸引年轻人回乡创业。",
+       "keywords": [
+        "发展",
+        "吸引",
+        "创业"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-ecommerce-farmers",
+     "emoji": "🛍️",
+     "title": "Thương mại điện tử và nông dân",
+     "scene": "Tiểu Mỹ kể nông dân Quảng Tây livestream bán quýt. Bàn về TMĐT giúp nông dân.",
+     "sceneForTutor": "Tiểu Mỹ kể ông chú livestream bán 砂糖橘, doanh thu gấp 3 lần. Hỏi học viên nghĩ gì, ưu nhược, Việt Nam có thể học gì.",
+     "missions": [
+      {
+       "vi": "Nêu lợi ích của TMĐT",
+       "hint": "电商让农民可以直接卖给消费者，少了中间商。",
+       "keywords": [
+        "直接",
+        "中间商"
+       ]
+      },
+      {
+       "vi": "Nêu khó khăn",
+       "hint": "不过很多农民不会用网络，物流也是问题。",
+       "keywords": [
+        "不过",
+        "物流"
+       ]
+      },
+      {
+       "vi": "Liên hệ Việt Nam",
+       "hint": "越南的农产品也可以学习这种模式。",
+       "keywords": [
+        "越南",
+        "模式"
+       ]
+      },
+      {
+       "vi": "Đề xuất hỗ trợ",
+       "hint": "政府可以培训农民做直播。",
+       "keywords": [
+        "培训",
+        "直播"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-mental-health",
+     "emoji": "🧠",
+     "title": "Sức khỏe tinh thần",
+     "scene": "Đồng nghiệp trẻ Tiểu Trương bị stress kéo dài. Bàn về sức khỏe tinh thần ở nơi làm việc.",
+     "sceneForTutor": "Bạn đóng vai 小张, mất ngủ, áp lực KPI, ngại đi gặp chuyên gia tâm lý vì sợ người khác nghĩ mình yếu đuối.",
+     "missions": [
+      {
+       "vi": "Hỏi thăm tinh tế",
+       "hint": "你最近好像压力很大，愿意跟我聊聊吗？",
+       "keywords": [
+        "压力",
+        "聊聊"
+       ]
+      },
+      {
+       "vi": "Bình thường hóa việc tìm trợ giúp",
+       "hint": "看心理医生跟看感冒一样正常。",
+       "keywords": [
+        "心理医生",
+        "正常"
+       ]
+      },
+      {
+       "vi": "Đưa lời khuyên cụ thể",
+       "hint": "你可以先试试每天运动半小时。",
+       "keywords": [
+        "可以先",
+        "运动"
+       ]
+      },
+      {
+       "vi": "Đề nghị nói chuyện với quản lý",
+       "hint": "要不要我陪你跟经理谈谈工作量的问题？",
+       "keywords": [
+        "要不要",
+        "工作量"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-education-equity",
+     "emoji": "🎒",
+     "title": "Công bằng giáo dục",
+     "scene": "Bàn với Tiểu Mỹ về khoảng cách giáo dục giữa thành phố và vùng núi.",
+     "sceneForTutor": "Tiểu Mỹ từng đi tình nguyện dạy học ở vùng núi Quảng Tây. Hỏi học viên về giáo dục vùng sâu ở Việt Nam, vai trò của công nghệ (học online, AI) trong việc thu hẹp khoảng cách.",
+     "missions": [
+      {
+       "vi": "Nêu sự chênh lệch",
+       "hint": "城市和山区的教育资源差距很大。",
+       "keywords": [
+        "差距",
+        "资源"
+       ]
+      },
+      {
+       "vi": "Kể ví dụ ở Việt Nam",
+       "hint": "越南山区的孩子有时候要走很远的路去上学。",
+       "keywords": [
+        "山区",
+        "上学"
+       ]
+      },
+      {
+       "vi": "Nêu vai trò của công nghệ",
+       "hint": "网络课程和AI老师可以缩小这个差距。",
+       "keywords": [
+        "缩小",
+        "网络",
+        "AI"
+       ]
+      },
+      {
+       "vi": "Nêu giới hạn của công nghệ",
+       "hint": "但是技术不能代替好老师。",
+       "keywords": [
+        "代替",
+        "技术"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-review-roundtable",
+     "emoji": "🔵",
+     "title": "Ôn: Bàn tròn chủ đề xã hội",
+     "scene": "Tọa đàm bàn tròn: mỗi người nêu một vấn đề xã hội và phản hồi nhau.",
+     "sceneForTutor": "Tiểu Mỹ điều phối tọa đàm, hỏi học viên lần lượt về già hóa, nông thôn, sức khỏe tinh thần. Bất ngờ nhỏ: một khách mời phản bác mạnh ý kiến của học viên.",
+     "missions": [
+      {
+       "vi": "Nêu một vấn đề xã hội",
+       "hint": "我想谈谈老龄化的问题。",
+       "keywords": [
+        "谈谈",
+        "问题"
+       ]
+      },
+      {
+       "vi": "Phân tích nguyên nhân",
+       "hint": "造成这个问题的原因有很多。",
+       "keywords": [
+        "原因",
+        "造成"
+       ]
+      },
+      {
+       "vi": "Phản hồi khi bị phản bác",
+       "hint": "我理解您的看法，但是数据显示…",
+       "keywords": [
+        "理解",
+        "但是",
+        "数据"
+       ]
+      },
+      {
+       "vi": "Đề xuất giải pháp",
+       "hint": "我认为最有效的办法是…",
+       "keywords": [
+        "认为",
+        "办法"
+       ]
+      },
+      {
+       "vi": "Kết luận ngắn",
+       "hint": "总之，这需要全社会一起努力。",
+       "keywords": [
+        "总之",
+        "一起努力"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "5. Trình bày ngắn",
+   "lessons": [
+    {
+     "id": "zh-hsk6-pitch-product",
+     "emoji": "🎙️",
+     "title": "Thuyết trình 2 phút về sản phẩm",
+     "scene": "Bạn thuyết trình 2 phút về dòng vòi sen tiết kiệm nước tại hội chợ.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai khách tham quan hội chợ, nghe xong hỏi 1–2 câu. Đánh giá bài nói có mở đầu thu hút, điểm nổi bật, kêu gọi hành động không.",
+     "missions": [
+      {
+       "vi": "Mở đầu thu hút",
+       "hint": "大家有没有算过，洗一次澡要用多少水？",
+       "keywords": [
+        "有没有",
+        "算过"
+       ]
+      },
+      {
+       "vi": "Giới thiệu sản phẩm và điểm nổi bật",
+       "hint": "我们的新款花洒能节水百分之三十，而且安装很简单。",
+       "keywords": [
+        "节水",
+        "而且"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng",
+       "hint": "已经有五千个家庭在使用，好评率百分之九十八。",
+       "keywords": [
+        "好评",
+        "家庭"
+       ]
+      },
+      {
+       "vi": "Kêu gọi hành động",
+       "hint": "欢迎大家到我们的展位体验一下。",
+       "keywords": [
+        "欢迎",
+        "体验"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-data-chart",
+     "emoji": "📊",
+     "title": "Trình bày số liệu, biểu đồ",
+     "scene": "Trình bày biểu đồ doanh số 4 quý trong họp quý.",
+     "sceneForTutor": "Bạn đóng vai 陈经理, nghe báo cáo và hỏi vì sao quý 3 giảm. Doanh số: Q1 120万, Q2 150万, Q3 110万, Q4 180万.",
+     "missions": [
+      {
+       "vi": "Giới thiệu biểu đồ",
+       "hint": "这张图显示的是今年四个季度的销售额。",
+       "keywords": [
+        "这张图",
+        "显示"
+       ]
+      },
+      {
+       "vi": "Mô tả xu hướng",
+       "hint": "总体来看，销售额呈上升趋势。",
+       "keywords": [
+        "趋势",
+        "总体来看",
+        "上升"
+       ]
+      },
+      {
+       "vi": "Giải thích điểm bất thường",
+       "hint": "第三季度下降是因为雨季物流受到影响。",
+       "keywords": [
+        "下降",
+        "因为"
+       ]
+      },
+      {
+       "vi": "Nêu kết luận từ số liệu",
+       "hint": "第四季度增长了百分之六十多，说明新渠道很有效。",
+       "keywords": [
+        "增长",
+        "说明"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-hard-questions",
+     "emoji": "🎯",
+     "title": "Trả lời câu hỏi khó",
+     "scene": "Sau bài thuyết trình, khán giả hỏi những câu khó.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai khán giả hỏi khó: \"Sản phẩm của bạn đắt hơn đối thủ 20%, vì sao khách phải mua?\", \"Nếu đối thủ sao chép thì sao?\". Hỏi tiếp nếu câu trả lời mơ hồ.",
+     "missions": [
+      {
+       "vi": "Cảm ơn câu hỏi để có thời gian suy nghĩ",
+       "hint": "谢谢您的问题，这个问题问得很好。",
+       "keywords": [
+        "问得很好",
+        "谢谢"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về giá",
+       "hint": "虽然价格贵一些，但是两年就能省回差价。",
+       "keywords": [
+        "虽然",
+        "省回",
+        "但是"
+       ]
+      },
+      {
+       "vi": "Trả lời câu hỏi về sao chép",
+       "hint": "我们有专利，而且我们的优势在于服务。",
+       "keywords": [
+        "专利",
+        "优势"
+       ]
+      },
+      {
+       "vi": "Thừa nhận khi chưa có câu trả lời",
+       "hint": "这个数据我现在手上没有，会后发给您。",
+       "keywords": [
+        "会后",
+        "没有"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-brand-story",
+     "emoji": "📖",
+     "title": "Kể chuyện thương hiệu",
+     "scene": "Kể câu chuyện ra đời của công ty bạn cho khách hàng mới.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai khách hàng mới từ Thượng Hải, muốn nghe câu chuyện thương hiệu: khởi đầu, khó khăn, bước ngoặt, giá trị.",
+     "missions": [
+      {
+       "vi": "Kể khởi đầu",
+       "hint": "十年前，我们只是一家很小的店。",
+       "keywords": [
+        "十年前",
+        "开始"
+       ]
+      },
+      {
+       "vi": "Kể khó khăn",
+       "hint": "最困难的时候，我们差点儿倒闭。",
+       "keywords": [
+        "最困难",
+        "差点儿"
+       ]
+      },
+      {
+       "vi": "Kể bước ngoặt",
+       "hint": "转折点是我们决定只做节水产品。",
+       "keywords": [
+        "转折点",
+        "决定"
+       ]
+      },
+      {
+       "vi": "Nêu giá trị thương hiệu",
+       "hint": "我们相信好产品能让生活更美好。",
+       "keywords": [
+        "相信",
+        "价值"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-event-speech",
+     "emoji": "🎤",
+     "title": "Phát biểu ngắn ở sự kiện",
+     "scene": "Bạn phát biểu cảm ơn ngắn ở lễ khai trương văn phòng đại diện tại Nam Ninh.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai MC mời học viên phát biểu 1–2 phút. Sau đó phỏng vấn nhanh một câu.",
+     "missions": [
+      {
+       "vi": "Chào khách quý",
+       "hint": "尊敬的各位来宾，大家上午好！",
+       "keywords": [
+        "尊敬的",
+        "各位来宾"
+       ]
+      },
+      {
+       "vi": "Cảm ơn những người liên quan",
+       "hint": "首先感谢各位合作伙伴多年来的支持。",
+       "keywords": [
+        "首先",
+        "感谢"
+       ]
+      },
+      {
+       "vi": "Nêu ý nghĩa sự kiện",
+       "hint": "南宁办事处的成立，是我们走向中国市场的重要一步。",
+       "keywords": [
+        "重要一步",
+        "成立"
+       ]
+      },
+      {
+       "vi": "Kết thúc bằng lời chúc",
+       "hint": "祝大家身体健康，合作愉快！谢谢！",
+       "keywords": [
+        "祝大家",
+        "合作愉快"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-review-pitch",
+     "emoji": "🚀",
+     "title": "Ôn: Pitch ý tưởng trong 3 phút",
+     "scene": "Pitch ý tưởng kinh doanh trong 3 phút trước hội đồng giám khảo và trả lời câu hỏi.",
+     "sceneForTutor": "Tiểu Mỹ đóng vai giám khảo cuộc thi khởi nghiệp. Bất ngờ nhỏ: sau 2 phút, giám khảo ngắt lời yêu cầu nói ngay mô hình kiếm tiền.",
+     "missions": [
+      {
+       "vi": "Nêu vấn đề thị trường",
+       "hint": "越南很多家庭用水浪费严重。",
+       "keywords": [
+        "问题",
+        "浪费"
+       ]
+      },
+      {
+       "vi": "Nêu giải pháp",
+       "hint": "我们的解决方案是智能节水花洒。",
+       "keywords": [
+        "解决方案"
+       ]
+      },
+      {
+       "vi": "Trả lời ngay mô hình kiếm tiền",
+       "hint": "我们靠卖产品和后续服务赚钱。",
+       "keywords": [
+        "赚钱",
+        "盈利"
+       ]
+      },
+      {
+       "vi": "Trình bày số liệu",
+       "hint": "目前已经有三千个用户。",
+       "keywords": [
+        "用户",
+        "目前"
+       ]
+      },
+      {
+       "vi": "Kêu gọi hỗ trợ",
+       "hint": "我们希望获得五十万的投资。",
+       "keywords": [
+        "投资",
+        "希望"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  },
+  {
+   "title": "6. Nhập hàng công nghệ (IoT, AI, robot)",
+   "lessons": [
+    {
+     "id": "zh-hsk6-iot-module",
+     "emoji": "📡",
+     "title": "Hỏi mua module IoT ở Hoa Cường Bắc",
+     "scene": "Bạn tới chợ điện tử Hoa Cường Bắc (Thâm Quyến) tìm module WiFi/IoT để làm ổ cắm thông minh.",
+     "sceneForTutor": "Bạn đóng vai chị 陈老板, chủ gian hàng ở 华强北 bán module WiFi/蓝牙 dùng chip ESP32 và 涂鸦 (Tuya). Giá lẻ 十八块, từ 5000 cái 十二块. Nói nhanh, dùng nhiều từ chuyên môn, hỏi học viên dùng cho sản phẩm gì.",
+     "missions": [
+      {
+       "vi": "Nói bạn cần loại module gì, dùng cho sản phẩm gì",
+       "hint": "我们要做智能插座，需要WiFi加蓝牙的模块。",
+       "keywords": [
+        "模块",
+        "智能插座",
+        "WiFi"
+       ]
+      },
+      {
+       "vi": "Hỏi về chip và độ ổn định",
+       "hint": "用的是什么芯片？连接稳定吗？",
+       "keywords": [
+        "芯片",
+        "稳定"
+       ]
+      },
+      {
+       "vi": "Hỏi giá theo số lượng",
+       "hint": "五千个的话，单价能做到多少？",
+       "keywords": [
+        "单价",
+        "的话"
+       ]
+      },
+      {
+       "vi": "Hỏi có hỗ trợ kết nối app và nền tảng đám mây không",
+       "hint": "你们提供APP和云平台的对接吗？",
+       "keywords": [
+        "云平台",
+        "对接",
+        "APP"
+       ]
+      },
+      {
+       "vi": "Xin mẫu thử",
+       "hint": "能先拿十个样品测试一下吗？",
+       "keywords": [
+        "样品",
+        "测试"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-ai-camera-oem",
+     "emoji": "📷",
+     "title": "Thương lượng giá camera AI OEM",
+     "scene": "Bạn muốn nhập camera an ninh có AI nhận diện người, in thương hiệu riêng (OEM) để bán ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 刘总, giám đốc kinh doanh xưởng camera ở 深圳. Camera AI 2K giá 一百八十块, OEM in logo cần MOQ 2000 cái, thêm phí khuôn hộp 一万. Có thể bỏ phí khuôn nếu đơn trên 5000.",
+     "missions": [
+      {
+       "vi": "Nêu yêu cầu sản phẩm",
+       "hint": "我们需要带人形识别的2K摄像头，要贴我们自己的品牌。",
+       "keywords": [
+        "识别",
+        "品牌",
+        "贴牌"
+       ]
+      },
+      {
+       "vi": "Hỏi điều kiện OEM",
+       "hint": "做OEM的起订量是多少？有没有额外费用？",
+       "keywords": [
+        "起订量",
+        "额外费用",
+        "OEM"
+       ]
+      },
+      {
+       "vi": "Thương lượng bỏ phí khuôn",
+       "hint": "如果第一批订三千台，模具费能不能免掉？",
+       "keywords": [
+        "模具费",
+        "免"
+       ]
+      },
+      {
+       "vi": "Hỏi về tính năng AI chạy ở đâu",
+       "hint": "人形识别是在设备上跑，还是要上云？",
+       "keywords": [
+        "上云",
+        "设备上",
+        "本地"
+       ]
+      },
+      {
+       "vi": "Đề nghị giá cho đơn hàng dài hạn",
+       "hint": "如果签一年的框架协议，单价能降到一百六吗？",
+       "keywords": [
+        "框架协议",
+        "降到"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-cert-data",
+     "emoji": "🔐",
+     "title": "Chứng nhận, firmware và dữ liệu",
+     "scene": "Trước khi đặt hàng, bạn hỏi kỹ về chứng nhận, firmware tiếng Việt và nơi lưu dữ liệu người dùng.",
+     "sceneForTutor": "Bạn đóng vai 王工, kỹ sư trưởng xưởng camera. Firmware có thể thêm tiếng Việt (cần 4 tuần); server mặc định ở Singapore, có thể triển khai server riêng ở Việt Nam với phí thêm. Có chứng nhận CE, FCC, chưa có hợp chuẩn Việt Nam.",
+     "missions": [
+      {
+       "vi": "Hỏi về các chứng nhận",
+       "hint": "产品有哪些认证？越南的认证你们能配合办吗？",
+       "keywords": [
+        "认证",
+        "配合"
+       ]
+      },
+      {
+       "vi": "Yêu cầu firmware và app tiếng Việt",
+       "hint": "APP和固件需要支持越南语。",
+       "keywords": [
+        "越南语",
+        "固件",
+        "支持"
+       ]
+      },
+      {
+       "vi": "Hỏi dữ liệu người dùng lưu ở đâu",
+       "hint": "用户的视频数据存在哪个国家的服务器？",
+       "keywords": [
+        "服务器",
+        "数据"
+       ]
+      },
+      {
+       "vi": "Nêu yêu cầu bảo mật",
+       "hint": "按照越南的法律，数据最好存在越南本地。",
+       "keywords": [
+        "法律",
+        "本地",
+        "存在越南"
+       ]
+      },
+      {
+       "vi": "Hỏi về cập nhật OTA",
+       "hint": "以后固件可以远程升级吗？",
+       "keywords": [
+        "远程升级",
+        "OTA",
+        "升级"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-robot-sample",
+     "emoji": "🤖",
+     "title": "Đặt mẫu robot hút bụi, robot giao hàng",
+     "scene": "Bạn tìm hiểu robot hút bụi và robot phục vụ nhà hàng để phân phối ở Việt Nam.",
+     "sceneForTutor": "Bạn đóng vai 赵经理, xưởng robot ở 东莞. Robot hút bụi giá sỉ 九百, robot phục vụ nhà hàng 两万五. Bảo hành 1 năm, linh kiện thay thế giữ 5 năm, kỹ sư đào tạo online.",
+     "missions": [
+      {
+       "vi": "Hỏi sự khác nhau giữa hai dòng robot",
+       "hint": "这两款机器人主要有什么区别？",
+       "keywords": [
+        "区别",
+        "不同"
+       ]
+      },
+      {
+       "vi": "Hỏi về khả năng hoạt động ở môi trường Việt Nam",
+       "hint": "越南天气很潮湿，机器人会不会受影响？",
+       "keywords": [
+        "潮湿",
+        "会不会",
+        "受影响"
+       ]
+      },
+      {
+       "vi": "Hỏi bảo hành và linh kiện thay thế",
+       "hint": "保修多长时间？配件能保证供应几年？",
+       "keywords": [
+        "保修",
+        "配件"
+       ]
+      },
+      {
+       "vi": "Hỏi đào tạo kỹ thuật cho đội của bạn",
+       "hint": "你们能培训我们的技术人员吗？",
+       "keywords": [
+        "培训",
+        "技术人员"
+       ]
+      },
+      {
+       "vi": "Đặt mẫu",
+       "hint": "我们先各订两台样机。",
+       "keywords": [
+        "样机",
+        "先订"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-tech-support",
+     "emoji": "🛠️",
+     "title": "Hỗ trợ kỹ thuật sau bán",
+     "scene": "200 ổ cắm thông minh bán ở Việt Nam bị mất kết nối sau bản cập nhật. Gọi xưởng yêu cầu hỗ trợ.",
+     "sceneForTutor": "Bạn đóng vai 王工, ban đầu cho rằng lỗi do router của khách. Khi học viên đưa log và số liệu (chỉ lỗi sau bản firmware 2.3), thừa nhận và hứa bản vá trong 48 giờ.",
+     "missions": [
+      {
+       "vi": "Mô tả lỗi rõ ràng",
+       "hint": "升级到2.3版以后，有两百台插座连不上网。",
+       "keywords": [
+        "连不上",
+        "升级"
+       ]
+      },
+      {
+       "vi": "Phản bác giả thuyết lỗi do router",
+       "hint": "不是路由器的问题，因为升级以前都是正常的。",
+       "keywords": [
+        "不是",
+        "路由器",
+        "因为"
+       ]
+      },
+      {
+       "vi": "Đưa bằng chứng kỹ thuật",
+       "hint": "日志我已经发到你的邮箱了。",
+       "keywords": [
+        "日志",
+        "发到"
+       ]
+      },
+      {
+       "vi": "Yêu cầu thời hạn sửa",
+       "hint": "请在四十八小时以内给出修复方案。",
+       "keywords": [
+        "以内",
+        "修复"
+       ]
+      },
+      {
+       "vi": "Yêu cầu phương án tạm thời",
+       "hint": "在补丁出来以前，能不能先回滚到旧版本？",
+       "keywords": [
+        "回滚",
+        "旧版本"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zh-hsk6-review-smarthome-deal",
+     "emoji": "🏠",
+     "title": "Ôn: Đàm phán lô thiết bị nhà thông minh đầu tiên",
+     "scene": "Chốt đơn đầu tiên gồm ổ cắm thông minh và camera AI mang thương hiệu của bạn.",
+     "sceneForTutor": "Bạn đóng vai 刘总. Bất ngờ nhỏ: giá chip tăng, 刘总 muốn tăng giá 5% và kéo dài giao hàng thêm 2 tuần; học viên phải thương lượng.",
+     "missions": [
+      {
+       "vi": "Tóm tắt nhu cầu",
+       "hint": "这次我们要两千个智能插座和三千台摄像头。",
+       "keywords": [
+        "智能插座",
+        "摄像头"
+       ]
+      },
+      {
+       "vi": "Phản hồi việc tăng giá vì chip",
+       "hint": "芯片涨价我们理解，但是合同价格已经确定了。",
+       "keywords": [
+        "理解",
+        "合同",
+        "但是"
+       ]
+      },
+      {
+       "vi": "Đưa phương án dung hòa",
+       "hint": "我们可以接受交货期延长一周，但价格不变。",
+       "keywords": [
+        "接受",
+        "价格不变"
+       ]
+      },
+      {
+       "vi": "Yêu cầu điều khoản bảo mật dữ liệu",
+       "hint": "合同里要写清楚数据安全的责任。",
+       "keywords": [
+        "数据安全",
+        "写清楚"
+       ]
+      },
+      {
+       "vi": "Chốt đơn",
+       "hint": "好，那我们签订单吧。",
+       "keywords": [
+        "签",
+        "订单"
+       ]
+      }
+     ],
+     "review": true
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "zh-hsk6-exam",
+  "emoji": "🎓",
+  "title": "Thi nói lên cấp HSK 6",
+  "scene": "Thương lượng một hợp đồng nhập thiết bị thông minh và trình bày lý do cho sếp. Đạt 2⭐ để qua cấp.",
+  "sceneForTutor": "Bài thi nói cuối HSK 6: phần 1 Tiểu Mỹ đóng vai nhà cung cấp camera AI ở Thâm Quyến, muốn tăng giá 10%, đòi trả trước 50%. Phần 2 Tiểu Mỹ đóng vai sếp, hỏi học viên vì sao chấp nhận các điều khoản đó. Học viên cần lập luận có số liệu, nhượng bộ có điều kiện, và trình bày mạch lạc 3–4 câu mỗi lượt.",
+  "missions": [
+   {
+    "vi": "Mở đầu đàm phán, nhấn mạnh hợp tác",
+    "hint": "我们一直希望跟贵公司长期合作。",
+    "keywords": [
+     "合作",
+     "长期"
+    ]
+   },
+   {
+    "vi": "Phản đối tăng giá bằng lập luận có số liệu",
+    "hint": "市场上同类产品的价格已经下降了百分之五。",
+    "keywords": [
+     "下降",
+     "市场"
+    ]
+   },
+   {
+    "vi": "Đưa nhượng bộ có điều kiện",
+    "hint": "如果订单量增加，我们可以考虑提高预付比例。",
+    "keywords": [
+     "如果",
+     "考虑"
+    ]
+   },
+   {
+    "vi": "Chốt điều khoản",
+    "hint": "我确认一下最终的条件。",
+    "keywords": [
+     "确认"
+    ]
+   },
+   {
+    "vi": "Trình bày với sếp lý do chấp nhận",
+    "hint": "我接受这个条件，主要是因为…",
+    "keywords": [
+     "因为",
+     "主要"
+    ]
+   },
+   {
+    "vi": "Nêu rủi ro và cách kiểm soát",
+    "hint": "风险在于交货期，所以合同里加了违约条款。",
+    "keywords": [
+     "风险",
+     "违约",
+     "所以"
+    ]
+   }
+  ]
+ }
+}

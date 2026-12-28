@@ -3,9 +3,9 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"assets/AssetManifest.bin": "42bdedf291197e090902b982fda44ca4",
-"assets/AssetManifest.bin.json": "050c724511187991e67295659965c641",
-"assets/AssetManifest.json": "993378cea1f86628583000cdd2a27869",
+const RESOURCES = {"assets/AssetManifest.bin": "0e3b21559599a6acb6900a0c54f08124",
+"assets/AssetManifest.bin.json": "8da0d8ac859dc96562f345813aee12f4",
+"assets/AssetManifest.json": "8fa4a64f9a9d6e0d0d89005484091898",
 "assets/assets/data/en/courses.json": "d79a1f2990d01ab6097aab9bdc2ce35d",
 "assets/assets/data/en/exams/ielts1.json": "0e4b97ef73af9ba5a4e5eb46ee95a6d0",
 "assets/assets/data/en/exams/ielts2.json": "f57658960d184c303a36186c7a47a972",
@@ -69,7 +69,10 @@ const RESOURCES = {"assets/AssetManifest.bin": "42bdedf291197e090902b982fda44ca4
 "assets/assets/data/zh/calls/hsk3.json": "846037072df9a9738429a63932ede381",
 "assets/assets/data/zh/calls/hsk4.json": "5277985fedcba3c87d220f8985d038a6",
 "assets/assets/data/zh/calls/hsk5.json": "54a01e15b14f766ee99a8bc96e491714",
-"assets/assets/data/zh/calls/index.json": "6d2e459ea29ede298e1ac8e448802d37",
+"assets/assets/data/zh/calls/hsk6.json": "0b9d0e68dc20ec7046a048278e7304e7",
+"assets/assets/data/zh/calls/hsk7.json": "29a960cb05629c56bd93668d6deacce5",
+"assets/assets/data/zh/calls/hsk8.json": "a19e373862d157f740974c8e43bf8910",
+"assets/assets/data/zh/calls/index.json": "49f5375944aed9c307b7cced45bc373f",
 "assets/assets/data/zh/calls/placement.json": "45d5a6dee2ef90e3d87d1088bc7a6d06",
 "assets/assets/data/zh/courses.json": "e44219745223e7ea763dbd671a1a69b9",
 "assets/assets/data/zh/exams/hsk1.json": "d21eea96aefe8756c173eccf9214a75e",
@@ -118,14 +121,14 @@ const RESOURCES = {"assets/AssetManifest.bin": "42bdedf291197e090902b982fda44ca4
 "canvaskit/skwasm.worker.js": "89990e8c92bcb123999aa81f7e203b1c",
 "favicon.png": "4b11d07cad44b0e96e5c3426a2d9443b",
 "flutter.js": "4b2350e14c6650ba82871f60906437ea",
-"flutter_bootstrap.js": "c1eff742deb31a32dc693b4770b1cc6d",
+"flutter_bootstrap.js": "62170d16b171d60916c6a5f6c302fdd9",
 "icons/Icon-192.png": "76e0b05821565d6523af60297d30039f",
 "icons/Icon-512.png": "65654790ff80e7eab27ee9e3d8b8f1eb",
 "icons/Icon-maskable-192.png": "2f5e02371a64ff65941e531b4cb128e6",
 "icons/Icon-maskable-512.png": "67c9ba22d8bca693d3d0ab4ee7008588",
 "index.html": "dcd2a017662a3da015d14ef94ebfe565",
 "/": "dcd2a017662a3da015d14ef94ebfe565",
-"main.dart.js": "587604575adcc78bca2589f37f5a2ac8",
+"main.dart.js": "02947b823b53b33d4f03dbadfd1e5653",
 "manifest.json": "d849fc1ed0e982f71fb54d2a5d0d543b",
 "version.json": "92423a56b92e8699bdef5181d2070270"};
 // The application shell files that are downloaded before a service worker can
