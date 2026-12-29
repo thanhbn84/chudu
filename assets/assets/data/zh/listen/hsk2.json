@@ -1,0 +1,3915 @@
+{
+ "level": "HSK 2",
+ "id": "hsk2",
+ "title": "Một tháng sống ở Bắc Kinh",
+ "lessons": [
+  {
+   "id": "zh-listen-hsk2-01",
+   "emoji": "🏠",
+   "title": "小美找房子",
+   "titleVi": "Tiểu Mỹ đi tìm phòng trọ",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "王先生": "zh-CN-YunjianNeural",
+    "李小姐": "zh-CN-XiaoyiNeural",
+    "爷爷": "zh-CN-YunjianNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "小美在北京上大学，已经在学校里住了两年了。",
+     "vi": "Tiểu Mỹ học đại học ở Bắc Kinh, đã ở trong trường được hai năm rồi."
+    },
+    {
+     "s": "旁白",
+     "t": "这个学期，她打算在学校外边租一个房间，因为学校里的房间太小，人也太多。",
+     "vi": "Học kỳ này, cô ấy định thuê một phòng bên ngoài trường, vì phòng trong trường quá nhỏ, người lại quá đông."
+    },
+    {
+     "s": "旁白",
+     "t": "星期六上午，大卫跟她一起去看房子。",
+     "vi": "Sáng thứ Bảy, David cùng cô ấy đi xem nhà."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你打算一个月花多少钱？",
+     "vi": "Tiểu Mỹ, bạn định mỗi tháng chi bao nhiêu tiền?"
+    },
+    {
+     "s": "小美",
+     "t": "不能超过两千块。我还是学生，钱不多。",
+     "vi": "Không được quá hai nghìn tệ. Mình vẫn là sinh viên, không có nhiều tiền."
+    },
+    {
+     "s": "旁白",
+     "t": "第一个房子在学校东边，离学校只有五百米。",
+     "vi": "Căn đầu tiên ở phía đông trường, cách trường chỉ năm trăm mét."
+    },
+    {
+     "s": "王先生",
+     "t": "你们好！这个房间又大又干净，一个月两千五百块。",
+     "vi": "Chào hai bạn! Phòng này vừa rộng vừa sạch, mỗi tháng hai nghìn năm trăm tệ."
+    },
+    {
+     "s": "大卫",
+     "t": "请问，为什么这么贵？",
+     "vi": "Xin hỏi, sao lại đắt vậy ạ?"
+    },
+    {
+     "s": "王先生",
+     "t": "因为这儿离学校最近，房间里还有电视和洗衣机。",
+     "vi": "Vì chỗ này gần trường nhất, trong phòng còn có tivi và máy giặt."
+    },
+    {
+     "s": "小美",
+     "t": "房间真漂亮，可是太贵了，我的钱不够。",
+     "vi": "Phòng đẹp thật, nhưng đắt quá, mình không đủ tiền."
+    },
+    {
+     "s": "大卫",
+     "t": "没关系，我们再去看看别的吧。",
+     "vi": "Không sao, mình đi xem chỗ khác nữa nhé."
+    },
+    {
+     "s": "旁白",
+     "t": "第二个房子在西边，离学校很远，坐公交车要四十分钟。",
+     "vi": "Căn thứ hai ở phía tây, cách trường rất xa, đi xe buýt mất bốn mươi phút."
+    },
+    {
+     "s": "李小姐",
+     "t": "这个房间一个月一千二百块，很便宜，旁边还有一个超市。",
+     "vi": "Phòng này mỗi tháng một nghìn hai trăm tệ, rẻ lắm, bên cạnh còn có một siêu thị."
+    },
+    {
+     "s": "小美",
+     "t": "便宜是便宜，但是太远了。我早上八点就有课，可能会来晚。",
+     "vi": "Rẻ thì rẻ thật, nhưng xa quá. Mình có tiết lúc tám giờ sáng, có thể sẽ đến muộn."
+    },
+    {
+     "s": "大卫",
+     "t": "而且晚上回来的时候，路上人很少，不太安全。",
+     "vi": "Hơn nữa tối về thì đường vắng người, không an toàn lắm."
+    },
+    {
+     "s": "小美",
+     "t": "你说得对。我们再找找吧。",
+     "vi": "Bạn nói đúng. Mình tìm tiếp vậy."
+    },
+    {
+     "s": "旁白",
+     "t": "中午他们在饭馆吃了饺子。吃饭的时候，大卫在网上找到了第三个房子。",
+     "vi": "Buổi trưa họ ăn sủi cảo ở quán. Trong lúc ăn, David tìm được căn thứ ba trên mạng."
+    },
+    {
+     "s": "大卫",
+     "t": "你看这个！在学校北边，走路只要十分钟，一个月一千八百块。",
+     "vi": "Bạn xem căn này! Ở phía bắc trường, đi bộ chỉ mười phút, mỗi tháng một nghìn tám trăm tệ."
+    },
+    {
+     "s": "小美",
+     "t": "好像不错！我们下午就去看吧。",
+     "vi": "Có vẻ được đấy! Chiều nay mình đi xem luôn nhé."
+    },
+    {
+     "s": "旁白",
+     "t": "下午两点，他们到了。房子的主人是一位爷爷，他非常热情。",
+     "vi": "Hai giờ chiều, họ đến nơi. Chủ nhà là một ông cụ, ông rất nhiệt tình."
+    },
+    {
+     "s": "爷爷",
+     "t": "欢迎欢迎！房间在三层，里边有床、桌子和椅子，还有一个小洗手间。",
+     "vi": "Chào mừng, chào mừng! Phòng ở tầng ba, bên trong có giường, bàn và ghế, còn có một nhà vệ sinh nhỏ."
+    },
+    {
+     "s": "小美",
+     "t": "房间里很安静，太阳也很好。我很喜欢！",
+     "vi": "Trong phòng rất yên tĩnh, nắng cũng đẹp. Cháu thích lắm!"
+    },
+    {
+     "s": "爷爷",
+     "t": "我和我爱人住在二层。你有问题，可以随时来找我们。",
+     "vi": "Ông và bà nhà ở tầng hai. Có vấn đề gì cháu cứ đến tìm ông bà bất cứ lúc nào."
+    },
+    {
+     "s": "小美",
+     "t": "爷爷，水和电的钱也在这一千八百块里面吗？",
+     "vi": "Ông ơi, tiền điện nước cũng nằm trong một nghìn tám trăm tệ này ạ?"
+    },
+    {
+     "s": "爷爷",
+     "t": "都在里面。你一个月只要给一千八百块就行了。",
+     "vi": "Có hết trong đó. Mỗi tháng cháu chỉ cần đưa một nghìn tám trăm tệ là được."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，这儿离学校近，又安静，钱也不多，我觉得很合适。",
+     "vi": "Tiểu Mỹ, chỗ này gần trường, lại yên tĩnh, tiền cũng không nhiều, mình thấy rất hợp."
+    },
+    {
+     "s": "小美",
+     "t": "我也这么想。爷爷，我下个星期一就住进来，可以吗？",
+     "vi": "Mình cũng nghĩ vậy. Ông ơi, thứ Hai tuần sau cháu dọn vào ở luôn, được không ạ?"
+    },
+    {
+     "s": "爷爷",
+     "t": "没问题！我们等你来。",
+     "vi": "Không vấn đề gì! Ông bà chờ cháu đến."
+    },
+    {
+     "s": "爷爷",
+     "t": "对了，我们的院子里有很多花，你没事的时候可以来看看。",
+     "vi": "À phải, trong sân nhà ông có nhiều hoa, lúc nào rảnh cháu cứ ra xem."
+    },
+    {
+     "s": "小美",
+     "t": "太好了！我从小就喜欢花。",
+     "vi": "Tuyệt quá! Cháu thích hoa từ nhỏ."
+    },
+    {
+     "s": "旁白",
+     "t": "回去的路上，小美非常开心。",
+     "vi": "Trên đường về, Tiểu Mỹ rất vui."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，谢谢你今天帮我。下个星期我请你吃饭！",
+     "vi": "David, cảm ơn bạn hôm nay đã giúp mình. Tuần sau mình mời bạn ăn cơm!"
+    },
+    {
+     "s": "大卫",
+     "t": "好啊！那我要吃北京最好吃的菜！",
+     "vi": "Được đó! Vậy mình muốn ăn món ngon nhất Bắc Kinh!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "小美为什么不想在学校里住了？",
+     "qVi": "Vì sao Tiểu Mỹ không muốn ở trong trường nữa?",
+     "options": [
+      "学校里太远了",
+      "学校里的房间太小，人太多",
+      "学校里太贵了",
+      "学校里不安全"
+     ],
+     "optionsVi": [
+      "Ở trong trường quá xa",
+      "Phòng trong trường quá nhỏ, quá đông người",
+      "Ở trong trường quá đắt",
+      "Ở trong trường không an toàn"
+     ],
+     "answer": 1,
+     "explain": "Vì 学校里的房间太小，人也太多 — phòng trong trường quá nhỏ, người lại quá đông.",
+     "line": 1
+    },
+    {
+     "type": "truefalse",
+     "q": "第二个房子离学校只有五百米。",
+     "qVi": "Căn thứ hai cách trường chỉ năm trăm mét.",
+     "answer": false,
+     "explain": "Sai: căn cách trường 500 mét là căn thứ nhất; căn thứ hai rất xa, đi xe buýt mất 40 phút.",
+     "line": 11
+    },
+    {
+     "type": "fill",
+     "q": "小美选的房子一个月＿＿块钱。",
+     "qVi": "Căn Tiểu Mỹ chọn mỗi tháng ＿＿ tệ.",
+     "options": [
+      "两千五百",
+      "一千二百",
+      "两千",
+      "一千八百"
+     ],
+     "optionsVi": [
+      "hai nghìn năm trăm",
+      "một nghìn hai trăm",
+      "hai nghìn",
+      "một nghìn tám trăm"
+     ],
+     "answer": 3,
+     "explain": "Căn thứ ba của ông cụ là 一千八百块, đã gồm cả tiền điện nước.",
+     "line": 24
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "他们看了学校东边的房子",
+      "他们在饭馆吃饺子",
+      "大卫在网上找到第三个房子",
+      "他们见到了房子的主人爷爷"
+     ],
+     "itemsVi": [
+      "Họ xem căn phía đông trường",
+      "Họ ăn sủi cảo ở quán",
+      "David tìm thấy căn thứ ba trên mạng",
+      "Họ gặp ông cụ chủ nhà"
+     ],
+     "explain": "Xem căn phía đông → (căn phía tây) → trưa ăn sủi cảo, David tìm được căn thứ ba → 2 giờ chiều gặp ông cụ chủ nhà.",
+     "line": 5
+    }
+   ],
+   "audioMs": [
+    0,
+    5710,
+    14730,
+    19600,
+    24350,
+    30590,
+    35820,
+    43470,
+    47590,
+    53560,
+    59290,
+    64180,
+    71330,
+    79050,
+    87590,
+    94570,
+    99150,
+    107830,
+    116490,
+    121360,
+    128960,
+    138920,
+    145080,
+    152900,
+    158970,
+    165930,
+    173650,
+    180850,
+    185240,
+    192700,
+    197280,
+    201380,
+    208290,
+    214050
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-02",
+   "emoji": "🥟",
+   "title": "跟妈妈学包饺子",
+   "titleVi": "Học mẹ gói sủi cảo",
+   "genre": "Chuyện kể",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "妈妈": "zh-CN-XiaoyiNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "小美的家在南方，她一个人在北京上大学。",
+     "vi": "Nhà Tiểu Mỹ ở miền Nam, cô ấy một mình học đại học ở Bắc Kinh."
+    },
+    {
+     "s": "旁白",
+     "t": "春节快到了，可是今年她要准备考试，不能回家过年。",
+     "vi": "Tết sắp đến rồi, nhưng năm nay cô ấy phải ôn thi, không thể về nhà ăn Tết."
+    },
+    {
+     "s": "旁白",
+     "t": "她很想吃妈妈做的饺子，所以她打算自己学着做。",
+     "vi": "Cô ấy rất thèm sủi cảo mẹ làm, nên định tự học làm."
+    },
+    {
+     "s": "旁白",
+     "t": "星期六上午，她先去超市买东西。她买了一斤肉、一些菜和两斤面。",
+     "vi": "Sáng thứ Bảy, cô ấy đi siêu thị mua đồ trước. Cô mua nửa cân thịt, một ít rau và một cân bột."
+    },
+    {
+     "s": "旁白",
+     "t": "这些东西一共花了五十六块钱。",
+     "vi": "Chỗ đồ này tổng cộng hết năm mươi sáu tệ."
+    },
+    {
+     "s": "旁白",
+     "t": "她以前没做过饺子，心里有点儿怕做不好。",
+     "vi": "Trước đây cô chưa từng làm sủi cảo, trong lòng hơi sợ làm không ngon."
+    },
+    {
+     "s": "旁白",
+     "t": "回家以后，她给妈妈打了电话。在手机上，她能看见妈妈，妈妈也能看见她。",
+     "vi": "Về nhà, cô ấy gọi điện cho mẹ. Trên điện thoại, cô nhìn thấy mẹ, mẹ cũng nhìn thấy cô."
+    },
+    {
+     "s": "妈妈",
+     "t": "小美，东西都买好了吗？给我看看。",
+     "vi": "Tiểu Mỹ, đồ mua đủ hết chưa con? Cho mẹ xem nào."
+    },
+    {
+     "s": "小美",
+     "t": "妈妈你看，这是肉，这是菜，这是面。",
+     "vi": "Mẹ xem này, đây là thịt, đây là rau, đây là bột."
+    },
+    {
+     "s": "妈妈",
+     "t": "很好。你先洗菜，洗干净以后，再跟肉放在一起。",
+     "vi": "Tốt lắm. Con rửa rau trước, rửa sạch rồi thì trộn chung với thịt."
+    },
+    {
+     "s": "小美",
+     "t": "好的。妈妈，要放多少油？",
+     "vi": "Vâng ạ. Mẹ ơi, cho bao nhiêu dầu ạ?"
+    },
+    {
+     "s": "妈妈",
+     "t": "放一点点就够了，不要放太多，太多就不好吃了。",
+     "vi": "Cho một chút xíu là đủ, đừng cho nhiều quá, nhiều quá là không ngon đâu."
+    },
+    {
+     "s": "旁白",
+     "t": "然后，妈妈教她怎么包饺子。小美看得非常认真。",
+     "vi": "Sau đó, mẹ dạy cô ấy cách gói sủi cảo. Tiểu Mỹ xem rất chăm chú."
+    },
+    {
+     "s": "妈妈",
+     "t": "你看我的手，这样拿，这样包。慢一点儿，别急。",
+     "vi": "Con nhìn tay mẹ này, cầm thế này, gói thế này. Chậm thôi, đừng vội."
+    },
+    {
+     "s": "小美",
+     "t": "妈妈，我的饺子怎么这么难看？",
+     "vi": "Mẹ ơi, sao sủi cảo của con xấu thế này?"
+    },
+    {
+     "s": "妈妈",
+     "t": "没关系！第一次都是这样。多练习几次就好了。",
+     "vi": "Không sao! Lần đầu ai cũng vậy. Tập thêm mấy lần là được."
+    },
+    {
+     "s": "旁白",
+     "t": "小美包了一个多小时，一共包了四十个饺子。",
+     "vi": "Tiểu Mỹ gói hơn một tiếng, tổng cộng được bốn mươi cái sủi cảo."
+    },
+    {
+     "s": "小美",
+     "t": "妈妈，饺子要在水里放多久？",
+     "vi": "Mẹ ơi, sủi cảo phải để trong nước bao lâu ạ?"
+    },
+    {
+     "s": "妈妈",
+     "t": "水开了以后再放饺子，差不多十分钟就熟了。",
+     "vi": "Nước sôi rồi mới thả sủi cảo vào, khoảng mười phút là chín."
+    },
+    {
+     "s": "小美",
+     "t": "水开了！我现在就放饺子。",
+     "vi": "Nước sôi rồi! Con thả sủi cảo vào luôn đây."
+    },
+    {
+     "s": "旁白",
+     "t": "十分钟以后，饺子熟了。小美吃了一个，味道还不错！",
+     "vi": "Mười phút sau, sủi cảo chín. Tiểu Mỹ ăn thử một cái, vị cũng khá ngon!"
+    },
+    {
+     "s": "小美",
+     "t": "妈妈，我做的饺子虽然不太好看，但是很好吃！",
+     "vi": "Mẹ ơi, sủi cảo con làm tuy không đẹp lắm nhưng ăn ngon lắm!"
+    },
+    {
+     "s": "妈妈",
+     "t": "太好了！你长大了，会自己做饭了。",
+     "vi": "Tốt quá! Con lớn rồi, tự nấu ăn được rồi."
+    },
+    {
+     "s": "小美",
+     "t": "妈妈，下次回家，我包饺子给你和爸爸吃。",
+     "vi": "Mẹ ơi, lần sau về nhà, con gói sủi cảo cho bố mẹ ăn."
+    },
+    {
+     "s": "妈妈",
+     "t": "好啊！我们等着吃你做的饺子。",
+     "vi": "Được đó! Bố mẹ chờ ăn sủi cảo con làm."
+    },
+    {
+     "s": "旁白",
+     "t": "那天晚上，小美请大卫来家里吃饺子。大卫以前只在饭馆吃过饺子，这是他第一次吃朋友自己包的饺子。他一个人吃了十五个。",
+     "vi": "Tối hôm đó, Tiểu Mỹ mời David đến nhà ăn sủi cảo. Trước đây David chỉ ăn sủi cảo ở quán, đây là lần đầu cậu ăn sủi cảo bạn tự gói. Một mình cậu ăn mười lăm cái."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你的饺子太好吃了！你能教我吗？",
+     "vi": "Tiểu Mỹ, sủi cảo của bạn ngon quá! Bạn dạy mình được không?"
+    },
+    {
+     "s": "小美",
+     "t": "可以啊！下次我们一起包。",
+     "vi": "Được chứ! Lần sau mình cùng gói."
+    },
+    {
+     "s": "旁白",
+     "t": "吃完饭，小美又给妈妈打了电话。",
+     "vi": "Ăn xong, Tiểu Mỹ lại gọi điện cho mẹ."
+    },
+    {
+     "s": "小美",
+     "t": "妈妈，大卫说我的饺子很好吃。谢谢你教我！",
+     "vi": "Mẹ ơi, David khen sủi cảo của con ngon lắm. Cảm ơn mẹ đã dạy con!"
+    },
+    {
+     "s": "妈妈",
+     "t": "不客气。过年的时候你不在家，我和你爸爸都会想你。",
+     "vi": "Không có gì. Tết con không ở nhà, bố mẹ sẽ nhớ con lắm."
+    },
+    {
+     "s": "小美",
+     "t": "我也想你们。考完试，我马上回家！",
+     "vi": "Con cũng nhớ bố mẹ. Thi xong con về nhà ngay!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "小美去超市买东西",
+      "小美洗菜",
+      "小美包饺子",
+      "大卫来吃饺子"
+     ],
+     "itemsVi": [
+      "Tiểu Mỹ đi siêu thị mua đồ",
+      "Tiểu Mỹ rửa rau",
+      "Tiểu Mỹ gói sủi cảo",
+      "David đến ăn sủi cảo"
+     ],
+     "explain": "Đi siêu thị → về nhà gọi mẹ, rửa rau → gói sủi cảo hơn một tiếng → buổi tối David đến ăn.",
+     "line": 3
+    },
+    {
+     "type": "choice",
+     "q": "小美今年为什么不回家过年？",
+     "qVi": "Vì sao năm nay Tiểu Mỹ không về nhà ăn Tết?",
+     "options": [
+      "因为飞机票太贵",
+      "因为她要准备考试",
+      "因为她要去打工",
+      "因为她生病了"
+     ],
+     "optionsVi": [
+      "Vì vé máy bay quá đắt",
+      "Vì cô ấy phải ôn thi",
+      "Vì cô ấy phải đi làm thêm",
+      "Vì cô ấy bị ốm"
+     ],
+     "answer": 1,
+     "explain": "今年她要准备考试，不能回家过年 — cô ấy phải ôn thi nên không về được.",
+     "line": 1
+    },
+    {
+     "type": "fill",
+     "q": "小美一共包了＿＿个饺子。",
+     "qVi": "Tiểu Mỹ gói tổng cộng ＿＿ cái sủi cảo.",
+     "options": [
+      "十五",
+      "五十六",
+      "四十",
+      "十"
+     ],
+     "optionsVi": [
+      "mười lăm",
+      "năm mươi sáu",
+      "bốn mươi",
+      "mười"
+     ],
+     "answer": 2,
+     "explain": "一共包了四十个饺子: 40 cái. (15 là số cái David ăn, 56 là số tiền mua đồ.)",
+     "line": 16
+    },
+    {
+     "type": "truefalse",
+     "q": "妈妈说饺子里要放很多油。",
+     "qVi": "Mẹ nói trong nhân sủi cảo phải cho nhiều dầu.",
+     "answer": false,
+     "explain": "Sai: mẹ nói 放一点点就够了，不要放太多 — chỉ cho một chút xíu thôi.",
+     "line": 11
+    }
+   ],
+   "audioMs": [
+    0,
+    5470,
+    11950,
+    17950,
+    26590,
+    30860,
+    35820,
+    45200,
+    50600,
+    56120,
+    63410,
+    68210,
+    74730,
+    81420,
+    88280,
+    92880,
+    99840,
+    105140,
+    109430,
+    115640,
+    120410,
+    127130,
+    133490,
+    139220,
+    145290,
+    150300,
+    164840,
+    171220,
+    175630,
+    180040,
+    186880,
+    194200,
+    199810
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-03",
+   "emoji": "🚇",
+   "title": "星期一早上的交通",
+   "titleVi": "Giao thông sáng thứ Hai",
+   "genre": "Bản tin",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "王先生": "zh-CN-YunjianNeural",
+    "李小姐": "zh-CN-XiaoyiNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "大家好，欢迎听今天早上的交通新闻。",
+     "vi": "Xin chào các bạn, chào mừng đến với bản tin giao thông sáng nay."
+    },
+    {
+     "s": "旁白",
+     "t": "今天是星期一，现在是早上七点半。北京的天气不太好，正在下小雨。",
+     "vi": "Hôm nay là thứ Hai, bây giờ là bảy giờ rưỡi sáng. Thời tiết Bắc Kinh không đẹp lắm, đang mưa nhỏ."
+    },
+    {
+     "s": "旁白",
+     "t": "因为下雨，很多人今天不骑自行车了，都去坐公交车和地铁。",
+     "vi": "Vì trời mưa, hôm nay nhiều người không đi xe đạp, mà đều đi xe buýt và tàu điện ngầm."
+    },
+    {
+     "s": "旁白",
+     "t": "现在东边和北边的马路上车非常多，公交车走得很慢。",
+     "vi": "Hiện giờ đường phía đông và phía bắc rất đông xe, xe buýt đi rất chậm."
+    },
+    {
+     "s": "旁白",
+     "t": "从北京大学到火车站，平时坐公交车要三十分钟，今天要一个多小时。",
+     "vi": "Từ Đại học Bắc Kinh đến ga tàu, bình thường đi xe buýt mất ba mươi phút, hôm nay mất hơn một tiếng."
+    },
+    {
+     "s": "旁白",
+     "t": "地铁站里人也很多，但是地铁比公交车快得多。",
+     "vi": "Trong ga tàu điện ngầm cũng đông người, nhưng tàu điện ngầm nhanh hơn xe buýt nhiều."
+    },
+    {
+     "s": "王先生",
+     "t": "我平时开车上班。今天路上车太多了，所以我坐地铁，只要二十五分钟。",
+     "vi": "Bình thường tôi lái xe đi làm. Hôm nay đường đông xe quá nên tôi đi tàu điện ngầm, chỉ mất hai mươi lăm phút."
+    },
+    {
+     "s": "旁白",
+     "t": "出租车也很难打。很多人在路边等了二十多分钟。",
+     "vi": "Taxi cũng rất khó bắt. Nhiều người đứng ven đường chờ hơn hai mươi phút."
+    },
+    {
+     "s": "李小姐",
+     "t": "我在这儿等了半个小时了，还没有车。上班要晚了，怎么办啊！",
+     "vi": "Tôi đứng đây chờ nửa tiếng rồi mà vẫn chưa có xe. Sắp muộn làm rồi, làm sao đây!"
+    },
+    {
+     "s": "旁白",
+     "t": "去火车站和机场的路上车也很多。要坐火车和飞机的人，请比平时早一个小时出门。",
+     "vi": "Đường đến ga tàu và sân bay cũng rất đông xe. Ai đi tàu hỏa hay máy bay, xin ra khỏi nhà sớm hơn bình thường một tiếng."
+    },
+    {
+     "s": "旁白",
+     "t": "我们请大家早一点儿出门。下雨天开车，一定要慢一点儿，小心一点儿。",
+     "vi": "Chúng tôi khuyên mọi người ra khỏi nhà sớm hơn một chút. Trời mưa lái xe nhất định phải chậm và cẩn thận."
+    },
+    {
+     "s": "旁白",
+     "t": "天气新闻说，今天下午雨会停，晚上的气温是八度。",
+     "vi": "Bản tin thời tiết cho biết chiều nay sẽ tạnh mưa, nhiệt độ buổi tối là tám độ."
+    },
+    {
+     "s": "旁白",
+     "t": "这时候，大卫正在学校外边的车站等公交车。他九点有汉语课，可是车还没来。",
+     "vi": "Lúc này, David đang chờ xe buýt ở trạm ngoài trường. Cậu có tiết tiếng Trung lúc chín giờ, nhưng xe vẫn chưa đến."
+    },
+    {
+     "s": "大卫",
+     "t": "已经七点五十了，车怎么还不来？",
+     "vi": "Đã bảy giờ năm mươi rồi, sao xe vẫn chưa đến?"
+    },
+    {
+     "s": "旁白",
+     "t": "他用手机听了交通新闻，才知道路上的车这么多。",
+     "vi": "Cậu nghe bản tin giao thông trên điện thoại, mới biết đường đông xe đến vậy."
+    },
+    {
+     "s": "旁白",
+     "t": "他马上给小美打电话。",
+     "vi": "Cậu lập tức gọi điện cho Tiểu Mỹ."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你现在在哪儿？公交车太慢了，我怕上课会晚。",
+     "vi": "Tiểu Mỹ, bạn đang ở đâu? Xe buýt chậm quá, mình sợ vào lớp muộn."
+    },
+    {
+     "s": "小美",
+     "t": "我在地铁站。你也来坐地铁吧！从你那儿走路到地铁站只要十分钟。",
+     "vi": "Mình đang ở ga tàu điện ngầm. Bạn cũng đến đi tàu điện ngầm đi! Từ chỗ bạn đi bộ đến ga chỉ mười phút."
+    },
+    {
+     "s": "大卫",
+     "t": "好，我马上过去。我们在地铁站入口见。",
+     "vi": "Được, mình qua ngay. Gặp nhau ở cửa vào ga nhé."
+    },
+    {
+     "s": "旁白",
+     "t": "八点十分，大卫和小美在地铁站见面了。",
+     "vi": "Tám giờ mười, David và Tiểu Mỹ gặp nhau ở ga tàu điện ngầm."
+    },
+    {
+     "s": "小美",
+     "t": "地铁上人多，但是很快。二十分钟就能到学校。",
+     "vi": "Trên tàu đông người, nhưng nhanh lắm. Hai mươi phút là tới trường."
+    },
+    {
+     "s": "大卫",
+     "t": "太好了。以后下雨的时候，我不坐公交车了，我坐地铁。",
+     "vi": "Tuyệt quá. Sau này trời mưa mình không đi xe buýt nữa, mình đi tàu điện ngầm."
+    },
+    {
+     "s": "小美",
+     "t": "天气好的时候，你可以骑自行车，又快又方便，还能运动。",
+     "vi": "Lúc trời đẹp, bạn có thể đi xe đạp, vừa nhanh vừa tiện, lại được vận động."
+    },
+    {
+     "s": "大卫",
+     "t": "你说得对！我下个星期就去买一辆自行车。",
+     "vi": "Bạn nói đúng! Tuần sau mình đi mua một chiếc xe đạp."
+    },
+    {
+     "s": "旁白",
+     "t": "八点四十，他们到了学校，离上课还有二十分钟。",
+     "vi": "Tám giờ bốn mươi, họ đến trường, còn hai mươi phút nữa mới vào học."
+    },
+    {
+     "s": "大卫",
+     "t": "今天我明白了，出门以前先听一听交通新闻，真的很有用！",
+     "vi": "Hôm nay mình hiểu rồi, trước khi ra khỏi nhà nghe bản tin giao thông trước, thật sự rất có ích!"
+    },
+    {
+     "s": "小美",
+     "t": "是啊。你看，雨也小了，下午就会停吧。",
+     "vi": "Đúng vậy. Bạn xem, mưa cũng nhỏ rồi, chắc chiều sẽ tạnh thôi."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "今天从北京大学到火车站，坐公交车要多长时间？",
+     "qVi": "Hôm nay đi xe buýt từ Đại học Bắc Kinh đến ga tàu mất bao lâu?",
+     "options": [
+      "三十分钟",
+      "二十五分钟",
+      "一个多小时",
+      "十分钟"
+     ],
+     "optionsVi": [
+      "Ba mươi phút",
+      "Hai mươi lăm phút",
+      "Hơn một tiếng",
+      "Mười phút"
+     ],
+     "answer": 2,
+     "explain": "平时要三十分钟，今天要一个多小时 — bình thường 30 phút, hôm nay hơn một tiếng.",
+     "line": 4
+    },
+    {
+     "type": "truefalse",
+     "q": "王先生今天开车上班。",
+     "qVi": "Hôm nay ông Vương lái xe đi làm.",
+     "answer": false,
+     "explain": "Sai: ông ấy 平时 (bình thường) lái xe, nhưng hôm nay đường đông xe nên 坐地铁 (đi tàu điện ngầm).",
+     "line": 6
+    },
+    {
+     "type": "fill",
+     "q": "今天很多人不骑自行车，是因为＿＿。",
+     "qVi": "Hôm nay nhiều người không đi xe đạp là vì ＿＿.",
+     "options": [
+      "下雨",
+      "太冷",
+      "下雪",
+      "路太远"
+     ],
+     "optionsVi": [
+      "trời mưa",
+      "trời quá lạnh",
+      "trời có tuyết",
+      "đường quá xa"
+     ],
+     "answer": 0,
+     "explain": "因为下雨，很多人今天不骑自行车了 — vì trời mưa.",
+     "line": 2
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "大卫在车站等公交车",
+      "大卫给小美打电话",
+      "大卫和小美在地铁站见面",
+      "他们到了学校"
+     ],
+     "itemsVi": [
+      "David chờ xe buýt ở trạm",
+      "David gọi điện cho Tiểu Mỹ",
+      "David và Tiểu Mỹ gặp nhau ở ga tàu điện ngầm",
+      "Họ đến trường"
+     ],
+     "explain": "Chờ xe buýt → nghe tin giao thông, gọi cho Tiểu Mỹ → 8:10 gặp ở ga → 8:40 đến trường.",
+     "line": 12
+    }
+   ],
+   "audioMs": [
+    0,
+    4800,
+    13290,
+    20410,
+    27220,
+    35620,
+    41330,
+    50850,
+    57370,
+    65430,
+    75790,
+    83470,
+    89710,
+    99260,
+    103980,
+    110020,
+    113380,
+    121560,
+    130700,
+    136910,
+    142350,
+    149260,
+    156650,
+    163820,
+    170080,
+    176100,
+    182890,
+    188960
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-04",
+   "emoji": "🏨",
+   "title": "给酒店打电话",
+   "titleVi": "Gọi điện đặt phòng khách sạn",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "王小姐": "zh-CN-XiaoyiNeural"
+   },
+   "rate": "-20%",
+   "names": [
+    "上海"
+   ],
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "下个月有五天假期，大卫打算和小美一起去上海旅游。",
+     "vi": "Tháng sau được nghỉ năm ngày, David định cùng Tiểu Mỹ đi du lịch Thượng Hải."
+    },
+    {
+     "s": "旁白",
+     "t": "他们已经买好了火车票，十月三号早上出发，七号下午回北京。",
+     "vi": "Họ đã mua vé tàu, sáng mùng ba tháng Mười xuất phát, chiều mùng bảy về Bắc Kinh."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，我们到了上海住哪儿？你找到酒店了吗？",
+     "vi": "David, đến Thượng Hải mình ở đâu? Bạn tìm được khách sạn chưa?"
+    },
+    {
+     "s": "大卫",
+     "t": "我在网上看了几个。有一个酒店离火车站很近，客人都说很不错。",
+     "vi": "Mình xem trên mạng mấy chỗ rồi. Có một khách sạn gần ga tàu, khách đều khen rất được."
+    },
+    {
+     "s": "小美",
+     "t": "离火车站近很好，我们的东西不用拿很远。",
+     "vi": "Gần ga tàu thì tốt, đồ đạc của mình không phải xách xa."
+    },
+    {
+     "s": "小美",
+     "t": "那你给他们打个电话问问吧。",
+     "vi": "Vậy bạn gọi điện hỏi họ thử đi."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫马上给酒店打了电话。",
+     "vi": "David liền gọi điện cho khách sạn."
+    },
+    {
+     "s": "王小姐",
+     "t": "您好，这里是海边酒店。请问您有什么事？",
+     "vi": "Xin chào, đây là khách sạn Bờ Biển. Xin hỏi quý khách cần gì ạ?"
+    },
+    {
+     "s": "大卫",
+     "t": "你好，我想要一个房间，从十月三号到七号，住四个晚上。",
+     "vi": "Chào chị, tôi muốn đặt một phòng, từ mùng ba đến mùng bảy tháng Mười, ở bốn đêm."
+    },
+    {
+     "s": "王小姐",
+     "t": "好的。请问几位？",
+     "vi": "Vâng. Xin hỏi mấy người ạ?"
+    },
+    {
+     "s": "大卫",
+     "t": "两位。我们要两个人住的房间。",
+     "vi": "Hai người. Chúng tôi cần phòng cho hai người ở."
+    },
+    {
+     "s": "王小姐",
+     "t": "我们有大房间和小房间。大房间能看见海，一个晚上六百块；小房间看不见海，一个晚上四百块。",
+     "vi": "Chúng tôi có phòng lớn và phòng nhỏ. Phòng lớn nhìn thấy biển, một đêm sáu trăm tệ; phòng nhỏ không thấy biển, một đêm bốn trăm tệ."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你想住哪个？",
+     "vi": "Tiểu Mỹ, bạn muốn ở phòng nào?"
+    },
+    {
+     "s": "小美",
+     "t": "能看见海很好，可是太贵了。我们住小房间吧，省下的钱可以去吃好吃的。",
+     "vi": "Nhìn thấy biển thì thích thật, nhưng đắt quá. Mình ở phòng nhỏ thôi, tiền tiết kiệm được để đi ăn món ngon."
+    },
+    {
+     "s": "大卫",
+     "t": "好，我们要小房间。请问有早餐吗？",
+     "vi": "Được, chúng tôi lấy phòng nhỏ. Xin hỏi có bữa sáng không?"
+    },
+    {
+     "s": "王小姐",
+     "t": "有。早餐是七点到九点半，在一层，一个人三十块。",
+     "vi": "Có ạ. Bữa sáng từ bảy giờ đến chín rưỡi, ở tầng một, ba mươi tệ một người."
+    },
+    {
+     "s": "大卫",
+     "t": "住小房间也要给早餐的钱吗？",
+     "vi": "Ở phòng nhỏ cũng phải trả tiền bữa sáng à?"
+    },
+    {
+     "s": "王小姐",
+     "t": "是的。不过如果住四个晚上以上，早餐就不要钱。",
+     "vi": "Vâng. Nhưng nếu ở từ bốn đêm trở lên thì bữa sáng miễn phí."
+    },
+    {
+     "s": "大卫",
+     "t": "太好了！我们正好住四个晚上。",
+     "vi": "Tốt quá! Chúng tôi ở đúng bốn đêm."
+    },
+    {
+     "s": "王小姐",
+     "t": "那一共是一千六百块。请问您的姓名和电话？",
+     "vi": "Vậy tổng cộng là một nghìn sáu trăm tệ. Xin cho biết họ tên và số điện thoại của anh?"
+    },
+    {
+     "s": "大卫",
+     "t": "我叫大卫，电话是一三九一二三四五六七八。",
+     "vi": "Tôi tên David, số điện thoại là 13912345678."
+    },
+    {
+     "s": "王小姐",
+     "t": "好的。三号下午两点以后可以进房间，请带好护照。",
+     "vi": "Vâng. Ngày mùng ba sau hai giờ chiều có thể nhận phòng, xin mang theo hộ chiếu."
+    },
+    {
+     "s": "大卫",
+     "t": "请问，从火车站到你们酒店怎么走？",
+     "vi": "Xin hỏi, từ ga tàu đến khách sạn đi thế nào ạ?"
+    },
+    {
+     "s": "王小姐",
+     "t": "出了火车站往东走，走路差不多十五分钟。您也可以打车，十块钱就到了。",
+     "vi": "Ra khỏi ga đi về phía đông, đi bộ khoảng mười lăm phút. Anh cũng có thể đi taxi, mười tệ là tới."
+    },
+    {
+     "s": "大卫",
+     "t": "我们的火车下午一点到上海，到酒店的时候差不多两点。",
+     "vi": "Tàu của chúng tôi một giờ chiều đến Thượng Hải, đến khách sạn khoảng hai giờ."
+    },
+    {
+     "s": "王小姐",
+     "t": "那正好！欢迎你们来上海！",
+     "vi": "Vậy là vừa khéo! Chào mừng hai bạn đến Thượng Hải!"
+    },
+    {
+     "s": "旁白",
+     "t": "打完电话，大卫马上告诉了小美。",
+     "vi": "Gọi xong, David kể lại hết cho Tiểu Mỹ."
+    },
+    {
+     "s": "小美",
+     "t": "一千六百块，早餐还不要钱，真便宜！我们一个人只要八百块。",
+     "vi": "Một nghìn sáu trăm tệ, bữa sáng lại miễn phí, rẻ thật! Mỗi người chỉ tám trăm tệ."
+    },
+    {
+     "s": "大卫",
+     "t": "是啊。而且酒店离海边也不远。到了上海，我们第一天先去海边看看吧！",
+     "vi": "Đúng vậy. Hơn nữa khách sạn cũng không xa biển. Đến Thượng Hải, ngày đầu mình ra bờ biển xem trước nhé!"
+    },
+    {
+     "s": "小美",
+     "t": "好！我还想去吃上海菜。",
+     "vi": "Được! Mình còn muốn đi ăn món Thượng Hải nữa."
+    },
+    {
+     "s": "大卫",
+     "t": "没问题，我们去吃上海最有名的包子！",
+     "vi": "Không vấn đề gì, mình đi ăn bánh bao nổi tiếng nhất Thượng Hải!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "fill",
+     "q": "他们要在酒店住＿＿个晚上。",
+     "qVi": "Họ sẽ ở khách sạn ＿＿ đêm.",
+     "options": [
+      "三",
+      "五",
+      "七",
+      "四"
+     ],
+     "optionsVi": [
+      "ba",
+      "năm",
+      "bảy",
+      "bốn"
+     ],
+     "answer": 3,
+     "explain": "从十月三号到七号，住四个晚上 — từ mùng 3 đến mùng 7, ở 4 đêm.",
+     "line": 8
+    },
+    {
+     "type": "choice",
+     "q": "他们为什么要小房间？",
+     "qVi": "Vì sao họ chọn phòng nhỏ?",
+     "options": [
+      "因为大房间没有床",
+      "因为小房间能看见海",
+      "因为大房间太贵",
+      "因为小房间有早餐"
+     ],
+     "optionsVi": [
+      "Vì phòng lớn không có giường",
+      "Vì phòng nhỏ nhìn thấy biển",
+      "Vì phòng lớn quá đắt",
+      "Vì phòng nhỏ có bữa sáng"
+     ],
+     "answer": 2,
+     "explain": "Tiểu Mỹ nói 能看见海很好，可是太贵了 — phòng thấy biển đắt quá (600 tệ/đêm).",
+     "line": 13
+    },
+    {
+     "type": "truefalse",
+     "q": "他们住在酒店里，早餐不要钱。",
+     "qVi": "Họ ở khách sạn, bữa sáng miễn phí.",
+     "answer": true,
+     "explain": "Đúng: 如果住四个晚上以上，早餐就不要钱 — họ ở đúng 4 đêm nên được miễn phí bữa sáng.",
+     "line": 17
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "他们买好了火车票",
+      "大卫在网上看酒店",
+      "大卫给酒店打电话",
+      "大卫告诉小美一共多少钱"
+     ],
+     "itemsVi": [
+      "Họ mua xong vé tàu",
+      "David xem khách sạn trên mạng",
+      "David gọi điện cho khách sạn",
+      "David nói với Tiểu Mỹ tổng cộng bao nhiêu tiền"
+     ],
+     "explain": "Đã mua vé tàu → David xem khách sạn trên mạng → gọi điện đặt phòng → kể lại cho Tiểu Mỹ.",
+     "line": 1
+    }
+   ],
+   "audioMs": [
+    0,
+    6840,
+    13990,
+    20130,
+    28530,
+    34450,
+    38260,
+    42070,
+    48160,
+    55670,
+    59550,
+    64370,
+    76530,
+    80580,
+    90270,
+    96270,
+    104190,
+    108750,
+    116350,
+    121410,
+    128100,
+    134840,
+    142370,
+    147570,
+    157120,
+    164410,
+    169160,
+    173640,
+    182200,
+    192970,
+    197450,
+    202650
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-05",
+   "emoji": "🏀",
+   "title": "大卫爱运动",
+   "titleVi": "David mê thể thao",
+   "genre": "Chuyện kể",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "王队长": "zh-CN-YunjianNeural"
+   },
+   "rate": "-20%",
+   "names": [
+    "美国"
+   ],
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "大卫是美国人，今年二十二岁，在北京学习汉语。",
+     "vi": "David là người Mỹ, năm nay hai mươi hai tuổi, đang học tiếng Trung ở Bắc Kinh."
+    },
+    {
+     "s": "旁白",
+     "t": "他从小就喜欢运动。跑、骑车、爬山，他都喜欢。",
+     "vi": "Từ nhỏ cậu đã thích thể thao. Chạy, đạp xe, leo núi, môn nào cậu cũng thích."
+    },
+    {
+     "s": "旁白",
+     "t": "不过他最喜欢的运动是打篮球。在美国的时候，他是学校篮球队的队长。",
+     "vi": "Nhưng môn cậu thích nhất là bóng rổ. Hồi ở Mỹ, cậu là đội trưởng đội bóng rổ của trường."
+    },
+    {
+     "s": "旁白",
+     "t": "他个子很高，有一米九。",
+     "vi": "Cậu rất cao, những một mét chín."
+    },
+    {
+     "s": "旁白",
+     "t": "来中国以后，他还是常常运动。",
+     "vi": "Sang Trung Quốc rồi, cậu vẫn thường xuyên tập thể thao."
+    },
+    {
+     "s": "旁白",
+     "t": "早上六点半，他起床去公园跑。他一个星期跑五次，一次跑四十分钟。",
+     "vi": "Sáu rưỡi sáng, cậu dậy ra công viên chạy. Một tuần cậu chạy năm lần, mỗi lần bốn mươi phút."
+    },
+    {
+     "s": "旁白",
+     "t": "星期二和星期四下午，他去学校的体育馆打篮球。",
+     "vi": "Chiều thứ Ba và thứ Năm, cậu đến nhà thi đấu của trường chơi bóng rổ."
+    },
+    {
+     "s": "旁白",
+     "t": "周末天气好的时候，他和朋友骑自行车去爬山。",
+     "vi": "Cuối tuần trời đẹp, cậu cùng bạn bè đạp xe đi leo núi."
+    },
+    {
+     "s": "旁白",
+     "t": "冬天太冷的时候，他就在体育馆里打网球或者排球。",
+     "vi": "Mùa đông lạnh quá thì cậu chơi tennis hoặc bóng chuyền trong nhà thi đấu."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫说，运动以后他觉得很舒服，晚上也睡得很好。",
+     "vi": "David nói, sau khi tập thể thao cậu thấy rất dễ chịu, tối cũng ngủ ngon."
+    },
+    {
+     "s": "旁白",
+     "t": "他还说，打篮球能交朋友。他的很多中国朋友，都是在球场上认识的。",
+     "vi": "Cậu còn nói, chơi bóng rổ giúp kết bạn. Nhiều người bạn Trung Quốc của cậu đều quen nhau trên sân bóng."
+    },
+    {
+     "s": "旁白",
+     "t": "上个月，留学生队和中国学生队打了一场篮球。大卫是留学生队的队长。",
+     "vi": "Tháng trước, đội lưu học sinh và đội sinh viên Trung Quốc đấu một trận bóng rổ. David là đội trưởng đội lưu học sinh."
+    },
+    {
+     "s": "旁白",
+     "t": "小美也去看了。她坐在球场旁边，大声地喊加油。",
+     "vi": "Tiểu Mỹ cũng đi xem. Cô ngồi cạnh sân, hô to cổ vũ."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，加油！留学生队，加油！",
+     "vi": "David, cố lên! Đội lưu học sinh, cố lên!"
+    },
+    {
+     "s": "旁白",
+     "t": "球场旁边坐着两百多个学生，大家都在为自己的队加油。",
+     "vi": "Cạnh sân có hơn hai trăm sinh viên, ai cũng cổ vũ cho đội mình."
+    },
+    {
+     "s": "旁白",
+     "t": "前二十分钟，中国学生队打得非常好，分数是二十比十二。",
+     "vi": "Hai mươi phút đầu, đội sinh viên Trung Quốc chơi rất hay, tỉ số là hai mươi – mười hai."
+    },
+    {
+     "s": "大卫",
+     "t": "大家别急！我们还有很多时间，一起努力！",
+     "vi": "Mọi người đừng vội! Chúng ta còn nhiều thời gian, cùng cố gắng nào!"
+    },
+    {
+     "s": "旁白",
+     "t": "后来，留学生队越打越好。大卫一个人就得了十八分。",
+     "vi": "Về sau, đội lưu học sinh chơi càng lúc càng hay. Một mình David ghi được mười tám điểm."
+    },
+    {
+     "s": "旁白",
+     "t": "最后的分数是五十六比五十二，留学生队比中国学生队多四分。",
+     "vi": "Tỉ số cuối cùng là năm mươi sáu – năm mươi hai, đội lưu học sinh hơn đội sinh viên Trung Quốc bốn điểm."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，你们打得太好了！你累不累？",
+     "vi": "David, các bạn chơi hay quá! Bạn có mệt không?"
+    },
+    {
+     "s": "大卫",
+     "t": "有点儿累，但是非常开心！",
+     "vi": "Hơi mệt, nhưng vui lắm!"
+    },
+    {
+     "s": "小美",
+     "t": "快喝点儿水吧，这是我给你买的。",
+     "vi": "Uống chút nước đi, mình mua cho bạn đấy."
+    },
+    {
+     "s": "大卫",
+     "t": "谢谢你！你在旁边喊加油，我们打得更好了。",
+     "vi": "Cảm ơn bạn! Bạn ở bên cạnh cổ vũ, bọn mình chơi càng hay hơn."
+    },
+    {
+     "s": "旁白",
+     "t": "这时候，中国学生队的王队长走了过来。",
+     "vi": "Lúc này, đội trưởng Vương của đội sinh viên Trung Quốc đi tới."
+    },
+    {
+     "s": "王队长",
+     "t": "大卫，你打得真好！下个星期我们再打一场，怎么样？",
+     "vi": "David, cậu chơi giỏi thật! Tuần sau chúng ta đấu thêm một trận, thế nào?"
+    },
+    {
+     "s": "大卫",
+     "t": "好啊！今天打完球，我们两个队一起去吃饭吧，我请客！",
+     "vi": "Được chứ! Hôm nay đánh xong, hai đội mình cùng đi ăn nhé, mình mời!"
+    },
+    {
+     "s": "王队长",
+     "t": "太好了！学校门口有一个饭馆，饺子很好吃。",
+     "vi": "Tuyệt quá! Ở cổng trường có một quán ăn, sủi cảo ngon lắm."
+    },
+    {
+     "s": "大卫",
+     "t": "好，我最喜欢吃饺子了！",
+     "vi": "Được, mình thích ăn sủi cảo nhất!"
+    },
+    {
+     "s": "旁白",
+     "t": "那天晚上，两个球队的人一起吃了饭，大家成了好朋友。",
+     "vi": "Tối hôm đó, người của hai đội cùng ăn cơm, mọi người trở thành bạn tốt."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫说，运动不但能让身体更健康，还能让他认识很多新朋友。",
+     "vi": "David nói, thể thao không chỉ giúp cơ thể khỏe hơn mà còn giúp cậu quen nhiều bạn mới."
+    }
+   ],
+   "questions": [
+    {
+     "type": "truefalse",
+     "q": "大卫一个星期跑三次。",
+     "qVi": "David chạy ba lần một tuần.",
+     "answer": false,
+     "explain": "Sai: 他一个星期跑五次，一次跑四十分钟 — năm lần một tuần, mỗi lần 40 phút.",
+     "line": 5
+    },
+    {
+     "type": "choice",
+     "q": "大卫为什么说打篮球很好？",
+     "qVi": "Vì sao David nói chơi bóng rổ rất tốt?",
+     "options": [
+      "能多吃饭",
+      "能交朋友",
+      "能学英语",
+      "能看电视"
+     ],
+     "optionsVi": [
+      "Được ăn nhiều",
+      "Kết được bạn bè",
+      "Học được tiếng Anh",
+      "Được xem tivi"
+     ],
+     "answer": 1,
+     "explain": "他还说，打篮球能交朋友 — nhiều bạn Trung Quốc của cậu quen nhau trên sân bóng.",
+     "line": 10
+    },
+    {
+     "type": "fill",
+     "q": "那场篮球，大卫一个人得了＿＿分。",
+     "qVi": "Trong trận bóng rổ đó, một mình David ghi được ＿＿ điểm.",
+     "options": [
+      "十二",
+      "二十",
+      "四",
+      "十八"
+     ],
+     "optionsVi": [
+      "mười hai",
+      "hai mươi",
+      "bốn",
+      "mười tám"
+     ],
+     "answer": 3,
+     "explain": "大卫一个人就得了十八分: 18 điểm.",
+     "line": 17
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "中国学生队二十比十二",
+      "大卫一个人得了十八分",
+      "王队长走过来说话",
+      "两个球队一起吃饭"
+     ],
+     "itemsVi": [
+      "Đội sinh viên Trung Quốc dẫn 20–12",
+      "Một mình David ghi 18 điểm",
+      "Đội trưởng Vương đi tới nói chuyện",
+      "Hai đội cùng đi ăn"
+     ],
+     "explain": "20 phút đầu bị dẫn 20–12 → David ghi 18 điểm, thắng 56–52 → đội trưởng Vương tới hẹn đấu tiếp → buổi tối hai đội cùng ăn.",
+     "line": 15
+    }
+   ],
+   "audioMs": [
+    0,
+    6260,
+    13650,
+    22670,
+    26550,
+    30890,
+    39570,
+    45660,
+    51420,
+    57660,
+    63820,
+    72120,
+    81090,
+    87970,
+    93610,
+    100330,
+    107290,
+    113600,
+    120890,
+    128470,
+    133990,
+    138230,
+    142570,
+    148930,
+    153800,
+    161790,
+    169780,
+    176930,
+    180980,
+    187310,
+    194770
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-06",
+   "emoji": "👁️",
+   "title": "小美去看病",
+   "titleVi": "Tiểu Mỹ đi khám bệnh",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "医生": "zh-CN-YunjianNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "这个星期小美要考试。这几天，她天天看书看到半夜，还常常用电脑做作业。",
+     "vi": "Tuần này Tiểu Mỹ phải thi. Mấy hôm nay ngày nào cô cũng đọc sách đến nửa đêm, còn hay dùng máy tính làm bài tập."
+    },
+    {
+     "s": "旁白",
+     "t": "星期三早上起床以后，她觉得眼睛很不舒服，又红又疼。",
+     "vi": "Sáng thứ Tư ngủ dậy, cô thấy mắt rất khó chịu, vừa đỏ vừa đau."
+    },
+    {
+     "s": "旁白",
+     "t": "她的头也有点儿疼，说话的时候声音也不太对。",
+     "vi": "Đầu cô cũng hơi đau, lúc nói giọng cũng không bình thường lắm."
+    },
+    {
+     "s": "旁白",
+     "t": "她给大卫打电话。大卫说，他马上带她去医院。",
+     "vi": "Cô gọi điện cho David. David nói sẽ đưa cô đi bệnh viện ngay."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你别急。我们打车去吧，十分钟就到了。",
+     "vi": "Tiểu Mỹ, bạn đừng lo. Mình bắt taxi đi, mười phút là tới."
+    },
+    {
+     "s": "小美",
+     "t": "谢谢你，大卫。我现在看东西都看不清楚。",
+     "vi": "Cảm ơn bạn, David. Bây giờ mình nhìn gì cũng không rõ."
+    },
+    {
+     "s": "旁白",
+     "t": "到了医院，看病的人很多。他们排队等了二十分钟。",
+     "vi": "Đến bệnh viện, người khám rất đông. Họ xếp hàng chờ hai mươi phút."
+    },
+    {
+     "s": "旁白",
+     "t": "等的时候，大卫给她买了一瓶水。",
+     "vi": "Trong lúc chờ, David mua cho cô một chai nước."
+    },
+    {
+     "s": "医生",
+     "t": "你好，请坐。你哪儿不舒服？",
+     "vi": "Chào cháu, mời ngồi. Cháu thấy khó chịu ở đâu?"
+    },
+    {
+     "s": "小美",
+     "t": "医生，我的眼睛又红又疼，头也有点儿疼。",
+     "vi": "Bác sĩ ơi, mắt cháu vừa đỏ vừa đau, đầu cũng hơi đau."
+    },
+    {
+     "s": "医生",
+     "t": "这样多久了？",
+     "vi": "Bị thế này bao lâu rồi?"
+    },
+    {
+     "s": "小美",
+     "t": "昨天晚上就有一点儿疼，今天早上更疼了。",
+     "vi": "Tối qua đã hơi đau, sáng nay đau hơn."
+    },
+    {
+     "s": "医生",
+     "t": "我检查一下。最近你用电脑的时间长吗？",
+     "vi": "Để tôi khám xem. Dạo này cháu dùng máy tính lâu không?"
+    },
+    {
+     "s": "小美",
+     "t": "很长。我在准备考试，一天用电脑八九个小时，晚上一点才睡觉。",
+     "vi": "Lâu lắm ạ. Cháu đang ôn thi, mỗi ngày dùng máy tính tám chín tiếng, một giờ đêm mới ngủ."
+    },
+    {
+     "s": "医生",
+     "t": "那就对了。你的眼睛太累了，身体也太累了，所以头也会疼。",
+     "vi": "Thế thì đúng rồi. Mắt cháu mệt quá, cơ thể cũng mệt quá, nên đầu mới đau."
+    },
+    {
+     "s": "小美",
+     "t": "医生，我的病重不重？要住院吗？",
+     "vi": "Bác sĩ ơi, bệnh cháu có nặng không? Có phải nằm viện không ạ?"
+    },
+    {
+     "s": "医生",
+     "t": "不用住院，问题不大。我给你开一些药。",
+     "vi": "Không cần nằm viện, không có gì nghiêm trọng. Tôi kê cho cháu ít thuốc."
+    },
+    {
+     "s": "医生",
+     "t": "这个药水，一天用三次。这个药片，饭后吃，一次两片。",
+     "vi": "Thuốc nhỏ này, ngày dùng ba lần. Thuốc viên này, uống sau bữa ăn, mỗi lần hai viên."
+    },
+    {
+     "s": "小美",
+     "t": "好的，我记住了。我还应该做什么？",
+     "vi": "Vâng, cháu nhớ rồi. Cháu còn nên làm gì nữa ạ?"
+    },
+    {
+     "s": "医生",
+     "t": "这一个星期，少用电脑和手机。看书一个小时以后，休息十分钟，看看外边的树和草。",
+     "vi": "Tuần này dùng ít máy tính và điện thoại thôi. Đọc sách một tiếng thì nghỉ mười phút, nhìn cây cỏ bên ngoài."
+    },
+    {
+     "s": "医生",
+     "t": "还有，晚上要早点儿睡觉，多喝水，多吃水果。",
+     "vi": "Ngoài ra, buổi tối phải ngủ sớm, uống nhiều nước, ăn nhiều hoa quả."
+    },
+    {
+     "s": "医生",
+     "t": "最好晚上十一点以前睡觉，一天要睡七八个小时。",
+     "vi": "Tốt nhất là ngủ trước mười một giờ đêm, mỗi ngày phải ngủ bảy tám tiếng."
+    },
+    {
+     "s": "小美",
+     "t": "可是我下个星期一有考试，必须复习啊。",
+     "vi": "Nhưng thứ Hai tuần sau cháu có bài thi, phải ôn bài ạ."
+    },
+    {
+     "s": "医生",
+     "t": "身体比考试更重要。你可以听同学读笔记，这样眼睛就能休息了。",
+     "vi": "Sức khỏe quan trọng hơn thi cử. Cháu có thể nghe bạn đọc vở ghi, như thế mắt được nghỉ ngơi."
+    },
+    {
+     "s": "大卫",
+     "t": "我可以给你读！我的汉语没问题。",
+     "vi": "Mình đọc cho bạn được! Tiếng Trung của mình không thành vấn đề."
+    },
+    {
+     "s": "小美",
+     "t": "你给我读笔记？好吧，谢谢你！",
+     "vi": "Bạn đọc vở ghi cho mình à? Được thôi, cảm ơn bạn!"
+    },
+    {
+     "s": "医生",
+     "t": "三天以后，如果眼睛还疼，再来医院检查一下。",
+     "vi": "Ba ngày sau, nếu mắt vẫn đau thì quay lại bệnh viện khám lại."
+    },
+    {
+     "s": "旁白",
+     "t": "那天下午，大卫给小美读了两个小时的笔记。",
+     "vi": "Chiều hôm đó, David đọc vở ghi cho Tiểu Mỹ nghe suốt hai tiếng."
+    },
+    {
+     "s": "旁白",
+     "t": "小美吃了药，晚上十点就睡觉了。三天以后，她的眼睛不红也不疼了。",
+     "vi": "Tiểu Mỹ uống thuốc, mười giờ tối đã đi ngủ. Ba ngày sau, mắt cô hết đỏ cũng hết đau."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，谢谢你！考完试，我请你吃饭。",
+     "vi": "David, cảm ơn bạn! Thi xong mình mời bạn ăn cơm."
+    },
+    {
+     "s": "大卫",
+     "t": "好啊！不过你要先好好考试，别再看书看到半夜了。",
+     "vi": "Được thôi! Nhưng bạn phải thi cho tốt trước đã, đừng đọc sách đến nửa đêm nữa nhé."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "医生说小美的头为什么会疼？",
+     "qVi": "Bác sĩ nói vì sao Tiểu Mỹ bị đau đầu?",
+     "options": [
+      "因为她吃得太少",
+      "因为天气太冷",
+      "因为她喝水太多",
+      "因为她的眼睛和身体太累了"
+     ],
+     "optionsVi": [
+      "Vì cô ấy ăn quá ít",
+      "Vì trời quá lạnh",
+      "Vì cô ấy uống quá nhiều nước",
+      "Vì mắt và cơ thể cô ấy quá mệt"
+     ],
+     "answer": 3,
+     "explain": "你的眼睛太累了，身体也太累了，所以头也会疼 — vì mắt và cơ thể quá mệt.",
+     "line": 14
+    },
+    {
+     "type": "truefalse",
+     "q": "小美要住院。",
+     "qVi": "Tiểu Mỹ phải nằm viện.",
+     "answer": false,
+     "explain": "Sai: bác sĩ nói 不用住院，问题不大 — không cần nằm viện.",
+     "line": 16
+    },
+    {
+     "type": "fill",
+     "q": "那个药片，饭后吃，一次吃＿＿片。",
+     "qVi": "Thuốc viên đó uống sau bữa ăn, mỗi lần ＿＿ viên.",
+     "options": [
+      "两",
+      "三",
+      "一",
+      "十"
+     ],
+     "optionsVi": [
+      "hai",
+      "ba",
+      "một",
+      "mười"
+     ],
+     "answer": 0,
+     "explain": "这个药片，饭后吃，一次两片 — mỗi lần hai viên (thuốc nhỏ mới là ngày ba lần).",
+     "line": 17
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "小美给大卫打电话",
+      "他们在医院排队",
+      "医生给小美开药",
+      "大卫给小美读笔记"
+     ],
+     "itemsVi": [
+      "Tiểu Mỹ gọi điện cho David",
+      "Họ xếp hàng ở bệnh viện",
+      "Bác sĩ kê thuốc cho Tiểu Mỹ",
+      "David đọc vở ghi cho Tiểu Mỹ"
+     ],
+     "explain": "Gọi David → xếp hàng chờ 20 phút → bác sĩ khám và kê thuốc → chiều hôm đó David đọc vở ghi.",
+     "line": 3
+    }
+   ],
+   "audioMs": [
+    0,
+    9910,
+    16550,
+    22040,
+    28420,
+    36140,
+    42420,
+    49090,
+    53310,
+    58970,
+    64610,
+    67610,
+    72960,
+    79340,
+    88340,
+    96690,
+    102040,
+    108400,
+    117200,
+    122670,
+    133750,
+    140350,
+    146680,
+    152200,
+    161320,
+    166380,
+    171510,
+    178060,
+    183480,
+    191920,
+    197890,
+    206120
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-07",
+   "emoji": "🧋",
+   "title": "在奶茶店打工",
+   "titleVi": "Xin làm thêm ở quán trà sữa",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "刘经理": "zh-CN-XiaoyiNeural"
+   },
+   "rate": "-20%",
+   "names": [
+    "美国"
+   ],
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "大卫想在周末打工，因为他想多练习汉语，也想有一点儿收入。",
+     "vi": "David muốn đi làm thêm cuối tuần, vì cậu muốn luyện tiếng Trung nhiều hơn, cũng muốn có chút thu nhập."
+    },
+    {
+     "s": "旁白",
+     "t": "他在网上看到一个广告：学校对面的奶茶店要找人周末工作。",
+     "vi": "Cậu thấy một quảng cáo trên mạng: quán trà sữa đối diện trường cần tuyển người làm cuối tuần."
+    },
+    {
+     "s": "旁白",
+     "t": "星期五下午三点，他去奶茶店见刘经理。",
+     "vi": "Ba giờ chiều thứ Sáu, cậu đến quán trà sữa gặp quản lý Lưu."
+    },
+    {
+     "s": "刘经理",
+     "t": "你好！请坐。你叫什么名字？",
+     "vi": "Chào em! Mời ngồi. Em tên là gì?"
+    },
+    {
+     "s": "大卫",
+     "t": "经理您好，我叫大卫，是北京大学的留学生。",
+     "vi": "Chào chị quản lý, em tên David, là lưu học sinh Đại học Bắc Kinh."
+    },
+    {
+     "s": "刘经理",
+     "t": "你来中国多久了？",
+     "vi": "Em sang Trung Quốc bao lâu rồi?"
+    },
+    {
+     "s": "大卫",
+     "t": "一年多了。我在美国的时候就学过汉语，已经学了三年了。",
+     "vi": "Hơn một năm rồi ạ. Hồi ở Mỹ em đã học tiếng Trung, học được ba năm rồi."
+    },
+    {
+     "s": "刘经理",
+     "t": "你的汉语说得真流利！你以前做过这样的工作吗？",
+     "vi": "Em nói tiếng Trung lưu loát thật! Trước đây em từng làm công việc thế này chưa?"
+    },
+    {
+     "s": "大卫",
+     "t": "做过。在美国的时候，我在一个饭馆打过工，干了半年。",
+     "vi": "Rồi ạ. Hồi ở Mỹ, em từng làm thêm ở một quán ăn, làm nửa năm."
+    },
+    {
+     "s": "刘经理",
+     "t": "很好。你会做奶茶吗？",
+     "vi": "Tốt lắm. Em biết pha trà sữa không?"
+    },
+    {
+     "s": "大卫",
+     "t": "现在还不会，但是我学得很快。我还会用电脑，会说英语。",
+     "vi": "Bây giờ thì chưa ạ, nhưng em học nhanh lắm. Em còn biết dùng máy tính, biết nói tiếng Anh."
+    },
+    {
+     "s": "刘经理",
+     "t": "会说英语？那太好了！",
+     "vi": "Biết nói tiếng Anh à? Vậy thì tốt quá!"
+    },
+    {
+     "s": "刘经理",
+     "t": "我们店里有很多外国客人，会说英语很有用。",
+     "vi": "Quán chị có nhiều khách nước ngoài, biết nói tiếng Anh rất có ích."
+    },
+    {
+     "s": "大卫",
+     "t": "请问，工作时间是几点到几点？",
+     "vi": "Cho em hỏi, giờ làm việc từ mấy giờ đến mấy giờ ạ?"
+    },
+    {
+     "s": "刘经理",
+     "t": "星期六和星期天，上午十点到下午四点，一天六个小时。",
+     "vi": "Thứ Bảy và Chủ Nhật, từ mười giờ sáng đến bốn giờ chiều, một ngày sáu tiếng."
+    },
+    {
+     "s": "大卫",
+     "t": "一个小时多少钱？",
+     "vi": "Một tiếng được bao nhiêu tiền ạ?"
+    },
+    {
+     "s": "刘经理",
+     "t": "一个小时二十五块。如果你做得好，两个月以后，一个小时三十块。",
+     "vi": "Một tiếng hai mươi lăm tệ. Nếu em làm tốt, sau hai tháng sẽ là ba mươi tệ một tiếng."
+    },
+    {
+     "s": "大卫",
+     "t": "中午可以休息吗？",
+     "vi": "Buổi trưa có được nghỉ không ạ?"
+    },
+    {
+     "s": "刘经理",
+     "t": "可以。中午休息半个小时，还可以在店里吃午饭，不要钱。",
+     "vi": "Được. Trưa nghỉ nửa tiếng, còn được ăn trưa ở quán, miễn phí."
+    },
+    {
+     "s": "大卫",
+     "t": "经理，我星期一到星期五要上课，只能周末来，可以吗？",
+     "vi": "Chị ơi, từ thứ Hai đến thứ Sáu em phải đi học, chỉ đến được cuối tuần thôi, có được không ạ?"
+    },
+    {
+     "s": "刘经理",
+     "t": "没关系，我们就是要找周末工作的人。",
+     "vi": "Không sao, bên chị đang cần người làm cuối tuần mà."
+    },
+    {
+     "s": "大卫",
+     "t": "太好了。我什么时候可以来上班？",
+     "vi": "Tốt quá. Khi nào em có thể đi làm ạ?"
+    },
+    {
+     "s": "刘经理",
+     "t": "下个星期六就可以来。不过你要记住：对客人一定要热情，要常常笑。",
+     "vi": "Thứ Bảy tuần sau là đến được. Nhưng em phải nhớ: với khách nhất định phải nhiệt tình, phải hay cười."
+    },
+    {
+     "s": "大卫",
+     "t": "没问题！我很喜欢跟人说话。",
+     "vi": "Không vấn đề gì ạ! Em rất thích nói chuyện với mọi người."
+    },
+    {
+     "s": "刘经理",
+     "t": "还有，店里要干净。客人走了以后，你要马上洗杯子，桌子也要干干净净的。",
+     "vi": "Còn nữa, quán phải sạch sẽ. Khách đi rồi, em phải rửa cốc ngay, bàn cũng phải sạch tinh tươm."
+    },
+    {
+     "s": "大卫",
+     "t": "好的，我都记住了。谢谢经理！",
+     "vi": "Vâng, em nhớ hết rồi. Cảm ơn chị quản lý!"
+    },
+    {
+     "s": "旁白",
+     "t": "第二个星期六，大卫第一次去上班。",
+     "vi": "Thứ Bảy tuần sau, David đi làm buổi đầu tiên."
+    },
+    {
+     "s": "旁白",
+     "t": "店里的同事先教他做奶茶。他做了三杯，第三杯就做得很好了。",
+     "vi": "Đồng nghiệp ở quán dạy cậu pha trà sữa trước. Cậu pha ba cốc, đến cốc thứ ba đã pha rất ngon."
+    },
+    {
+     "s": "旁白",
+     "t": "那天店里客人很多，他一共做了八十多杯奶茶。",
+     "vi": "Hôm đó quán rất đông khách, cậu pha tổng cộng hơn tám mươi cốc trà sữa."
+    },
+    {
+     "s": "旁白",
+     "t": "下班的时候，他很累，但是非常开心。",
+     "vi": "Lúc tan ca, cậu rất mệt nhưng vô cùng vui."
+    },
+    {
+     "s": "大卫",
+     "t": "今天我说了很多汉语，还交了两个新朋友！",
+     "vi": "Hôm nay mình nói được rất nhiều tiếng Trung, còn kết thêm hai người bạn mới!"
+    },
+    {
+     "s": "旁白",
+     "t": "这一天，他工作了六个小时，收入是一百五十块。",
+     "vi": "Hôm đó cậu làm sáu tiếng, kiếm được một trăm năm mươi tệ."
+    },
+    {
+     "s": "大卫",
+     "t": "一百五十块虽然不多，但是这是我在中国的第一份收入！",
+     "vi": "Một trăm năm mươi tệ tuy không nhiều, nhưng đây là khoản thu nhập đầu tiên của mình ở Trung Quốc!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "fill",
+     "q": "在奶茶店工作，一个小时先给＿＿块钱。",
+     "qVi": "Làm ở quán trà sữa, lúc đầu được trả ＿＿ tệ một tiếng.",
+     "options": [
+      "三十",
+      "二十五",
+      "六",
+      "八十"
+     ],
+     "optionsVi": [
+      "ba mươi",
+      "hai mươi lăm",
+      "sáu",
+      "tám mươi"
+     ],
+     "answer": 1,
+     "explain": "一个小时二十五块 — 25 tệ/tiếng; làm tốt thì sau hai tháng mới lên 30 tệ.",
+     "line": 16
+    },
+    {
+     "type": "choice",
+     "q": "大卫为什么想在周末打工？",
+     "qVi": "Vì sao David muốn đi làm thêm cuối tuần?",
+     "options": [
+      "因为他想学做饭",
+      "因为他想多练习汉语，也想有收入",
+      "因为他没有朋友",
+      "因为他周末没有事"
+     ],
+     "optionsVi": [
+      "Vì cậu muốn học nấu ăn",
+      "Vì cậu muốn luyện tiếng Trung và có thu nhập",
+      "Vì cậu không có bạn",
+      "Vì cuối tuần cậu rảnh"
+     ],
+     "answer": 1,
+     "explain": "因为他想多练习汉语，也想有一点儿收入 — luyện tiếng Trung và có chút thu nhập.",
+     "line": 0
+    },
+    {
+     "type": "truefalse",
+     "q": "大卫以前在饭馆打过工。",
+     "qVi": "Trước đây David từng làm thêm ở quán ăn.",
+     "answer": true,
+     "explain": "Đúng: 在美国的时候，我在一个饭馆打过工，干了半年 — làm ở quán ăn nửa năm.",
+     "line": 8
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "大卫在网上看到广告",
+      "大卫去奶茶店见经理",
+      "大卫第一次去上班",
+      "大卫做了八十多杯奶茶"
+     ],
+     "itemsVi": [
+      "David thấy quảng cáo trên mạng",
+      "David đến quán gặp quản lý",
+      "David đi làm buổi đầu tiên",
+      "David pha hơn tám mươi cốc trà sữa"
+     ],
+     "explain": "Thấy quảng cáo → chiều thứ Sáu đi phỏng vấn → thứ Bảy tuần sau đi làm → pha hơn 80 cốc.",
+     "line": 1
+    }
+   ],
+   "audioMs": [
+    0,
+    7000,
+    14000,
+    19130,
+    24530,
+    30620,
+    33760,
+    42060,
+    48730,
+    56810,
+    61080,
+    68900,
+    73380,
+    79420,
+    84260,
+    92080,
+    95510,
+    103950,
+    107210,
+    115250,
+    122880,
+    127920,
+    133000,
+    142120,
+    146890,
+    156730,
+    162030,
+    166390,
+    174380,
+    179990,
+    184950,
+    190350,
+    196300,
+    203090
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-08",
+   "emoji": "🧧",
+   "title": "北京的春节活动",
+   "titleVi": "Hoạt động Tết ở Bắc Kinh",
+   "genre": "Bản tin",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural"
+   },
+   "rate": "-20%",
+   "names": [
+    "美国",
+    "天安门"
+   ],
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "大家好，欢迎听北京新闻。",
+     "vi": "Xin chào các bạn, chào mừng đến với bản tin Bắc Kinh."
+    },
+    {
+     "s": "旁白",
+     "t": "还有十天就是春节了。今年春节，北京有很多好玩儿的活动。",
+     "vi": "Còn mười ngày nữa là Tết. Tết năm nay, Bắc Kinh có rất nhiều hoạt động vui."
+    },
+    {
+     "s": "旁白",
+     "t": "今年从二月九号到十五号，大家放假七天。",
+     "vi": "Năm nay từ mùng chín đến mười lăm tháng Hai, mọi người được nghỉ bảy ngày."
+    },
+    {
+     "s": "旁白",
+     "t": "第一，很多公园里会举行春节活动。有中国音乐，有好看的节目，还有很多好吃的东西。",
+     "vi": "Thứ nhất, nhiều công viên sẽ tổ chức hoạt động Tết. Có nhạc Trung Quốc, có tiết mục hay, còn có nhiều đồ ăn ngon."
+    },
+    {
+     "s": "旁白",
+     "t": "公园的门票是十块钱。六岁以下的小朋友和六十五岁以上的老人不要钱。",
+     "vi": "Vé vào công viên là mười tệ. Trẻ em dưới sáu tuổi và người già trên sáu mươi lăm tuổi được miễn phí."
+    },
+    {
+     "s": "旁白",
+     "t": "第二，春节晚上，天安门广场旁边有很漂亮的灯。很多游客会去看灯、照相。",
+     "vi": "Thứ hai, tối giao thừa, cạnh quảng trường Thiên An Môn có đèn rất đẹp. Nhiều du khách sẽ đến ngắm đèn, chụp ảnh."
+    },
+    {
+     "s": "旁白",
+     "t": "第三，春节第二天晚上，体育馆有一场新年音乐会。门票一百八十块，可以在网上买。",
+     "vi": "Thứ ba, tối mùng hai Tết, ở nhà thi đấu có một buổi hòa nhạc năm mới. Vé một trăm tám mươi tệ, có thể mua trên mạng."
+    },
+    {
+     "s": "旁白",
+     "t": "天气新闻说，春节那几天北京很冷。白天零下两度，晚上零下十度，可能会下雪。",
+     "vi": "Bản tin thời tiết cho biết mấy ngày Tết Bắc Kinh rất lạnh. Ban ngày âm hai độ, ban đêm âm mười độ, có thể có tuyết."
+    },
+    {
+     "s": "旁白",
+     "t": "请大家出门的时候多穿衣服。春节人多，坐地铁和公交车的时候，也请看好自己的东西。",
+     "vi": "Mọi người ra ngoài nhớ mặc nhiều áo. Dịp Tết đông người, khi đi tàu điện ngầm và xe buýt cũng nhớ trông giữ đồ của mình."
+    },
+    {
+     "s": "旁白",
+     "t": "好，今天的新闻就到这里，谢谢大家。",
+     "vi": "Vâng, bản tin hôm nay đến đây là hết, cảm ơn các bạn."
+    },
+    {
+     "s": "旁白",
+     "t": "小美和大卫在家里听到了这个新闻。",
+     "vi": "Tiểu Mỹ và David nghe được bản tin này ở nhà."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，今年春节你回美国吗？",
+     "vi": "David, Tết năm nay bạn có về Mỹ không?"
+    },
+    {
+     "s": "大卫",
+     "t": "不回。飞机票太贵了，我想在北京过年。你呢？",
+     "vi": "Không về. Vé máy bay đắt quá, mình muốn ăn Tết ở Bắc Kinh. Còn bạn?"
+    },
+    {
+     "s": "小美",
+     "t": "我也不回家。我们一起过春节吧！",
+     "vi": "Mình cũng không về nhà. Chúng mình cùng đón Tết nhé!"
+    },
+    {
+     "s": "大卫",
+     "t": "好啊！我们去哪儿玩儿？",
+     "vi": "Hay đấy! Mình đi chơi đâu?"
+    },
+    {
+     "s": "小美",
+     "t": "新闻说公园里有春节活动，门票只要十块钱。我们第一天去公园吧。",
+     "vi": "Bản tin nói trong công viên có hoạt động Tết, vé chỉ mười tệ. Ngày đầu mình đi công viên nhé."
+    },
+    {
+     "s": "大卫",
+     "t": "好！那个音乐会呢？我很想去听。",
+     "vi": "Được! Còn buổi hòa nhạc thì sao? Mình rất muốn đi nghe."
+    },
+    {
+     "s": "小美",
+     "t": "音乐会的票一百八十块，有点儿贵。不过新年一年只有一次，我们去吧！",
+     "vi": "Vé hòa nhạc một trăm tám mươi tệ, hơi đắt. Nhưng năm mới một năm chỉ có một lần, mình đi thôi!"
+    },
+    {
+     "s": "大卫",
+     "t": "那我们现在就在网上买票吧，晚了可能就没有了。",
+     "vi": "Vậy bây giờ mình mua vé trên mạng luôn đi, muộn có khi hết."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫马上用手机买了两个人的票，一共三百六十块。",
+     "vi": "David lập tức dùng điện thoại mua vé cho hai người, tổng cộng ba trăm sáu mươi tệ."
+    },
+    {
+     "s": "小美",
+     "t": "谢谢！票的钱我们一个人一半。",
+     "vi": "Cảm ơn! Tiền vé mình chia đôi, mỗi người một nửa."
+    },
+    {
+     "s": "小美",
+     "t": "对。还有，春节晚上我们去广场看灯，怎么样？",
+     "vi": "Đúng. Còn nữa, tối giao thừa mình ra quảng trường ngắm đèn, thế nào?"
+    },
+    {
+     "s": "大卫",
+     "t": "好是好，可是晚上零下十度，会很冷吧？",
+     "vi": "Hay thì hay, nhưng buổi tối âm mười độ, chắc lạnh lắm nhỉ?"
+    },
+    {
+     "s": "小美",
+     "t": "没关系，多穿点儿衣服就行了。看完灯，我们回来包饺子！",
+     "vi": "Không sao, mặc nhiều áo vào là được. Ngắm đèn xong, mình về gói sủi cảo!"
+    },
+    {
+     "s": "大卫",
+     "t": "上次你教我包饺子，我还记得。这次我自己包！",
+     "vi": "Lần trước bạn dạy mình gói sủi cảo, mình vẫn còn nhớ. Lần này mình tự gói!"
+    },
+    {
+     "s": "小美",
+     "t": "过年吃饺子是中国人的习惯。今年你也是半个中国人了！",
+     "vi": "Ăn sủi cảo ngày Tết là phong tục của người Trung Quốc. Năm nay bạn cũng là nửa người Trung Quốc rồi!"
+    },
+    {
+     "s": "旁白",
+     "t": "就这样，他们有了春节的计划：春节晚上去看灯，回来包饺子；第一天去公园，第二天听音乐会。",
+     "vi": "Thế là họ có kế hoạch Tết: tối giao thừa đi ngắm đèn, về gói sủi cảo; ngày đầu năm đi công viên, ngày thứ hai đi nghe hòa nhạc."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "今年春节，大家放假几天？",
+     "qVi": "Tết năm nay mọi người được nghỉ mấy ngày?",
+     "options": [
+      "十天",
+      "五天",
+      "七天",
+      "十五天"
+     ],
+     "optionsVi": [
+      "Mười ngày",
+      "Năm ngày",
+      "Bảy ngày",
+      "Mười lăm ngày"
+     ],
+     "answer": 2,
+     "explain": "从二月九号到十五号，大家放假七天 — nghỉ 7 ngày (10 ngày là số ngày còn lại đến Tết).",
+     "line": 2
+    },
+    {
+     "type": "truefalse",
+     "q": "六十五岁以上的老人去公园要买门票。",
+     "qVi": "Người già trên 65 tuổi vào công viên phải mua vé.",
+     "answer": false,
+     "explain": "Sai: 六岁以下的小朋友和六十五岁以上的老人不要钱 — người trên 65 tuổi được miễn phí.",
+     "line": 4
+    },
+    {
+     "type": "fill",
+     "q": "大卫不回美国过年，是因为飞机票太＿＿了。",
+     "qVi": "David không về Mỹ ăn Tết vì vé máy bay quá ＿＿.",
+     "options": [
+      "少",
+      "贵",
+      "远",
+      "晚"
+     ],
+     "optionsVi": [
+      "ít",
+      "đắt",
+      "xa",
+      "muộn"
+     ],
+     "answer": 1,
+     "explain": "飞机票太贵了，我想在北京过年 — vé máy bay đắt quá.",
+     "line": 12
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "小美和大卫听到新闻",
+      "大卫说不回美国",
+      "大卫在网上买音乐会的票",
+      "他们说好看完灯包饺子"
+     ],
+     "itemsVi": [
+      "Tiểu Mỹ và David nghe bản tin",
+      "David nói không về Mỹ",
+      "David mua vé hòa nhạc trên mạng",
+      "Họ hẹn ngắm đèn xong về gói sủi cảo"
+     ],
+     "explain": "Nghe bản tin → David nói không về Mỹ → bàn đi công viên, David mua vé hòa nhạc trên mạng → hẹn ngắm đèn rồi gói sủi cảo.",
+     "line": 10
+    }
+   ],
+   "audioMs": [
+    0,
+    3880,
+    11360,
+    16850,
+    27140,
+    35780,
+    45140,
+    55220,
+    65220,
+    75630,
+    80400,
+    85000,
+    89630,
+    97330,
+    102410,
+    107230,
+    116350,
+    122900,
+    131920,
+    137750,
+    144080,
+    149260,
+    156430,
+    162550,
+    170150,
+    176750,
+    184430,
+    195180
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-09",
+   "emoji": "📱",
+   "title": "大卫的手机去哪儿了？",
+   "titleVi": "Điện thoại của David đâu rồi?",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "服务员": "zh-CN-XiaoyiNeural",
+    "经理": "zh-CN-YunjianNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "星期六下午四点，小美正在房间里看书，她的手机忽然响了。",
+     "vi": "Bốn giờ chiều thứ Bảy, Tiểu Mỹ đang đọc sách trong phòng thì điện thoại bỗng reo."
+    },
+    {
+     "s": "小美",
+     "t": "喂，你好！请问是谁？",
+     "vi": "Alo, xin chào! Xin hỏi ai vậy?"
+    },
+    {
+     "s": "大卫",
+     "t": "小美，是我，大卫。我在用同学的手机给你打电话，因为我的手机不见了！",
+     "vi": "Tiểu Mỹ, mình đây, David. Mình đang dùng điện thoại của bạn cùng lớp gọi cho bạn, vì điện thoại của mình mất rồi!"
+    },
+    {
+     "s": "小美",
+     "t": "别急，别急。你最后一次用手机是什么时候？",
+     "vi": "Đừng vội, đừng vội. Lần cuối bạn dùng điện thoại là lúc nào?"
+    },
+    {
+     "s": "大卫",
+     "t": "我想想……中午十二点，我在饭馆吃饭的时候用过手机，还给妈妈发了一个短信。",
+     "vi": "Để mình nghĩ… Mười hai giờ trưa, lúc ăn cơm ở quán mình có dùng điện thoại, còn nhắn tin cho mẹ nữa."
+    },
+    {
+     "s": "小美",
+     "t": "那吃完饭以后，你去了哪儿？",
+     "vi": "Vậy ăn xong thì bạn đi đâu?"
+    },
+    {
+     "s": "大卫",
+     "t": "吃完饭，我坐公共汽车去了书店，在那里买了两本词典。",
+     "vi": "Ăn xong, mình đi xe buýt đến hiệu sách, mua hai cuốn từ điển ở đó."
+    },
+    {
+     "s": "大卫",
+     "t": "然后我走路去超市买水果，三点半才回到学校。",
+     "vi": "Sau đó mình đi bộ đến siêu thị mua trái cây, ba rưỡi mới về tới trường."
+    },
+    {
+     "s": "小美",
+     "t": "你先不要急，我们一起去找吧。二十分钟以后，我们在学校门口见面。",
+     "vi": "Bạn đừng cuống, mình cùng đi tìm nhé. Hai mươi phút nữa gặp nhau ở cổng trường."
+    },
+    {
+     "s": "旁白",
+     "t": "二十分钟以后，两个人在学校门口见面了。他们先去了超市。",
+     "vi": "Hai mươi phút sau, hai người gặp nhau ở cổng trường. Họ đến siêu thị trước."
+    },
+    {
+     "s": "小美",
+     "t": "你好，请问你们今天有没有看见一个黑色的手机？",
+     "vi": "Chào chị, xin hỏi hôm nay chị có thấy một chiếc điện thoại màu đen không?"
+    },
+    {
+     "s": "服务员",
+     "t": "对不起，我们没有看见。你们可以去别的地方问问。",
+     "vi": "Xin lỗi, chúng tôi không thấy. Các bạn thử hỏi ở chỗ khác xem."
+    },
+    {
+     "s": "旁白",
+     "t": "他们又坐公共汽车去了书店。可是书店的人说，今天下午没有人拿来手机。",
+     "vi": "Họ lại đi xe buýt đến hiệu sách. Nhưng người ở hiệu sách nói chiều nay không ai mang điện thoại đến."
+    },
+    {
+     "s": "大卫",
+     "t": "怎么办？手机里有很多照片，还有我的银行卡信息。",
+     "vi": "Làm sao bây giờ? Trong điện thoại có rất nhiều ảnh, còn có cả thông tin thẻ ngân hàng của mình."
+    },
+    {
+     "s": "小美",
+     "t": "你先别难过。我们再去饭馆看看吧，你最后一次用手机就是在那里。",
+     "vi": "Bạn đừng buồn vội. Mình quay lại quán ăn xem sao, lần cuối bạn dùng điện thoại chính là ở đó mà."
+    },
+    {
+     "s": "旁白",
+     "t": "五点十分，他们走进了那个饭馆。饭馆的经理是一个四十多岁的男人。",
+     "vi": "Năm giờ mười, họ bước vào quán. Quản lý quán là một người đàn ông hơn bốn mươi tuổi."
+    },
+    {
+     "s": "经理",
+     "t": "你们好！是不是来找手机的？中午我们的一位同事在桌子下边发现了一个手机。",
+     "vi": "Chào hai bạn! Có phải đến tìm điện thoại không? Trưa nay một đồng nghiệp của tôi thấy một chiếc điện thoại dưới gầm bàn."
+    },
+    {
+     "s": "大卫",
+     "t": "是黑色的吗？手机的后边有一个小狗的图片。",
+     "vi": "Có phải màu đen không ạ? Mặt sau điện thoại có hình một chú chó nhỏ."
+    },
+    {
+     "s": "经理",
+     "t": "对，就是这个。我们一直在等手机的主人回来。",
+     "vi": "Đúng rồi, chính là cái này. Chúng tôi vẫn đang chờ chủ của nó quay lại."
+    },
+    {
+     "s": "大卫",
+     "t": "太好了！真是太感谢您了！",
+     "vi": "Tuyệt quá! Thật sự cảm ơn anh rất nhiều!"
+    },
+    {
+     "s": "经理",
+     "t": "不客气。以后吃饭的时候要小心，别再忘了。",
+     "vi": "Không có gì. Sau này lúc ăn cơm phải cẩn thận, đừng quên nữa nhé."
+    },
+    {
+     "s": "大卫",
+     "t": "我一定会小心的。小美，今天真的谢谢你帮我。",
+     "vi": "Mình nhất định sẽ cẩn thận. Tiểu Mỹ, hôm nay thật sự cảm ơn bạn đã giúp mình."
+    },
+    {
+     "s": "小美",
+     "t": "没事儿！我们是好朋友啊。",
+     "vi": "Không có gì! Mình là bạn thân mà."
+    },
+    {
+     "s": "大卫",
+     "t": "为了感谢你，今天的晚饭我请客，你想吃什么都可以。",
+     "vi": "Để cảm ơn bạn, bữa tối nay mình mời, bạn muốn ăn gì cũng được."
+    },
+    {
+     "s": "小美",
+     "t": "好啊！那我们就在这个饭馆吃吧，听说这里的饺子很好吃。",
+     "vi": "Được đó! Vậy mình ăn luôn ở quán này đi, nghe nói sủi cảo ở đây ngon lắm."
+    },
+    {
+     "s": "旁白",
+     "t": "那天晚上，他们在饭馆吃了四十个饺子，大卫一共花了八十块钱。",
+     "vi": "Tối hôm đó, họ ăn bốn mươi cái sủi cảo ở quán, David tiêu hết tổng cộng tám mươi tệ."
+    },
+    {
+     "s": "旁白",
+     "t": "回家以后，大卫用他的手机给妈妈打了一个电话，告诉她今天的事情。",
+     "vi": "Về nhà, David dùng điện thoại của mình gọi cho mẹ, kể cho mẹ nghe chuyện hôm nay."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "大卫最后一次用手机是在哪儿？",
+     "qVi": "Lần cuối David dùng điện thoại là ở đâu?",
+     "options": [
+      "书店",
+      "超市",
+      "饭馆",
+      "学校"
+     ],
+     "optionsVi": [
+      "Hiệu sách",
+      "Siêu thị",
+      "Quán ăn",
+      "Trường học"
+     ],
+     "answer": 2,
+     "line": 4,
+     "explain": "David dùng điện thoại lúc 12 giờ trưa khi ăn cơm ở quán (在饭馆吃饭的时候用过手机)."
+    },
+    {
+     "type": "truefalse",
+     "q": "大卫坐出租车去了书店。",
+     "qVi": "David đi taxi đến hiệu sách.",
+     "answer": false,
+     "line": 6,
+     "explain": "Sai: David đi xe buýt (坐公共汽车去了书店), không phải taxi."
+    },
+    {
+     "type": "fill",
+     "q": "大卫的手机是＿＿的。",
+     "qVi": "Điện thoại của David màu ＿＿.",
+     "options": [
+      "白色",
+      "黑色",
+      "红色",
+      "蓝色"
+     ],
+     "optionsVi": [
+      "trắng",
+      "đen",
+      "đỏ",
+      "xanh dương"
+     ],
+     "answer": 1,
+     "line": 10,
+     "explain": "Tiểu Mỹ hỏi ở siêu thị: 一个黑色的手机 — một chiếc điện thoại màu đen."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "大卫在饭馆吃饭",
+      "大卫去书店买词典",
+      "大卫去超市买水果",
+      "他们在饭馆找到了手机"
+     ],
+     "itemsVi": [
+      "David ăn cơm ở quán",
+      "David đến hiệu sách mua từ điển",
+      "David đến siêu thị mua trái cây",
+      "Họ tìm thấy điện thoại ở quán ăn"
+     ],
+     "line": 4,
+     "explain": "Trưa ăn ở quán → đi xe buýt đến hiệu sách → đi bộ đến siêu thị → buổi chiều quay lại quán thì tìm thấy điện thoại."
+    }
+   ],
+   "audioMs": [
+    0,
+    7200,
+    11640,
+    21040,
+    27730,
+    36490,
+    40280,
+    47330,
+    54210,
+    62970,
+    70500,
+    76400,
+    83040,
+    91940,
+    98750,
+    107430,
+    115560,
+    126500,
+    132930,
+    139890,
+    144760,
+    151600,
+    158220,
+    162540,
+    169230,
+    176790,
+    184370,
+    191930
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-10",
+   "emoji": "📝",
+   "title": "一起准备考试",
+   "titleVi": "Cùng nhau ôn thi",
+   "genre": "Chuyện kể",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "现在是十二月，再过两个星期，小美就要参加这个学期最后的考试了。",
+     "vi": "Bây giờ là tháng Mười Hai, hai tuần nữa Tiểu Mỹ sẽ thi kỳ thi cuối cùng của học kỳ này."
+    },
+    {
+     "s": "旁白",
+     "t": "这次考试有三门课：汉语、英语和计算机。小美觉得计算机最难。",
+     "vi": "Kỳ thi này có ba môn: tiếng Trung, tiếng Anh và tin học. Tiểu Mỹ thấy tin học là khó nhất."
+    },
+    {
+     "s": "旁白",
+     "t": "上个学期，她的计算机只考了六十五分，所以这次她有点儿怕。",
+     "vi": "Học kỳ trước, môn tin học cô ấy chỉ được 65 điểm, nên lần này cô hơi sợ."
+    },
+    {
+     "s": "旁白",
+     "t": "星期一晚上，她给自己做了一个学习计划。",
+     "vi": "Tối thứ Hai, cô ấy lập cho mình một kế hoạch học tập."
+    },
+    {
+     "s": "旁白",
+     "t": "从星期一到星期五，她早上六点半起床，先读半个小时英语，下午去图书馆复习计算机。",
+     "vi": "Từ thứ Hai đến thứ Sáu, sáng cô dậy lúc sáu rưỡi, đọc tiếng Anh nửa tiếng trước, buổi chiều đến thư viện ôn tin học."
+    },
+    {
+     "s": "旁白",
+     "t": "星期二下午，她在图书馆见到了大卫。大卫的计算机很好，可是他的汉语不太好。",
+     "vi": "Chiều thứ Ba, cô gặp David ở thư viện. David giỏi tin học, nhưng tiếng Trung thì chưa tốt lắm."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你也在这儿复习啊？",
+     "vi": "Tiểu Mỹ, bạn cũng ôn bài ở đây à?"
+    },
+    {
+     "s": "小美",
+     "t": "是啊，计算机太难了，很多问题我都不懂。",
+     "vi": "Ừ, tin học khó quá, nhiều câu mình không hiểu gì cả."
+    },
+    {
+     "s": "大卫",
+     "t": "我可以帮你！你的汉语比我好得多，你也可以帮我复习汉语。",
+     "vi": "Mình giúp bạn được! Tiếng Trung của bạn giỏi hơn mình nhiều, bạn cũng có thể giúp mình ôn tiếng Trung."
+    },
+    {
+     "s": "小美",
+     "t": "这个想法太好了！那我们一起学习吧。",
+     "vi": "Ý này hay quá! Vậy mình cùng học nhé."
+    },
+    {
+     "s": "旁白",
+     "t": "从那天以后，他们常常一起在图书馆复习。下午两点到五点，大卫给小美讲计算机。",
+     "vi": "Từ hôm đó, họ thường cùng ôn bài ở thư viện. Từ hai đến năm giờ chiều, David giảng tin học cho Tiểu Mỹ."
+    },
+    {
+     "s": "旁白",
+     "t": "晚上七点以后，小美帮大卫练习汉语，给他听写生词，还和他用汉语对话。",
+     "vi": "Sau bảy giờ tối, Tiểu Mỹ giúp David luyện tiếng Trung: đọc chính tả từ mới cho cậu ấy viết, còn nói chuyện với cậu ấy bằng tiếng Trung."
+    },
+    {
+     "s": "旁白",
+     "t": "有时候他们学习得太累了，就去楼下喝一杯牛奶，休息十分钟。",
+     "vi": "Có lúc học mệt quá, họ xuống tầng dưới uống một cốc sữa, nghỉ mười phút."
+    },
+    {
+     "s": "旁白",
+     "t": "考试的前一天晚上，大卫想再复习到十二点，但是小美说不行。",
+     "vi": "Tối hôm trước ngày thi, David muốn ôn tiếp đến mười hai giờ, nhưng Tiểu Mỹ bảo không được."
+    },
+    {
+     "s": "小美",
+     "t": "明天要考试，今天要早一点儿睡觉。睡得好，考试的时候才能想得清楚。",
+     "vi": "Mai thi rồi, hôm nay phải ngủ sớm một chút. Ngủ ngon thì lúc thi mới nghĩ được rõ ràng."
+    },
+    {
+     "s": "大卫",
+     "t": "你说得对，那我们十点就回去睡觉。",
+     "vi": "Bạn nói đúng, vậy mười giờ mình về đi ngủ."
+    },
+    {
+     "s": "旁白",
+     "t": "考试那天早上，小美七点就到了教室。她还是有点儿怕，可是题都不太难。",
+     "vi": "Sáng hôm thi, Tiểu Mỹ đến lớp từ bảy giờ. Cô vẫn hơi sợ, nhưng đề đều không khó lắm."
+    },
+    {
+     "s": "旁白",
+     "t": "考计算机的时候，她发现很多题大卫都给她讲过，所以她做得很快。",
+     "vi": "Lúc thi tin học, cô thấy nhiều câu David đã giảng cho cô rồi, nên cô làm rất nhanh."
+    },
+    {
+     "s": "旁白",
+     "t": "一个星期以后，考试成绩出来了。",
+     "vi": "Một tuần sau, điểm thi đã có."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，我的计算机考了八十八分！比上个学期多了二十三分！",
+     "vi": "David ơi, tin học mình được 88 điểm! Hơn học kỳ trước 23 điểm luôn!"
+    },
+    {
+     "s": "大卫",
+     "t": "太好了！我的汉语也考得不错，八十分，是我来中国以后最好的成绩。",
+     "vi": "Tuyệt quá! Tiếng Trung của mình cũng khá, 80 điểm, là điểm cao nhất từ khi mình sang Trung Quốc."
+    },
+    {
+     "s": "小美",
+     "t": "这都是因为我们一起努力了。",
+     "vi": "Tất cả là nhờ tụi mình cùng nhau cố gắng."
+    },
+    {
+     "s": "大卫",
+     "t": "对！下个学期我们还一起复习吧。",
+     "vi": "Đúng! Học kỳ sau tụi mình lại cùng ôn bài nhé."
+    },
+    {
+     "s": "旁白",
+     "t": "那天晚上，他们和几个同学一起去饭馆吃饭，大家都非常开心。",
+     "vi": "Tối hôm đó, họ cùng mấy bạn trong lớp đi ăn ở quán, ai cũng rất vui."
+    },
+    {
+     "s": "大卫",
+     "t": "下个学期考试以前，我们还在图书馆的老地方见！",
+     "vi": "Trước kỳ thi học kỳ sau, tụi mình lại gặp ở chỗ cũ trong thư viện nhé!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "小美为什么有点儿怕计算机考试？",
+     "qVi": "Vì sao Tiểu Mỹ hơi sợ thi tin học?",
+     "options": [
+      "她没有课本",
+      "她没有时间复习",
+      "大卫不能帮她",
+      "上个学期她只考了六十五分"
+     ],
+     "optionsVi": [
+      "Cô ấy không có sách giáo khoa",
+      "Cô ấy không có thời gian ôn",
+      "David không thể giúp cô",
+      "Học kỳ trước cô chỉ được 65 điểm"
+     ],
+     "answer": 3,
+     "line": 2,
+     "explain": "上个学期…只考了六十五分，所以这次她有点儿怕 — vì học kỳ trước chỉ được 65 điểm."
+    },
+    {
+     "type": "truefalse",
+     "q": "考试的前一天晚上，他们复习到十二点。",
+     "qVi": "Tối trước ngày thi, họ ôn bài đến mười hai giờ.",
+     "answer": false,
+     "line": 15,
+     "explain": "Sai: Tiểu Mỹ bảo phải ngủ sớm, nên mười giờ họ đã về ngủ (十点就回去睡觉)."
+    },
+    {
+     "type": "fill",
+     "q": "这次小美的计算机考了＿＿分。",
+     "qVi": "Lần này môn tin học của Tiểu Mỹ được ＿＿ điểm.",
+     "options": [
+      "六十五",
+      "八十",
+      "八十八",
+      "二十三"
+     ],
+     "optionsVi": [
+      "65",
+      "80",
+      "88",
+      "23"
+     ],
+     "answer": 2,
+     "line": 19,
+     "explain": "我的计算机考了八十八分 — 88 điểm; 80 là điểm tiếng Trung của David, 23 là số điểm tăng thêm."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "小美做了一个学习计划",
+      "小美在图书馆见到了大卫",
+      "他们一起在图书馆复习",
+      "考试成绩出来了"
+     ],
+     "itemsVi": [
+      "Tiểu Mỹ lập kế hoạch học tập",
+      "Tiểu Mỹ gặp David ở thư viện",
+      "Họ cùng ôn bài ở thư viện",
+      "Điểm thi đã có"
+     ],
+     "line": 3,
+     "explain": "Tối thứ Hai lập kế hoạch → chiều thứ Ba gặp David → cùng ôn bài nhiều ngày → một tuần sau khi thi thì có điểm."
+    }
+   ],
+   "audioMs": [
+    0,
+    7750,
+    16650,
+    24040,
+    29240,
+    39440,
+    48770,
+    52940,
+    58650,
+    66710,
+    72180,
+    82400,
+    91060,
+    98160,
+    105450,
+    115000,
+    120540,
+    129320,
+    137310,
+    141750,
+    150170,
+    159720,
+    163920,
+    169750,
+    177260,
+    183400
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-11",
+   "emoji": "🚲",
+   "title": "哪辆自行车更好？",
+   "titleVi": "Chiếc xe đạp nào tốt hơn?",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "店员": "zh-CN-YunjianNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "大卫的学校很大，从他住的地方走到教学楼要二十分钟，所以他想买一辆自行车。",
+     "vi": "Trường của David rất rộng, từ chỗ cậu ở đi bộ đến tòa giảng đường mất hai mươi phút, nên cậu muốn mua một chiếc xe đạp."
+    },
+    {
+     "s": "旁白",
+     "t": "星期天上午，他请小美和他一起去学校旁边的自行车商店。",
+     "vi": "Sáng Chủ nhật, cậu rủ Tiểu Mỹ cùng đến cửa hàng xe đạp cạnh trường."
+    },
+    {
+     "s": "店员",
+     "t": "欢迎！你们想看什么样的自行车？",
+     "vi": "Xin chào! Hai bạn muốn xem loại xe đạp nào?"
+    },
+    {
+     "s": "大卫",
+     "t": "我想买一辆上学骑的车，不要太贵。",
+     "vi": "Em muốn mua một chiếc xe để đi học, đừng đắt quá."
+    },
+    {
+     "s": "店员",
+     "t": "你们看看这两辆。红色的这辆三百五十块，黑色的那辆五百八十块。",
+     "vi": "Hai bạn xem hai chiếc này. Chiếc màu đỏ này 350 tệ, chiếc màu đen kia 580 tệ."
+    },
+    {
+     "s": "小美",
+     "t": "黑色的比红色的贵两百三十块，为什么这么贵？",
+     "vi": "Chiếc đen đắt hơn chiếc đỏ 230 tệ, sao lại đắt thế ạ?"
+    },
+    {
+     "s": "店员",
+     "t": "黑色的比红色的轻很多，骑起来更快，也更舒服。",
+     "vi": "Chiếc đen nhẹ hơn chiếc đỏ nhiều, đạp nhanh hơn, cũng êm hơn."
+    },
+    {
+     "s": "大卫",
+     "t": "我可以试试吗？",
+     "vi": "Em đạp thử được không ạ?"
+    },
+    {
+     "s": "店员",
+     "t": "可以，你们在门口骑一下儿吧。",
+     "vi": "Được, hai bạn đạp thử ở trước cửa đi."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫先骑了红色的，又骑了黑色的。",
+     "vi": "David đạp chiếc đỏ trước, rồi đạp chiếc đen."
+    },
+    {
+     "s": "大卫",
+     "t": "黑色的真的比红色的快，可是它有点儿小，我个子太高了，骑得不舒服。",
+     "vi": "Chiếc đen đúng là nhanh hơn chiếc đỏ, nhưng nó hơi nhỏ, mình cao quá nên đạp không thoải mái."
+    },
+    {
+     "s": "小美",
+     "t": "那红色的呢？",
+     "vi": "Thế còn chiếc đỏ?"
+    },
+    {
+     "s": "大卫",
+     "t": "红色的大一点儿，我骑得很舒服。虽然它没有黑色的那么快，但是我觉得够了。",
+     "vi": "Chiếc đỏ to hơn một chút, mình đạp rất thoải mái. Tuy không nhanh bằng chiếc đen, nhưng mình thấy vậy là đủ rồi."
+    },
+    {
+     "s": "小美",
+     "t": "你住的地方离教学楼不远，不用骑得很快。而且红色的便宜很多，省下的钱可以买别的东西。",
+     "vi": "Chỗ bạn ở cách giảng đường không xa, không cần đạp nhanh lắm. Hơn nữa chiếc đỏ rẻ hơn nhiều, tiền tiết kiệm được có thể mua thứ khác."
+    },
+    {
+     "s": "店员",
+     "t": "这位小姐说得对。还有，红色的这辆是新到的，颜色也很好看。",
+     "vi": "Cô bạn này nói đúng đấy. Với lại, chiếc đỏ này mới về, màu cũng rất đẹp."
+    },
+    {
+     "s": "大卫",
+     "t": "好，我要红色的。可以便宜一点儿吗？",
+     "vi": "Được, em lấy chiếc đỏ. Bớt chút được không ạ?"
+    },
+    {
+     "s": "店员",
+     "t": "三百五十块已经很便宜了。这样吧，我送你一个车灯。",
+     "vi": "350 tệ đã rẻ lắm rồi. Thế này nhé, tôi tặng em một cái đèn xe."
+    },
+    {
+     "s": "大卫",
+     "t": "太好了！我可以用信用卡吗？",
+     "vi": "Tuyệt quá! Em trả bằng thẻ tín dụng được không ạ?"
+    },
+    {
+     "s": "店员",
+     "t": "对不起，我们这里不能用信用卡，你可以用手机。",
+     "vi": "Xin lỗi, ở đây không nhận thẻ tín dụng, em có thể trả bằng điện thoại."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫用手机给了钱。小美坐公共汽车回学校，大卫骑着新车回去。",
+     "vi": "David trả tiền bằng điện thoại. Tiểu Mỹ đi xe buýt về trường, còn David đạp xe mới về."
+    },
+    {
+     "s": "旁白",
+     "t": "没想到，大卫比公共汽车还早到了五分钟。",
+     "vi": "Không ngờ David về đến còn sớm hơn xe buýt năm phút."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你看，我比公共汽车还快吧！",
+     "vi": "Tiểu Mỹ, thấy chưa, mình còn nhanh hơn cả xe buýt!"
+    },
+    {
+     "s": "小美",
+     "t": "是啊，以后你骑车去上课，就不会晚了。",
+     "vi": "Ừ, sau này bạn đạp xe đi học thì sẽ không bị trễ nữa."
+    },
+    {
+     "s": "大卫",
+     "t": "谢谢你今天帮我选车。下次你买东西的时候，我也帮你选。",
+     "vi": "Cảm ơn bạn hôm nay đã giúp mình chọn xe. Lần sau bạn mua đồ, mình cũng giúp bạn chọn."
+    },
+    {
+     "s": "小美",
+     "t": "好啊！我下个月想买一个新手机，到时候你要和我一起去商店比一比。",
+     "vi": "Được đó! Tháng sau mình muốn mua điện thoại mới, lúc đó bạn phải đi cửa hàng so sánh cùng mình nhé."
+    },
+    {
+     "s": "大卫",
+     "t": "没问题！我们先在网上看看，再去商店试试，哪个好就买哪个。",
+     "vi": "Không vấn đề gì! Tụi mình xem trên mạng trước, rồi ra cửa hàng thử, cái nào tốt thì mua cái đó."
+    },
+    {
+     "s": "旁白",
+     "t": "从那天以后，大卫骑着红色的自行车去上课，再也没有晚过。他说，这是他在中国买过的最好的东西。",
+     "vi": "Từ hôm đó, David đạp chiếc xe đỏ đi học, không trễ thêm lần nào nữa. Cậu nói đây là món đồ tốt nhất cậu từng mua ở Trung Quốc."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "黑色的自行车多少钱？",
+     "qVi": "Chiếc xe đạp màu đen giá bao nhiêu?",
+     "options": [
+      "三百五十块",
+      "五百八十块",
+      "两百三十块",
+      "五百块"
+     ],
+     "optionsVi": [
+      "350 tệ",
+      "580 tệ",
+      "230 tệ",
+      "500 tệ"
+     ],
+     "answer": 1,
+     "line": 4,
+     "explain": "红色的这辆三百五十块，黑色的那辆五百八十块 — chiếc đen 580 tệ; 230 là số tiền chênh lệch."
+    },
+    {
+     "type": "truefalse",
+     "q": "大卫没有买黑色的，因为黑色的太贵了。",
+     "qVi": "David không mua chiếc đen vì nó quá đắt.",
+     "answer": false,
+     "line": 10,
+     "explain": "Sai: lý do chính là chiếc đen hơi nhỏ, David cao nên đạp không thoải mái (有点儿小…骑得不舒服)."
+    },
+    {
+     "type": "fill",
+     "q": "店员送给大卫一个＿＿。",
+     "qVi": "Nhân viên cửa hàng tặng David một ＿＿.",
+     "options": [
+      "书包",
+      "本子",
+      "手表",
+      "车灯"
+     ],
+     "optionsVi": [
+      "cặp sách",
+      "cuốn vở",
+      "đồng hồ đeo tay",
+      "đèn xe"
+     ],
+     "answer": 3,
+     "line": 16,
+     "explain": "我送你一个车灯 — tặng một cái đèn xe."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "店员介绍两辆自行车",
+      "大卫先骑了红色的车",
+      "大卫用手机给了钱",
+      "大卫骑车回学校"
+     ],
+     "itemsVi": [
+      "Nhân viên giới thiệu hai chiếc xe đạp",
+      "David đạp thử chiếc đỏ trước",
+      "David trả tiền bằng điện thoại",
+      "David đạp xe về trường"
+     ],
+     "line": 4,
+     "explain": "Nhân viên giới thiệu giá hai chiếc → David đạp thử chiếc đỏ rồi chiếc đen → trả tiền bằng điện thoại → đạp xe mới về trường."
+    }
+   ],
+   "audioMs": [
+    0,
+    9280,
+    16240,
+    21760,
+    26580,
+    36130,
+    42130,
+    49210,
+    52250,
+    56810,
+    61460,
+    70070,
+    72680,
+    81750,
+    93890,
+    102840,
+    108430,
+    116370,
+    121260,
+    127300,
+    135790,
+    141400,
+    146840,
+    152280,
+    159620,
+    168860,
+    177210,
+    188580
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-12",
+   "emoji": "⛰️",
+   "title": "周末去爬山",
+   "titleVi": "Cuối tuần đi leo núi",
+   "genre": "Chuyện kể",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural"
+   },
+   "rate": "-20%",
+   "names": [
+    "香山"
+   ],
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "上个周末，天气很好，不冷也不热。小美和大卫打算去北京西边的香山爬山。",
+     "vi": "Cuối tuần trước, trời rất đẹp, không lạnh cũng không nóng. Tiểu Mỹ và David định đi leo núi Hương Sơn ở phía tây Bắc Kinh."
+    },
+    {
+     "s": "旁白",
+     "t": "香山离学校不太远，坐地铁和公共汽车要一个半小时。",
+     "vi": "Hương Sơn cách trường không xa lắm, đi tàu điện ngầm và xe buýt mất một tiếng rưỡi."
+    },
+    {
+     "s": "旁白",
+     "t": "星期六早上六点，小美就起床了。她准备了面包、鸡蛋、水果和两瓶水。",
+     "vi": "Sáu giờ sáng thứ Bảy, Tiểu Mỹ đã dậy. Cô chuẩn bị bánh mì, trứng, trái cây và hai chai nước."
+    },
+    {
+     "s": "旁白",
+     "t": "七点，她在学校门口等大卫。可是七点十分了，大卫还没来。",
+     "vi": "Bảy giờ, cô đợi David ở cổng trường. Nhưng bảy giờ mười rồi mà David vẫn chưa tới."
+    },
+    {
+     "s": "小美",
+     "t": "喂，大卫，你在哪儿？我们说好七点见面的！",
+     "vi": "Alo, David, bạn đang ở đâu? Tụi mình hẹn bảy giờ gặp mà!"
+    },
+    {
+     "s": "大卫",
+     "t": "对不起，对不起！我昨天晚上看电视看到一点，今天早上起晚了。我马上就到！",
+     "vi": "Xin lỗi, xin lỗi! Tối qua mình xem tivi đến một giờ, sáng nay dậy muộn. Mình tới ngay đây!"
+    },
+    {
+     "s": "旁白",
+     "t": "七点二十分，大卫跑来了。他们先坐地铁，又换了公共汽车，九点到了山下。",
+     "vi": "Bảy giờ hai mươi, David chạy tới. Họ đi tàu điện ngầm trước, rồi đổi sang xe buýt, chín giờ thì tới chân núi."
+    },
+    {
+     "s": "旁白",
+     "t": "那天爬山的人很多，有老人，也有孩子。山上的路不太好走。",
+     "vi": "Hôm đó rất đông người leo núi, có người già, cũng có trẻ em. Đường lên núi không dễ đi lắm."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你看，那个奶奶七十多岁了，爬得比我们还快！",
+     "vi": "Tiểu Mỹ, nhìn kìa, bà cụ kia hơn bảy mươi tuổi rồi mà leo còn nhanh hơn tụi mình!"
+    },
+    {
+     "s": "小美",
+     "t": "是啊，她身体真好。我们也加油吧！",
+     "vi": "Ừ, sức khỏe bà tốt thật. Tụi mình cũng cố lên nào!"
+    },
+    {
+     "s": "旁白",
+     "t": "爬了一个小时，大卫说他太累了，想休息一下儿。",
+     "vi": "Leo được một tiếng, David nói cậu mệt quá, muốn nghỉ một chút."
+    },
+    {
+     "s": "大卫",
+     "t": "我的腿好疼啊。我们还要爬多久？",
+     "vi": "Chân mình đau quá. Tụi mình còn phải leo bao lâu nữa?"
+    },
+    {
+     "s": "小美",
+     "t": "差不多还有四十分钟。我们坐下来喝一点儿水，吃个鸡蛋吧。",
+     "vi": "Còn khoảng bốn mươi phút nữa. Mình ngồi xuống uống chút nước, ăn quả trứng đi."
+    },
+    {
+     "s": "旁白",
+     "t": "休息了十分钟以后，他们又往上爬。山上的风越来越大，空气也越来越好。",
+     "vi": "Nghỉ mười phút xong, họ lại leo tiếp lên trên. Gió trên núi càng lúc càng mạnh, không khí cũng càng lúc càng trong lành."
+    },
+    {
+     "s": "旁白",
+     "t": "十一点半，他们到了山上。",
+     "vi": "Mười một giờ rưỡi, họ lên tới đỉnh núi."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，你看！从这里能看到北京的很多地方。",
+     "vi": "David, nhìn này! Từ đây có thể thấy được rất nhiều nơi ở Bắc Kinh."
+    },
+    {
+     "s": "大卫",
+     "t": "太漂亮了！天上的云这么白，山下的树都变成了红色和黄色。",
+     "vi": "Đẹp quá! Mây trên trời trắng thế, cây dưới núi đều chuyển sang màu đỏ và vàng hết rồi."
+    },
+    {
+     "s": "旁白",
+     "t": "他们在山上照相，还吃了带来的面包和水果。",
+     "vi": "Họ chụp ảnh trên núi, còn ăn bánh mì và trái cây mang theo."
+    },
+    {
+     "s": "大卫",
+     "t": "虽然很累，但是我觉得今天来对了。这是我来中国以后第一次爬山。",
+     "vi": "Tuy mệt nhưng mình thấy hôm nay đi là đúng. Đây là lần đầu tiên mình leo núi từ khi sang Trung Quốc."
+    },
+    {
+     "s": "小美",
+     "t": "我去年来过一次，可是那天下雨，什么也没看见。今天比那次好多了。",
+     "vi": "Năm ngoái mình từng đến một lần, nhưng hôm đó trời mưa, chẳng nhìn thấy gì cả. Hôm nay hơn lần đó nhiều."
+    },
+    {
+     "s": "旁白",
+     "t": "下午两点，他们下山了。下山比上山快得多，只用了一个小时。",
+     "vi": "Hai giờ chiều, họ xuống núi. Xuống núi nhanh hơn lên núi nhiều, chỉ mất một tiếng."
+    },
+    {
+     "s": "旁白",
+     "t": "回到学校的时候，已经五点多了。",
+     "vi": "Lúc về đến trường thì đã hơn năm giờ."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，下个月我们再去爬别的山，好不好？",
+     "vi": "Tiểu Mỹ, tháng sau tụi mình lại đi leo núi khác nhé, được không?"
+    },
+    {
+     "s": "小美",
+     "t": "好啊！不过那天你不能再起晚了！",
+     "vi": "Được thôi! Nhưng hôm đó bạn không được dậy muộn nữa đâu đấy!"
+    },
+    {
+     "s": "大卫",
+     "t": "好，我一定早一点儿起床。我还要带上我的相机，在山上多照相！",
+     "vi": "Được, mình nhất định dậy sớm hơn. Mình còn mang theo máy ảnh để chụp thật nhiều ảnh trên núi!"
+    },
+    {
+     "s": "旁白",
+     "t": "那天晚上，大卫九点就睡觉了。他说，这是他来北京以后睡得最早的一天。",
+     "vi": "Tối hôm đó, David chín giờ đã đi ngủ. Cậu nói đây là ngày cậu ngủ sớm nhất từ khi đến Bắc Kinh."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "他们几点到了山上？",
+     "qVi": "Mấy giờ họ lên tới đỉnh núi?",
+     "options": [
+      "九点",
+      "十一点半",
+      "七点二十分",
+      "下午两点"
+     ],
+     "optionsVi": [
+      "Chín giờ",
+      "Mười một giờ rưỡi",
+      "Bảy giờ hai mươi",
+      "Hai giờ chiều"
+     ],
+     "answer": 1,
+     "line": 14,
+     "explain": "十一点半，他们到了山上 — 11 rưỡi lên tới đỉnh; 9 giờ mới tới chân núi, 2 giờ chiều thì xuống núi."
+    },
+    {
+     "type": "truefalse",
+     "q": "大卫来晚了，因为他早上起晚了。",
+     "qVi": "David đến muộn vì sáng cậu ấy dậy muộn.",
+     "answer": true,
+     "line": 5,
+     "explain": "Đúng: tối qua xem tivi đến một giờ nên sáng nay dậy muộn (今天早上起晚了)."
+    },
+    {
+     "type": "fill",
+     "q": "小美去年来香山的时候，天气是＿＿。",
+     "qVi": "Năm ngoái lúc Tiểu Mỹ đến Hương Sơn, thời tiết ＿＿.",
+     "options": [
+      "晴天",
+      "很热",
+      "下雨",
+      "下雪"
+     ],
+     "optionsVi": [
+      "trời nắng",
+      "rất nóng",
+      "trời mưa",
+      "có tuyết"
+     ],
+     "answer": 2,
+     "line": 19,
+     "explain": "可是那天下雨，什么也没看见 — hôm đó trời mưa nên chẳng thấy gì."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "小美准备了吃的和水",
+      "大卫跑来了",
+      "他们坐地铁和公共汽车",
+      "他们在山上照相",
+      "他们下山了"
+     ],
+     "itemsVi": [
+      "Tiểu Mỹ chuẩn bị đồ ăn và nước",
+      "David chạy tới",
+      "Họ đi tàu điện ngầm và xe buýt",
+      "Họ chụp ảnh trên đỉnh núi",
+      "Họ xuống núi"
+     ],
+     "line": 2,
+     "explain": "Sáu giờ chuẩn bị đồ → 7:20 David tới → đi tàu điện, xe buýt → lên đỉnh chụp ảnh → hai giờ chiều xuống núi."
+    }
+   ],
+   "audioMs": [
+    0,
+    9550,
+    16580,
+    26100,
+    33730,
+    40040,
+    50240,
+    59620,
+    67200,
+    74200,
+    79810,
+    85780,
+    91300,
+    98830,
+    107590,
+    111330,
+    117970,
+    126870,
+    132630,
+    141480,
+    150480,
+    158370,
+    162610,
+    169450,
+    174680,
+    182910,
+    192190
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-13",
+   "emoji": "🥡",
+   "title": "一起点外卖",
+   "titleVi": "Cùng nhau gọi đồ ăn giao tận nơi",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "小红": "zh-CN-XiaoyiNeural",
+    "送外卖的": "zh-CN-YunjianNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "星期五晚上，小美、小红和大卫在大卫家一起做作业。八点了，大家都饿了。",
+     "vi": "Tối thứ Sáu, Tiểu Mỹ, Tiểu Hồng và David cùng làm bài tập ở nhà David. Tám giờ rồi, ai cũng đói."
+    },
+    {
+     "s": "大卫",
+     "t": "我太饿了！我们点外卖吧，现在出去吃太晚了。",
+     "vi": "Mình đói quá! Mình gọi đồ ăn về đi, giờ ra ngoài ăn thì muộn quá."
+    },
+    {
+     "s": "小红",
+     "t": "好啊！我们用手机看看有什么好吃的。",
+     "vi": "Được đó! Mình xem trên điện thoại có món gì ngon."
+    },
+    {
+     "s": "小美",
+     "t": "这家饭馆的菜不错，我上个星期点过。他们的鸡和鱼都很好吃。",
+     "vi": "Quán này đồ ăn ngon, tuần trước mình gọi rồi. Gà với cá của họ đều ngon lắm."
+    },
+    {
+     "s": "大卫",
+     "t": "我想吃鱼。小红，你呢？",
+     "vi": "Mình muốn ăn cá. Tiểu Hồng, còn bạn?"
+    },
+    {
+     "s": "小红",
+     "t": "我不太喜欢吃肉，我要一碗面条儿，再加一个鸡蛋。",
+     "vi": "Mình không thích ăn thịt lắm, mình lấy một bát mì, thêm một quả trứng."
+    },
+    {
+     "s": "小美",
+     "t": "那我们要一条鱼、一只鸡、一碗面条儿，再要三碗米饭。",
+     "vi": "Vậy mình gọi một con cá, một con gà, một bát mì, thêm ba bát cơm."
+    },
+    {
+     "s": "大卫",
+     "t": "还要三杯茶吧。",
+     "vi": "Gọi thêm ba cốc trà nữa nhé."
+    },
+    {
+     "s": "小美",
+     "t": "好。一共一百五十六块。手机上说要等四十分钟。",
+     "vi": "Được. Tổng cộng 156 tệ. Trên điện thoại báo phải đợi bốn mươi phút."
+    },
+    {
+     "s": "大卫",
+     "t": "四十分钟？太慢了！",
+     "vi": "Bốn mươi phút? Chậm quá!"
+    },
+    {
+     "s": "小美",
+     "t": "没办法，星期五晚上点外卖的人多。我们先做作业吧。",
+     "vi": "Đành chịu thôi, tối thứ Sáu nhiều người gọi đồ ăn lắm. Mình làm bài tập trước đi."
+    },
+    {
+     "s": "旁白",
+     "t": "半个小时以后，小美的手机响了，是送外卖的人打来的电话。",
+     "vi": "Nửa tiếng sau, điện thoại của Tiểu Mỹ reo, là anh giao hàng gọi tới."
+    },
+    {
+     "s": "送外卖的",
+     "t": "你好，我是送外卖的。我已经到了八号楼下边，可是没有找到你们。",
+     "vi": "Chào bạn, tôi là người giao đồ ăn. Tôi đến dưới tòa số 8 rồi mà không tìm thấy các bạn."
+    },
+    {
+     "s": "小美",
+     "t": "八号楼？不对，不对！我们在十八号楼，不是八号楼。",
+     "vi": "Tòa số 8 ạ? Không phải, không phải! Tụi em ở tòa số 18, không phải tòa số 8."
+    },
+    {
+     "s": "送外卖的",
+     "t": "啊？可是你写的是八号楼啊。",
+     "vi": "Hả? Nhưng bạn ghi là tòa số 8 mà."
+    },
+    {
+     "s": "小美",
+     "t": "对不起，是我写错了。十八号楼在八号楼的北边，走路五分钟就到。",
+     "vi": "Xin lỗi anh, là em ghi nhầm. Tòa 18 ở phía bắc tòa 8, đi bộ năm phút là tới."
+    },
+    {
+     "s": "送外卖的",
+     "t": "好的，没关系。我马上过去，请你们到楼下门口等我。",
+     "vi": "Được, không sao. Tôi qua ngay, các bạn ra cửa dưới tầng đợi tôi nhé."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫马上跑到楼下去等。十分钟以后，他拿着外卖回来了。",
+     "vi": "David lập tức chạy xuống dưới đợi. Mười phút sau, cậu cầm đồ ăn quay lên."
+    },
+    {
+     "s": "大卫",
+     "t": "来了，来了！送外卖的人很好，他说下次写对就行了。",
+     "vi": "Tới rồi, tới rồi! Anh giao hàng tốt bụng lắm, anh ấy nói lần sau ghi đúng là được."
+    },
+    {
+     "s": "小红",
+     "t": "我们看看……鱼、鸡、面条儿，还有米饭。啊，米饭只有两碗！",
+     "vi": "Xem nào… cá, gà, mì, còn có cơm. Ơ, cơm chỉ có hai bát!"
+    },
+    {
+     "s": "小美",
+     "t": "我给饭馆打个电话问问。",
+     "vi": "Để mình gọi điện cho quán hỏi xem."
+    },
+    {
+     "s": "旁白",
+     "t": "饭馆的人说对不起，他们忘了一碗米饭，所以这次少收他们十块钱。",
+     "vi": "Người ở quán xin lỗi, họ quên mất một bát cơm, nên lần này thu bớt của họ mười tệ."
+    },
+    {
+     "s": "大卫",
+     "t": "没关系，菜很多，我们三个人吃两碗米饭也够了。",
+     "vi": "Không sao, nhiều đồ ăn lắm, ba đứa mình ăn hai bát cơm cũng đủ."
+    },
+    {
+     "s": "小红",
+     "t": "这个鱼真好吃！比学校里的好吃多了。",
+     "vi": "Cá này ngon thật! Ngon hơn ở trường nhiều."
+    },
+    {
+     "s": "小美",
+     "t": "下次点外卖的时候，我一定先看清楚楼号。",
+     "vi": "Lần sau gọi đồ ăn, mình nhất định phải xem kỹ số tòa trước."
+    },
+    {
+     "s": "大卫",
+     "t": "下次我们去饭馆吃吧，那样就不用等这么长时间了。",
+     "vi": "Lần sau mình ra quán ăn đi, như vậy không phải đợi lâu thế này."
+    },
+    {
+     "s": "小红",
+     "t": "可是在家吃更舒服啊。而且吃完饭，我们还要做作业呢！",
+     "vi": "Nhưng ăn ở nhà thoải mái hơn mà. Hơn nữa ăn xong tụi mình còn phải làm bài tập nữa!"
+    },
+    {
+     "s": "旁白",
+     "t": "那天晚上，他们吃完饭又做了两个小时作业，十一点才回家。",
+     "vi": "Tối hôm đó, ăn xong họ lại làm bài tập thêm hai tiếng, mười một giờ mới về nhà."
+    },
+    {
+     "s": "小红",
+     "t": "今天的外卖虽然来得慢，但是真的很好吃。",
+     "vi": "Đồ ăn hôm nay tuy đến chậm nhưng thật sự rất ngon."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "他们住在几号楼？",
+     "qVi": "Họ ở tòa số mấy?",
+     "options": [
+      "八号楼",
+      "十号楼",
+      "五号楼",
+      "十八号楼"
+     ],
+     "optionsVi": [
+      "Tòa số 8",
+      "Tòa số 10",
+      "Tòa số 5",
+      "Tòa số 18"
+     ],
+     "answer": 3,
+     "line": 13,
+     "explain": "我们在十八号楼，不是八号楼 — họ ở tòa 18; tòa 8 là chỗ Tiểu Mỹ ghi nhầm."
+    },
+    {
+     "type": "truefalse",
+     "q": "送外卖的人没有找到他们，因为小美写错了楼号。",
+     "qVi": "Người giao hàng không tìm thấy họ vì Tiểu Mỹ ghi nhầm số tòa.",
+     "answer": true,
+     "line": 15,
+     "explain": "Đúng: 对不起，是我写错了 — Tiểu Mỹ ghi tòa 8 thay vì tòa 18."
+    },
+    {
+     "type": "fill",
+     "q": "手机上说外卖要等＿＿分钟。",
+     "qVi": "Trên điện thoại báo đồ ăn phải đợi ＿＿ phút.",
+     "options": [
+      "四十",
+      "三十",
+      "十",
+      "五"
+     ],
+     "optionsVi": [
+      "bốn mươi",
+      "ba mươi",
+      "mười",
+      "năm"
+     ],
+     "answer": 0,
+     "line": 8,
+     "explain": "手机上说要等四十分钟 — phải đợi 40 phút."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "他们一起做作业",
+      "小美用手机点外卖",
+      "送外卖的人打来电话",
+      "大卫到楼下拿外卖",
+      "饭馆少收了十块钱"
+     ],
+     "itemsVi": [
+      "Họ cùng làm bài tập",
+      "Tiểu Mỹ đặt đồ ăn bằng điện thoại",
+      "Người giao hàng gọi điện tới",
+      "David xuống dưới lấy đồ ăn",
+      "Quán thu bớt mười tệ"
+     ],
+     "line": 0,
+     "explain": "Làm bài tập → đói nên đặt đồ ăn → người giao hàng gọi vì tìm không thấy → David xuống lấy → thiếu cơm nên quán bớt 10 tệ."
+    }
+   ],
+   "audioMs": [
+    0,
+    9930,
+    16960,
+    22670,
+    31040,
+    36440,
+    42800,
+    49660,
+    52990,
+    60860,
+    65320,
+    72680,
+    79520,
+    88520,
+    96630,
+    101910,
+    110760,
+    118750,
+    125900,
+    134060,
+    142980,
+    146670,
+    154300,
+    160820,
+    166580,
+    172140,
+    178300,
+    185950,
+    193000,
+    198800
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-14",
+   "emoji": "📚",
+   "title": "图书馆的读书会",
+   "titleVi": "Câu lạc bộ đọc sách của thư viện",
+   "genre": "Bản tin",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "同学们好，下面是今天的学校新闻。",
+     "vi": "Chào các bạn sinh viên, sau đây là bản tin của trường hôm nay."
+    },
+    {
+     "s": "旁白",
+     "t": "从下个月起，学校图书馆要举行一个新的活动：周末读书会。",
+     "vi": "Từ tháng sau, thư viện trường sẽ tổ chức một hoạt động mới: câu lạc bộ đọc sách cuối tuần."
+    },
+    {
+     "s": "旁白",
+     "t": "读书会的时间是星期六下午两点到四点，一个星期一次。",
+     "vi": "Câu lạc bộ đọc sách diễn ra từ hai đến bốn giờ chiều thứ Bảy, mỗi tuần một lần."
+    },
+    {
+     "s": "旁白",
+     "t": "读书会的地点在图书馆三层的大教室。",
+     "vi": "Địa điểm là phòng học lớn ở tầng ba thư viện."
+    },
+    {
+     "s": "旁白",
+     "t": "学校的学生和老师都可以参加，也非常欢迎留学生来参加。",
+     "vi": "Sinh viên và giáo viên của trường đều có thể tham gia, cũng rất hoan nghênh du học sinh tham gia."
+    },
+    {
+     "s": "旁白",
+     "t": "第一个月，大家要一起读四本书，有小说，也有故事书，都不太难。",
+     "vi": "Tháng đầu tiên, mọi người sẽ cùng đọc bốn cuốn sách, có tiểu thuyết, cũng có truyện, đều không khó lắm."
+    },
+    {
+     "s": "旁白",
+     "t": "读完一本书以后，大家可以说一说自己的想法，也可以问问题。",
+     "vi": "Đọc xong một cuốn, mọi người có thể nói suy nghĩ của mình, cũng có thể đặt câu hỏi."
+    },
+    {
+     "s": "旁白",
+     "t": "读书会只有三十个座位，想参加的同学请在这个星期五以前去图书馆一层报名。",
+     "vi": "Câu lạc bộ chỉ có ba mươi chỗ ngồi, bạn nào muốn tham gia hãy đăng ký ở tầng một thư viện trước thứ Sáu tuần này."
+    },
+    {
+     "s": "旁白",
+     "t": "报名不要钱，但是要带上学生卡。以上是今天的学校新闻，谢谢大家。",
+     "vi": "Đăng ký không mất tiền, nhưng phải mang theo thẻ sinh viên. Bản tin của trường hôm nay đến đây là hết, cảm ơn mọi người."
+    },
+    {
+     "s": "旁白",
+     "t": "听完新闻，小美马上给大卫打电话。",
+     "vi": "Nghe xong bản tin, Tiểu Mỹ lập tức gọi điện cho David."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，你听到学校的新闻了吗？图书馆要举行读书会！",
+     "vi": "David, bạn nghe bản tin của trường chưa? Thư viện sắp tổ chức câu lạc bộ đọc sách đấy!"
+    },
+    {
+     "s": "大卫",
+     "t": "听到了。可是我的汉语不太好，我怕看不懂小说。",
+     "vi": "Nghe rồi. Nhưng tiếng Trung của mình chưa tốt lắm, mình sợ đọc tiểu thuyết không hiểu."
+    },
+    {
+     "s": "小美",
+     "t": "新闻说这些书都不太难。而且有不懂的地方，你可以问，大家会帮你。",
+     "vi": "Bản tin nói mấy cuốn sách này đều không khó lắm. Hơn nữa chỗ nào không hiểu thì bạn có thể hỏi, mọi người sẽ giúp bạn."
+    },
+    {
+     "s": "大卫",
+     "t": "那好吧。可是星期六下午我常常去打篮球。",
+     "vi": "Vậy cũng được. Nhưng chiều thứ Bảy mình hay đi chơi bóng rổ."
+    },
+    {
+     "s": "小美",
+     "t": "读书会两点到四点，四点以后你还可以去打球啊。",
+     "vi": "Câu lạc bộ từ hai đến bốn giờ, sau bốn giờ bạn vẫn có thể đi chơi bóng mà."
+    },
+    {
+     "s": "大卫",
+     "t": "你说得对。我们什么时候去报名？",
+     "vi": "Bạn nói đúng. Khi nào tụi mình đi đăng ký?"
+    },
+    {
+     "s": "小美",
+     "t": "星期五以前要报名，而且只有三十个座位，我们明天上午就去吧。",
+     "vi": "Phải đăng ký trước thứ Sáu, mà chỉ có ba mươi chỗ, sáng mai tụi mình đi luôn nhé."
+    },
+    {
+     "s": "大卫",
+     "t": "好！明天上午十点，我们在图书馆门口见。别忘了带学生卡。",
+     "vi": "Được! Mười giờ sáng mai, mình gặp nhau ở cửa thư viện. Đừng quên mang thẻ sinh viên nhé."
+    },
+    {
+     "s": "旁白",
+     "t": "第二天上午，他们到图书馆的时候，已经有二十一个人报名了。",
+     "vi": "Sáng hôm sau, lúc họ đến thư viện thì đã có hai mươi mốt người đăng ký rồi."
+    },
+    {
+     "s": "小美",
+     "t": "还好我们来得早！",
+     "vi": "May mà tụi mình đến sớm!"
+    },
+    {
+     "s": "旁白",
+     "t": "他们报了名，还借了第一本书。那是一本小说，讲的是一只小狗找家的故事。",
+     "vi": "Họ đăng ký xong, còn mượn cuốn sách đầu tiên. Đó là một cuốn tiểu thuyết kể về một chú chó nhỏ đi tìm nhà."
+    },
+    {
+     "s": "大卫",
+     "t": "这本书看起来挺有意思的，我今天晚上就看。",
+     "vi": "Cuốn này trông khá thú vị, tối nay mình đọc luôn."
+    },
+    {
+     "s": "小美",
+     "t": "我也想快一点儿看完，在读书会上说说我的想法。",
+     "vi": "Mình cũng muốn đọc xong sớm, để nói suy nghĩ của mình ở câu lạc bộ."
+    },
+    {
+     "s": "旁白",
+     "t": "那天晚上，大卫看了三个小时书。有些字他不认识，就查词典，或者给小美打电话问。",
+     "vi": "Tối hôm đó, David đọc sách ba tiếng. Có chữ không biết, cậu tra từ điển hoặc gọi điện hỏi Tiểu Mỹ."
+    },
+    {
+     "s": "旁白",
+     "t": "星期六下午，读书会来了三十个人，有学生，也有老师。大卫第一次用汉语说了自己的想法，大家都说他讲得很好。",
+     "vi": "Chiều thứ Bảy, câu lạc bộ có ba mươi người, có sinh viên, cũng có giáo viên. Lần đầu tiên David nói suy nghĩ của mình bằng tiếng Trung, ai cũng khen cậu nói hay."
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "听到新闻以后，大卫为什么不太想参加读书会？",
+     "qVi": "Nghe bản tin xong, vì sao David không muốn tham gia câu lạc bộ đọc sách lắm?",
+     "options": [
+      "他没有学生卡",
+      "报名要很多钱",
+      "他怕看不懂小说",
+      "读书会在星期五"
+     ],
+     "optionsVi": [
+      "Cậu ấy không có thẻ sinh viên",
+      "Đăng ký tốn nhiều tiền",
+      "Cậu ấy sợ đọc tiểu thuyết không hiểu",
+      "Câu lạc bộ họp vào thứ Sáu"
+     ],
+     "answer": 2,
+     "line": 11,
+     "explain": "我的汉语不太好，我怕看不懂小说 — tiếng Trung chưa tốt nên sợ đọc không hiểu."
+    },
+    {
+     "type": "truefalse",
+     "q": "只有学校的学生可以参加读书会。",
+     "qVi": "Chỉ sinh viên của trường mới được tham gia câu lạc bộ đọc sách.",
+     "answer": false,
+     "line": 4,
+     "explain": "Sai: 学校的学生和老师都可以参加 — cả sinh viên lẫn giáo viên đều tham gia được."
+    },
+    {
+     "type": "fill",
+     "q": "读书会在图书馆＿＿的大教室。",
+     "qVi": "Câu lạc bộ đọc sách ở phòng học lớn tầng ＿＿ của thư viện.",
+     "options": [
+      "三层",
+      "一层",
+      "二层",
+      "四层"
+     ],
+     "optionsVi": [
+      "ba",
+      "một",
+      "hai",
+      "bốn"
+     ],
+     "answer": 0,
+     "line": 3,
+     "explain": "地点在图书馆三层的大教室 — tầng ba; tầng một là nơi đăng ký."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "小美听到学校新闻",
+      "小美给大卫打电话",
+      "他们去图书馆报名",
+      "他们借了第一本书"
+     ],
+     "itemsVi": [
+      "Tiểu Mỹ nghe bản tin của trường",
+      "Tiểu Mỹ gọi điện cho David",
+      "Họ đến thư viện đăng ký",
+      "Họ mượn cuốn sách đầu tiên"
+     ],
+     "line": 0,
+     "explain": "Nghe bản tin → gọi cho David → sáng hôm sau đến thư viện đăng ký → mượn cuốn sách đầu tiên."
+    }
+   ],
+   "audioMs": [
+    0,
+    4630,
+    11800,
+    18520,
+    23480,
+    30150,
+    37920,
+    44660,
+    53540,
+    62270,
+    66900,
+    74170,
+    80980,
+    90140,
+    96880,
+    103360,
+    109020,
+    116770,
+    125740,
+    132220,
+    135020,
+    144140,
+    150040,
+    156250,
+    166490,
+    179060
+   ]
+  },
+  {
+   "id": "zh-listen-hsk2-15",
+   "emoji": "🔁",
+   "title": "在北京的一个月",
+   "titleVi": "Một tháng ở Bắc Kinh",
+   "genre": "Ôn tập",
+   "names": [
+    "香山"
+   ],
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "大卫妈妈": "zh-CN-XiaoyiNeural",
+    "大卫爸爸": "zh-CN-YunjianNeural"
+   },
+   "rate": "-20%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "这是小美在北京的一个月。那个月很忙，可是也很快乐。",
+     "vi": "Đây là một tháng của Tiểu Mỹ ở Bắc Kinh. Tháng đó rất bận, nhưng cũng rất vui."
+    },
+    {
+     "s": "旁白",
+     "t": "一月的第一个星期，小美参加了学期最后的考试。因为她和大卫一起复习过，所以考得很好。",
+     "vi": "Tuần đầu tháng Một, Tiểu Mỹ thi cuối học kỳ. Vì đã cùng David ôn bài nên cô thi rất tốt."
+    },
+    {
+     "s": "旁白",
+     "t": "考完试，学校放假了。小美租了一个新房间，走到地铁站只要五分钟。",
+     "vi": "Thi xong, trường nghỉ. Tiểu Mỹ thuê một phòng mới, đi bộ đến ga tàu điện ngầm chỉ mất năm phút."
+    },
+    {
+     "s": "旁白",
+     "t": "房间不大，但是很干净，她还可以在里边做饭。第一次做饭，她做了鸡蛋面条儿，味道还不错。",
+     "vi": "Phòng không rộng nhưng rất sạch, cô còn có thể nấu ăn trong đó. Lần đầu nấu, cô làm mì trứng, vị cũng khá ngon."
+    },
+    {
+     "s": "旁白",
+     "t": "放假的时候，她在一家书店打工，星期二和星期四去，一个小时三十块钱。",
+     "vi": "Trong kỳ nghỉ, cô làm thêm ở một hiệu sách, đi vào thứ Ba và thứ Năm, ba mươi tệ một giờ."
+    },
+    {
+     "s": "旁白",
+     "t": "有一天下大雪，天气非常冷，她骑自行车去书店，回来以后就生病了。",
+     "vi": "Có một hôm tuyết rơi dày, trời rất lạnh, cô đạp xe đến hiệu sách, về nhà thì bị ốm."
+    },
+    {
+     "s": "旁白",
+     "t": "她去医院看病。医生说没什么大问题，让她多喝水，好好休息，吃三天药。",
+     "vi": "Cô đi bệnh viện khám. Bác sĩ nói không có vấn đề gì lớn, bảo cô uống nhiều nước, nghỉ ngơi cho tốt, uống thuốc ba ngày."
+    },
+    {
+     "s": "旁白",
+     "t": "生病的时候她不想出门，就点外卖。这次她看清楚了楼号，外卖很快就到了。",
+     "vi": "Lúc ốm cô không muốn ra ngoài nên gọi đồ ăn. Lần này cô xem kỹ số tòa, đồ ăn tới rất nhanh."
+    },
+    {
+     "s": "旁白",
+     "t": "病好了以后，大卫请她去打网球。大卫打得比她好，可是她跑得比大卫快。",
+     "vi": "Khỏi ốm rồi, David rủ cô đi đánh quần vợt. David đánh giỏi hơn cô, nhưng cô chạy nhanh hơn David."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你比上次打得好多了！",
+     "vi": "Tiểu Mỹ, bạn đánh hay hơn lần trước nhiều rồi đấy!"
+    },
+    {
+     "s": "小美",
+     "t": "谢谢！可是我还是没有你打得好。",
+     "vi": "Cảm ơn! Nhưng mình vẫn không đánh hay bằng bạn."
+    },
+    {
+     "s": "旁白",
+     "t": "打完球，大卫发现他的手机又不见了。他们找了半天，最后在球场旁边的椅子上找到了。",
+     "vi": "Đánh bóng xong, David phát hiện điện thoại lại không thấy đâu. Họ tìm mãi, cuối cùng thấy nó trên chiếc ghế cạnh sân bóng."
+    },
+    {
+     "s": "大卫",
+     "t": "以后我一定要更小心！",
+     "vi": "Sau này mình nhất định phải cẩn thận hơn!"
+    },
+    {
+     "s": "旁白",
+     "t": "春节以前，小美和大卫去商场买东西。她给妈妈买了一件红色的大衣，比网上的贵一点儿，但是很漂亮。",
+     "vi": "Trước Tết, Tiểu Mỹ và David đi trung tâm thương mại mua đồ. Cô mua cho mẹ một chiếc áo khoác đỏ, đắt hơn trên mạng một chút nhưng rất đẹp."
+    },
+    {
+     "s": "旁白",
+     "t": "大卫的爸爸妈妈从国外来北京过春节，住在学校旁边的酒店。",
+     "vi": "Bố mẹ của David từ nước ngoài sang Bắc Kinh ăn Tết, ở khách sạn cạnh trường."
+    },
+    {
+     "s": "旁白",
+     "t": "春节那天，小美请大卫一家来她的房间，大家一起包了一百多个饺子。",
+     "vi": "Ngày Tết, Tiểu Mỹ mời cả nhà David đến phòng mình, mọi người cùng gói hơn một trăm cái sủi cảo."
+    },
+    {
+     "s": "大卫妈妈",
+     "t": "小美，你的饺子做得真好！比饭馆里的还好吃。",
+     "vi": "Tiểu Mỹ, sủi cảo cháu làm ngon thật! Còn ngon hơn ở quán nữa."
+    },
+    {
+     "s": "小美",
+     "t": "谢谢您！这是我妈妈教我的。",
+     "vi": "Cháu cảm ơn cô! Đây là mẹ cháu dạy cháu đấy ạ."
+    },
+    {
+     "s": "旁白",
+     "t": "春节以后，他们一起去爬了一次香山。山上还有雪，非常漂亮。",
+     "vi": "Sau Tết, họ cùng đi leo Hương Sơn một lần. Trên núi vẫn còn tuyết, rất đẹp."
+    },
+    {
+     "s": "大卫爸爸",
+     "t": "北京的冬天很冷，但是这里的人很热情。我们下次还要来！",
+     "vi": "Mùa đông Bắc Kinh lạnh thật, nhưng người ở đây rất nhiệt tình. Lần sau chúng tôi còn đến nữa!"
+    },
+    {
+     "s": "旁白",
+     "t": "这个月的最后一个星期，图书馆又开门了。小美和大卫都报名参加了读书会。",
+     "vi": "Tuần cuối cùng của tháng, thư viện mở cửa lại. Tiểu Mỹ và David đều đăng ký tham gia câu lạc bộ đọc sách."
+    },
+    {
+     "s": "小美",
+     "t": "这个月我做了很多事，也学了很多新的词语。",
+     "vi": "Tháng này mình làm được nhiều việc, cũng học được nhiều từ mới."
+    },
+    {
+     "s": "大卫",
+     "t": "是啊。下个月开学，你有什么打算？",
+     "vi": "Ừ. Tháng sau vào học, bạn có dự định gì?"
+    },
+    {
+     "s": "小美",
+     "t": "我要更努力地学习汉语，明年参加汉语考试！",
+     "vi": "Mình sẽ học tiếng Trung chăm chỉ hơn, năm sau đi thi tiếng Trung!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "小美为什么生病了？",
+     "qVi": "Vì sao Tiểu Mỹ bị ốm?",
+     "options": [
+      "她吃了不好的外卖",
+      "下大雪的时候她骑车去书店",
+      "她打网球太累了",
+      "她复习到很晚"
+     ],
+     "optionsVi": [
+      "Cô ăn phải đồ ăn giao không ngon",
+      "Hôm tuyết rơi dày cô đạp xe đến hiệu sách",
+      "Cô đánh quần vợt mệt quá",
+      "Cô ôn bài đến khuya"
+     ],
+     "answer": 1,
+     "line": 5,
+     "explain": "有一天下大雪…她骑自行车去书店，回来以后就生病了 — đạp xe trong ngày tuyết lớn nên bị ốm."
+    },
+    {
+     "type": "truefalse",
+     "q": "大卫的手机是在书店找到的。",
+     "qVi": "Điện thoại của David được tìm thấy ở hiệu sách.",
+     "answer": false,
+     "line": 11,
+     "explain": "Sai: 在球场旁边的椅子上找到了 — tìm thấy trên ghế cạnh sân bóng."
+    },
+    {
+     "type": "fill",
+     "q": "小美在书店打工，一个小时＿＿块钱。",
+     "qVi": "Tiểu Mỹ làm thêm ở hiệu sách, một giờ ＿＿ tệ.",
+     "options": [
+      "二十",
+      "五十",
+      "三十",
+      "十三"
+     ],
+     "optionsVi": [
+      "hai mươi",
+      "năm mươi",
+      "ba mươi",
+      "mười ba"
+     ],
+     "answer": 2,
+     "line": 4,
+     "explain": "一个小时三十块钱 — 30 tệ một giờ."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "小美参加考试",
+      "小美租了新房间",
+      "小美生病去医院",
+      "大家一起包饺子",
+      "他们去爬香山"
+     ],
+     "itemsVi": [
+      "Tiểu Mỹ đi thi",
+      "Tiểu Mỹ thuê phòng mới",
+      "Tiểu Mỹ bị ốm đi bệnh viện",
+      "Mọi người cùng gói sủi cảo",
+      "Họ đi leo Hương Sơn"
+     ],
+     "line": 1,
+     "explain": "Tuần đầu tháng Một thi → nghỉ học thì thuê phòng mới → hôm tuyết lớn bị ốm → ngày Tết gói sủi cảo → sau Tết leo Hương Sơn."
+    }
+   ],
+   "audioMs": [
+    0,
+    7220,
+    17680,
+    26530,
+    36890,
+    45550,
+    53800,
+    62960,
+    72170,
+    81120,
+    85750,
+    91240,
+    101410,
+    104740,
+    116330,
+    123600,
+    131470,
+    138330,
+    143130,
+    151170,
+    159160,
+    168230,
+    173840,
+    180170,
+    186090
+   ]
+  }
+ ]
+}
