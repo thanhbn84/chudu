@@ -1,0 +1,263 @@
+{
+ "level": "HSK 1",
+ "id": "hsk1",
+ "title": "Những câu chuyện đầu tiên",
+ "lessons": [
+  {
+   "id": "zh-listen-hsk1-01",
+   "emoji": "🎬",
+   "title": "周末看电影",
+   "titleVi": "Cuối tuần đi xem phim",
+   "genre": "Hội thoại",
+   "voices": {
+    "旁白": "zh-CN-YunyangNeural",
+    "小美": "zh-CN-XiaoxiaoNeural",
+    "大卫": "zh-CN-YunxiNeural",
+    "售票员": "zh-CN-XiaoyiNeural"
+   },
+   "rate": "-25%",
+   "lines": [
+    {
+     "s": "旁白",
+     "t": "今天是星期五。小美是学生，她在北京学习汉语。",
+     "vi": "Hôm nay là thứ Sáu. Tiểu Mỹ là sinh viên, cô ấy học tiếng Trung ở Bắc Kinh."
+    },
+    {
+     "s": "旁白",
+     "t": "晚上七点，她的朋友大卫给她打电话。",
+     "vi": "Bảy giờ tối, bạn của cô ấy là David gọi điện cho cô ấy."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你好！我是大卫。",
+     "vi": "Tiểu Mỹ, chào bạn! Mình là David đây."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，你好！你在做什么呢？",
+     "vi": "David, chào bạn! Bạn đang làm gì vậy?"
+    },
+    {
+     "s": "大卫",
+     "t": "我在家看书。明天是星期六，你想做什么？",
+     "vi": "Mình đang đọc sách ở nhà. Mai là thứ Bảy, bạn muốn làm gì?"
+    },
+    {
+     "s": "小美",
+     "t": "我想去看电影。明天有一个新电影，很好看。",
+     "vi": "Mình muốn đi xem phim. Mai có một bộ phim mới, hay lắm."
+    },
+    {
+     "s": "大卫",
+     "t": "太好了！我也喜欢看电影。我们一起去吧。",
+     "vi": "Tuyệt quá! Mình cũng thích xem phim. Chúng mình đi cùng nhau nhé."
+    },
+    {
+     "s": "小美",
+     "t": "好的。电影是上午十点的。我们几点见？",
+     "vi": "Được đó. Phim chiếu lúc mười giờ sáng. Mấy giờ chúng mình gặp nhau?"
+    },
+    {
+     "s": "大卫",
+     "t": "九点半，在学校门口见吧。",
+     "vi": "Chín rưỡi, gặp nhau ở cổng trường nhé."
+    },
+    {
+     "s": "小美",
+     "t": "好！明天见！",
+     "vi": "Được! Mai gặp nhé!"
+    },
+    {
+     "s": "旁白",
+     "t": "星期六上午，天气很好，不冷也不热。",
+     "vi": "Sáng thứ Bảy, trời rất đẹp, không lạnh cũng không nóng."
+    },
+    {
+     "s": "旁白",
+     "t": "九点半，小美和大卫在学校门口见了。他们打车去电影院。",
+     "vi": "Chín rưỡi, Tiểu Mỹ và David gặp nhau ở cổng trường. Họ bắt taxi đến rạp chiếu phim."
+    },
+    {
+     "s": "大卫",
+     "t": "小美，你看，电影院在那儿！人很多。",
+     "vi": "Tiểu Mỹ, nhìn kìa, rạp phim ở đằng kia! Đông người quá."
+    },
+    {
+     "s": "小美",
+     "t": "我们去买票吧。",
+     "vi": "Chúng mình đi mua vé thôi."
+    },
+    {
+     "s": "大卫",
+     "t": "你好，我们两个人，多少钱？",
+     "vi": "Chào bạn, chúng tôi hai người, bao nhiêu tiền ạ?"
+    },
+    {
+     "s": "售票员",
+     "t": "一个人四十块，两个人八十块。",
+     "vi": "Một người bốn mươi tệ, hai người tám mươi tệ."
+    },
+    {
+     "s": "大卫",
+     "t": "好，给你八十块。谢谢！",
+     "vi": "Vâng, gửi bạn tám mươi tệ. Cảm ơn!"
+    },
+    {
+     "s": "小美",
+     "t": "大卫，我想喝茶。电影院里有茶吗？",
+     "vi": "David, mình muốn uống trà. Trong rạp có trà không nhỉ?"
+    },
+    {
+     "s": "大卫",
+     "t": "有，在门口旁边。我去买两杯茶。",
+     "vi": "Có, ở bên cạnh cửa. Mình đi mua hai cốc trà."
+    },
+    {
+     "s": "旁白",
+     "t": "他们看了两个小时的电影。电影很好看，小美很高兴。",
+     "vi": "Họ xem phim hai tiếng. Phim rất hay, Tiểu Mỹ rất vui."
+    },
+    {
+     "s": "小美",
+     "t": "大卫，你喜欢这个电影吗？",
+     "vi": "David, bạn có thích bộ phim này không?"
+    },
+    {
+     "s": "大卫",
+     "t": "很喜欢！电影里的人说汉语，我也会说一点儿。",
+     "vi": "Thích lắm! Người trong phim nói tiếng Trung, mình cũng nói được một chút."
+    },
+    {
+     "s": "小美",
+     "t": "你的汉语很好！",
+     "vi": "Tiếng Trung của bạn tốt lắm!"
+    },
+    {
+     "s": "大卫",
+     "t": "谢谢！中午了，我们去吃饭吧！",
+     "vi": "Cảm ơn! Trưa rồi, chúng mình đi ăn cơm thôi!"
+    },
+    {
+     "s": "小美",
+     "t": "好的。电影院旁边有一个饭店，那儿的菜很好吃。",
+     "vi": "Được đó. Bên cạnh rạp có một nhà hàng, đồ ăn ở đó ngon lắm."
+    },
+    {
+     "s": "大卫",
+     "t": "我想吃米饭。你呢？",
+     "vi": "Mình muốn ăn cơm. Còn bạn?"
+    },
+    {
+     "s": "小美",
+     "t": "我也吃米饭。我们走吧！",
+     "vi": "Mình cũng ăn cơm. Mình đi thôi!"
+    },
+    {
+     "s": "旁白",
+     "t": "在饭店里，大卫说：“今天我很高兴。下星期六，我们再去看电影吧！”",
+     "vi": "Trong nhà hàng, David nói: \"Hôm nay mình rất vui. Thứ Bảy tuần sau, chúng mình lại đi xem phim nhé!\""
+    }
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "q": "小美和大卫星期六几点见？",
+     "qVi": "Tiểu Mỹ và David gặp nhau lúc mấy giờ ngày thứ Bảy?",
+     "options": [
+      "九点半",
+      "十点",
+      "七点",
+      "十二点"
+     ],
+     "optionsVi": [
+      "Chín rưỡi",
+      "Mười giờ",
+      "Bảy giờ",
+      "Mười hai giờ"
+     ],
+     "answer": 0,
+     "line": 8,
+     "explain": "Phim chiếu lúc 10 giờ, nhưng hai bạn hẹn gặp lúc 9 rưỡi (九点半) ở cổng trường."
+    },
+    {
+     "type": "truefalse",
+     "q": "星期六下雨了。",
+     "qVi": "Thứ Bảy trời mưa.",
+     "answer": false,
+     "line": 10,
+     "explain": "Sai: 天气很好，不冷也不热 — trời đẹp, không lạnh cũng không nóng."
+    },
+    {
+     "type": "fill",
+     "q": "两个人的电影票是＿＿块钱。",
+     "qVi": "Vé xem phim của hai người là ＿＿ tệ.",
+     "options": [
+      "八十",
+      "四十",
+      "十",
+      "九十"
+     ],
+     "optionsVi": [
+      "tám mươi",
+      "bốn mươi",
+      "mười",
+      "chín mươi"
+     ],
+     "answer": 0,
+     "line": 15,
+     "explain": "一个人四十块，两个人八十块: một người 40 tệ, hai người 80 tệ."
+    },
+    {
+     "type": "order",
+     "q": "",
+     "qVi": "Sắp xếp các việc theo đúng thứ tự trong bài.",
+     "items": [
+      "大卫给小美打电话",
+      "他们打车去电影院",
+      "大卫买了两杯茶",
+      "他们去饭店吃米饭"
+     ],
+     "itemsVi": [
+      "David gọi điện cho Tiểu Mỹ",
+      "Họ bắt taxi đến rạp phim",
+      "David mua hai cốc trà",
+      "Họ đến nhà hàng ăn cơm"
+     ],
+     "line": 1,
+     "explain": "Gọi điện tối thứ Sáu → thứ Bảy bắt taxi đến rạp → mua trà trước khi xem phim → trưa đi ăn cơm."
+    }
+   ],
+   "audioMs": [
+    0,
+    7460,
+    12420,
+    17840,
+    22900,
+    29860,
+    36740,
+    43840,
+    50770,
+    55370,
+    58990,
+    64050,
+    72350,
+    78850,
+    81700,
+    86640,
+    91390,
+    96520,
+    102520,
+    109140,
+    116310,
+    120410,
+    127220,
+    130120,
+    135800,
+    142970,
+    147690,
+    152200,
+    160690
+   ]
+  }
+ ]
+}
